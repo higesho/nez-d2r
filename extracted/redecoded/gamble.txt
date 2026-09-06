@@ -1,0 +1,193 @@
+name	code
+amulet	amu
+ring	rin
+Hand Axe	hax
+Axe	axe
+Double Axe	2ax
+Military Pick	mpi
+War Axe	wax
+Large Axe	lax
+Broad Axe	bax
+Battle Axe	btx
+Great Axe	gax
+Giant Axe	gix
+Club	clb
+Spiked Club	spc
+Mace	mac
+Morning Star	mst
+Flail	fla
+War Hammer	whm
+Maul	mau
+Great Maul	gma
+Short Sword	ssd
+Scimitar	scm
+Saber	sbr
+Falchion	flc
+Crystal Sword	crs
+Broad Sword	bsd
+Long Sword	lsd
+War Sword	wsd
+Two-Handed Sword	2hs
+Claymore	clm
+Giant Sword	gis
+Bastard Sword	bsw
+Flamberge	flb
+Great Sword	gsd
+Dagger	dgr
+Dirk	dir
+Kriss	kri
+Blade	bld
+Spear	spr
+Trident	tri
+Brandistock	brn
+Spetum	spt
+Pike	pik
+Bardiche	bar
+Voulge	vou
+Scythe	scy
+Poleaxe	pax
+Halberd	hal
+War Scythe	wsc
+Short Bow	sbw
+Hunter's Bow	hbw
+Long Bow	lbw
+Composite Bow	cbw
+Short Battle Bow	sbb
+Long Battle Bow	lbb
+Short War Bow	swb
+Long War Bow	lwb
+Light Crossbow	lxb
+Crossbow	mxb
+Heavy Crossbow	hxb
+Repeating Crossbow	rxb
+Cap/hat	cap
+Skull Cap	skp
+Helm	hlm
+Full Helm	fhl
+Great Helm	ghm
+Crown	crn
+Mask	msk
+Quilted Armor	qui
+Leather Armor	lea
+Hard Leather Armor	hla
+Studded Leather	stu
+Ring Mail	rng
+Scale Mail	scl
+Chain Mail	chn
+Breast Plate	brs
+Splint Mail	spl
+Plate Mail	plt
+Field Plate	fld
+Gothic Plate	gth
+Full Plate Mail	ful
+Ancient Armor	aar
+Light Plate	ltp
+Buckler	buc
+Small Shield	sml
+Large Shield	lrg
+Kite Shield	kit
+Tower Shield	tow
+Gothic Shield	gts
+Gloves(L)	lgl
+Heavy Gloves	vgl
+Bracers(M)	mgl
+Light Gauntlets	tgl
+Gaunlets(H)	hgl
+Leather Boots	lbt
+Heavy Boots	vbt
+Chain Boots	mbt
+Light Plate Boots	tbt
+Plate Boots	hbt
+Sash(L)	lbl
+Light Belt	vbl
+Belt(M)	mbl
+Heavy Belt	tbl
+Girdle(H)	hbl
+Bone Helm	bhm
+Bone Shield	bsh
+Spiked Shield	spk
+Throwing Knife	tkf
+Throwing Axe	tax
+Balanced Knife	bkf
+Balanced Axe	bal
+Javelin	jav
+Pilum	pil
+Short Spear	ssp
+Glaive	glv
+Throwing Spear	tsp
+Katar	ktr
+Wrist Blade	wrb
+Axe Fist	axf
+Cestus	ces
+Claws	clw
+Blade Talons	btl
+Scissors Katar	skr
+Circlet	ob1
+Coronet	ob2
+	ob3
+	ob4
+	ob5
+	am1
+	am2
+	am3
+	am4
+	am5
+	stn
+	mgn
+	h21
+	ls0
+	ls3
+	kat
+	swd
+	e01
+	mcw
+	jsd
+	ts3
+	axg
+	bu1
+	dr1
+	dr2
+	dr3
+	dr4
+	dr5
+	ba1
+	ba2
+	ba3
+	ba4
+	ba5
+	pa1
+	pa2
+	pa3
+	pa4
+	pa5
+	ne1
+	ne2
+	ne3
+	ne4
+	ne5
+	ci0
+	ci1
+	rb1
+	rb2
+	ck1
+	mhm
+	mml
+	mbz
+	mgu
+	mbo
+	myt
+	cro
+	cr2
+	tet
+	fuk
+	egb
+	spg
+	cb1
+	ggr
+	cm1
+	cm2
+	cm3
+	mag1
+	mag2
+	az01
+	az02

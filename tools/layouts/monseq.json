@@ -1,0 +1,36 @@
+{
+ "sequence": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "mode": {
+  "type": "ref-u16",
+  "off": 1,
+  "score": 1.0
+ },
+ "frame": {
+  "type": "u8",
+  "off": 3,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "dir": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "event": {
+  "type": "u8",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "eol": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

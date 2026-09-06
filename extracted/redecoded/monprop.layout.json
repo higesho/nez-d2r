@@ -1,0 +1,480 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 312,
+  "record_count": 538,
+  "fields": {
+    "Id": {
+      "type": "identity",
+      "offset": 0
+    },
+    "prop1": {
+      "type": "ref-u32",
+      "offset": 4,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "chance1": {
+      "type": "u8",
+      "offset": 292,
+      "anchor_score": 0.0
+    },
+    "par1": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 0.0
+    },
+    "min1": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 0.6666666666666666
+    },
+    "max1": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 0.6666666666666666
+    },
+    "prop2": {
+      "type": "ref-u32",
+      "offset": 20,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance2": {
+      "type": "u8",
+      "offset": 293,
+      "anchor_score": 0.0
+    },
+    "par2": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 0.0
+    },
+    "min2": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 0.0
+    },
+    "max2": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.0
+    },
+    "prop3": {
+      "type": "ref-u32",
+      "offset": 36,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance3": {
+      "type": "u8",
+      "offset": 294,
+      "anchor_score": 0.0
+    },
+    "par3": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 0.0
+    },
+    "min3": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 0.0
+    },
+    "max3": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 0.0
+    },
+    "prop4": {
+      "type": "ref-u32",
+      "offset": 52,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance4": {
+      "type": "u8",
+      "offset": 295,
+      "anchor_score": 0.0
+    },
+    "par4": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 0.0
+    },
+    "min4": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 0.0
+    },
+    "max4": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 0.0
+    },
+    "prop5": {
+      "type": "ref-u32",
+      "offset": 68,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance5": {
+      "type": "u8",
+      "offset": 296,
+      "anchor_score": 0.0
+    },
+    "par5": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 0.0
+    },
+    "min5": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 0.0
+    },
+    "max5": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 0.0
+    },
+    "prop6": {
+      "type": "ref-u32",
+      "offset": 84,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance6": {
+      "type": "u8",
+      "offset": 297,
+      "anchor_score": 0.0
+    },
+    "par6": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 0.0
+    },
+    "min6": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 0.0
+    },
+    "max6": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 0.0
+    },
+    "prop1 (N)": {
+      "type": "ref-u32",
+      "offset": 100,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "chance1 (N)": {
+      "type": "u8",
+      "offset": 298,
+      "anchor_score": 0.0
+    },
+    "par1 (N)": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 0.0
+    },
+    "min1 (N)": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 0.8333333333333334
+    },
+    "max1 (N)": {
+      "type": "i32",
+      "offset": 112,
+      "anchor_score": 0.8333333333333334
+    },
+    "prop2 (N)": {
+      "type": "ref-u32",
+      "offset": 116,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "chance2 (N)": {
+      "type": "u8",
+      "offset": 299,
+      "anchor_score": 0.0
+    },
+    "par2 (N)": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 0.0
+    },
+    "min2 (N)": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 0.0
+    },
+    "max2 (N)": {
+      "type": "i32",
+      "offset": 128,
+      "anchor_score": 0.0
+    },
+    "prop3 (N)": {
+      "type": "ref-u32",
+      "offset": 132,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance3 (N)": {
+      "type": "u8",
+      "offset": 300,
+      "anchor_score": 0.0
+    },
+    "par3 (N)": {
+      "type": "i32",
+      "offset": 136,
+      "anchor_score": 0.0
+    },
+    "min3 (N)": {
+      "type": "i32",
+      "offset": 140,
+      "anchor_score": 0.0
+    },
+    "max3 (N)": {
+      "type": "i32",
+      "offset": 144,
+      "anchor_score": 0.0
+    },
+    "prop4 (N)": {
+      "type": "ref-u32",
+      "offset": 148,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance4 (N)": {
+      "type": "u8",
+      "offset": 301,
+      "anchor_score": 0.0
+    },
+    "par4 (N)": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 0.0
+    },
+    "min4 (N)": {
+      "type": "i32",
+      "offset": 156,
+      "anchor_score": 0.0
+    },
+    "max4 (N)": {
+      "type": "i32",
+      "offset": 160,
+      "anchor_score": 0.0
+    },
+    "prop5 (N)": {
+      "type": "ref-u32",
+      "offset": 164,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance5 (N)": {
+      "type": "u8",
+      "offset": 302,
+      "anchor_score": 0.0
+    },
+    "par5 (N)": {
+      "type": "i32",
+      "offset": 168,
+      "anchor_score": 0.0
+    },
+    "min5 (N)": {
+      "type": "i32",
+      "offset": 172,
+      "anchor_score": 0.0
+    },
+    "max5 (N)": {
+      "type": "i32",
+      "offset": 176,
+      "anchor_score": 0.0
+    },
+    "prop6 (N)": {
+      "type": "ref-u32",
+      "offset": 180,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance6 (N)": {
+      "type": "u8",
+      "offset": 303,
+      "anchor_score": 0.0
+    },
+    "par6 (N)": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 0.0
+    },
+    "min6 (N)": {
+      "type": "i32",
+      "offset": 188,
+      "anchor_score": 0.0
+    },
+    "max6 (N)": {
+      "type": "i32",
+      "offset": 192,
+      "anchor_score": 0.0
+    },
+    "prop1 (H)": {
+      "type": "ref-u32",
+      "offset": 196,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "chance1 (H)": {
+      "type": "u8",
+      "offset": 304,
+      "anchor_score": 0.0
+    },
+    "par1 (H)": {
+      "type": "i32",
+      "offset": 200,
+      "anchor_score": 0.0
+    },
+    "min1 (H)": {
+      "type": "i32",
+      "offset": 204,
+      "anchor_score": 0.8461538461538461
+    },
+    "max1 (H)": {
+      "type": "i32",
+      "offset": 208,
+      "anchor_score": 0.8461538461538461
+    },
+    "prop2 (H)": {
+      "type": "ref-u32",
+      "offset": 212,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "chance2 (H)": {
+      "type": "u8",
+      "offset": 305,
+      "anchor_score": 0.0
+    },
+    "par2 (H)": {
+      "type": "i32",
+      "offset": 216,
+      "anchor_score": 0.0
+    },
+    "min2 (H)": {
+      "type": "i32",
+      "offset": 220,
+      "anchor_score": 0.0
+    },
+    "max2 (H)": {
+      "type": "i32",
+      "offset": 224,
+      "anchor_score": 0.0
+    },
+    "prop3 (H)": {
+      "type": "ref-u32",
+      "offset": 228,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance3 (H)": {
+      "type": "u8",
+      "offset": 306,
+      "anchor_score": 0.0
+    },
+    "par3 (H)": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 0.0
+    },
+    "min3 (H)": {
+      "type": "i32",
+      "offset": 236,
+      "anchor_score": 0.0
+    },
+    "max3 (H)": {
+      "type": "i32",
+      "offset": 240,
+      "anchor_score": 0.0
+    },
+    "prop4 (H)": {
+      "type": "ref-u32",
+      "offset": 244,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance4 (H)": {
+      "type": "u8",
+      "offset": 307,
+      "anchor_score": 0.0
+    },
+    "par4 (H)": {
+      "type": "i32",
+      "offset": 248,
+      "anchor_score": 0.0
+    },
+    "min4 (H)": {
+      "type": "i32",
+      "offset": 252,
+      "anchor_score": 0.0
+    },
+    "max4 (H)": {
+      "type": "i32",
+      "offset": 256,
+      "anchor_score": 0.0
+    },
+    "prop5 (H)": {
+      "type": "ref-u32",
+      "offset": 260,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance5 (H)": {
+      "type": "u8",
+      "offset": 308,
+      "anchor_score": 0.0
+    },
+    "par5 (H)": {
+      "type": "i32",
+      "offset": 264,
+      "anchor_score": 0.0
+    },
+    "min5 (H)": {
+      "type": "i32",
+      "offset": 268,
+      "anchor_score": 0.0
+    },
+    "max5 (H)": {
+      "type": "i32",
+      "offset": 272,
+      "anchor_score": 0.0
+    },
+    "prop6 (H)": {
+      "type": "ref-u32",
+      "offset": 276,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "chance6 (H)": {
+      "type": "u8",
+      "offset": 309,
+      "anchor_score": 0.0
+    },
+    "par6 (H)": {
+      "type": "i32",
+      "offset": 280,
+      "anchor_score": 0.0
+    },
+    "min6 (H)": {
+      "type": "i32",
+      "offset": 284,
+      "anchor_score": 0.0
+    },
+    "max6 (H)": {
+      "type": "i32",
+      "offset": 288,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,12 @@
+{
+ "Elemental Type": {
+  "type": "ref-u16",
+  "off": 2,
+  "score": 1.0
+ },
+ "Code": {
+  "type": "code4",
+  "off": 0,
+  "score": 1.0
+ }
+}

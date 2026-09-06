@@ -1,0 +1,682 @@
+Name	version	spawnable	rare	level	maxlevel	levelreq	classspecific	class	classlevelreq	frequency	group	mod1code	mod1param	mod1min	mod1max	mod2code	mod2param	mod2min	mod2max	mod3code	mod3param	mod3min	mod3max	transformcolor	itype1	itype2	itype3	itype4	itype5	itype6	itype7	etype1	etype2	etype3	etype4	etype5	multiply	add
+Fletcher's	100	1	1	1		15				3	300	skilltab		1	1										armo	weap											0	0
+Bowyer's	100	1	1	40		30				2	300	skilltab		2	2										armo	weap											0	0
+Archer's	100	1	1	60		45				1	300	skilltab		3	3										armo	weap											0	0
+Acrobat's	100	1	1	1		15				3	301	skilltab	1	1	1										armo	weap											0	0
+Gymnast's	100	1	1	40		30				2	301	skilltab	1	2	2										armo	weap											0	0
+Athlete's	100	1	1	60		45				1	301	skilltab	1	3	3										armo	weap											0	0
+Harpoonist's	100	1	1	1		15				3	302	skilltab	2	1	1										armo	weap											0	0
+Spearmaiden's	100	1	1	40		30				2	302	skilltab	2	2	2										armo	weap											0	0
+Lancer's	100	1	1	60		45				1	302	skilltab	2	3	3										armo	weap											0	0
+of the Jackal	100	1	1	1		3				6	303	hp		1	5										armo	weap											0	0
+of the Fox	100	1	1	11		8				5	303	hp		6	10										armo	weap											0	0
+of the Wolf	100	1	1	27		20				4	303	hp		11	20										armo	weap											0	0
+of the Tiger	100	1	1	43		35				3	303	hp		21	30										armo	weap											0	0
+of the Mammoth	100	1	1	59		51				2	303	hp		31	40										armo	weap											0	0
+of the Colossus	100	1	1	75		67				1	303	hp		41	60										armo	weap											0	0
+Lizard's	100	1	1	3		2				4	303	mana		1	5										armo	weap											0	0
+Snake's	100	1	1	12		9				3	303	mana		5	10										armo	weap											0	0
+Serpent's	100	1	1	23		16				2	303	mana		11	20										armo	weap											0	0
+Drake's	100	1	1	34		26				2	303	mana		21	30									cblu	armo	weap											0	0
+Dragon's	100	1	1	45		37				1	303	mana		31	40									cblu	armo	weap											0	0
+Wyrm's	100	1	1	56		48				1	303	mana		41	60									cblu	armo	weap											0	0
+Great Wyrm's	100	1	1	67		59				1	303	mana		61	80									cblu	armo	weap											0	0
+Shimmering	100	1	1	1		3				8	304	res-all		5	10										armo	weap											0	0
+Rainbow	100	1	1	18		13				7	304	res-all		8	15										armo	weap											0	0
+Scintillating	100	1	1	28		21				6	304	res-all		16	30										armo	weap											0	0
+Prismatic	100	1	1	39		31				5	304	res-all		25	35										armo	weap											0	0
+Chromatic	100	1	1	50		42				4	304	res-all		35	45										armo	weap											0	0
+Sharp	100	1	1	10		5				3	304	att		15	30	dmg%		10	20						armo	weap											0	0
+Fine	100	1	1	18		13				3	304	att		31	60	dmg%		21	30						armo	weap											0	0
+Warrior's	100	1	1	30		23				2	304	att		61	80	dmg%		31	40						armo	weap											0	0
+Soldier's	100	1	1	42		34				2	304	att		81	100	dmg%		41	50						armo	weap											0	0
+Knight's	100	1	1	50		42				2	304	att		101	121	dmg%		51	65					dgld	armo	weap											0	0
+of Blight	100	1	1	1		3				3	305	pois-min		8	8	pois-max		24	24	pois-len		75	75		armo	weap											0	0
+of Venom	100	1	1	15		11				2	305	pois-min		16	16	pois-max		48	48	pois-len		75	75		armo	weap											0	0
+of Pestilence	100	1	1	25		18				2	305	pois-min		32	32	pois-max		72	72	pois-len		100	100		armo	weap											0	0
+of Anthrax	100	1	1	33		25				2	305	pois-min		64	64	pois-max		128	128	pois-len		100	100		armo	weap											0	0
+ClayGolem's	100	1		3		15				3	306	charged	75	4	20	skill	75	2	2	levelreq		-3	-3		armo	weap	nez_type111										0	0
+Clay2	100	1		6		18				3	310	charged	75	4	40	skill	75	5	5						armo	weap	nez_type111										0	0
+Clay3	100	1		10		30				3	314	charged	75	4	60	skill	75	8	8						armo	weap	nez_type111										0	0
+BloodGolem's	100	1		3		15				3	307	charged	85	4	20	skill	85	2	2	levelreq		-6	-6		armo	weap	nez_type111										0	0
+Blood2	100	1		6		18				3	311	charged	85	4	40	skill	85	5	5						armo	weap	nez_type111										0	0
+Blood3	100	1		10		30				3	315	charged	85	4	60	skill	85	8	8						armo	weap	nez_type111										0	0
+IronGolem's	100	1		3		15				3	308	charged	90	4	20	skill	90	2	2	levelreq		-7	-7		armo	weap	nez_type111										0	0
+Iron2	100	1		6		18				3	312	charged	90	4	40	skill	90	5	5						armo	weap	nez_type111										0	0
+Iron3	100	1		10		30				3	316	charged	90	4	60	skill	90	8	8						armo	weap	nez_type111										0	0
+FireGolem's	100	1		3		15				3	309	charged	94	4	20	skill	94	2	2	levelreq		-10	-10		armo	weap	nez_type111										0	0
+Fire2	100	1		6		18				3	313	charged	94	4	40	skill	94	5	5						armo	weap	nez_type111										0	0
+Fire3	100	1		10		30				3	317	charged	94	4	60	skill	94	8	8						armo	weap	nez_type111										0	0
+Whirlwind	100	1	1	5		5				5	327	state	193	1	1										armo	weap											0	0
+Scythe Power	100	1	1	12		15				3	318	skilltab	8	1	1	regen-mana		12	12	enr		7	7		nez_type113	weap											0	0
+Scythe 2	100	1	1	18		34				3	319	skilltab	8	2	2	regen-mana		15	15	enr		11	11		nez_type113	weap											0	0
+Scythe 3	100	1	1	24		40				3	320	skilltab	8	3	3	regen-mana		22	22	enr		18	18		nez_type113	weap											0	0
+Scythe 4	100	1	1	30		55				3	321	skilltab	8	4	4	regen-mana		31	31	enr		23	23		nez_type113	weap											0	0
+Scythe 5	100	1	1	35		71				3	322	skilltab	8	5	5	regen-mana		38	38	enr		35	35		nez_type113	weap											0	0
+Scythe 6	100	1	1	40		89				3	323	skilltab	8	6	6	regen-mana		55	55	enr		50	50		nez_type113	weap											0	0
+TeethSpell	100	1		3		3				3	324	charged	67	100	4	charged	84	36	3	charged	93	24	2		nez_type115												0	0
+TeethSpell2	100	1		4		4				3	325	charged	67	100	17	charged	84	36	12	charged	93	24	10		nez_type115												0	0
+TeethSpell3	100	1		5		5				3	326	charged	67	100	31	charged	84	36	23	charged	93	24	18		nez_type115												0	0
+Fireball	100	1		5		5				5	328	charged	262	20	4	charged	56	20	2	charged	47	60	5		nez_type117												0	0
+Fireball 2	100	1		8		8				5	329	charged	262	20	12	charged	56	20	7	charged	47	60	14		nez_type117												0	0
+Fireball  3	100	1		15		15				5	330	charged	262	20	21	charged	56	20	14	charged	47	60	26		nez_type117												0	0
+Lightningball	100	1		5		5				5	331	charged	57	20	4	charged	53	24	5	charged	49	50	6		nez_type118												0	0
+Lightningball 2	100	1		8		8				5	332	charged	57	20	11	charged	53	24	15	charged	49	50	17		nez_type118												0	0
+Lightningball 3	100	1		15		15				5	333	charged	57	20	22	charged	53	24	25	charged	49	50	27		nez_type118												0	0
+Poisonball	100	1		5		5				5	334	charged	222	24	5	charged	83	20	5	charged	92	20	2		nez_type119												0	0
+Poisonball 2	100	1		8		8				5	335	charged	222	24	14	charged	83	20	16	charged	92	20	9		nez_type119												0	0
+Poisonball 3	100	1		15		15				5	336	charged	222	24	24	charged	83	20	26	charged	92	20	17		nez_type119												0	0
+Chillball	100	1		5		5				5	337	charged	60	16	2	charged	59	20	4	charged	55	40	6		nez_type120												0	0
+Chillball 2	100	1		8		8				5	338	charged	60	16	8	charged	59	20	11	charged	55	40	13		nez_type120												0	0
+Chillball 3	100	1		15		15				5	339	charged	60	16	13	charged	59	20	20	charged	55	40	22		nez_type120												0	0
+Summontest	100	1	1	3		3				5	340	charged	227	8	2	charged	237	8	2	charged	247	8	2		armo	weap											0	0
+DruidSum1	100	1		3		3				5	342	charged	227	5	6	charged	237	5	5	charged	247	5	3		nez_type121												0	0
+DruidSum2	100	1		7		10				5	343	charged	227	5	15	charged	237	5	13	charged	247	5	10		nez_type121												0	0
+DruidSum3	100	1		12		25				5	344	charged	227	5	24	charged	237	5	20	charged	247	5	18		nez_type121												0	0
+DmgR1	100	1	1	2						5	345	red-dmg		1	1	stamdrain		-5	-5						armo												0	0
+DmgR2	100	1	1	2						5	346	red-dmg		2	2	stamdrain		-15	-15						armo												0	0
+DmgR3	100	1	1	2						5	347	red-dmg		3	3	stamdrain		-10	-10						armo												0	0
+DmgR4	100	1	1	2						5	348	red-dmg		4	4	stamdrain		-5	-5						armo												0	0
+DmgR5	100	1	1	2						5	349	red-dmg		5	5	stamdrain		-10	-10						armo												0	0
+DmgR6	100	1	1	2		20				5	350	red-dmg		6	6	stamdrain		-20	-20						armo												0	0
+DmgR7	100	1	1	2		25				5	351	red-dmg		7	7	stamdrain		-5	-5						armo												0	0
+DmgR8	100	1	1	2		28				5	352	red-dmg		8	8	stamdrain		-5	-5						armo												0	0
+DmgR9	100	1	1	2		32				5	353	red-dmg		9	9	stamdrain		-20	-20						armo												0	0
+DmgR10	100	1	1	2		40				5	354	red-dmg		10	10	stamdrain		-10	-10						armo												0	0
+Magic Robe 1	100	1	1	10		20				5	355	red-mag		1	1	res-all		6	6	res-all-max		3	3		armo												0	0
+Magic Robe 2	100	1	1	10		20				5	356	red-mag		2	2	res-all		10	10	res-all-max		4	4		armo												0	0
+Magic Robe 3	100	1	1	10		20				5	357	red-mag		3	3	res-all		13	13	res-all-max		6	6		armo												0	0
+Magic Robe 4	100	1	1	10		20				5	358	red-mag		4	4	res-all		17	17	res-all-max		8	8		armo												0	0
+Magic Robe 5	100	1	1	10		20				5	359	red-mag		5	5	res-all		23	23	res-all-max		10	10		armo												0	0
+Magic Robe 6	100	1	1	10		20				5	360	red-mag		6	6	res-all		28	28	res-all-max		12	12		armo												0	0
+test	100	1	1	1		1				5	361	att-skill	12	100	4	hit-skill	12	100	4						armo	weap	mboq	mxbq	nez_type128								0	0
+F Shock	100	1	1	1		30				3	362	dmg-throw		8	20	charged	193	85	7						weap												0	0
+H Shock	100	1	1	5		50				3	363	dmg-throw		25	40	charged	193	85	21						weap												0	0
+MGHM	100	1	1	10		75				3	364	dmg-throw		50	80	charged	661	225	31	rep-quant	8				weap												0	0
+Cloak 1	100	1	1	5		1				6	368	swing1		10	10	move1		10	10	regen		1	7		armo												0	0
+Cloak 1 b	100	1	1	5		1				3	368	swing1		10	10	move1		10	10	skill-rand	2	251	260		armo												0	0
+Cloak 1 c	100	1	1	5		1				2	368	nez_prop312		1	5	nez_prop472		1	4	regen		1	7		armo												0	0
+Cloak 1 d	100	1	1	5		1				1	368	dex		1	10	nez_prop472		1	3	skilltab	20	1	1		armo												0	0
+Cloak 1 e	100	1	1	5		1				3	368	dex		1	15	nez_prop312		1	5	skill-rand	2	251	270		armo												0	0
+Cloak 2	100	1	1	8		22				6	369	swing2		20	20	move1		10	10	regen		4	13		armo												0	0
+Cloak 2b	100	1	1	8		22				3	369	swing2		20	20	move1		10	10	skill-rand	4	251	270		armo												0	0
+Cloak 2c	100	1	1	8		22				2	369	nez_prop312		3	10	nez_prop472		3	7	regen		4	13		armo												0	0
+Cloak 2 d	100	1	1	8		22				1	369	dex		5	20	nez_prop472		2	5	skilltab	20	2	2		armo												0	0
+Cloak 2 e	100	1	1	8		22				3	369	dex		5	27	nez_prop312		3	10	skill-rand	4	251	280		armo												0	0
+Cloak 3	100	1	1	15		49				6	370	swing3		30	30	move2		20	20	regen		7	20		armo												0	0
+Cloak 3b	100	1	1	15		49				3	370	swing3		30	30	move2		20	20	skill-rand	6	251	280		armo												0	0
+Cloak 3c	100	1	1	15		49				2	370	nez_prop312		7	16	nez_prop472		5	12	regen		7	20		armo												0	0
+Cloak 3 d	100	1	1	15		49				1	370	dex		10	30	nez_prop472		4	10	skilltab	20	3	3		armo												0	0
+Cloak 3 e	100	1	1	15		49				3	370	dex		10	45	nez_prop312		7	16	skill-rand	8	251	280		armo												0	0
+Jewel 1	100	1	1	1		1				5	371	sock	4			gold%		30	30	cast1		-35	-35		weap												0	500
+Jewel 2	100	1	1	10		30				5	372	sock	5			gold%		50	50	cast2		-35	-35		weap												0	1000
+Jewel 3	100	1	1	15		55				5	373	sock	6			gold%		80	80	cast3		-35	-35		weap												0	2000
+Shotg	100	1	1	10		12				3	374	explosivearrow		10	10	oskill	12	3	3						weap												0	0
+Grend	100	1	1	10		32				3	375	explosivearrow		25	25	deadly		20	20	oskill	620	1	1		weap												0	0
+Machine Gun	100	1	1	5		5				2	376	pierce		35	35	att%		50	50	oskill	496	1	1		weap												0	0
+Machine Gun 2	100	1	1	5		5				2	377	pierce		45	45	att%		55	55	oskill	496	5	5		weap												0	0
+Gatling Gun	100	1	1	5		5				2	378	pierce		60	60	att%		75	75	oskill	496	11	11		weap												0	0
+Railgun	100	1	1	10		65				3	379	explosivearrow		45	45	nez_prop331		35	35	deadly		35	35		weap												0	0
+Laser Gun1	100	1	1	1		1				5	380	dmg-ltng		1	6	oskill	621	1	1						weap												0	0
+Laser Gun2	100	1	1	1		1				5	381	dmg-ltng		2	12	oskill	621	4	4						weap												0	0
+Laser Gun3	100	1	1	1		1				5	382	dmg-ltng		3	18	oskill	621	8	8						weap												0	0
+Laser Rifle 1	100	1	1	1		1				5	383	dmg-ltng		1	8	oskill	621	2	2						weap												0	0
+Laser Rifle 2	100	1	1	1		1				5	384	dmg-ltng		2	16	oskill	621	6	6						weap												0	0
+Laser Rifle 3	100	1	1	1		1				5	385	dmg-ltng		3	24	oskill	621	10	10						weap												0	0
+Magnum	100	1	1	2		60				5	386	knock		1	1	pierce		45	45	att%		23	23		nez_type137												0	0
+Handgun	100	1	1	1		1				5	387	pierce		10	10	att%		12	12						nez_type138												0	0
+Shotgun Shells	100	1	1	10		10				2	388	knock		1	1	dmg-fire		8	18						nez_type123	misl											0	0
+Machine Gun Clip	100	1	1	5		5				2	389	dmg-fire		9	17										nez_type124	misl											0	0
+Grenade Gun Ammo	100	1	1	10		10				2	390	hit-skill	56	4	1	dmg-fire		16	38						nez_type125	misl											0	0
+Gatling Gun Ammo	100	1	1	10		10				2	391	slow		20	20	dmg-fire		20	42						nez_type126	misl											0	0
+Railgun Bolts	100	1	1	10		10				2	392	knock		1	1	pierce		35	35	dmg-fire		30	50		nez_type127	misl											0	0
+Energy Pack	100	1	1	1		1				2	393	deadly		10	10	pierce		10	10	dmg-ltng		1	25		nez_type128	misl											0	0
+Magnum Bullets	100	1	1	10		30				5	394	dmg-fire		17	32	openwounds		30	30	crush		18	18		nez_type129	misl											0	0
+Handgun Bullets	100	1	1	2		1				5	395	dmg-fire		4	9										nez_type130	misl											0	0
+Paladin Axe1	100	1	1	10		10				5	396	skilltab	10	1	1										weap												0	0
+Paladin Axe2	100	1	1	15		29				5	397	skilltab	10	2	2	pal		1	1						weap												0	0
+Paladin Axe3	100	1	1	25		67				5	398	skilltab	10	3	3	pal		2	2						weap												0	0
+Herb 1	100	1		5		5				5	399	charged	101	75	11	charged	99	120	5						nez_type145												0	0
+Herb 2	100	1		8		8				5	400	charged	101	75	22	charged	99	120	15						nez_type145												0	0
+Herb 3	100	1		15		15				5	401	charged	101	75	29	charged	99	120	24						nez_type145												0	0
+Handgun Bullets2	100	1		2		1				5	402	dmg-fire		10	21										nez_type130	misl											0	0
+TeethSpell4	100	1		5		5				5	403	charged	67	160	31	charged	84	120	31	charged	93	80	31		nez_type115												0	0
+Fireball  4	100	1		15		15				5	404	charged	262	40	29	charged	56	40	22	charged	47	100	31		nez_type117												0	0
+Lightningball 4	100	1		15		15				5	405	charged	57	40	29	charged	53	50	30	charged	49	90	31		nez_type118												0	0
+Poisonball 4	100	1		15		15				5	406	charged	222	50	31	charged	83	40	31	charged	92	40	25		nez_type119												0	0
+Chillball 4	100	1		15		15				5	407	charged	60	34	22	charged	59	40	26	charged	55	70	27		nez_type120												0	0
+DruidSum4	100	1		12		25				5	408	charged	227	7	28	charged	237	7	26	charged	247	7	24		nez_type121												0	0
+Herb 4	100	1		15		15				5	409	charged	101	120	31	charged	99	180	30						nez_type145												0	0
+Kick 1	100	1		1		1				5	410	skill	255	1	1										boot												0	0
+Kick 2	100	1		5		5				5	411	skill	255	2	2										boot												0	0
+Kick 3	100	1		8		8				5	412	skill	255	2	2	skill	270	1	1						boot												0	0
+Kick 4	100	1		15		15				5	413	skill	255	3	3	skill	270	1	1						boot												0	0
+Kick 5	100	1		18		18				5	414	skill	255	3	3	skill	270	2	2						boot												0	0
+Kick 6	100	1		21		21				5	415	skill	255	4	4	skill	270	2	2						boot												0	0
+Kick 7	100	1		25		25				5	416	skill	255	4	4	skill	270	2	2	skill	275	1	1		boot												0	0
+Kick 8	100	1		30		30				5	417	skill	255	5	5	skill	270	3	3	skill	275	1	1		boot												0	0
+Battery 1	100	1	1	1		1				5	418	dmg-ltng		1	8	dmg-ltng/lvl	1	1	1						nez_type147	misc											25	25
+Battery 2	100	1	1	5		5				5	419	dmg-ltng		2	16	dmg-ltng/lvl	2	2	2						nez_type147	misc											25	25
+Battery 3	100	1	1	10		10				5	420	dmg-ltng		3	32	dmg-ltng/lvl	3	3	3						nez_type147	misc											25	25
+Stats Test	100	1	1	1		1				5	421														weap												0	0
+Duplicator	100	1	1	1		1				5	422														armo	nez_type173											0	0
+Stats Test	100	1	1	1		1				5	423														weap	nez_type173											0	0
+Staff Bonus 1	100	1	1	1		1				5	424	enr		5	5	nez_prop271		5	5	nez_prop389		3	3		weap												0	0
+Staff Bonus 2	100	1	1	1		1				5	425	enr		8	8	nez_prop271		6	6	nez_prop389		4	4		weap												0	0
+Staff Bonus 3	100	1	1	1		1				5	426	enr		10	10	nez_prop271		8	8	nez_prop389		5	5		weap												0	0
+Staff Bonus 4	100	1	1	1		1				5	427	enr		13	13	nez_prop271		10	10	nez_prop389		6	6		weap												0	0
+Staff Bonus 5	100	1	1	1		1				5	428	enr		17	17	nez_prop271		12	12	nez_prop389		7	7		weap												0	0
+Staff Bonus 6	100	1	1	1		1				5	429	enr		20	20	nez_prop271		15	15	nez_prop389		8	8		weap												0	0
+Staff Bonus 7	100	1	1	1		1				5	430	enr		23	23	nez_prop271		18	18	nez_prop389		10	10		weap												0	0
+Staff Bonus 8	100	1	1	1		1				5	431	enr		27	27	nez_prop271		21	21	nez_prop389		11	11		weap												0	0
+Staff Bonus 9	100	1	1	1		1				5	432	enr		31	31	nez_prop271		24	24	nez_prop389		12	12		weap												0	0
+Staff Bonus 10	100	1	1	1		1				5	433	enr		35	35	nez_prop271		27	27	nez_prop389		14	14		weap												0	0
+Staff Bonus 11	100	1	1	1		1				5	434	enr		40	40	nez_prop271		30	30	nez_prop389		15	15		weap												0	0
+Staff Bonus 12	100	1	1	1		1				5	435	enr		45	45	nez_prop271		33	33	nez_prop389		16	16		weap												0	0
+Staff Bonus 13	100	1	1	1		1				5	436	enr		50	50	nez_prop271		36	36	nez_prop389		18	18		weap												0	0
+Staff Bonus 14	100	1	1	1		1				5	437	enr		60	60	nez_prop271		40	40	nez_prop389		19	19		weap												0	0
+Staff Bonus 15	100	1	1	1		1				5	438	enr		70	70	nez_prop271		45	45	nez_prop389		20	20		weap												0	0
+DmgR11	100	1	1	2		40				5	439	red-dmg		4	4										armo												0	0
+DmgR12	100	1	1	2		40				5	440	red-dmg		11	11	stamdrain		-15	-15						armo												0	0
+DmgR13	100	1	1	2		40				5	441	red-dmg		5	5	stamdrain		-5	-5						armo												0	0
+DmgR14	100	1	1	2		40				5	442	red-dmg		6	6	stamdrain		-5	-5						armo												0	0
+DmgR15	100	1	1	2		40				5	443	red-dmg		7	7	stamdrain		-5	-5						armo												0	0
+DmgR16	100	1	1	2		40				5	444	red-dmg		8	8	stamdrain		-5	-5						armo												0	0
+DmgR17	100	1	1	2		40				5	445	red-dmg		12	12	stamdrain		-15	-15						armo												0	0
+DmgR18	100	1	1	2		40				5	446	red-dmg		13	13	stamdrain		-25	-25						armo												0	0
+DmgR19	100	1	1	2		40				5	447	red-dmg		14	14	stamdrain		-20	-20						armo												0	0
+DmgR20	100	1	1	2		40				5	448	red-dmg		15	15	stamdrain		-15	-15						armo												0	0
+DmgR21	100	1	1	2		40				5	449	red-dmg		16	16	stamdrain		-20	-20						armo												0	0
+DmgR22	100	1	1	2		40				5	450	red-dmg		17	17	stamdrain		-30	-30						armo												0	0
+DmgR23	100	1	1	2		40				5	451	red-dmg		18	18	stamdrain		-15	-15						armo												0	0
+DmgR24	100	1	1	2		40				5	452	red-dmg		19	19	stamdrain		-15	-15						armo												0	0
+DmgR25	100	1	1	2		40				5	453	red-dmg		20	20	stamdrain		-30	-30						armo												0	0
+DmgR26	100	1	1	2		40				5	454	red-dmg		21	21	stamdrain		-20	-20						armo												0	0
+DmgR27	100	1	1	2		40				5	455	red-dmg		14	14	stamdrain		-5	-5						armo												0	0
+DmgR28	100	1	1	2		40				5	456	red-dmg		22	22	stamdrain		-25	-25						armo												0	0
+DmgR29	100	1	1	2		40				5	457	red-dmg		16	16	stamdrain		-20	-20						armo												0	0
+DmgR30	100	1	1	2		40				5	458	red-dmg		17	17	stamdrain		-20	-20						armo												0	0
+DmgR31	100	1	1	2		40				5	459	red-dmg		18	18	stamdrain		-20	-20						armo												0	0
+DmgR32	100	1	1	2		40				5	460	red-dmg		19	19	stamdrain		-20	-20						armo												0	0
+DmgR33	100	1	1	2		40				5	461	red-dmg		23	23	stamdrain		-25	-25						armo												0	0
+DmgR34	100	1	1	2		40				5	462	red-dmg		24	24	stamdrain		-35	-35						armo												0	0
+DmgR35	100	1	1	2		40				5	463	red-dmg		25	25	stamdrain		-30	-30						armo												0	0
+DmgR36	100	1	1	2		40				5	464	red-dmg		26	26	stamdrain		-25	-25						armo												0	0
+DmgR37	100	1	1	2		40				5	465	red-dmg		27	27	stamdrain		-30	-30						armo												0	0
+DmgR38	100	1	1	2		40				5	466	red-dmg		28	28	stamdrain		-40	-40						armo												0	0
+DmgR39	100	1	1	2		40				5	467	red-dmg		29	29	stamdrain		-25	-25						armo												0	0
+DmgR40	100	1	1	2		40				5	468	red-dmg		30	30	stamdrain		-25	-25						armo												0	0
+DmgR41	100	1	1	2		40				5	469	red-dmg		31	31	stamdrain		-40	-40						armo												0	0
+DmgR42	100	1	1	2		40				5	470	red-dmg		32	32	stamdrain		-30	-30						armo												0	0
+DmgR43	100	1	1	2		40				5	471	red-dmg		25	25	stamdrain		-20	-20						armo												0	0
+DmgR44	100	1	1	2		40				5	472	red-dmg		33	33	stamdrain		-35	-35						armo												0	0
+MassCure	100	1	1	1		1				5	473	oskill	485	1	1	levelreq		-6	-6						nez_type165												0	0
+BoneWallRing	100	1	1	1		1				5	474	nez_prop349	629	100	3										nez_type149												0	0
+BoneWallRing2	100	1	1	1		1				5	475	nez_prop349	629	100	4										nez_type149												0	0
+BoneWallRing3	100	1	1	1		1				5	476	nez_prop349	629	100	5										nez_type149												0	0
+BoneWallRing4	100	1	1	1		1				5	477	nez_prop349	629	100	6										nez_type149												0	0
+BoneWallRing5	100	1	1	1		1				5	478	nez_prop349	629	100	7										nez_type149												0	0
+BoneWallRing6	100	1	1	1		1				5	479	nez_prop349	629	100	8										nez_type149												0	0
+BoneWallRing7	100	1	1	1		1				5	480	nez_prop349	629	100	9										nez_type149												0	0
+BoneWallRing8	100	1	1	1		1				5	481	nez_prop349	629	100	10										nez_type149												0	0
+BoneWallRing9	100	1	1	1		1				5	482	nez_prop349	629	100	12										nez_type149												0	0
+HolyWater	100	1	1	1		1				20	483	oskill	626	1	1	nez_prop279		250	250						nez_type169												0	0
+HolyWater	100	1	1	1		1				19	483	oskill	626	1	1	nez_prop279		250	250	nez_prop276		5	20		nez_type169												0	0
+HolyWater	100	1	1	28		1				18	483	oskill	626	2	2	nez_prop279		250	250						nez_type169												0	0
+HolyWater	100	1	1	35		1				17	483	oskill	626	2	2	nez_prop279		250	250	nez_prop276		7	23		nez_type169												0	0
+HolyWater	100	1	1	43		1				16	483	oskill	626	3	3	nez_prop279		250	250						nez_type169												0	0
+HolyWater	100	1	1	55		1				15	483	oskill	626	3	3	nez_prop279		250	250	nez_prop276		8	26		nez_type169												0	0
+HolyWater	100	1	1	62		1				14	483	oskill	626	4	4	nez_prop279		250	250						nez_type169												0	0
+HolyWater	100	1	1	75		1				13	483	oskill	626	4	4	nez_prop279		250	250	nez_prop276		9	29		nez_type169												0	0
+HolyWater	100	1	1	84		1				12	483	oskill	626	5	5	nez_prop279		250	250						nez_type169												0	0
+HolyWater	100	1	1	93		1				11	483	oskill	626	5	5	nez_prop279		250	250	nez_prop276		10	32		nez_type169												0	0
+HolyWater	100	1	1	99		1				10	483	oskill	626	6	6	nez_prop279		250	250	nez_prop276		5	15		nez_type169												0	0
+HolyWater	100	1	1	106		1				9	483	oskill	626	6	6	nez_prop279		250	250	nez_prop276		33	50		nez_type169												0	0
+HolyWater	100	1	1	114		1				8	483	oskill	626	7	7	nez_prop279		250	250	nez_prop276		7	23		nez_type169												0	0
+HolyWater	100	1	1	120		1				7	483	oskill	626	7	7	nez_prop279		250	250	nez_prop276		40	58		nez_type169												0	0
+HolyWater	100	1	1	126		1				6	483	oskill	626	8	8	nez_prop279		250	250	nez_prop276		8	26		nez_type169												0	0
+HolyWater	100	1	1	133		1				5	483	oskill	626	8	8	nez_prop279		250	250	nez_prop276		45	64		nez_type169												0	0
+HolyWater	100	1	1	140		1				4	483	oskill	626	9	9	nez_prop279		250	250	nez_prop276		9	29		nez_type169												0	0
+HolyWater	100	1	1	146		1				3	483	oskill	626	9	9	nez_prop279		250	250	nez_prop276		50	72		nez_type169												0	0
+HolyWater	100	1	1	152		1				2	483	oskill	626	10	10	nez_prop279		250	250	nez_prop276		10	32		nez_type169												0	0
+HolyWater	100	1	1	161		1				1	483	oskill	626	10	10	nez_prop279		250	250	nez_prop276		55	80		nez_type169												0	0
+SwordFamiliarRing1	100	1	1	1		1				5	484	nez_prop270		30	30										nez_type149												0	0
+SwordFamiliarRing2	100	1	1	1		1				5	485	nez_prop270		35	35										nez_type149												0	0
+SwordFamiliarRing3	100	1	1	1		1				5	486	nez_prop270		40	40										nez_type149												0	0
+SwordFamiliarRing4	100	1	1	1		1				5	487	nez_prop270		45	45										nez_type149												0	0
+SwordFamiliarRing5	100	1	1	1		1				5	488	nez_prop270		50	50										nez_type149												0	0
+SwordFamiliarRing6	100	1	1	1		1				5	489	nez_prop270		55	55										nez_type149												0	0
+SwordFamiliarRing7	100	1	1	1		1				5	490	nez_prop270		60	60										nez_type149												0	0
+SwordFamiliarRing8	100	1	1	1		1				5	491	nez_prop270		65	65										nez_type149												0	0
+SwordFamiliarRing9	100	1	1	1		1				5	492	nez_prop270		70	70										nez_type149												0	0
+SwordFamiliarRing10	100	1	1	1		1				5	493	nez_prop270		75	75										nez_type149												0	0
+ChillBallBoost1	100	1	1	1		1				10	494	extra-cold		5	10	pierce-cold		1	2						nez_type120												0	0
+ChillBallBoost2	100	1	1	15		5				8	494	extra-cold		11	15	pierce-cold		2	3						nez_type120												0	0
+ChillBallBoost3	100	1	1	25		12				6	494	extra-cold		16	20	pierce-cold		3	4						nez_type120												0	0
+ChillBallBoost4	100	1	1	40		20				4	494	extra-cold		21	25	pierce-cold		4	5						nez_type120												0	0
+ChillBallBoost5	100	1	1	55		30				3	494	extra-cold		26	30	pierce-cold		5	6						nez_type120												0	0
+ChillBallBoost6	100	1	1	70		45				2	494	extra-cold		31	45	pierce-cold		7	8						nez_type120												0	0
+ChillBallBoost7	100	1	1	85		60				1	494	extra-cold		46	55	pierce-cold		9	10						nez_type120												0	0
+FireBallBoost1	100	1	1	1		1				10	495	extra-fire		5	10	pierce-fire		1	2						nez_type117												0	0
+FireBallBoost2	100	1	1	15		5				8	495	extra-fire		11	15	pierce-fire		2	3						nez_type117												0	0
+FireBallBoost3	100	1	1	25		12				6	495	extra-fire		16	20	pierce-fire		3	4						nez_type117												0	0
+FireBallBoost4	100	1	1	40		20				4	495	extra-fire		21	25	pierce-fire		4	5						nez_type117												0	0
+FireBallBoost5	100	1	1	55		30				3	495	extra-fire		26	30	pierce-fire		5	6						nez_type117												0	0
+FireBallBoost6	100	1	1	70		45				2	495	extra-fire		31	45	pierce-fire		7	8						nez_type117												0	0
+FireBallBoost7	100	1	1	85		60				1	495	extra-fire		46	55	pierce-fire		9	10						nez_type117												0	0
+LtngBallBoost1	100	1	1	1		1				10	496	extra-ltng		5	10	pierce-ltng		1	2						nez_type118												0	0
+LtngBallBoost2	100	1	1	15		5				8	496	extra-ltng		11	15	pierce-ltng		2	3						nez_type118												0	0
+LtngBallBoost3	100	1	1	25		12				6	496	extra-ltng		16	20	pierce-ltng		3	4						nez_type118												0	0
+LtngBallBoost4	100	1	1	40		20				4	496	extra-ltng		21	25	pierce-ltng		4	5						nez_type118												0	0
+LtngBallBoost5	100	1	1	55		30				3	496	extra-ltng		26	30	pierce-ltng		5	6						nez_type118												0	0
+LtngBallBoost6	100	1	1	70		45				2	496	extra-ltng		31	45	pierce-ltng		7	8						nez_type118												0	0
+LtngBallBoost7	100	1	1	85		60				1	496	extra-ltng		46	55	pierce-ltng		9	10						nez_type118												0	0
+PoisBallBoost1	100	1	1	1		1				10	497	extra-pois		5	10	pierce-pois		1	2						nez_type119												0	0
+PoisBallBoost2	100	1	1	15		5				8	497	extra-pois		11	15	pierce-pois		2	3						nez_type119												0	0
+PoisBallBoost3	100	1	1	25		12				6	497	extra-pois		16	20	pierce-pois		3	4						nez_type119												0	0
+PoisBallBoost4	100	1	1	40		20				4	497	extra-pois		21	25	pierce-pois		4	5						nez_type119												0	0
+PoisBallBoost5	100	1	1	55		30				3	497	extra-pois		26	30	pierce-pois		5	6						nez_type119												0	0
+PoisBallBoost6	100	1	1	70		45				2	497	extra-pois		31	45	pierce-pois		7	8						nez_type119												0	0
+PoisBallBoost7	100	1	1	85		60				1	497	extra-pois		46	55	pierce-pois		9	10						nez_type119												0	0
+TeethBoost1	100	1	1	1		1				10	498	enr		5	5	nez_prop367		7	12						nez_type115												0	0
+TeethBoost2	100	1	1	15		5				8	498	enr		8	8	nez_prop367		13	18						nez_type115												0	0
+TeethBoost3	100	1	1	25		12				6	498	enr		10	10	nez_prop367		19	24						nez_type115												0	0
+TeethBoost4	100	1	1	40		20				4	498	enr		13	13	nez_prop367		25	30						nez_type115												0	0
+TeethBoost5	100	1	1	55		30				3	498	enr		17	17	nez_prop367		31	35						nez_type115												0	0
+TeethBoost6	100	1	1	70		45				2	498	enr		20	20	nez_prop367		36	51						nez_type115												0	0
+TeethBoost7	100	1	1	85		60				1	498	enr		23	23	nez_prop367		52	65						nez_type115												0	0
+GolemGear17	100	1	1	1		1				7	499	hp%		5	5	red-dmg		1	1	red-mag		1	1		nez_type166												0	0
+GolemGear17	100	1	1	15		5				6	499	hp%		8	8	red-dmg		2	2	red-mag		2	2		nez_type166												0	0
+GolemGear17	100	1	1	25		12				5	499	hp%		10	10	red-dmg		3	3	red-mag		3	3		nez_type166												0	0
+GolemGear17	100	1	1	40		20				4	499	hp%		15	15	red-dmg		4	4	red-mag		4	4		nez_type166												0	0
+GolemGear17	100	1	1	55		30				3	499	hp%		20	20	red-dmg		5	5	red-mag		5	5		nez_type166												0	0
+GolemGear17	100	1	1	70		45				2	499	hp%		25	25	red-dmg		6	6	red-mag		6	6		nez_type166												0	0
+GolemGear17	100	1	1	85		60				1	499	hp%		30	30	red-dmg		7	7	red-mag		7	7		nez_type166												0	0
+GolemGear17	100	1	1	1		1				1	500	charged	637	175	1										nez_type170												0	0
+Summoner Staff 1	100	1	1	1		1				16	501	nez_prop389		1	3	nez_prop311		2	6	extra-fire		1	7		weap												0	0
+Summoner Staff 2	100	1	1	1		1				16	501	nez_prop389		1	3	nez_prop311		2	6	extra-cold		1	7		weap												0	0
+Summoner Staff 3	100	1	1	1		1				16	501	nez_prop389		1	3	nez_prop311		2	6	extra-ltng		1	7		weap												0	0
+Summoner Staff 1	100	1	1	1		1				10	501	nez_prop389		1	4	nez_prop311		3	9	extra-fire		3	12		weap												0	0
+Summoner Staff 2	100	1	1	1		1				10	501	nez_prop389		1	4	nez_prop311		3	9	extra-cold		3	12		weap												0	0
+Summoner Staff 3	100	1	1	1		1				10	501	nez_prop389		1	4	nez_prop311		3	9	extra-ltng		3	12		weap												0	0
+Summoner Staff 1	100	1	1	1		1				4	501	nez_prop389		1	3	nez_prop311		2	6	fireskill		1	1		weap												0	0
+Summoner Staff 2	100	1	1	1		1				4	501	nez_prop389		1	3	nez_prop311		2	6	nez_prop318		1	1		weap												0	0
+Summoner Staff 3	100	1	1	1		1				4	501	nez_prop389		1	3	nez_prop311		2	6	nez_prop316		1	1		weap												0	0
+Summoner Staff 1	100	1	1	1		1				1	501	nez_prop389		2	4	nez_prop311		4	10	fireskill		1	1		weap												0	0
+Summoner Staff 2	100	1	1	1		1				1	501	nez_prop389		2	4	nez_prop311		4	10	nez_prop318		1	1		weap												0	0
+Summoner Staff 3	100	1	1	1		1				1	501	nez_prop389		2	4	nez_prop311		4	10	nez_prop316		1	1		weap												0	0
+Lazarus Staff 1	100	1	1	1		1				16	502	nez_prop389		5	8	nez_prop311		6	12	extra-fire		5	14		weap												0	0
+Lazarus Staff 2	100	1	1	1		1				16	502	nez_prop389		5	8	nez_prop311		6	12	extra-cold		5	14		weap												0	0
+Lazarus Staff 3	100	1	1	1		1				16	502	nez_prop389		5	8	nez_prop311		6	12	extra-ltng		5	14		weap												0	0
+Lazarus Staff 4	100	1	1	1		1				10	502	nez_prop389		6	10	nez_prop311		7	14	extra-fire		6	17		weap												0	0
+Lazarus Staff 5	100	1	1	1		1				10	502	nez_prop389		6	10	nez_prop311		7	14	extra-cold		6	17		weap												0	0
+Lazarus Staff 6	100	1	1	1		1				10	502	nez_prop389		6	10	nez_prop311		7	14	extra-ltng		6	17		weap												0	0
+Lazarus Staff 7	100	1	1	1		1				4	502	nez_prop389		5	8	nez_prop311		6	12	fireskill		2	2		weap												0	0
+Lazarus Staff 8	100	1	1	1		1				4	502	nez_prop389		5	8	nez_prop311		6	12	nez_prop318		2	2		weap												0	0
+Lazarus Staff 9	100	1	1	1		1				4	502	nez_prop389		5	8	nez_prop311		6	12	nez_prop316		2	2		weap												0	0
+Lazarus Staff 10	100	1	1	1		1				1	502	nez_prop389		7	11	nez_prop311		8	16	fireskill		2	2		weap												0	0
+Lazarus Staff 11	100	1	1	1		1				1	502	nez_prop389		7	11	nez_prop311		8	16	nez_prop318		2	2		weap												0	0
+Lazarus Staff 12	100	1	1	1		1				1	502	nez_prop389		7	11	nez_prop311		8	16	nez_prop316		2	2		weap												0	0
+Summoner Staff (N) 1	100	1	1	1		1				16	503	nez_prop389		8	12	nez_prop311		9	18	extra-fire		7	19		weap												0	0
+Summoner Staff (N) 2	100	1	1	1		1				16	503	nez_prop389		8	12	nez_prop311		9	18	extra-cold		7	19		weap												0	0
+Summoner Staff (N) 3	100	1	1	1		1				16	503	nez_prop389		8	12	nez_prop311		9	18	extra-ltng		7	19		weap												0	0
+Summoner Staff (N) 4	100	1	1	1		1				10	503	nez_prop389		9	14	nez_prop311		10	19	extra-fire		9	22		weap												0	0
+Summoner Staff (N) 5	100	1	1	1		1				10	503	nez_prop389		9	14	nez_prop311		10	19	extra-cold		9	22		weap												0	0
+Summoner Staff (N) 6	100	1	1	1		1				10	503	nez_prop389		9	14	nez_prop311		10	19	extra-ltng		9	22		weap												0	0
+Summoner Staff (N) 7	100	1	1	1		1				4	503	nez_prop389		8	12	nez_prop311		9	18	fireskill		3	3		weap												0	0
+Summoner Staff (N) 8	100	1	1	1		1				4	503	nez_prop389		8	12	nez_prop311		9	18	nez_prop318		3	3		weap												0	0
+Summoner Staff (N) 9	100	1	1	1		1				4	503	nez_prop389		8	12	nez_prop311		9	18	nez_prop316		3	3		weap												0	0
+Summoner Staff (N) 10	100	1	1	1		1				1	503	nez_prop389		9	14	nez_prop311		11	20	fireskill		3	3		weap												0	0
+Summoner Staff (N) 11	100	1	1	1		1				1	503	nez_prop389		9	14	nez_prop311		11	20	nez_prop318		3	3		weap												0	0
+Summoner Staff (N) 12	100	1	1	1		1				1	503	nez_prop389		9	14	nez_prop311		11	20	nez_prop316		3	3		weap												0	0
+Lazarus Staff (N) 1	100	1	1	1		1				16	504	nez_prop389		10	16	nez_prop311		12	21	extra-fire		12	24		weap												0	0
+Lazarus Staff (N) 2	100	1	1	1		1				16	504	nez_prop389		10	16	nez_prop311		12	21	extra-cold		12	24		weap												0	0
+Lazarus Staff (N) 3	100	1	1	1		1				16	504	nez_prop389		10	16	nez_prop311		12	21	extra-ltng		12	24		weap												0	0
+Lazarus Staff (N) 4	100	1	1	1		1				10	504	nez_prop389		11	17	nez_prop311		13	22	extra-fire		13	25		weap												0	0
+Lazarus Staff (N) 5	100	1	1	1		1				10	504	nez_prop389		11	17	nez_prop311		13	22	extra-cold		13	25		weap												0	0
+Lazarus Staff (N) 6	100	1	1	1		1				10	504	nez_prop389		11	17	nez_prop311		13	22	extra-ltng		13	25		weap												0	0
+Lazarus Staff (N) 7	100	1	1	1		1				4	504	nez_prop389		10	16	nez_prop311		14	23	fireskill		4	4		weap												0	0
+Lazarus Staff (N) 8	100	1	1	1		1				4	504	nez_prop389		10	16	nez_prop311		14	23	nez_prop318		4	4		weap												0	0
+Lazarus Staff (N) 9	100	1	1	1		1				4	504	nez_prop389		10	16	nez_prop311		14	23	nez_prop316		4	4		weap												0	0
+Lazarus Staff (N) 10	100	1	1	1		1				1	504	nez_prop389		11	17	nez_prop311		15	24	fireskill		4	4		weap												0	0
+Lazarus Staff (N) 11	100	1	1	1		1				1	504	nez_prop389		11	17	nez_prop311		15	24	nez_prop318		4	4		weap												0	0
+Lazarus Staff (N) 12	100	1	1	1		1				1	504	nez_prop389		11	17	nez_prop311		15	24	nez_prop316		4	4		weap												0	0
+Summoner Staff (H) 1	100	1	1	1		1				16	505	nez_prop389		12	18	nez_prop311		16	25	extra-fire		14	27		weap												0	0
+Summoner Staff (H) 2	100	1	1	1		1				16	505	nez_prop389		12	18	nez_prop311		16	25	extra-cold		14	27		weap												0	0
+Summoner Staff (H) 3	100	1	1	1		1				16	505	nez_prop389		12	18	nez_prop311		16	25	extra-ltng		14	27		weap												0	0
+Summoner Staff (H) 4	100	1	1	1		1				10	505	nez_prop389		13	20	nez_prop311		17	25	extra-fire		16	29		weap												0	0
+Summoner Staff (H) 5	100	1	1	1		1				10	505	nez_prop389		13	20	nez_prop311		17	25	extra-cold		16	29		weap												0	0
+Summoner Staff (H) 6	100	1	1	1		1				10	505	nez_prop389		13	20	nez_prop311		17	25	extra-ltng		16	29		weap												0	0
+Summoner Staff (H) 7	100	1	1	1		1				4	505	nez_prop389		12	18	nez_prop311		18	26	fireskill		5	5		weap												0	0
+Summoner Staff (H) 8	100	1	1	1		1				4	505	nez_prop389		12	18	nez_prop311		18	26	nez_prop318		5	5		weap												0	0
+Summoner Staff (H) 9	100	1	1	1		1				4	505	nez_prop389		12	18	nez_prop311		18	26	nez_prop316		5	5		weap												0	0
+Summoner Staff (H) 10	100	1	1	1		1				1	505	nez_prop389		13	20	nez_prop311		19	27	fireskill		5	5		weap												0	0
+Summoner Staff (H) 11	100	1	1	1		1				1	505	nez_prop389		13	20	nez_prop311		19	27	nez_prop318		5	5		weap												0	0
+Summoner Staff (H) 12	100	1	1	1		1				1	505	nez_prop389		13	20	nez_prop311		19	27	nez_prop316		5	5		weap												0	0
+Lazarus Staff (H) 1	100	1	1	1		1				16	506	nez_prop389		15	22	nez_prop311		20	28	extra-fire		18	32		weap												0	0
+Lazarus Staff (H) 2	100	1	1	1		1				16	506	nez_prop389		15	22	nez_prop311		20	28	extra-cold		18	32		weap												0	0
+Lazarus Staff (H) 3	100	1	1	1		1				16	506	nez_prop389		15	22	nez_prop311		20	28	extra-ltng		18	32		weap												0	0
+Lazarus Staff (H) 4	100	1	1	1		1				10	506	nez_prop389		16	23	nez_prop311		21	29	extra-fire		20	35		weap												0	0
+Lazarus Staff (H) 5	100	1	1	1		1				10	506	nez_prop389		16	23	nez_prop311		21	29	extra-cold		20	35		weap												0	0
+Lazarus Staff (H) 6	100	1	1	1		1				10	506	nez_prop389		16	23	nez_prop311		21	29	extra-ltng		20	35		weap												0	0
+Lazarus Staff (H) 7	100	1	1	1		1				4	506	nez_prop389		15	22	nez_prop311		22	30	fireskill		6	6		weap												0	0
+Lazarus Staff (H) 8	100	1	1	1		1				4	506	nez_prop389		15	22	nez_prop311		22	30	nez_prop318		6	6		weap												0	0
+Lazarus Staff (H) 9	100	1	1	1		1				4	506	nez_prop389		15	22	nez_prop311		22	30	nez_prop316		6	6		weap												0	0
+Lazarus Staff (H) 10	100	1	1	1		1				1	506	nez_prop389		16	23	nez_prop311		23	31	fireskill		6	6		weap												0	0
+Lazarus Staff (H) 11	100	1	1	1		1				1	506	nez_prop389		16	23	nez_prop311		23	31	nez_prop318		6	6		weap												0	0
+Lazarus Staff (H) 12	100	1	1	1		1				1	506	nez_prop389		16	23	nez_prop311		23	31	nez_prop316		6	6		weap												0	0
+Boot Socket	100	1	1	1		1				1	507	sock		2	2										armo												0	0
+Barb Throw	100	1	1	1		1				16	508	rep-quant	1			nez_prop435		10	10						nez_type172												0	0
+Barb Throw	100	1	1	1		1				7	508	rep-quant	3			nez_prop435		15	15						nez_type172												0	0
+Barb Throw	100	1	1	1		1				4	508	rep-quant	5			nez_prop435		20	20						nez_type172												0	0
+Barb Throw	100	1	1	1		1				1	508	rep-quant	10			nez_prop435		25	25						nez_type172												0	0
+IceGolem1	100	1		3		15				3	509	charged	682	6	20	oskill	682	2	2						armo	weap	nez_type111										0	0
+IceGolem2	100	1		6		18				3	510	charged	682	6	40	oskill	682	5	5						armo	weap	nez_type111										0	0
+IceGolem3	100	1		10		30				3	511	charged	682	6	60	oskill	682	8	8						armo	weap	nez_type111										0	0
+Sorc Boots	100	1	1	1		1				21	512	regen-mana		10	10										nez_type176												0	0
+Sorc Boots	100	1	1	12		12				13	512	regen-mana		14	14										nez_type176												0	0
+Sorc Boots	100	1	1	21		21				7	512	regen-mana		20	20										nez_type176												0	0
+Sorc Boots	100	1	1	30		30				5	512	regen-mana		28	28										nez_type176												0	0
+Sorc Boots	100	1	1	42		42				3	512	regen-mana		35	35										nez_type176												0	0
+Sorc Boots	100	1	1	57		57				1	512	regen-mana		50	50										nez_type176												0	0
+Ama Gloves	100	1	1	1		1				21	529	dex		1	10										nez_type186												0	0
+Ama Gloves	100	1	1	12		12				13	529	dex		3	14										nez_type186												0	0
+Ama Gloves	100	1	1	21		21				7	529	dex		5	20										nez_type186												0	0
+Ama Gloves	100	1	1	30		30				5	529	dex		8	28										nez_type186												0	0
+Ama Gloves	100	1	1	42		42				3	529	dex		10	35										nez_type186												0	0
+Ama Gloves	100	1	1	57		57				1	529	dex		14	50										nez_type186												0	0
+Dagger Wounds	100	1	1	1		1				21	513	openwounds		1	3										knif												0	0
+Dagger Wounds	100	1	1	12		12				13	513	openwounds		3	6										knif												0	0
+Dagger Wounds	100	1	1	21		21				7	513	openwounds		6	8										knif												0	0
+Dagger Wounds	100	1	1	30		30				5	513	openwounds		9	13										knif												0	0
+Dagger Wounds	100	1	1	42		42				3	513	openwounds		14	17										knif												0	0
+Dagger Wounds	100	1	1	57		57				1	513	openwounds		18	23										knif												0	0
+Burn Bolt Ring1	100	1	1	1		1				1	514	charged	716	25	1										nez_type179												0	0
+Burn Bolt Ring2	100	1	1	1		1				1	515	charged	716	25	5										nez_type179												0	0
+Burn Bolt Ring3	100	1	1	1		1				1	516	charged	716	25	9										nez_type179												0	0
+God Mirror Shield	100	1	1	1		1				1	517	charged	693	5	1										nez_type180												0	0
+Smiters Ring	100	1	1	1		1				1	518	oskill	720	1	1	res-all-max		75	75	red-dmg		350	350		nez_type179												0	0
+Cross 1	100	1	1	1		1				8	519	skill-rand	1	96	100	res-mag		1	6	nez_prop281		1	3		nez_type161												0	100
+Cross 2	100	1	1	10		5				5	519	skill-rand	2	96	100	res-mag		1	8	nez_prop281		1	5		nez_type161												0	100
+Cross 3	100	1	1	1		1				7	519	skill	503	1	2	skill	504	1	2	res-mag		1	8		nez_type161												0	100
+Cross 4	100	1	1	20		10				5	519	skill-rand	2	96	105	res-mag		1	10	nez_prop281		1	7		nez_type161												0	100
+Cross 5	100	1	1	30		17				5	519	skill-rand	2	96	110	res-mag		1	12	nez_prop281		1	9		nez_type161												0	100
+Cross 6	100	1	1	90		85				1	519	skill-rand	6	96	125	res-mag		1	14	nez_prop281		1	11		nez_type161												0	100
+Cross 7	100	1	1	65		50				1	519	oskill	618	1	7	oskill	501	1	7	res-mag		1	25		nez_type161												0	100
+Cross 8	100	1	1	40		30				5	519	skill-rand	3	96	115	res-mag		1	16	nez_prop281		1	12		nez_type161												0	100
+Cross 9	100	1	1	50		35				5	519	skill-rand	3	96	120	res-mag		1	18	nez_prop281		1	14		nez_type161												0	100
+Cross 10	100	1	1	55		37				4	519	skill-rand	4	96	120	res-mag		1	20	nez_prop281		1	15		nez_type161												0	100
+Cross 11	100	1	1	60		40				3	519	skill-rand	5	96	120	res-mag		1	22	nez_prop281		1	17		nez_type161												0	100
+Nature Symbol 1	100	1	1	1		1				8	520	skill-rand	1	221	225	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 2	100	1	1	10		5				6	520	skill-rand	2	221	225	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 3	100	1	1	13		8				4	520	skill-rand	3	221	225	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 4	100	1	1	25		17				2	520	skill-rand	4	221	225	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 5	100	1	1	25		15				2	520	nez_prop426		1	1	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 6	100	1	1	53		35				1	520	nez_prop427		1	1	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 7	100	1	1	30		20				4	520	nez_prop389		5	15	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 8	100	1	1	50		25				2	520	nez_prop389		16	31	regen-mana		1	35						nez_type162												0	100
+Nature Symbol 9	100	1	1	33		17				8	520	skill-rand	1	221	240	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 10	100	1	1	38		21				6	520	skill-rand	2	221	240	regen-mana		1	20						nez_type162												0	100
+Nature Symbol 11	100	1	1	43		26				4	520	skill-rand	3	221	240	regen-mana		1	30						nez_type162												0	100
+Nature Symbol 12	100	1	1	50		35				1	520	skill-rand	4	221	240	regen-mana		1	35						nez_type162												0	100
+Nature Symbol 13	100	1	1	87		54				1	520	nez_prop389		32	45	regen-mana		1	50						nez_type162												0	100
+Rancid Gas Potion	100	1	1	1		1				20	521	oskill	707	1	1										tpot												0	0
+Rancid Gas Potion	100	1	1	4		1				19	521	oskill	707	1	1	nez_prop276		5	20						tpot												0	0
+Rancid Gas Potion	100	1	1	10		1				18	521	oskill	707	2	2										tpot												0	0
+Rancid Gas Potion	100	1	1	14		1				17	521	oskill	707	2	2	nez_prop276		7	23						tpot												0	0
+Rancid Gas Potion	100	1	1	22		1				16	521	oskill	707	3	3										tpot												0	0
+Rancid Gas Potion	100	1	1	27		1				15	521	oskill	707	3	3	nez_prop276		8	26						tpot												0	0
+Rancid Gas Potion	100	1	1	31		1				14	521	oskill	707	4	4										tpot												0	0
+Rancid Gas Potion	100	1	1	35		1				13	521	oskill	707	4	4	nez_prop276		9	29						tpot												0	0
+Rancid Gas Potion	100	1	1	41		1				12	521	oskill	707	5	5										tpot												0	0
+Rancid Gas Potion	100	1	1	49		1				11	521	oskill	707	5	5	nez_prop276		10	32						tpot												0	0
+Rancid Gas Potion	100	1	1	55		1				10	521	oskill	707	6	6	nez_prop276		5	20						tpot												0	0
+Rancid Gas Potion	100	1	1	60		1				9	521	oskill	707	6	6	nez_prop276		11	35						tpot												0	0
+Rancid Gas Potion	100	1	1	66		1				8	521	oskill	707	7	7	nez_prop276		7	23						tpot												0	0
+Rancid Gas Potion	100	1	1	72		1				7	521	oskill	707	7	7	nez_prop276		12	38						tpot												0	0
+Rancid Gas Potion	100	1	1	78		1				6	521	oskill	707	8	8	nez_prop276		8	26						tpot												0	0
+Rancid Gas Potion	100	1	1	83		1				5	521	oskill	707	8	8	nez_prop276		13	41						tpot												0	0
+Rancid Gas Potion	100	1	1	89		1				4	521	oskill	707	9	9	nez_prop276		9	29						tpot												0	0
+Rancid Gas Potion	100	1	1	93		1				3	521	oskill	707	9	9	nez_prop276		14	44						tpot												0	0
+Rancid Gas Potion	100	1	1	98		1				2	521	oskill	707	10	10	nez_prop276		10	32						tpot												0	0
+Rancid Gas Potion	100	1	1	103		1				1	521	oskill	707	10	10	nez_prop276		15	47						tpot												0	0
+Oil Potion	100	1	1	1		1				20	522	oskill	704	1	1										tpot												0	0
+Oil Potion	100	1	1	4		1				19	522	oskill	704	1	1	nez_prop276		5	20						tpot												0	0
+Oil Potion	100	1	1	10		1				18	522	oskill	704	2	2										tpot												0	0
+Oil Potion	100	1	1	14		1				17	522	oskill	704	2	2	nez_prop276		7	23						tpot												0	0
+Oil Potion	100	1	1	22		1				16	522	oskill	704	3	3										tpot												0	0
+Oil Potion	100	1	1	27		1				15	522	oskill	704	3	3	nez_prop276		8	26						tpot												0	0
+Oil Potion	100	1	1	31		1				14	522	oskill	704	4	4										tpot												0	0
+Oil Potion	100	1	1	35		1				13	522	oskill	704	4	4	nez_prop276		9	29						tpot												0	0
+Oil Potion	100	1	1	41		1				12	522	oskill	704	5	5										tpot												0	0
+Oil Potion	100	1	1	49		1				11	522	oskill	704	5	5	nez_prop276		10	32						tpot												0	0
+Oil Potion	100	1	1	55		1				10	522	oskill	704	6	6	nez_prop276		5	20						tpot												0	0
+Oil Potion	100	1	1	60		1				9	522	oskill	704	6	6	nez_prop276		11	35						tpot												0	0
+Oil Potion	100	1	1	66		1				8	522	oskill	704	7	7	nez_prop276		7	23						tpot												0	0
+Oil Potion	100	1	1	72		1				7	522	oskill	704	7	7	nez_prop276		12	38						tpot												0	0
+Oil Potion	100	1	1	78		1				6	522	oskill	704	8	8	nez_prop276		8	26						tpot												0	0
+Oil Potion	100	1	1	83		1				5	522	oskill	704	8	8	nez_prop276		13	41						tpot												0	0
+Oil Potion	100	1	1	89		1				4	522	oskill	704	9	9	nez_prop276		9	29						tpot												0	0
+Oil Potion	100	1	1	93		1				3	522	oskill	704	9	9	nez_prop276		14	44						tpot												0	0
+Oil Potion	100	1	1	98		1				2	522	oskill	704	10	10	nez_prop276		10	32						tpot												0	0
+Oil Potion	100	1	1	103		1				1	522	oskill	704	10	10	nez_prop276		15	47						tpot												0	0
+Choking Gas Potion	100	1	1	1		1				20	523	oskill	708	1	1										tpot												0	0
+Choking Gas Potion	100	1	1	8		1				19	523	oskill	708	1	1	nez_prop276		5	20						tpot												0	0
+Choking Gas Potion	100	1	1	15		1				18	523	oskill	708	2	2										tpot												0	0
+Choking Gas Potion	100	1	1	21		1				17	523	oskill	708	2	2	nez_prop276		7	23						tpot												0	0
+Choking Gas Potion	100	1	1	27		1				16	523	oskill	708	3	3										tpot												0	0
+Choking Gas Potion	100	1	1	33		1				15	523	oskill	708	3	3	nez_prop276		8	26						tpot												0	0
+Choking Gas Potion	100	1	1	39		1				14	523	oskill	708	4	4										tpot												0	0
+Choking Gas Potion	100	1	1	45		1				13	523	oskill	708	4	4	nez_prop276		9	29						tpot												0	0
+Choking Gas Potion	100	1	1	51		1				12	523	oskill	708	5	5										tpot												0	0
+Choking Gas Potion	100	1	1	57		1				11	523	oskill	708	5	5	nez_prop276		10	32						tpot												0	0
+Choking Gas Potion	100	1	1	63		1				10	523	oskill	708	6	6	nez_prop276		5	20						tpot												0	0
+Choking Gas Potion	100	1	1	69		1				9	523	oskill	708	6	6	nez_prop276		11	35						tpot												0	0
+Choking Gas Potion	100	1	1	75		1				8	523	oskill	708	7	7	nez_prop276		7	23						tpot												0	0
+Choking Gas Potion	100	1	1	81		1				7	523	oskill	708	7	7	nez_prop276		12	38						tpot												0	0
+Choking Gas Potion	100	1	1	87		1				6	523	oskill	708	8	8	nez_prop276		8	26						tpot												0	0
+Choking Gas Potion	100	1	1	93		1				5	523	oskill	708	8	8	nez_prop276		13	41						tpot												0	0
+Choking Gas Potion	100	1	1	99		1				4	523	oskill	708	9	9	nez_prop276		9	29						tpot												0	0
+Choking Gas Potion	100	1	1	106		1				3	523	oskill	708	9	9	nez_prop276		14	44						tpot												0	0
+Choking Gas Potion	100	1	1	113		1				2	523	oskill	708	10	10	nez_prop276		10	32						tpot												0	0
+Choking Gas Potion	100	1	1	121		1				1	523	oskill	708	10	10	nez_prop276		15	47						tpot												0	0
+Exploding Potion	100	1	1	1		1				20	524	oskill	705	1	1										tpot												0	0
+Exploding Potion	100	1	1	8		1				19	524	oskill	705	1	1	nez_prop276		5	20						tpot												0	0
+Exploding Potion	100	1	1	15		1				18	524	oskill	705	2	2										tpot												0	0
+Exploding Potion	100	1	1	21		1				17	524	oskill	705	2	2	nez_prop276		7	23						tpot												0	0
+Exploding Potion	100	1	1	27		1				16	524	oskill	705	3	3										tpot												0	0
+Exploding Potion	100	1	1	33		1				15	524	oskill	705	3	3	nez_prop276		8	26						tpot												0	0
+Exploding Potion	100	1	1	39		1				14	524	oskill	705	4	4										tpot												0	0
+Exploding Potion	100	1	1	45		1				13	524	oskill	705	4	4	nez_prop276		9	29						tpot												0	0
+Exploding Potion	100	1	1	51		1				12	524	oskill	705	5	5										tpot												0	0
+Exploding Potion	100	1	1	57		1				11	524	oskill	705	5	5	nez_prop276		10	32						tpot												0	0
+Exploding Potion	100	1	1	63		1				10	524	oskill	705	6	6	nez_prop276		5	20						tpot												0	0
+Exploding Potion	100	1	1	69		1				9	524	oskill	705	6	6	nez_prop276		11	35						tpot												0	0
+Exploding Potion	100	1	1	75		1				8	524	oskill	705	7	7	nez_prop276		7	23						tpot												0	0
+Exploding Potion	100	1	1	81		1				7	524	oskill	705	7	7	nez_prop276		12	38						tpot												0	0
+Exploding Potion	100	1	1	87		1				6	524	oskill	705	8	8	nez_prop276		8	26						tpot												0	0
+Exploding Potion	100	1	1	93		1				5	524	oskill	705	8	8	nez_prop276		13	41						tpot												0	0
+Exploding Potion	100	1	1	99		1				4	524	oskill	705	9	9	nez_prop276		9	29						tpot												0	0
+Exploding Potion	100	1	1	106		1				3	524	oskill	705	9	9	nez_prop276		14	44						tpot												0	0
+Exploding Potion	100	1	1	113		1				2	524	oskill	705	10	10	nez_prop276		10	32						tpot												0	0
+Exploding Potion	100	1	1	121		1				1	524	oskill	705	10	10	nez_prop276		15	47						tpot												0	0
+Strangling Gas Potion	100	1	1	1		1				20	525	oskill	709	1	1										tpot												0	0
+Strangling Gas Potion	100	1	1	10		1				19	525	oskill	709	1	1	nez_prop276		5	20						tpot												0	0
+Strangling Gas Potion	100	1	1	17		1				18	525	oskill	709	2	2										tpot												0	0
+Strangling Gas Potion	100	1	1	24		1				17	525	oskill	709	2	2	nez_prop276		7	23						tpot												0	0
+Strangling Gas Potion	100	1	1	31		1				16	525	oskill	709	3	3										tpot												0	0
+Strangling Gas Potion	100	1	1	38		1				15	525	oskill	709	3	3	nez_prop276		8	26						tpot												0	0
+Strangling Gas Potion	100	1	1	45		1				14	525	oskill	709	4	4										tpot												0	0
+Strangling Gas Potion	100	1	1	52		1				13	525	oskill	709	4	4	nez_prop276		9	29						tpot												0	0
+Strangling Gas Potion	100	1	1	59		1				12	525	oskill	709	5	5										tpot												0	0
+Strangling Gas Potion	100	1	1	65		1				11	525	oskill	709	5	5	nez_prop276		10	32						tpot												0	0
+Strangling Gas Potion	100	1	1	72		1				10	525	oskill	709	6	6	nez_prop276		5	20						tpot												0	0
+Strangling Gas Potion	100	1	1	78		1				9	525	oskill	709	6	6	nez_prop276		11	35						tpot												0	0
+Strangling Gas Potion	100	1	1	84		1				8	525	oskill	709	7	7	nez_prop276		7	23						tpot												0	0
+Strangling Gas Potion	100	1	1	90		1				7	525	oskill	709	7	7	nez_prop276		12	38						tpot												0	0
+Strangling Gas Potion	100	1	1	97		1				6	525	oskill	709	8	8	nez_prop276		8	26						tpot												0	0
+Strangling Gas Potion	100	1	1	104		1				5	525	oskill	709	8	8	nez_prop276		13	41						tpot												0	0
+Strangling Gas Potion	100	1	1	111		1				4	525	oskill	709	9	9	nez_prop276		9	29						tpot												0	0
+Strangling Gas Potion	100	1	1	118		1				3	525	oskill	709	9	9	nez_prop276		14	44						tpot												0	0
+Strangling Gas Potion	100	1	1	125		1				2	525	oskill	709	10	10	nez_prop276		10	32						tpot												0	0
+Strangling Gas Potion	100	1	1	133		1				1	525	oskill	709	10	10	nez_prop276		15	47						tpot												0	0
+Fulminating Potion	100	1	1	1		1				20	526	oskill	706	1	1										tpot												0	0
+Fulminating Potion	100	1	1	10		1				19	526	oskill	706	1	1	nez_prop276		5	20						tpot												0	0
+Fulminating Potion	100	1	1	17		1				18	526	oskill	706	2	2										tpot												0	0
+Fulminating Potion	100	1	1	24		1				17	526	oskill	706	2	2	nez_prop276		7	23						tpot												0	0
+Fulminating Potion	100	1	1	31		1				16	526	oskill	706	3	3										tpot												0	0
+Fulminating Potion	100	1	1	38		1				15	526	oskill	706	3	3	nez_prop276		8	26						tpot												0	0
+Fulminating Potion	100	1	1	45		1				14	526	oskill	706	4	4										tpot												0	0
+Fulminating Potion	100	1	1	52		1				13	526	oskill	706	4	4	nez_prop276		9	29						tpot												0	0
+Fulminating Potion	100	1	1	59		1				12	526	oskill	706	5	5										tpot												0	0
+Fulminating Potion	100	1	1	65		1				11	526	oskill	706	5	5	nez_prop276		10	32						tpot												0	0
+Fulminating Potion	100	1	1	72		1				10	526	oskill	706	6	6	nez_prop276		5	20						tpot												0	0
+Fulminating Potion	100	1	1	78		1				9	526	oskill	706	6	6	nez_prop276		11	35						tpot												0	0
+Fulminating Potion	100	1	1	84		1				8	526	oskill	706	7	7	nez_prop276		7	23						tpot												0	0
+Fulminating Potion	100	1	1	90		1				7	526	oskill	706	7	7	nez_prop276		12	38						tpot												0	0
+Fulminating Potion	100	1	1	97		1				6	526	oskill	706	8	8	nez_prop276		8	26						tpot												0	0
+Fulminating Potion	100	1	1	104		1				5	526	oskill	706	8	8	nez_prop276		13	41						tpot												0	0
+Fulminating Potion	100	1	1	111		1				4	526	oskill	706	9	9	nez_prop276		9	29						tpot												0	0
+Fulminating Potion	100	1	1	118		1				3	526	oskill	706	9	9	nez_prop276		14	44						tpot												0	0
+Fulminating Potion	100	1	1	125		1				2	526	oskill	706	10	10	nez_prop276		10	32						tpot												0	0
+Fulminating Potion	100	1	1	133		1				1	526	oskill	706	10	10	nez_prop276		15	47						tpot												0	0
+Corpse Mine	100	1	1	5		1				20	527	oskill	751	1	1										nez_type185												0	0
+Corpse Mine	100	1	1	15		1				18	527	oskill	751	2	2										nez_type185												0	0
+Corpse Mine	100	1	1	24		1				16	527	oskill	751	3	3										nez_type185												0	0
+Corpse Mine	100	1	1	33		1				14	527	oskill	751	4	4										nez_type185												0	0
+Corpse Mine	100	1	1	44		1				12	527	oskill	751	5	5										nez_type185												0	0
+Corpse Mine	100	1	1	52		1				10	527	oskill	751	6	6										nez_type185												0	0
+Corpse Mine	100	1	1	61		1				8	527	oskill	751	7	7										nez_type185												0	0
+Corpse Mine	100	1	1	70		1				7	527	oskill	751	8	8										nez_type185												0	0
+Corpse Mine	100	1	1	77		1				6	527	oskill	751	9	9										nez_type185												0	0
+Corpse Mine	100	1	1	83		1				4	527	oskill	751	10	10										nez_type185												0	0
+Corpse Mine	100	1	1	90		1				2	527	oskill	751	11	11										nez_type185												0	0
+Corpse Mine	100	1	1	99		1				1	527	oskill	751	12	12										nez_type185												0	0
+T Star	100	1	1	1		1				1	529	skill	266	1	1	levelreq		-13	-13						nez_type148												0	0
+T Star	100	1	1	15		1				1	530	skill	266	2	2										nez_type148												0	0
+T Star	100	1	1	18		1				1	531	skill	266	3	3										nez_type148												0	0
+Mystery Egg1	100	1	1	1		1				25	528	charged	761	7	1	nez_prop478		1	1						nez_type184												5	500
+Mystery Egg2	100	1	1	1		1				25	528	charged	762	7	1	nez_prop478		2	2						nez_type184												5	500
+Mystery Egg3	100	1	1	1		1				25	528	charged	763	7	1	nez_prop478		3	3						nez_type184												5	500
+Mystery Egg4	100	1	1	1		1				25	528	charged	764	7	1	nez_prop478		4	4						nez_type184												5	500
+Mystery Egg5	100	1	1	1		1				25	528	charged	765	7	1	nez_prop478		5	5						nez_type184												5	500
+Mystery Egg6	100	1	1	1		1				25	528	charged	766	7	1	nez_prop478		6	6						nez_type184												5	500
+Mystery Egg7	100	1	1	1		1				25	528	charged	767	7	1	nez_prop478		7	7						nez_type184												5	500
+Mystery Egg8	100	1	1	1		1				25	528	charged	768	7	1	nez_prop478		8	8						nez_type184												5	500
+Mystery Egg9	100	1	1	1		1				25	528	charged	769	7	1	nez_prop478		9	9						nez_type184												5	500
+Mystery Egg10	100	1	1	1		1				25	528	charged	770	7	1	nez_prop478		10	10						nez_type184												5	500
+Mystery Egg11	100	1	1	1		1				21	528	charged	771	7	1	nez_prop478		11	11						nez_type184												5	500
+Mystery Egg12	100	1	1	1		1				21	528	charged	772	7	1	nez_prop478		12	12						nez_type184												5	500
+Mystery Egg13	100	1	1	1		1				21	528	charged	773	7	1	nez_prop478		13	13						nez_type184												5	500
+Mystery Egg14	100	1	1	1		1				21	528	charged	774	7	1	nez_prop478		14	14						nez_type184												5	500
+Mystery Egg15	100	1	1	1		1				21	528	charged	775	7	1	nez_prop478		15	15						nez_type184												5	500
+Mystery Egg16	100	1	1	1		1				21	528	charged	776	7	1	nez_prop478		16	16						nez_type184												5	500
+Mystery Egg17	100	1	1	1		1				21	528	charged	777	7	1	nez_prop478		17	17						nez_type184												5	500
+Mystery Egg18	100	1	1	1		1				21	528	charged	778	7	1	nez_prop478		18	18						nez_type184												5	500
+Mystery Egg19	100	1	1	1		1				21	528	charged	779	7	1	nez_prop478		19	19						nez_type184												5	500
+Mystery Egg20	100	1	1	1		1				21	528	charged	780	7	1	nez_prop478		20	20						nez_type184												5	500
+Mystery Egg21	100	1	1	1		1				17	528	charged	781	7	1	nez_prop478		21	21						nez_type184												5	500
+Mystery Egg22	100	1	1	1		1				17	528	charged	782	7	1	nez_prop478		22	22						nez_type184												5	500
+Mystery Egg23	100	1	1	1		1				17	528	charged	783	7	1	nez_prop478		23	23						nez_type184												5	500
+Mystery Egg24	100	1	1	1		1				17	528	charged	784	7	1	nez_prop478		24	24						nez_type184												5	500
+Mystery Egg25	100	1	1	1		1				17	528	charged	785	7	1	nez_prop478		25	25						nez_type184												5	500
+Mystery Egg26	100	1	1	1		1				17	528	charged	786	7	1	nez_prop478		26	26						nez_type184												5	500
+Mystery Egg27	100	1	1	1		1				17	528	charged	787	7	1	nez_prop478		27	27						nez_type184												5	500
+Mystery Egg28	100	1	1	1		1				17	528	charged	788	7	1	nez_prop478		28	28						nez_type184												5	500
+Mystery Egg29	100	1	1	1		1				17	528	charged	789	7	1	nez_prop478		29	29						nez_type184												5	500
+Mystery Egg30	100	1	1	1		1				17	528	charged	790	7	1	nez_prop478		30	30						nez_type184												5	500
+Mystery Egg31	100	1	1	1		1				17	528	charged	791	7	1	nez_prop478		31	31						nez_type184												5	500
+Mystery Egg32	100	1	1	1		1				17	528	charged	792	7	1	nez_prop478		32	32						nez_type184												5	500
+Mystery Egg33	100	1	1	1		1				17	528	charged	793	7	1	nez_prop478		33	33						nez_type184												5	500
+Mystery Egg34	100	1	1	1		1				17	528	charged	794	7	1	nez_prop478		34	34						nez_type184												5	500
+Mystery Egg35	100	1	1	1		1				21	528	charged	795	7	1	nez_prop478		35	35						nez_type184												5	500
+Mystery Egg36	100	1	1	1		1				13	528	charged	796	7	1	nez_prop478		36	36						nez_type184												5	500
+Mystery Egg37	100	1	1	1		1				13	528	charged	797	7	1	nez_prop478		37	37						nez_type184												5	500
+Mystery Egg38	100	1	1	1		1				13	528	charged	798	7	1	nez_prop478		38	38						nez_type184												5	500
+Mystery Egg39	100	1	1	1		1				13	528	charged	799	7	1	nez_prop478		39	39						nez_type184												5	500
+Mystery Egg40	100	1	1	1		1				13	528	charged	800	7	1	nez_prop478		40	40						nez_type184												5	500
+Mystery Egg41	100	1	1	1		1				13	528	charged	801	7	1	nez_prop478		41	41						nez_type184												5	500
+Mystery Egg42	100	1	1	1		1				13	528	charged	802	7	1	nez_prop478		42	42						nez_type184												5	500
+Mystery Egg43	100	1	1	1		1				13	528	charged	803	7	1	nez_prop478		43	43						nez_type184												5	500
+Mystery Egg44	100	1	1	1		1				13	528	charged	804	7	1	nez_prop478		44	44						nez_type184												5	500
+Mystery Egg45	100	1	1	1		1				13	528	charged	805	7	1	nez_prop478		45	45						nez_type184												5	500
+Mystery Egg46	100	1	1	1		1				13	528	charged	806	7	1	nez_prop478		46	46						nez_type184												5	500
+Mystery Egg47	100	1	1	1		1				10	528	charged	807	7	1	nez_prop478		47	47						nez_type184												5	500
+Mystery Egg48	100	1	1	1		1				10	528	charged	808	7	1	nez_prop478		48	48						nez_type184												5	500
+Mystery Egg49	100	1	1	1		1				10	528	charged	809	7	1	nez_prop478		49	49						nez_type184												5	500
+Mystery Egg50	100	1	1	1		1				10	528	charged	810	7	1	nez_prop478		50	50						nez_type184												5	500
+Mystery Egg51	100	1	1	1		1				10	528	charged	811	7	1	nez_prop478		51	51						nez_type184												5	500
+Mystery Egg52	100	1	1	1		1				10	528	charged	812	7	1	nez_prop478		52	52						nez_type184												5	500
+Mystery Egg53	100	1	1	1		1				10	528	charged	813	7	1	nez_prop478		53	53						nez_type184												5	500
+Mystery Egg54	100	1	1	1		1				10	528	charged	814	7	1	nez_prop478		54	54						nez_type184												5	500
+Mystery Egg55	100	1	1	1		1				10	528	charged	815	7	1	nez_prop478		55	55						nez_type184												5	500
+Mystery Egg56	100	1	1	1		1				10	528	charged	816	7	1	nez_prop478		56	56						nez_type184												5	500
+Mystery Egg57	100	1	1	1		1				10	528	charged	817	7	1	nez_prop478		57	57						nez_type184												5	500
+Mystery Egg58	100	1	1	1		1				10	528	charged	818	7	1	nez_prop478		58	58						nez_type184												5	500
+Mystery Egg59	100	1	1	1		1				8	528	charged	819	7	1	nez_prop478		59	59						nez_type184												5	500
+Mystery Egg60	100	1	1	1		1				8	528	charged	820	7	1	nez_prop478		60	60						nez_type184												5	500
+Mystery Egg61	100	1	1	1		1				8	528	charged	821	7	1	nez_prop478		61	61						nez_type184												5	500
+Mystery Egg62	100	1	1	1		1				8	528	charged	822	7	1	nez_prop478		62	62						nez_type184												5	500
+Mystery Egg63	100	1	1	1		1				8	528	charged	823	7	1	nez_prop478		63	63						nez_type184												5	500
+Mystery Egg64	100	1	1	1		1				8	528	charged	824	7	1	nez_prop478		64	64						nez_type184												5	500
+Mystery Egg65	100	1	1	1		1				8	528	charged	825	7	1	nez_prop478		65	65						nez_type184												5	500
+Mystery Egg66	100	1	1	1		1				8	528	charged	826	7	1	nez_prop478		66	66						nez_type184												5	500
+Mystery Egg67	100	1	1	1		1				10	528	charged	827	7	1	nez_prop478		67	67						nez_type184												5	500
+Mystery Egg68	100	1	1	1		1				10	528	charged	828	7	1	nez_prop478		68	68						nez_type184												5	500
+Mystery Egg69	100	1	1	1		1				8	528	charged	829	7	1	nez_prop478		69	69						nez_type184												5	500
+Mystery Egg70	100	1	1	1		1				6	528	charged	830	7	1	nez_prop478		70	70						nez_type184												5	500
+Mystery Egg71	100	1	1	1		1				6	528	charged	831	7	1	nez_prop478		71	71						nez_type184												5	500
+Mystery Egg72	100	1	1	1		1				5	528	charged	832	7	1	nez_prop478		72	72						nez_type184												5	500
+Mystery Egg73	100	1	1	1		1				8	528	charged	833	7	1	nez_prop478		73	73						nez_type184												5	500
+Mystery Egg74	100	1	1	1		1				8	528	charged	834	7	1	nez_prop478		74	74						nez_type184												5	500
+Mystery Egg75	100	1	1	1		1				7	528	charged	835	7	1	nez_prop478		75	75						nez_type184												5	500
+Mystery Egg76	100	1	1	1		1				7	528	charged	836	7	1	nez_prop478		76	76						nez_type184												5	500
+Mystery Egg77	100	1	1	1		1				6	528	charged	837	7	1	nez_prop478		77	77						nez_type184												5	500
+Mystery Egg78	100	1	1	1		1				4	528	charged	838	7	1	nez_prop478		78	78						nez_type184												5	500
+Mystery Egg79	100	1	1	1		1				1	528	charged	839	7	1	nez_prop478		79	79						nez_type184												5	500
+Mystery Egg80	100	1	1	1		1					528	charged	840	7	1	nez_prop478		80	80						nez_type184												5	500
+Mystery Egg81	100	1	1	1		1					528	charged	841	7	1	nez_prop478		81	81						nez_type184												5	500
+Mystery Egg82	100	1	1	1		1					528	charged	842	7	1	nez_prop478		82	82						nez_type184												5	500
+Mystery Egg83	100	1	1	1		1					528	charged	843	7	1	nez_prop478		83	83						nez_type184												5	500
+Mystery Egg84	100	1	1	1		1					528	charged	844	7	1	nez_prop478		84	84						nez_type184												5	500
+Mystery Egg85	100	1	1	1		1					528	charged	845	7	1	nez_prop478		85	85						nez_type184												5	500
+Mystery Egg86	100	1	1	1		1					528	charged	846	7	1	nez_prop478		86	86						nez_type184												5	500
+Mystery Egg87	100	1	1	1		1					528	charged	847	7	1	nez_prop478		87	87						nez_type184												5	500
+Mystery Egg88	100	1	1	1		1					528	charged	848	7	1	nez_prop478		88	88						nez_type184												5	500
+Mystery Egg89	100	1	1	1		1					528	charged	849	7	1	nez_prop478		89	89						nez_type184												5	500
+Mystery Egg90	100	1	1	1		1					528	charged	850	7	1	nez_prop478		90	90						nez_type184												5	500
+Mystery Egg91	100	1	1	1		1					528	charged	851	7	1	nez_prop478		91	91						nez_type184												5	500
+Mystery Egg92	100	1	1	1		1					528	charged	852	7	1	nez_prop478		92	92						nez_type184												5	500
+Mystery Egg93	100	1	1	1		1					528	charged	853	7	1	nez_prop478		93	93						nez_type184												5	500
+Mystery Egg94	100	1	1	1		1					528	charged	854	7	1	nez_prop478		94	94						nez_type184												5	500
+Mystery Egg95	100	1	1	1		1					528	charged	855	7	1	nez_prop478		95	95						nez_type184												5	500
+Mystery Egg96	100	1	1	1		1					528	charged	856	7	1	nez_prop478		96	96						nez_type184												5	500
+Mystery Egg97	100	1	1	1		1					528	charged	857	7	1	nez_prop478		97	97						nez_type184												5	500
+Mystery Egg98	100	1	1	1		1					528	charged	858	7	1	nez_prop478		98	98						nez_type184												5	500
+Mystery Egg99	100	1	1	1		1					528	charged	859	7	1	nez_prop478		99	99						nez_type184												5	500
+Mystery Egg100	100	1	1	1		1					528	charged	860	7	1	nez_prop478		100	100						nez_type184												5	500
+Mystery Egg101	100	1	1	1		1					528	charged	861	7	1	nez_prop478		101	101						nez_type184												5	500
+Mystery Egg102	100	1	1	1		1					528	charged	862	7	1	nez_prop478		102	102						nez_type184												5	500
+Mystery Egg103	100	1	1	1		1					528	charged	863	7	1	nez_prop478		103	103						nez_type184												5	500
+Mystery Egg104	100	1	1	1		1					528	charged	864	7	1	nez_prop478		104	104						nez_type184												5	500
+Mystery Egg105	100	1	1	1		1					528	charged	865	7	1	nez_prop478		105	105						nez_type184												5	500
+Mystery Egg106	100	1	1	1		1					528	charged	866	7	1	nez_prop478		106	106						nez_type184												5	500
+Mystery Egg107	100	1	1	1		1					528	charged	867	7	1	nez_prop478		107	107						nez_type184												5	500
+Mystery Egg108	100	1	1	1		1					528	charged	868	7	1	nez_prop478		108	108						nez_type184												5	500
+Mystery Egg109	100	1	1	1		1					528	charged	869	7	1	nez_prop478		109	109						nez_type184												5	500
+Mystery Egg110	100	1	1	1		1					528	charged	870	7	1	nez_prop478		110	110						nez_type184												5	500
+Mystery Egg111	100	1	1	1		1					528	charged	871	7	1	nez_prop478		111	111						nez_type184												5	500
+Mystery Egg112	100	1	1	1		1					528	charged	872	7	1	nez_prop478		112	112						nez_type184												5	500
+Mystery Egg113	100	1	1	1		1					528	charged	873	7	1	nez_prop478		113	113						nez_type184												5	500
+Mystery Egg114	100	1	1	1		1					528	charged	874	7	1	nez_prop478		114	114						nez_type184												5	500
+Mystery Egg115	100	1	1	1		1					528	charged	875	7	1	nez_prop478		115	115						nez_type184												5	500
+Mystery Egg116	100	1	1	1		1					528	charged	876	7	1	nez_prop478		116	116						nez_type184												5	500
+Mystery Egg117	100	1	1	1		1					528	charged	877	7	1	nez_prop478		117	117						nez_type184												5	500
+Mystery Egg118	100	1	1	1		1					528	charged	878	7	1	nez_prop478		118	118						nez_type184												5	500
+Mystery Egg119	100	1	1	1		1					528	charged	879	7	1	nez_prop478		119	119						nez_type184												5	500
+Mystery Egg120	100	1	1	1		1					528	charged	880	7	1	nez_prop478		120	120						nez_type184												5	500
+Mystery Egg121	100	1	1	1		1					528	charged	881	7	1	nez_prop478		121	121						nez_type184												5	500
+Mystery Egg122	100	1	1	1		1					528	charged	882	7	1	nez_prop478		122	122						nez_type184												5	500
+Mystery Egg123	100	1	1	1		1					528	charged	883	7	1	nez_prop478		123	123						nez_type184												5	500
+Mystery Egg124	100	1	1	1		1					528	charged	884	7	1	nez_prop478		124	124						nez_type184												5	500
+Mystery Egg125	100	1	1	1		1					528	charged	885	7	1	nez_prop478		125	125						nez_type184												5	500

@@ -1,0 +1,12 @@
+{
+ "name": {
+  "type": "ref-u32",
+  "off": 0,
+  "score": 1.0
+ },
+ "code": {
+  "type": "code4",
+  "off": 0,
+  "score": 1.0
+ }
+}

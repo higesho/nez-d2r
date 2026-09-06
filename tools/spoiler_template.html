@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nezeramontias D2R Spoiler</title>
+<style>
+:root{--bg:#141210;--bg2:#1e1b17;--bg3:#27231e;--fg:#d9d2c5;--dim:#8f8778;--line:#3a342c;--gold:#c7b377;--uni:#c7b377;--set:#3fbf3f;--rune:#ff9f43;--mag:#7f7fff;--craft:#ffa64d;--new:#e2b33c;--chg:#6fb3d2;--accent:#a3502b}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 "Segoe UI",Meiryo,"Hiragino Sans","Noto Sans JP",sans-serif}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:10;background:var(--bg2);border-bottom:1px solid var(--line);padding:8px 14px}
+header h1{margin:0 0 6px;font-size:18px;color:var(--gold);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1 small{color:var(--dim);font-weight:normal;font-size:12px}
+.langbtn{margin-left:auto;display:flex;gap:4px}
+.langbtn button{background:var(--bg3);color:var(--fg);border:1px solid var(--line);padding:4px 10px;cursor:pointer;border-radius:3px}
+.langbtn button.on{background:var(--gold);color:#111;font-weight:bold}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav button{background:var(--bg3);color:var(--fg);border:1px solid var(--line);padding:4px 9px;cursor:pointer;border-radius:3px;font-size:13px}
+nav button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{padding:12px 14px 60px;max-width:1500px;margin:0 auto}
+section{display:none}
+section.on{display:block}
+h2{color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:4px;margin:6px 0 12px;font-size:20px}
+h3{color:#e6d9b3;margin:18px 0 8px;font-size:16px}
+h4{margin:10px 0 4px;color:#cfc6b4}
+html[data-lang=ja] .en{display:none}
+html[data-lang=en] .ja{display:none}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 12px}
+.tools input[type=text],.tools select{background:var(--bg3);color:var(--fg);border:1px solid var(--line);padding:5px 8px;border-radius:3px;min-width:200px}
+.tools label{color:var(--dim);font-size:13px;display:flex;gap:4px;align-items:center}
+.count{color:var(--dim);font-size:12px;margin-left:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--line);padding:4px 6px;vertical-align:top;text-align:left}
+th{background:var(--bg3);position:sticky;top:0;color:#e6d9b3;cursor:pointer}
+tr:nth-child(even) td{background:#1a1714}
+.wrap{overflow-x:auto}
+.props{margin:0;padding:0;list-style:none;color:#8f8fff}
+.props li{white-space:pre-wrap}
+.uni .nm{color:var(--uni);font-weight:bold}
+.setc{color:var(--set);font-weight:bold}
+.runec{color:var(--rune);font-weight:bold}
+.magc{color:var(--mag)}
+.badge{display:inline-block;font-size:10px;padding:0 5px;border-radius:8px;margin-left:4px;vertical-align:middle;font-weight:bold}
+.b-new{background:var(--new);color:#111}
+.b-chg{background:var(--chg);color:#111}
+.b-off{background:#555;color:#ddd}
+.dim{color:var(--dim)}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:8px 10px;margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:8px}
+.more{display:block;margin:10px auto;background:var(--bg3);color:var(--fg);border:1px solid var(--line);padding:6px 20px;cursor:pointer;border-radius:3px}
+.tree{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tree .tab{background:var(--bg2);border:1px solid var(--line);border-radius:4px;padding:8px}
+.tree .tab h4{margin:0 0 6px;color:var(--gold)}
+.skill{border-top:1px solid var(--line);padding:5px 0}
+.skill .sn{font-weight:bold;color:#e6d9b3}
+.skill .sd{white-space:pre-wrap;color:#b9b1a2;font-size:12px}
+.skill .lv{color:var(--dim);font-size:12px}
+.chg li{margin:6px 0}
+.note{background:#2a2117;border-left:3px solid var(--accent);padding:6px 10px;margin:8px 0}
+.kv td:first-child{color:var(--dim);white-space:nowrap}
+ul.plain{margin:4px 0;padding-left:18px}
+.arrow{color:var(--dim);padding:0 4px}
+.cond{color:#d9a066;font-size:12px}
+.small{font-size:12px}
+.filters button{background:var(--bg3);color:var(--fg);border:1px solid var(--line);padding:3px 8px;cursor:pointer;border-radius:3px;font-size:12px}
+.filters button.on{background:var(--gold);color:#111}
+@media (max-width:800px){.tree{grid-template-columns:1fr}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>Nezeramontias × Diablo II: Resurrected
+ <small class="ja">スポイラー（D2R 3.3 移植版）</small><small class="en">Spoiler (D2R 3.3 port)</small>
+ <span class="langbtn"><button id="btn-ja" onclick="setLang('ja')">日本語</button><button id="btn-en" onclick="setLang('en')">English</button></span>
+</h1>
+<nav id="nav"></nav>
+</header>
+<main>
+
+<!-- ===================================================== OVERVIEW -->
+<section id="sec-overview">
+<h2><span class="ja">概要</span><span class="en">Overview</span></h2>
+<div class="ja">
+<p><b>Nezeramontias（通称 Nez）</b>は Diablo II 1.10 向けに作られた大型総合MODです。本ページは、その Nez 1.09 データを <b>Diablo II: Resurrected 3.3（Infernal Edition）</b>上で動くよう移植した「D2R版 Nez」のスポイラーです。内容は<b>実際の配備ビルドのデータ</b>（<span id="ov-zip"></span>）から自動生成しています。</p>
+<p>Nez 独自の追加テキスト（アイテム名・スキル説明など）は原作どおり<b>英語のみ</b>です。D2R 公式由来の名称・効果文は日本語表記で表示します。各表の <span class="badge b-new">NEW</span> は Nez が追加した要素、<span class="badge b-chg">CHG</span> は D2R 3.3 公式データから Nez が値を変更した要素を示します。</p>
+<h3>主な特徴</h3>
+<ul class="plain" id="ov-list-ja"></ul>
+<div class="note">ゲーム内の未検証事項・既知の制限は「<a href="#" onclick="show('changes');return false">D2R移植での変更点</a>」を参照してください。</div>
+</div>
+<div class="en">
+<p><b>Nezeramontias ("Nez")</b> is a large overhaul mod originally made for Diablo II 1.10. This page is the spoiler for the <b>D2R port</b>: the Nez 1.09 data rebuilt on top of <b>Diablo II: Resurrected 3.3 (Infernal Edition)</b>. Everything here is generated from the <b>actual deployed build data</b> (<span id="ov-zip-en"></span>).</p>
+<p>Text added by Nez (item names, skill descriptions, …) exists in English only, as in the original. Names and modifier strings inherited from official D2R show in the selected language. In every table <span class="badge b-new">NEW</span> marks content Nez added and <span class="badge b-chg">CHG</span> marks official D2R 3.3 rows whose values Nez changed.</p>
+<h3>Highlights</h3>
+<ul class="plain" id="ov-list-en"></ul>
+<div class="note">See "<a href="#" onclick="show('changes');return false">Changes in the D2R port</a>" for unverified behaviour and known limitations.</div>
+</div>
+<h3><span class="ja">難易度設定</span><span class="en">Difficulty settings</span></h3>
+<div class="wrap"><table id="tbl-diff"></table></div>
+<h3><span class="ja">必要経験値（抜粋）</span><span class="en">Experience table (excerpt)</span></h3>
+<div class="wrap"><table id="tbl-exp"></table></div>
+</section>
+
+<!-- ===================================================== CHANGES -->
+<section id="sec-changes">
+<h2><span class="ja">D2R移植での変更点（原作 Nez 1.10 版との違い）</span><span class="en">Changes in the D2R port (differences from the original Nez for 1.10)</span></h2>
+<div class="ja">
+<p>原作 Nez は EXE 改造を含まない純粋なデータMODでしたが、D2R のエンジン・データ形式・容量制限の違いにより、次の点が原作と異なります。<b>「未検証」</b>と記した項目はデータ上は移植済みで、実機での動作確認がまだ済んでいないものです。</p>
+<h3>1. 土台と収録内容</h3>
+<ul class="chg">
+<li><b>D2R 3.3.93787 の公式データを土台</b>にし、Nez の値を重ね書きしています。Nez が触っていない箇所は 1.10 の値ではなく <b>D2R 3.3 の値</b>になります（例: 一部公式スキルのマナ消費・ディレイ、一部モンスターのHP、武器のスタック数など）。</li>
+<li>D2R 3.3 固有の要素（<b>Warlock クラス</b>、3.3 で追加された公式ルーンワード／ユニーク／サンダーチャーム／コロッサル・ジュエル、Chronicle 系アイテム等）は<b>そのまま残ります</b>。Nez と重複する行は Nez の値が優先されます。</li>
+<li><b>Warlock</b> は原作に存在しないため、スキルは D2R 公式のままです。ただし初期装備（ホラドリムキューブ＋Medallion Shard×2）、レベル上限 750 の経験値表、Nez のレベル毎ステータス／スキルポイントは他クラスと同じく適用されます。</li>
+<li>Nez の追加文字列（約 4,000 件）は<b>全言語で英語</b>です。日本語化はしていません。</li>
+</ul>
+<h3>2. ソウル／メダリオン系（再設計）</h3>
+<ul class="chg">
+<li>原作は「メダリオンに付く撃破時オーラでキル数を数え、その数で 30 種のユニークと 9 種のセットを強化する」仕組みでしたが、この撃破カウントは <b>D2R では動作しません</b>。</li>
+<li>代替として新アイテム <b>Soul Shard</b> を追加しました。<b>全モンスターから 1,024 体に 1 個</b>の割合で落ち、キューブで「Soul Hunter Medallion ＋ Soul Shard」を合成すると Medallion の <b>Kill Count が +1,024</b> されます。原作の「キル数駆動」の強化ペースと一致するよう倍率を合わせています。</li>
+<li>モンスター固有のソウル（1,605 種、各モンスターから約 1/376〜1/426 で落下）はこれとは別軸で、原作どおり Medallion 自身の 12 種ボーナス（「Souls」カウンタ）を強化します。</li>
+<li>Soul Shard はオレンジの宝石、モンスターソウルは緑の宝石のアイコンで区別できます（原作は全て同じ絵）。落下時はゴールドと同じ光エフェクトが付きます。</li>
+</ul>
+<h3>3. インベントリ・キューブ</h3>
+<ul class="chg">
+<li>原作の拡張インベントリ（10×6）と拡張キューブ（10×8）は、D2R の HD パネルが公式サイズ固定のため <b>公式の 10×4／3×4 に戻しています</b>。</li>
+<li>その結果、<b>13 マス以上を必要とする 48 のレシピ</b>（例: Doll 6 個 → Chain of Leaders、Hidden Class ＋ trpg 等）は現状<b>実行できません</b>。</li>
+</ul>
+<h3>4. アイテムのステータス</h3>
+<ul class="chg">
+<li>D2R は ItemStatCost が 508 行を超えると起動できないため、どこからも参照されない Nez のステータス 13 件（曜日表示など）と対応プロパティ 12 件を<b>削除</b>しました。ゲーム内で使われる効果には影響しません。</li>
+<li>Nez の 4 文字アイテムコード 1,365 件は D2R の HD アイコン解決が 3 文字しか扱えないため、内部的に 3 文字へ振り直しています（ゲーム性への影響なし。原作のセーブデータとは互換性がありません）。</li>
+<li>Elixir／Book of Learning／Bag of Experience などの<b>永続成長アイテム</b>は原作の方式（pSpell 3）のまま移植していますが、D2R で効果が乗るかは<b>未検証</b>です。</li>
+<li>指輪・アミュレットへのソケット、レアチャーム、Mystery Chest の開封、Monster Gate、Portable Shrine、Golem Gear はデータ上は原作どおりですが<b>未検証</b>です。</li>
+</ul>
+<h3>5. 見た目（グラフィック）</h3>
+<ul class="chg">
+<li>D2R には新規モデルを追加できないため、Nez 独自の見た目を持つモンスター 56 種は<b>既存の D2R モデルに別名割当</b>しています（能力は原作どおり、姿だけ代替）。公式にメッシュが無いモデル（Quill Bear、Gorgon 等）も同系統の敵モデルへ置換しています。</li>
+<li>Nez 独自のアイテム絵は原作 DC6 を HD 用に拡大して使用し、落下時の 3D モデルは近い公式モデルを流用しています。ユニーク／セットの固有絵も HD 化済みです。</li>
+<li>Nez 独自のスキル演出（ミサイル 261 種・オーバーレイ 27 種）は<b>公式の近い演出に置換</b>しています。</li>
+<li>スキルアイコンは原作のものを変換して使用。Nez スキルの<b>ツールチップ本文</b>は原作の記述関数番号を使っているため、D2R で正しく表示されるかは<b>未検証</b>です。</li>
+</ul>
+<h3>6. マップ</h3>
+<ul class="chg">
+<li>D2R は HD 地形の都合で自前のマップデータ（DS1）を使うため、Nez 同梱の 1.10 版マップは原則使いません（Pit Level 2、Gauntlet、Prize Room の 3 系統のみ同梱、<b>D2R が読むかは未検証</b>）。</li>
+<li>これにより <b>Harem（Nez 独自マップ）は公式の Harem に、Duriel の間の再設計、洞窟の宝物部屋・下水道のサイズ変更は公式値に戻ります</b>。Claw Viper Temple 2 も公式プリセットです。</li>
+<li>町から直接 Moo Moo Farm へ入る Nez の出口は削除しました（Wirt's Leg ＋ Tome of Town Portal のレシピは使えます）。</li>
+<li>Kagero（Level 1〜6 の連結ダンジョン）、Tower Cellar、Pandemonium など Levels.txt 上の追加・変更はそのまま移植しています。</li>
+</ul>
+<h3>7. バランス・ルール</h3>
+<ul class="chg">
+<li>耐性ペナルティ（Normal −10 / Nightmare −125 / Hell −250）、死亡時経験値ペナルティ 0、Unique／Champion のダメージ補正、ギャンブル確率など Nez の difficultylevels 設定はそのままです。D2R 3.3 で増えた項目（耐性下限 −100、傭兵／Prime Evil のダメージ％など）は公式値です。</li>
+<li>Nez が全廃した<b>スキルの前提条件</b>は移植版でも無しです（Zeal／Fury／Whirlwind 等を前提無しで取得可能）。</li>
+<li>レベル上限は経験値表上 750 ですが、<b>D2R のセーブ形式上のレベル上限（255？）は未検証</b>です。同様に Hell の Nez モンスターレベル（最大 420）を D2R が扱えるかも未検証です。</li>
+<li>Nez 独自の「キルカウント」表示や曜日依存の効果は削除・無効です。</li>
+</ul>
+<h3>8. ドロップ</h3>
+<ul class="chg">
+<li>モンスターの宝物クラス構造は原作どおり（「〈モンスター名〉 Soul」経由）です。原作でどのモンスターからも参照されていなかった素ソウルの宝物クラス 18 件は、上記 Soul Shard の仕組みで置き換えています。</li>
+<li>ボス撃破時の Soul Shard は撃破本体のロットにのみ含まれます（チャンピオン／ユニークはやや高確率）。</li>
+</ul>
+<h3>9. 実機未検証の項目（優先順）</h3>
+<ol class="chg">
+<li>Elixir／Book of Learning／Bag of Experience の永続効果</li>
+<li>Nez スキルのツールチップ本文表示</li>
+<li>Pit Level 2 への進入（同梱 DS1 を D2R が読むか）、Gauntlet／Prize Room</li>
+<li>Mystery Chest 開封、Nez スキルの右クリック割当、Nightmare 以降の Nez モンスター補助能力、Claw Viper Temple 2、Kagero 連結、Elemental Orb の装備、レアチャーム、指輪へのソケット、レベル 100 以上への到達</li>
+</ol>
+</div>
+<div class="en">
+<p>The original Nez was a pure data mod (no EXE patches), but the D2R engine, data formats and size limits differ, so the port deviates from the original in the following ways. Items marked <b>"unverified"</b> are ported at the data level but not yet confirmed in-game.</p>
+<h3>1. Baseline and contents</h3>
+<ul class="chg">
+<li>The build uses <b>official D2R 3.3.93787 data as the baseline</b> and overlays Nez values on top. Wherever Nez did not touch a value, the <b>D2R 3.3 value</b> applies instead of the 1.10 one (e.g. mana cost / delay of some official skills, some monster HP, weapon stack sizes).</li>
+<li>D2R 3.3-only content (<b>the Warlock class</b>, official runewords / uniques / sunder charms / colossal jewels added in 3.x, Chronicle items, …) <b>remains available</b>. Where a row exists in both, the Nez value wins.</li>
+<li><b>Warlock</b> did not exist in the original, so its skills are the official ones. It still receives the Nez starting kit (Horadric Cube + 2× Medallion Shard), the level-750 experience table and Nez's stat / skill points per level like the other classes.</li>
+<li>All ~4,000 Nez strings are <b>English in every language</b>; nothing was translated.</li>
+</ul>
+<h3>2. Souls / Medallion (redesigned)</h3>
+<ul class="chg">
+<li>Originally the Medallion counted kills through an on-kill aura, and that count scaled 30 uniques and 9 sets. That kill counter <b>does not work in D2R</b>.</li>
+<li>Replacement: a new item, the <b>Soul Shard</b>, drops from <b>every monster at 1 in 1,024 kills</b>. Cubing "Soul Hunter Medallion + Soul Shard" adds <b>+1,024 to the Medallion's Kill Count</b>; the scaling was adjusted so the bonus growth matches the original kill-driven pace.</li>
+<li>Monster-specific souls (1,605 kinds, each dropping from its monster at roughly 1/376–1/426) are a separate axis and, as in the original, power the Medallion's own 12 bonuses (the "Souls" counter).</li>
+<li>Soul Shards use an orange gem icon and monster souls a green gem icon (the original used one picture for all). Dropped souls glow like gold piles.</li>
+</ul>
+<h3>3. Inventory and Cube</h3>
+<ul class="chg">
+<li>Nez's enlarged inventory (10×6) and cube (10×8) are <b>reverted to the official 10×4 / 3×4</b> because the D2R HD panels are fixed-size.</li>
+<li>As a result, <b>48 recipes that need 13 or more cells</b> (e.g. 6 Dolls → Chain of Leaders, Hidden Class + trpg) <b>cannot currently be performed</b>.</li>
+</ul>
+<h3>4. Item stats</h3>
+<ul class="chg">
+<li>D2R fails to start once ItemStatCost exceeds 508 rows, so 13 unreferenced Nez stats (day-of-week displays etc.) and their 12 properties were <b>removed</b>. No in-game effect is affected.</li>
+<li>Nez's 1,365 four-letter item codes were renumbered to three letters internally because D2R's HD icon lookup only resolves 3-letter codes (no gameplay effect; saves from the original mod are not compatible).</li>
+<li>Permanent-growth consumables (Elixirs, Book of Learning, Bag of Experience) are ported with the original mechanism (pSpell 3); whether D2R applies them is <b>unverified</b>.</li>
+<li>Sockets in rings/amulets, rare charms, Mystery Chest opening, Monster Gate, Portable Shrine and Golem Gear are data-identical to the original but <b>unverified</b>.</li>
+</ul>
+<h3>5. Visuals</h3>
+<ul class="chg">
+<li>D2R cannot load new models, so the 56 monsters with Nez-only looks are <b>aliased to existing D2R models</b> (stats unchanged, appearance substituted). Official models that have no mesh (Quill Bear, Gorgon, …) are also substituted with similar enemies.</li>
+<li>Nez item art is the original DC6 upscaled for HD; dropped-item 3D models reuse the closest official ones. Unique / set specific art is HD-converted too.</li>
+<li>Nez's own skill effects (261 missiles, 27 overlays) are <b>replaced with the closest official effects</b>.</li>
+<li>Skill icons are converted from the original. Nez skill <b>tooltip bodies</b> use the original description-function numbers, so correct display in D2R is <b>unverified</b>.</li>
+</ul>
+<h3>6. Maps</h3>
+<ul class="chg">
+<li>D2R uses its own map files (DS1) for HD terrain, so Nez's 1.10 map files are generally not used (only Pit Level 2, Gauntlet and Prize Room are bundled; <b>whether D2R loads them is unverified</b>).</li>
+<li>Consequently <b>the Nez Harem falls back to the official Harem, the redesigned Duriel's Lair and the resized cave treasure rooms / sewers revert to official sizes</b>. Claw Viper Temple 2 uses the official preset.</li>
+<li>Nez's direct exit from town into the Moo Moo Farm was removed (the Wirt's Leg + Tome of Town Portal recipe still works).</li>
+<li>Level-table additions and changes such as Kagero (a chain of six connected levels), the Tower Cellar and Pandemonium are ported as-is.</li>
+</ul>
+<h3>7. Balance and rules</h3>
+<ul class="chg">
+<li>Nez difficulty settings stay: resistance penalties (Normal −10 / Nightmare −125 / Hell −250), no death experience penalty, unique/champion damage bonuses, gamble odds. Settings new in 3.3 (resist floor −100, mercenary / prime-evil damage %) use official values.</li>
+<li>Nez removed <b>all skill prerequisites</b>; the port keeps that (Zeal, Fury, Whirlwind, … can be taken without prerequisites).</li>
+<li>The experience table goes to level 750, but <b>D2R's save-format level cap (255?) is unverified</b>, as is D2R handling of Nez Hell monster levels (up to 420).</li>
+<li>Nez's kill-count display and day-of-week effects are removed / inactive.</li>
+</ul>
+<h3>8. Drops</h3>
+<ul class="chg">
+<li>Monster treasure classes follow the original structure ("&lt;monster&gt; Soul" wrappers). The 18 plain-soul treasure classes that no monster referenced in the original are superseded by the Soul Shard mechanism above.</li>
+<li>Boss Soul Shards come only from the boss's own main drop roll (champions / uniques have a slightly higher chance).</li>
+</ul>
+<h3>9. Not yet verified in-game (priority order)</h3>
+<ol class="chg">
+<li>Permanent effects of Elixirs / Book of Learning / Bag of Experience</li>
+<li>Tooltip text of Nez skills</li>
+<li>Entering Pit Level 2 (bundled DS1), Gauntlet / Prize Room</li>
+<li>Mystery Chest opening, right-click assignment of Nez skills, Nez monster extra abilities in Nightmare+, Claw Viper Temple 2, Kagero links, equipping Elemental Orbs, rare charms, ring sockets, reaching level 100+</li>
+</ol>
+</div>
+</section>
+
+<!-- ===================================================== CLASSES -->
+<section id="sec-classes">
+<h2><span class="ja">クラスとスキル</span><span class="en">Classes &amp; Skills</span></h2>
+<p class="ja dim">各クラスは公式 30 スキルに Nez の 6 スキルを加えた 36 スキル。前提条件は全て廃止されています。表示名は Nez の skilldesc（原作で改名されたスキルは新名）。マナは初期値／レベル毎の増減。</p>
+<p class="en dim">Each class has the 30 official skills plus 6 Nez skills (36 total). All prerequisites are removed. Names follow the Nez skill descriptions (renamed skills show their new name). Mana shows base / per-level change.</p>
+<div class="tools filters" id="class-tabs"></div>
+<div id="class-body"></div>
+</section>
+
+<!-- ===================================================== UNIQUES -->
+<section id="sec-uniques">
+<h2><span class="ja">ユニークアイテム</span><span class="en">Unique Items</span></h2>
+<div class="tools">
+<input type="text" id="q-uniques" placeholder="検索 / search (name, base, property)">
+<select id="t-uniques"></select>
+<label><input type="checkbox" id="n-uniques"> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-uniques"></span>
+</div>
+<div class="wrap"><table id="tbl-uniques"></table></div>
+<button class="more" id="m-uniques">more</button>
+</section>
+
+<!-- ===================================================== SOULS -->
+<section id="sec-souls">
+<h2><span class="ja">ソウル（モンスターソウル）</span><span class="en">Souls (monster souls)</span></h2>
+<p class="ja dim">各モンスターが約 1/376〜1/426 で落とす固有ユニーク。指輪枠に装備でき、多くは O-Skill を付与します。Soul Hunter Medallion と合成すると Medallion の「Souls」カウンタが +1。</p>
+<p class="en dim">Per-monster uniques dropping at roughly 1/376–1/426. They can be worn in ring slots and mostly grant O-skills. Cubing one with the Soul Hunter Medallion adds +1 to its "Souls" counter.</p>
+<div class="tools">
+<input type="text" id="q-souls" placeholder="search">
+<label><input type="checkbox" id="n-souls"> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-souls"></span>
+</div>
+<div class="wrap"><table id="tbl-souls"></table></div>
+<button class="more" id="m-souls">more</button>
+</section>
+
+<!-- ===================================================== SETS -->
+<section id="sec-sets">
+<h2><span class="ja">セットアイテム</span><span class="en">Set Items</span></h2>
+<div class="tools">
+<input type="text" id="q-sets" placeholder="search">
+<label><input type="checkbox" id="n-sets"> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-sets"></span>
+</div>
+<div id="sets-body"></div>
+</section>
+
+<!-- ===================================================== RUNEWORDS -->
+<section id="sec-runewords">
+<h2><span class="ja">ルーンワード</span><span class="en">Runewords</span></h2>
+<div class="tools">
+<input type="text" id="q-runewords" placeholder="search">
+<label><input type="checkbox" id="n-runewords"> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-runewords"></span>
+</div>
+<div class="wrap"><table id="tbl-runewords"></table></div>
+</section>
+
+<!-- ===================================================== GEMS -->
+<section id="sec-gems">
+<h2><span class="ja">宝石・ルーン・グリフ</span><span class="en">Gems, Runes &amp; Glyphs</span></h2>
+<div class="tools">
+<input type="text" id="q-gems" placeholder="search">
+<label><input type="checkbox" id="n-gems"> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-gems"></span>
+</div>
+<div class="wrap"><table id="tbl-gems"></table></div>
+</section>
+
+<!-- ===================================================== CUBE -->
+<section id="sec-cube">
+<h2><span class="ja">ホラドリムキューブのレシピ</span><span class="en">Horadric Cube Recipes</span></h2>
+<p class="ja dim">「入力アイテム（同一個体）」＝入れたアイテム自体が変化。「同種の新アイテム」＝同じ種類の新しいアイテムが生成。［ ］内は品質などの条件。×N は必要個数。</p>
+<p class="en dim">"Input item" = the item you put in is modified in place. "Item of the input's type" = a fresh item of the same base type is created. Brackets hold quality / other conditions; ×N is the quantity.</p>
+<div class="tools">
+<input type="text" id="q-cube" placeholder="search">
+<label><input type="checkbox" id="n-cube" checked> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-cube"></span>
+</div>
+<div class="wrap"><table id="tbl-cube"></table></div>
+<button class="more" id="m-cube">more</button>
+</section>
+
+<!-- ===================================================== BASE ITEMS -->
+<section id="sec-items">
+<h2><span class="ja">ベースアイテム</span><span class="en">Base Items</span></h2>
+<div class="tools">
+<input type="text" id="q-items" placeholder="search">
+<select id="k-items"><option value="weapons">Weapons / 武器</option><option value="armor">Armor / 防具</option><option value="misc">Misc / その他</option></select>
+<select id="t-items"></select>
+<label><input type="checkbox" id="n-items" checked> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-items"></span>
+</div>
+<div class="wrap"><table id="tbl-items"></table></div>
+<button class="more" id="m-items">more</button>
+</section>
+
+<!-- ===================================================== AFFIXES -->
+<section id="sec-affixes">
+<h2><span class="ja">マジック接辞（接頭辞／接尾辞）</span><span class="en">Magic Affixes (prefixes / suffixes)</span></h2>
+<div class="tools">
+<input type="text" id="q-affixes" placeholder="search">
+<select id="k-affixes"><option value="prefixes">Prefix / 接頭辞</option><option value="suffixes">Suffix / 接尾辞</option></select>
+<label><input type="checkbox" id="n-affixes" checked> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<span class="count" id="c-affixes"></span>
+</div>
+<div class="wrap"><table id="tbl-affixes"></table></div>
+<button class="more" id="m-affixes">more</button>
+</section>
+
+<!-- ===================================================== MONSTERS -->
+<section id="sec-monsters">
+<h2><span class="ja">モンスター</span><span class="en">Monsters</span></h2>
+<p class="ja dim">レベル／HP／ダメージは monstats の基準値（Normal／Nightmare／Hell）。通常モンスターの実レベルはエリア側の設定（エリア表参照）で決まります。耐性は 物理/魔法/火/雷/冷/毒。出現場所は Levels.txt の出現リストから算出（N＝Normal、NM/H＝Nightmare・Hell、U＝ユニーク枠）。</p>
+<p class="en dim">Level / HP / damage are the monstats base values (Normal / Nightmare / Hell); regular monsters take their real level from the area (see Areas). Resistances are Phys/Mag/Fire/Ltng/Cold/Pois. Locations are derived from the Levels spawn lists (N = Normal, NM/H = Nightmare &amp; Hell, U = unique slot).</p>
+<div class="tools">
+<input type="text" id="q-monsters" placeholder="search">
+<label><input type="checkbox" id="n-monsters"> <span class="ja">Nez追加のみ</span><span class="en">Nez-added only</span></label>
+<label><input type="checkbox" id="b-monsters"> <span class="ja">ボスのみ</span><span class="en">Bosses only</span></label>
+<label><input type="checkbox" id="p-monsters" checked> <span class="ja">出現場所ありのみ</span><span class="en">Placed only</span></label>
+<span class="count" id="c-monsters"></span>
+</div>
+<div class="wrap"><table id="tbl-monsters"></table></div>
+<button class="more" id="m-monsters">more</button>
+<h3><span class="ja">スーパーユニーク</span><span class="en">Super Uniques</span></h3>
+<div class="wrap"><table id="tbl-su"></table></div>
+</section>
+
+<!-- ===================================================== LEVELS -->
+<section id="sec-levels">
+<h2><span class="ja">エリア</span><span class="en">Areas</span></h2>
+<p class="ja dim">モンスターレベル（N/NM/H）はエリアの基準レベル。出現モンスターは Normal のリスト（NM/H は別リストで、ホバーで表示）。</p>
+<p class="en dim">Monster level (N/NM/H) is the area's base level. The spawn list shown is the Normal one (Nightmare/Hell use a separate list, shown on hover).</p>
+<div class="tools">
+<input type="text" id="q-levels" placeholder="search">
+<select id="a-levels"><option value="">All acts</option><option value="1">Act 1</option><option value="2">Act 2</option><option value="3">Act 3</option><option value="4">Act 4</option><option value="5">Act 5</option></select>
+<span class="count" id="c-levels"></span>
+</div>
+<div class="wrap"><table id="tbl-levels"></table></div>
+</section>
+
+</main>
+<script>
+/*__DATA__*/
+let LANG='ja';
+const NAV=[['overview','概要','Overview'],['changes','D2R移植での変更点','D2R port changes'],['classes','クラス／スキル','Classes & Skills'],['uniques','ユニーク','Uniques'],['sets','セット','Sets'],['runewords','ルーンワード','Runewords'],['gems','宝石／ルーン','Gems & Runes'],['cube','キューブ','Cube Recipes'],['items','ベースアイテム','Base Items'],['affixes','接辞','Affixes'],['souls','ソウル','Souls'],['monsters','モンスター','Monsters'],['levels','エリア','Areas']];
+const T=v=>v==null?'':(typeof v==='string'?v:(LANG==='ja'?v[1]:v[0]));
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const TT=(ja,en)=>LANG==='ja'?ja:en;
+const badge=f=>f==='new'?'<span class="badge b-new">NEW</span>':(f==='chg'?'<span class="badge b-chg">CHG</span>':'');
+const props=p=>p&&p.length?'<ul class="props">'+p.map(x=>'<li>'+esc(T(x))+'</li>').join('')+'</ul>':'';
+const rendered={};
+function setLang(l){LANG=l;document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;document.getElementById('btn-ja').classList.toggle('on',l==='ja');document.getElementById('btn-en').classList.toggle('on',l==='en');for(const k in rendered)delete rendered[k];buildNav();const cur=document.querySelector('section.on');show(cur?cur.id.slice(4):'overview');try{localStorage.setItem('nezlang',l)}catch(e){}}
+function buildNav(){const n=document.getElementById('nav');n.innerHTML=NAV.map(x=>'<button data-s="'+x[0]+'" onclick="show(\''+x[0]+'\')">'+esc(TT(x[1],x[2]))+'</button>').join('');}
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='sec-'+id));document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.s===id));if(!rendered[id]){rendered[id]=1;(RENDER[id]||(()=>{}))();}window.scrollTo(0,0);try{location.hash=id}catch(e){}}
+function match(q,...fields){if(!q)return true;q=q.toLowerCase();return fields.some(f=>f&&String(f).toLowerCase().includes(q));}
+function flat(p){return (p||[]).map(x=>Array.isArray(x)?x.join(' '):x).join(' ');}
+function pager(rows,tbl,head,rowfn,btn,cnt,step){step=step||300;let n=0;tbl.innerHTML='<thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody></tbody>';const tb=tbl.querySelector('tbody');function more(){const end=Math.min(rows.length,n+step);let h='';for(let i=n;i<end;i++)h+=rowfn(rows[i]);tb.insertAdjacentHTML('beforeend',h);n=end;if(btn)btn.style.display=n<rows.length?'block':'none';if(cnt)cnt.textContent=n+' / '+rows.length;}if(btn)btn.onclick=more;more();}
+function hook(ids,fn){ids.forEach(id=>{const el=document.getElementById(id);if(el)el.oninput=el.onchange=fn;});}
+function typeOptions(sel,list,key){const seen={};list.forEach(x=>{const t=x[key];if(t&&!seen[t])seen[t]=T(x.tn||t);});const cur=sel.value;sel.innerHTML='<option value="">'+TT('全種類','All types')+'</option>'+Object.keys(seen).sort((a,b)=>seen[a].localeCompare(seen[b])).map(t=>'<option value="'+t+'">'+esc(seen[t])+' ('+t+')</option>').join('');sel.value=cur;}
+const RENDER={};
+
+RENDER.overview=function(){
+ document.getElementById('ov-zip').textContent=D.build.zip;document.getElementById('ov-zip-en').textContent=D.build.zip;
+ const c=D.counts;
+ const ja=['7 クラス（＋D2R の Warlock）。各クラスに Nez の新スキル 6 種、前提条件なし',
+  'レベル上限 '+D.maxlvl+'、レベル毎にステータス 6・スキル 1',
+  'ユニーク '+c.uniques+' 種（うち Nez 追加 '+c.uniques_new+'）、セット '+c.sets+' 組・'+c.setitems+' 点（Nez 追加 '+c.sets_new+' 組）',
+  'ルーンワード '+c.runewords+' 種（Nez 追加 '+c.runewords_new+'）、宝石／ルーン／グリフ '+c.gems+' 種（Nez 追加 '+c.gems_new+'）',
+  'キューブレシピ '+c.cube+' 件（Nez 追加 '+c.cube_new+'）— アップグレード、クラフト、ソケット操作、ソウル合成、ボス人形、果実など',
+  'ベースアイテム '+c.items+' 種（Nez 追加 '+c.items_new+'）— 刀、銃、クローク、ミスリル装備、投げ斧、聖水、各種チャーム・消耗品',
+  'マジック接辞 '+(c.prefixes+c.suffixes)+' 種（Nez 追加 '+(c.prefixes_new+c.suffixes_new)+'）',
+  'モンスター '+c.monsters+' 種（Nez 追加 '+c.monsters_new+'）、スーパーユニーク '+c.superuniques+' 体、モンスターソウル '+c.souls+' 種',
+  'エリア '+c.levels+'（Nez が変更 '+c.levels_chg+'）— Kagero 1〜6、Tower Cellar、Moo Moo Farm など',
+  'Soul Hunter Medallion による成長要素（ソウル／Soul Shard 合成）',
+  '難易度別の耐性ペナルティ強化、死亡時経験値ペナルティ無し'];
+ const en=['7 classes (+ D2R Warlock); 6 new Nez skills per class, no prerequisites',
+  'Level cap '+D.maxlvl+'; 6 stat points and 1 skill point per level',
+  c.uniques+' unique items ('+c.uniques_new+' added by Nez), '+c.sets+' sets / '+c.setitems+' set items ('+c.sets_new+' Nez sets)',
+  c.runewords+' runewords ('+c.runewords_new+' new), '+c.gems+' gems / runes / glyphs ('+c.gems_new+' new)',
+  c.cube+' cube recipes ('+c.cube_new+' new): upgrades, crafting, socket tools, soul cubing, boss dolls, fruits, …',
+  c.items+' base items ('+c.items_new+' new): katanas, guns, cloaks, mythril gear, throwing axes, holy water, many charms and consumables',
+  (c.prefixes+c.suffixes)+' magic affixes ('+(c.prefixes_new+c.suffixes_new)+' new)',
+  c.monsters+' monsters ('+c.monsters_new+' new), '+c.superuniques+' super uniques, '+c.souls+' monster souls',
+  c.levels+' areas ('+c.levels_chg+' changed by Nez): Kagero 1–6, Tower Cellar, Moo Moo Farm, …',
+  'Character growth through the Soul Hunter Medallion (souls / Soul Shards)',
+  'Harsher resistance penalties per difficulty, no experience loss on death'];
+ document.getElementById('ov-list-ja').innerHTML=ja.map(x=>'<li>'+esc(x)+'</li>').join('');
+ document.getElementById('ov-list-en').innerHTML=en.map(x=>'<li>'+esc(x)+'</li>').join('');
+ document.getElementById('tbl-diff').innerHTML='<tr><th>'+TT('難易度','Difficulty')+'</th><th>'+TT('耐性ペナルティ','Resist penalty')+'</th><th>'+TT('死亡時EXPペナルティ','Death XP penalty')+'</th><th>'+TT('モンスタースキル補正','Monster skill bonus')+'</th><th>'+TT('ユニーク ダメージ%','Unique dmg %')+'</th><th>'+TT('チャンピオン ダメージ%','Champion dmg %')+'</th><th>'+TT('耐性下限','Resist floor')+'</th></tr>'+D.difficulty.map(d=>'<tr><td>'+d.n+'</td><td>'+d.res+'</td><td>'+d.dxp+'</td><td>'+d.msb+'</td><td>'+d.ud+'</td><td>'+d.cd+'</td><td>'+d.floor+'</td></tr>').join('');
+ document.getElementById('tbl-exp').innerHTML='<tr><th>Lv</th>'+D.exp.map(e=>'<th>'+e.l+'</th>').join('')+'</tr><tr><td>EXP</td>'+D.exp.map(e=>'<td>'+Number(e.x).toLocaleString()+'</td>').join('')+'</tr>';
+};
+RENDER.changes=function(){};
+
+RENDER.classes=function(){
+ const tabs=document.getElementById('class-tabs');
+ tabs.innerHTML=D.classes.map((c,i)=>'<button data-i="'+i+'" onclick="showClass('+i+')">'+esc(T(c.n))+'</button>').join('');
+ showClass(0);
+};
+function showClass(i){
+ document.querySelectorAll('#class-tabs button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+ const c=D.classes[i];
+ let h='<table class="kv small" style="width:auto;margin-bottom:10px"><tr><td>'+TT('初期ステータス','Base stats')+'</td><td>STR '+c.str+' / DEX '+c.dex+' / ENE '+c.int+' / VIT '+c.vit+'</td></tr><tr><td>'+TT('レベル毎','Per level')+'</td><td>'+TT('ライフ','Life')+' +'+c.lpl+', '+TT('マナ','Mana')+' +'+c.mpl+', '+TT('ステータス','Stat pts')+' '+c.spl+', '+TT('スキル','Skill pts')+' '+c.kpl+'</td></tr><tr><td>'+TT('初期装備','Starting items')+'</td><td>'+c.start.map(x=>esc(T(x))).join(', ')+'</td></tr></table>';
+ h+='<div class="tree">';
+ for(let pg=1;pg<=3;pg++){
+  const sk=c.sk.filter(s=>s.pg===pg).sort((a,b)=>(a.row-b.row)||(a.col-b.col)||(a.lv-b.lv));
+  h+='<div class="tab"><h4>'+esc(T(c.tabs[pg-1]))+'</h4>';
+  sk.forEach(s=>{h+='<div class="skill"><div><span class="sn">'+esc(T(s.n))+'</span>'+badge(s.f)+(s.pas?' <span class="dim small">('+TT('パッシブ','passive')+')</span>':'')+(s.aura?' <span class="dim small">('+TT('オーラ','aura')+')</span>':'')+' <span class="lv">Lv '+s.lv+(s.mana!=null&&s.mana>0?' · '+TT('マナ','mana')+' '+s.mana+(s.lm?(s.lm>0?'+':'')+s.lm+'/Lv':''):'')+' · r'+s.row+'c'+s.col+'</span></div>'+(T(s.s)?'<div class="sd"><i>'+esc(T(s.s))+'</i></div>':'')+(T(s.d)&&T(s.d)!==T(s.s)?'<div class="sd">'+esc(T(s.d))+'</div>':'')+'</div>';});
+  h+='</div>';
+ }
+ h+='</div>';
+ document.getElementById('class-body').innerHTML=h;
+}
+
+function uniqueSection(key,list,withType){
+ const q=document.getElementById('q-'+key),n=document.getElementById('n-'+key),t=withType?document.getElementById('t-'+key):null;
+ if(t)typeOptions(t,list,'t');
+ const run=()=>{const rows=list.filter(u=>(!n.checked||u.f==='new')&&(!t||!t.value||u.t===t.value)&&match(q.value,T(u.n),T(u.b),u.c,flat(u.p)));
+  pager(rows,document.getElementById('tbl-'+key),[TT('名前','Name'),TT('ベース','Base'),TT('種類','Type'),'Lv',TT('必要Lv','Req'),TT('効果','Properties')],u=>'<tr class="uni"><td><span class="nm">'+esc(T(u.n))+'</span>'+badge(u.f)+(u.sp?'':'<span class="badge b-off">'+TT('非ドロップ','no drop')+'</span>')+'</td><td>'+esc(T(u.b))+' <span class="dim small">'+u.c+'</span></td><td>'+esc(T(u.tn))+'</td><td>'+u.lv+'</td><td>'+u.rq+'</td><td>'+props(u.p)+'</td></tr>',document.getElementById('m-'+key),document.getElementById('c-'+key));};
+ hook(['q-'+key,'n-'+key,'t-'+key],run);run();
+}
+RENDER.uniques=()=>uniqueSection('uniques',D.uniques,true);
+RENDER.souls=()=>uniqueSection('souls',D.souls,false);
+
+RENDER.sets=function(){
+ const q=document.getElementById('q-sets'),n=document.getElementById('n-sets');
+ const run=()=>{const rows=D.sets.filter(s=>(!n.checked||s.f==='new')&&match(q.value,T(s.n),s.items.map(i=>T(i.n)+' '+T(i.b)+' '+flat(i.p)).join(' '),flat(s.full)));
+  document.getElementById('c-sets').textContent=rows.length+' / '+D.sets.length;
+  document.getElementById('sets-body').innerHTML=rows.map(s=>'<div class="card"><h3 style="margin:0 0 6px"><span class="setc">'+esc(T(s.n))+'</span>'+badge(s.f)+' <span class="dim small">('+s.items.length+' '+TT('点','items')+')</span></h3><div class="wrap"><table><tr><th>'+TT('アイテム','Item')+'</th><th>'+TT('ベース','Base')+'</th><th>Lv</th><th>'+TT('必要Lv','Req')+'</th><th>'+TT('効果','Properties')+'</th><th>'+TT('セット装備数ボーナス','Bonus by items worn')+'</th></tr>'+s.items.map(i=>'<tr><td><span class="setc">'+esc(T(i.n))+'</span>'+badge(i.f)+'</td><td>'+esc(T(i.b))+' <span class="dim small">'+i.c+'</span></td><td>'+i.lv+'</td><td>'+i.rq+'</td><td>'+props(i.p)+'</td><td>'+i.bon.map(b=>'<div class="small dim">'+b.k+' '+TT('点','items')+'</div>'+props(b.p)).join('')+'</td></tr>').join('')+'</table></div>'+(s.part.length?'<h4>'+TT('部分セットボーナス','Partial set bonuses')+'</h4>'+s.part.map(p=>'<div class="small dim">'+p.k+' '+TT('点','items')+'</div>'+props(p.p)).join(''):'')+(s.full.length?'<h4>'+TT('フルセットボーナス','Full set bonus')+'</h4>'+props(s.full):'')+'</div>').join('');};
+ hook(['q-sets','n-sets'],run);run();
+};
+
+RENDER.runewords=function(){
+ const q=document.getElementById('q-runewords'),n=document.getElementById('n-runewords');
+ const run=()=>{const rows=D.runewords.filter(r=>(!n.checked||r.f==='new')&&match(q.value,T(r.n),r.runes.map(T).join(' '),flat(r.p),r.types.map(T).join(' ')));
+  pager(rows,document.getElementById('tbl-runewords'),[TT('名前','Name'),TT('ルーン','Runes'),TT('対象','Item types'),TT('効果','Properties')],r=>'<tr><td><span class="runec">'+esc(T(r.n))+'</span>'+badge(r.f)+'</td><td>'+r.runes.map(x=>esc(T(x))).join(' + ')+'</td><td>'+r.types.map(x=>esc(T(x))).join(', ')+(r.ex.length?' <span class="dim small">'+TT('除く','excl.')+' '+r.ex.map(x=>esc(T(x))).join(', ')+'</span>':'')+'</td><td>'+props(r.p)+'</td></tr>',null,document.getElementById('c-runewords'),1000);};
+ hook(['q-runewords','n-runewords'],run);run();
+};
+
+RENDER.gems=function(){
+ const q=document.getElementById('q-gems'),n=document.getElementById('n-gems');
+ const run=()=>{const rows=D.gems.filter(g=>(!n.checked||g.f==='new')&&match(q.value,T(g.n),g.c,flat(g.w),flat(g.h),flat(g.s)));
+  pager(rows,document.getElementById('tbl-gems'),[TT('名前','Name'),TT('必要Lv','Req'),TT('武器','Weapon'),TT('兜／防具','Helm / Armor'),TT('盾','Shield')],g=>'<tr><td><span class="runec">'+esc(T(g.n))+'</span>'+badge(g.f)+' <span class="dim small">'+g.c+'</span></td><td>'+g.rq+'</td><td>'+props(g.w)+'</td><td>'+props(g.h)+'</td><td>'+props(g.s)+'</td></tr>',null,document.getElementById('c-gems'),1000);};
+ hook(['q-gems','n-gems'],run);run();
+};
+
+RENDER.cube=function(){
+ const q=document.getElementById('q-cube'),n=document.getElementById('n-cube');
+ const run=()=>{const rows=D.cube.filter(c=>(!n.checked||c.f==='new')&&match(q.value,c.d,c.i.map(T).join(' '),c.o.map(o=>T(o.o)+' '+flat(o.p)).join(' '),c.cond?T(c.cond):''));
+  pager(rows,document.getElementById('tbl-cube'),[TT('入力','Inputs'),'',TT('出力','Output'),TT('条件','Conditions')],c=>'<tr><td>'+c.i.map(x=>esc(T(x))).join(' + ')+badge(c.f)+'<div class="dim small">'+esc(c.d)+'</div></td><td class="arrow">→</td><td>'+c.o.map(o=>'<div>'+esc(T(o.o))+(o.plvl||o.ilvl||o.lvl?' <span class="dim small">('+(o.lvl?'lvl '+o.lvl+' ':'')+(o.plvl?'plvl '+o.plvl+'% ':'')+(o.ilvl?'ilvl '+o.ilvl+'%':'')+')</span>':'')+props(o.p)+'</div>').join('')+'</td><td class="cond">'+(c.cond?esc(T(c.cond)):'')+(c.cls?'<div>'+TT('クラス限定: ','Class: ')+c.cls+'</div>':'')+(c.diff?'<div>'+TT('難易度 ≥ ','Difficulty ≥ ')+c.diff+'</div>':'')+'</td></tr>',document.getElementById('m-cube'),document.getElementById('c-cube'));};
+ hook(['q-cube','n-cube'],run);run();
+};
+
+RENDER.items=function(){
+ const q=document.getElementById('q-items'),n=document.getElementById('n-items'),k=document.getElementById('k-items'),t=document.getElementById('t-items');
+ const run=()=>{const list=D.items.filter(i=>i.tbl===k.value);typeOptions(t,list,'t');
+  const rows=list.filter(i=>(!n.checked||i.f==='new')&&(!t.value||i.t===t.value)&&match(q.value,T(i.n),i.c,T(i.tn)));
+  const tier=x=>x.tier==='ultra'?' <span class="badge b-off">elite</span>':(x.tier==='uber'?' <span class="badge b-off">exc.</span>':'');
+  let head,fn;
+  if(k.value==='weapons'){head=[TT('名前','Name'),TT('種類','Type'),TT('ダメージ','Damage'),TT('速度','Speed'),'STR/DEX','Lv',TT('必要Lv','Req'),TT('ソケット','Sock'),TT('固有効果','Inherent mods')];
+   fn=i=>'<tr><td>'+esc(T(i.n))+badge(i.f)+tier(i)+' <span class="dim small">'+i.c+'</span></td><td>'+esc(T(i.tn))+'</td><td>'+(i.d1?'1H '+i.d1[0]+'-'+i.d1[1]:'')+(i.d2?' 2H '+i.d2[0]+'-'+i.d2[1]:'')+(i.dm?' '+TT('投擲','throw')+' '+i.dm[0]+'-'+i.dm[1]:'')+'</td><td>'+i.spd+'</td><td>'+i.str+'/'+i.dex+'</td><td>'+i.lv+'</td><td>'+i.rq+'</td><td>'+i.sock+'</td><td>'+(i.auto?i.auto.map(a=>props(a)).join('<div class="dim small">— or —</div>'):'')+'</td></tr>';}
+  else if(k.value==='armor'){head=[TT('名前','Name'),TT('種類','Type'),TT('防御','Defense'),'STR','Lv',TT('必要Lv','Req'),TT('ソケット','Sock'),TT('固有効果','Inherent mods')];
+   fn=i=>'<tr><td>'+esc(T(i.n))+badge(i.f)+tier(i)+' <span class="dim small">'+i.c+'</span></td><td>'+esc(T(i.tn))+'</td><td>'+i.ac[0]+'-'+i.ac[1]+'</td><td>'+i.str+'</td><td>'+i.lv+'</td><td>'+i.rq+'</td><td>'+i.sock+'</td><td>'+(i.auto?i.auto.map(a=>props(a)).join('<div class="dim small">— or —</div>'):'')+'</td></tr>';}
+  else{head=[TT('名前','Name'),TT('種類','Type'),'Lv',TT('必要Lv','Req'),TT('ドロップ','Drops')];
+   fn=i=>'<tr><td>'+esc(T(i.n))+badge(i.f)+' <span class="dim small">'+i.c+'</span></td><td>'+esc(T(i.tn))+'</td><td>'+i.lv+'</td><td>'+i.rq+'</td><td>'+(i.sp?'✓':'')+'</td></tr>';}
+  pager(rows,document.getElementById('tbl-items'),head,fn,document.getElementById('m-items'),document.getElementById('c-items'));};
+ hook(['q-items','n-items','k-items','t-items'],run);run();
+};
+
+RENDER.affixes=function(){
+ const q=document.getElementById('q-affixes'),n=document.getElementById('n-affixes'),k=document.getElementById('k-affixes');
+ const run=()=>{const list=D[k.value];const rows=list.filter(a=>(!n.checked||a.f==='new')&&match(q.value,T(a.n),flat(a.p),a.it.map(T).join(' ')));
+  pager(rows,document.getElementById('tbl-affixes'),[TT('名前','Name'),'Lv',TT('必要Lv','Req'),TT('頻度','Freq'),TT('効果','Properties'),TT('対象','Item types')],a=>'<tr><td><span class="magc">'+esc(T(a.n))+'</span>'+badge(a.f)+(a.rare?'':' <span class="badge b-off">'+TT('レア不可','no rare')+'</span>')+(a.cls?' <span class="badge b-off">'+a.cls+'</span>':'')+'</td><td>'+a.lv+(a.ml?'-'+a.ml:'')+'</td><td>'+a.rq+'</td><td>'+a.fq+'</td><td>'+props(a.p)+'</td><td>'+a.it.map(x=>esc(T(x))).join(', ')+(a.et.length?' <span class="dim small">'+TT('除く','excl.')+' '+a.et.map(x=>esc(T(x))).join(', ')+'</span>':'')+'</td></tr>',document.getElementById('m-affixes'),document.getElementById('c-affixes'));};
+ hook(['q-affixes','n-affixes','k-affixes'],run);run();
+};
+
+function lvName(id){return T(D.lvnames[id]||id);}
+RENDER.monsters=function(){
+ const q=document.getElementById('q-monsters'),n=document.getElementById('n-monsters'),b=document.getElementById('b-monsters'),p=document.getElementById('p-monsters');
+ const run=()=>{const rows=D.monsters.filter(m=>(!n.checked||m.f==='new')&&(!b.checked||m.boss)&&(!p.checked||m.where.length||m.whereh.length||m.whereu.length||m.boss||m.su.length)&&match(q.value,T(m.n),m.id,m.t,m.where.map(lvName).join(' '),m.su.map(T).join(' ')));
+  const rs=r=>r.join('/');
+  pager(rows,document.getElementById('tbl-monsters'),[TT('名前','Name'),TT('種別','Type'),'Lv N/NM/H','HP N/NM/H',TT('ダメージ N/NM/H','Dmg N/NM/H'),TT('耐性 N (Ph/Ma/Fi/Li/Co/Po)','Res N'),TT('耐性 NM','Res NM'),TT('耐性 H','Res H'),TT('出現場所','Locations')],m=>'<tr><td>'+esc(T(m.n))+badge(m.f)+(m.boss?' <span class="badge b-off">BOSS</span>':'')+(m.kill?'':' <span class="badge b-off">'+TT('不死','unkillable')+'</span>')+' <span class="dim small">'+m.id+'</span>'+(m.su.length?'<div class="small runec">'+m.su.map(x=>esc(T(x))).join(', ')+'</div>':'')+'</td><td>'+m.t+(m.t2?'/'+m.t2:'')+'</td><td>'+m.lv.join('/')+'</td><td>'+m.hp.map(h=>h[0]===h[1]?h[0]:h[0]+'-'+h[1]).join(' / ')+'</td><td>'+m.dmg.map(h=>h[0]+'-'+h[1]).join(' / ')+'</td><td class="small">'+rs(m.res[0])+'</td><td class="small">'+rs(m.res[1])+'</td><td class="small">'+rs(m.res[2])+'</td><td class="small">'+(m.where.length?'<b>N:</b> '+m.where.map(x=>esc(lvName(x))).join(', '):'')+(m.whereh.length?'<div><b>NM/H:</b> '+m.whereh.map(x=>esc(lvName(x))).join(', ')+'</div>':'')+(m.whereu.length?'<div><b>U:</b> '+m.whereu.map(x=>esc(lvName(x))).join(', ')+'</div>':'')+'</td></tr>',document.getElementById('m-monsters'),document.getElementById('c-monsters'));};
+ hook(['q-monsters','n-monsters','b-monsters','p-monsters'],run);run();
+ document.getElementById('tbl-su').innerHTML='<tr><th>'+TT('名前','Name')+'</th><th>'+TT('ベースモンスター','Base monster')+'</th><th>'+TT('特殊能力','Mods')+'</th></tr>'+D.superuniques.map(s=>'<tr><td><span class="runec">'+esc(T(s.n))+'</span>'+badge(s.f)+'</td><td>'+esc(T(s.cls))+'</td><td class="small">'+s.mods.join(', ')+'</td></tr>').join('');
+};
+
+RENDER.levels=function(){
+ const q=document.getElementById('q-levels'),a=document.getElementById('a-levels');
+ const run=()=>{const rows=D.levels.filter(l=>(!a.value||l.act===+a.value)&&match(q.value,T(l.n),l.id,l.mons.map(T).join(' ')));
+  pager(rows,document.getElementById('tbl-levels'),['#',TT('エリア','Area'),'Act','Lv N/NM/H',TT('WP','WP'),TT('出現モンスター（Normal）','Monsters (Normal)')],l=>'<tr><td>'+l.id+'</td><td>'+esc(T(l.n))+badge(l.f)+'</td><td>'+l.act+'</td><td>'+l.ml.join('/')+'</td><td>'+(l.wp?'✓':'')+'</td><td class="small" title="'+esc('NM/H: '+l.nmons.map(T).join(', ')+(l.umons.length?' | U: '+l.umons.map(T).join(', '):''))+'">'+l.mons.map(x=>esc(T(x))).join(', ')+(l.nmons.length?'<div class="dim">NM/H: '+l.nmons.map(x=>esc(T(x))).join(', ')+'</div>':'')+'</td></tr>',null,document.getElementById('c-levels'),1000);};
+ hook(['q-levels','a-levels'],run);run();
+};
+
+(function(){let l='ja';try{l=localStorage.getItem('nezlang')||'ja'}catch(e){}setLang(l);const h=(location.hash||'').slice(1);if(h&&NAV.some(x=>x[0]===h))show(h);})();
+</script>
+</body>
+</html>

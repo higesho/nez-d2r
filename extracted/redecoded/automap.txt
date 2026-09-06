@@ -1,0 +1,3310 @@
+LevelName	TileName	Style	StartSequence	EndSequence	*Type1	Cel1	*Type2	Cel2	*Type3	Cel3	*Type4	Cel4
+1 Town	fl	0	1	46	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Town	fl	2	0	3	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Town	fl	2	4	7	River T A	4		-1		-1		-1
+1 Town	fl	2	8	11	River M A	6	River M B	7	River M C	8		-1
+1 Town	fl	2	12	15	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Town	fl	2	16	19	River T A	4		-1		-1		-1
+1 Town	fl	2	20	24	River M A	6	River M B	7	River M C	8		-1
+1 Town	fl	3	0	3	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Town	fl	3	4	7	River B A	5		-1		-1		-1
+1 Town	fl	3	8	11	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Town	fl	3	12	15	River B A	5		-1		-1		-1
+1 Town	wr	0	0	18	F_WR	60	F_WR B	70		-1		-1
+1 Town	wl	0	0	18	F_WL	61	F_WL B	71		-1		-1
+1 Town	wtlr	0	15	15	F_WTLL	64		-1		-1		-1
+1 Town	wtlr	0	0	1	F_WTLL	64		-1		-1		-1
+1 Town	wtll	0	15	15	F_WR	60		-1		-1		-1
+1 Town	wtll	0	0	1	F_WTLL	64		-1		-1		-1
+1 Town	wbr	0	0	2	F_WBR	65		-1		-1		-1
+1 Town	wbr	0	5	-1	F_WBR	65		-1		-1		-1
+1 Town	wtr	0	-1	-1	F_WBL	62		-1		-1		-1
+1 Town	wbl	0	-1	-1	F_WTR	63		-1		-1		-1
+1 Town	wr	2	0	3	Stn_WR a	11	Stn_WR b	12		-1		-1
+1 Town	wr	2	4	4	Stn_L R E	18		-1		-1		-1
+1 Town	wl	2	0	3	Stn_WL a	13	Stn_WL b	14		-1		-1
+1 Town	wl	2	4	4	Stn_L L E	17		-1		-1		-1
+1 Town	wtr	2	0	4	Stn_WL a	13	Stn_WL b	14		-1		-1
+1 Town	wtlr	2	0	4	Stn_X	16		-1		-1		-1
+1 Town	wtll	2	0	4	Stn_X	16		-1		-1		-1
+1 Town	wbl	2	0	4	Stn_WR a	11	Stn_WR b	12		-1		-1
+1 Town	fl	4	0	3	Bridge M	79		-1		-1		-1
+1 Town	fl	4	4	4	Bridge T A	76		-1		-1		-1
+1 Town	fl	4	5	6	Bridge M	79		-1		-1		-1
+1 Town	fl	4	7	7	Bridge B A	73		-1		-1		-1
+1 Town	fl	4	8	8	Bridge T B	77		-1		-1		-1
+1 Town	fl	4	9	10	Bridge M	79		-1		-1		-1
+1 Town	fl	4	11	11	Bridge B B	74		-1		-1		-1
+1 Town	fl	4	12	12	Bridge T B	77		-1		-1		-1
+1 Town	fl	4	13	14	Bridge M	79		-1		-1		-1
+1 Town	fl	4	15	15	Bridge B B	74		-1		-1		-1
+1 Town	fl	4	16	16	Bridge T B	77		-1		-1		-1
+1 Town	fl	4	17	18	Bridge M	79		-1		-1		-1
+1 Town	fl	4	19	19	Bridge B B	74		-1		-1		-1
+1 Town	fl	4	20	21	Bridge M	79		-1		-1		-1
+1 Town	fl	4	22	22	Bridge B B	74		-1		-1		-1
+1 Town	fl	4	23	26	Bridge M	79		-1		-1		-1
+1 Town	fl	4	27	27	Bridge T C	78		-1		-1		-1
+1 Town	fl	4	28	29	Bridge M	79		-1		-1		-1
+1 Town	fl	4	30	30	Bridge B C	75		-1		-1		-1
+1 Town	fl	4	31	31	Bridge T B	77		-1		-1		-1
+1 Town	fl	4	32	33	Bridge M	79		-1		-1		-1
+1 Town	fl	4	34	34	Bridge B B	74		-1		-1		-1
+1 Town	fl	4	35	35	Bridge T B	77		-1		-1		-1
+1 Town	fl	4	36	37	Bridge M	79		-1		-1		-1
+1 Town	fl	4	38	38	Bridge B B	74		-1		-1		-1
+1 Town	fl	4	39	39	Bridge T B	77		-1		-1		-1
+1 Town	co	7	10	10	akara_c10	400		-1		-1		-1
+1 Town	co	7	11	11	akara_c11	401		-1		-1		-1
+1 Town	co	7	12	12	akara_c12	402		-1		-1		-1
+1 Town	co	7	13	13	cmlwgn_c13	403		-1		-1		-1
+1 Town	co	7	14	14	cmlwgn_c14	404		-1		-1		-1
+1 Town	fl	8	8	8	firepit_fl88	405		-1		-1		-1
+1 Town	co	6	5	5	wgnw_c65	406		-1		-1		-1
+1 Town	wtll	0	3	3	XXwgnt_wl040	407		-1		-1		-1
+1 Town	wl	0	38	38	wgnt_wl038	408		-1		-1		-1
+1 Town	wr	0	42	42	wgnt_wr031	409		-1		-1		-1
+1 Town	wl	0	30	30	wgn1_wl030	410		-1		-1		-1
+1 Town	wl	0	28	28	wgn1_wl028	411		-1		-1		-1
+1 Town	wl	0	26	26	wgn1_wl026	412		-1		-1		-1
+1 Town	wr	0	27	27	wgn2_wr027	415		-1		-1		-1
+1 Town	wr	0	29	29	wgn2_wr029	416		-1		-1		-1
+1 Town	wr	0	40	40	tntsm_wr040	413		-1		-1		-1
+1 Town	wl	0	43	43	tntsm_wl043	414		-1		-1		-1
+1 Town	wr	0	33	33	tntlrg_wr033	417		-1		-1		-1
+1 Town	wl	0	36	36	tntlrg_wl036	418		-1		-1		-1
+1 Town	wl	0	34	34	tntlrg_wl034	419		-1		-1		-1
+1 Town	wr	0	36	36	smthy_wr036	420		-1		-1		-1
+1 Town	wr	0	38	38	smthy_wr038	421		-1		-1		-1
+1 Town	fl	1	61	61	smthy_fl161	422		-1		-1		-1
+1 Town	fl	0	54	54	Waypoint	307		-1		-1		-1
+1 Town	wr	0	19	19	wgn3_wr021	423		-1		-1		-1
+1 Town	wr	0	21	21	wgn3_wl020	424		-1		-1		-1
+1 Town	co	6	7	7	Stash_Box	319		-1		-1		-1
+1 Town	wr	0	24	24	cart_wr024	425		-1		-1		-1
+1 Wilderness	wr	0	4	4	Stn_WR a	11		-1		-1		-1
+1 Wilderness	wr	0	5	5	Stn_L R E	18		-1		-1		-1
+1 Wilderness	wr	0	6	6	Stn_U R E	10		-1		-1		-1
+1 Wilderness	wr	0	0	3	WR A	20		-1		-1		-1
+1 Wilderness	wl	0	0	0	WL A	21		-1		-1		-1
+1 Wilderness	wl	0	1	1	WLD 1	35		-1		-1		-1
+1 Wilderness	wl	0	2	-1	WL A	21		-1		-1		-1
+1 Wilderness	wtll	0	-1	-1	WTLL	24		-1		-1		-1
+1 Wilderness	fl	0	1	47	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	fl	0	54	54	Waypoint	307		-1		-1		-1
+1 Wilderness	fl	0	49	49	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	fl	2	0	3	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	fl	2	4	7	River T A	4		-1		-1		-1
+1 Wilderness	fl	2	8	11	River M A	6	River M B	7	River M C	8		-1
+1 Wilderness	fl	2	12	15	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	fl	2	16	19	River T A	4		-1		-1		-1
+1 Wilderness	fl	2	20	24	River M A	6	River M B	7	River M C	8		-1
+1 Wilderness	fl	3	0	3	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	fl	3	4	7	River B A	5		-1		-1		-1
+1 Wilderness	fl	3	8	11	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	fl	3	12	15	River B A	5		-1		-1		-1
+1 Wilderness	wr	10	2	2	WBL	22		-1		-1		-1
+1 Wilderness	wr	10	0	1	WR A	20		-1		-1		-1
+1 Wilderness	wr	10	3	6	WR A	20		-1		-1		-1
+1 Wilderness	wr	10	13	-1	WR A	20		-1		-1		-1
+1 Wilderness	wl	10	2	2	WTR	23		-1		-1		-1
+1 Wilderness	wl	10	0	1	WL A	21		-1		-1		-1
+1 Wilderness	wl	10	3	12	WL A	21		-1		-1		-1
+1 Wilderness	wl	10	14	-1	WL A	21		-1		-1		-1
+1 Wilderness	wtlr	10	-1	-1	WTLL	24		-1		-1		-1
+1 Wilderness	wtll	10	-1	-1	WTLL	24		-1		-1		-1
+1 Wilderness	wbr	10	-1	-1	WBR	25		-1		-1		-1
+1 Wilderness	wtr	10	-1	-1	WTR	23		-1		-1		-1
+1 Wilderness	wbl	10	-1	-1	WBL	22		-1		-1		-1
+1 Wilderness	wrd	10	0	0	WBR	25		-1		-1		-1
+1 Wilderness	wld	10	1	1	WLE B	33		-1		-1		-1
+1 Wilderness	wld	10	0	0	WLE A	32		-1		-1		-1
+1 Wilderness	wre	10	1	1	Cave M BCT	159		-1		-1		-1
+1 Wilderness	wre	10	3	3	Cave M RWS D	158		-1		-1		-1
+1 Wilderness	wre	10	0	0	G_WLE A BROKE	86		-1		-1		-1
+1 Wilderness	wre	10	2	2	G_WLE B	87		-1		-1		-1
+1 Wilderness	wr	10	7	7	Crypt_11	436		-1		-1		-1
+1 Wilderness	wr	10	9	9	Crypt_12	437		-1		-1		-1
+1 Wilderness	wr	10	12	12	Crypt_21	438		-1		-1		-1
+1 Wilderness	wl	10	13	13	Crypt_22	439		-1		-1		-1
+1 Wilderness	fl	10	0	0	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	fl	10	5	11	Floor Path A	0	Floor Path B	1	Floor Path C	2	Floor Path D	3
+1 Wilderness	wr	2	0	4	Stn_WR a	11	Stn_WR b	12		-1		-1
+1 Wilderness	wl	2	0	4	Stn_WL a	13	Stn_WL b	14		-1		-1
+1 Wilderness	wtr	2	0	4	Stn_WL a	13	Stn_WL b	14		-1		-1
+1 Wilderness	wtlr	2	0	4	Stn_X	16		-1		-1		-1
+1 Wilderness	wtll	2	0	4	Stn_X	16		-1		-1		-1
+1 Wilderness	wbl	2	0	4	Stn_WR a	11	Stn_WR b	12		-1		-1
+1 Wilderness	wr	2	0	13	F_WR	60		-1		-1		-1
+1 Wilderness	wl	2	0	13	F_WL	61		-1		-1		-1
+1 Wilderness	wtlr	2	-1	-1	F_WTLL	64		-1		-1		-1
+1 Wilderness	wtll	2	-1	-1	F_WTLL	64		-1		-1		-1
+1 Wilderness	wbr	2	-1	-1	F_WBR	65		-1		-1		-1
+1 Wilderness	wtr	2	-1	-1	F_WTR	63		-1		-1		-1
+1 Wilderness	wbl	2	-1	-1	F_WBL	62		-1		-1		-1
+1 Wilderness	wr	2	14	23	Stn_WR a	11	Stn_WR b	12		-1		-1
+1 Wilderness	wl	2	14	23	Stn_WL a	13	Stn_WL b	14		-1		-1
+1 Wilderness	wr	3	-1	-1	C_WR a	46	C_WR b	47	C_WR c	48	C_WR d	49
+1 Wilderness	wl	3	-1	-1	C_WL a	51	C_WL b	52	C_WL c	53	C_WL d	54
+1 Wilderness	wtr	3	-1	-1	C_WL a	51	C_WL b	52	C_WL c	53	C_WL d	54
+1 Wilderness	wtlr	3	-1	-1	C_WTLL	55		-1		-1		-1
+1 Wilderness	wtll	3	-1	-1	C_WTLL	55		-1		-1		-1
+1 Wilderness	wbr	3	-1	-1	C_WBR	50		-1		-1		-1
+1 Wilderness	wbl	3	-1	-1	C_WL b	52		-1		-1		-1
+1 Wilderness	wr	23	-1	-1	C_WR a	46	C_WR b	47	C_WR c	48	C_WR d	49
+1 Wilderness	wl	23	-1	-1	C_WL a	51	C_WL b	52	C_WL c	53	C_WL d	54
+1 Wilderness	wtr	23	-1	-1	C_WRE 2	59		-1		-1		-1
+1 Wilderness	wtlr	23	-1	-1	C_WTLL	55		-1		-1		-1
+1 Wilderness	wtll	23	-1	-1	C_WTLL	55		-1		-1		-1
+1 Wilderness	wbr	23	-1	-1	C_WBR	50		-1		-1		-1
+1 Wilderness	wbl	23	-1	-1	C_WR a	46	C_WR b	47	C_WR c	48	C_WR d	49
+1 Wilderness	wle	3	0	0	C_WLE 1	56		-1		-1		-1
+1 Wilderness	wle	3	1	1	C_WLE 2	57		-1		-1		-1
+1 Wilderness	wre	4	0	0	C_WRE 1	58		-1		-1		-1
+1 Wilderness	wre	4	1	1	C_WRE 2	59		-1		-1		-1
+1 Wilderness	wl	39	0	0	Den of Evil	312		-1		-1		-1
+1 Wilderness	fl	4	0	3	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	4	4	Bridge T A	76		-1		-1		-1
+1 Wilderness	fl	4	5	6	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	7	7	Bridge B A	73		-1		-1		-1
+1 Wilderness	fl	4	8	8	Bridge T B	77		-1		-1		-1
+1 Wilderness	fl	4	9	10	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	11	11	Bridge B B	74		-1		-1		-1
+1 Wilderness	fl	4	12	12	Bridge T B	77		-1		-1		-1
+1 Wilderness	fl	4	13	14	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	15	15	Bridge B B	74		-1		-1		-1
+1 Wilderness	fl	4	16	16	Bridge T B	77		-1		-1		-1
+1 Wilderness	fl	4	17	18	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	19	19	Bridge B B	74		-1		-1		-1
+1 Wilderness	fl	4	20	21	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	22	22	Bridge B B	74		-1		-1		-1
+1 Wilderness	fl	4	23	26	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	27	27	Bridge T C	78		-1		-1		-1
+1 Wilderness	fl	4	28	29	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	30	30	Bridge B C	75		-1		-1		-1
+1 Wilderness	fl	4	31	31	Bridge T B	77		-1		-1		-1
+1 Wilderness	fl	4	32	33	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	34	34	Bridge B B	74		-1		-1		-1
+1 Wilderness	fl	4	35	35	Bridge T B	77		-1		-1		-1
+1 Wilderness	fl	4	36	37	Bridge M	79		-1		-1		-1
+1 Wilderness	fl	4	38	38	Bridge B B	74		-1		-1		-1
+1 Wilderness	fl	4	39	39	Bridge T B	77		-1		-1		-1
+1 Wilderness	fl	21	12	12	C_WLE 2	57		-1		-1		-1
+1 Wilderness	fl	21	14	14	C_WLE 1	56		-1		-1		-1
+1 Wilderness	fl	24	10	10	C_WRE 2	59		-1		-1		-1
+1 Wilderness	fl	24	9	9	C_WRE 1	58		-1		-1		-1
+1 Wilderness	fl	25	25	25	WRE 1	36		-1		-1		-1
+1 Wilderness	wr	15	3	3	WR A	20		-1		-1		-1
+1 Wilderness	wr	15	0	0	FTwr_wr15_0	430		-1		-1		-1
+1 Wilderness	wr	15	2	2	FTwr_wr15_2	431		-1		-1		-1
+1 Wilderness	wr	15	5	5	FTwr_wr15_5	441		-1		-1		-1
+1 Wilderness	wr	15	9	9	FTwr_wr15_9	442		-1		-1		-1
+1 Wilderness	wr	15	8	8	FTwr_wr15_8	444		-1		-1		-1
+1 Wilderness	wl	15	2	2	FTwr_wl15_2	428		-1		-1		-1
+1 Wilderness	wl	15	0	0	FTwr_wl15_0	429		-1		-1		-1
+1 Wilderness	wbl	15	0	0	FTwr_wbl15_0	440		-1		-1		-1
+1 Wilderness	wtll	15	1	1	FTwr_wtll15_1	443		-1		-1		-1
+1 Wilderness	wl	15	5	-1	WL A	21		-1		-1		-1
+1 Wilderness	wr	15	5	-1	WR A	20		-1		-1		-1
+1 Wilderness	fl	25	0	0	FTwr_marker	432		-1		-1		-1
+1 Wilderness	wle	0	0	0	WLE B	33		-1		-1		-1
+1 Wilderness	wle	1	0	0	WLE A	32		-1		-1		-1
+1 Wilderness	wr	45	-1	-1	WR A	20		-1		-1		-1
+1 Wilderness	wl	45	0	4	WL A	21		-1		-1		-1
+1 Wilderness	wl	45	5	6	WBR	25		-1		-1		-1
+1 Wilderness	wl	45	7	-1	WL A	21		-1		-1		-1
+1 Wilderness	wtlr	45	-1	-1	WTLL	24		-1		-1		-1
+1 Wilderness	wtll	45	-1	-1	WTLL	24		-1		-1		-1
+1 Wilderness	wbr	45	2	2	WBR	25		-1		-1		-1
+1 Wilderness	wbr	45	-1	-1	WBR	25		-1		-1		-1
+1 Wilderness	wtr	45	0	2	WTR	23		-1		-1		-1
+1 Wilderness	wtr	45	3	3	WBR	25		-1		-1		-1
+1 Wilderness	wtr	45	-1	-1	WTR	23		-1		-1		-1
+1 Wilderness	wbl	45	-1	-1	WBL	22		-1		-1		-1
+1 Wilderness	wrd	45	-1	-1	WRD 1	34		-1		-1		-1
+1 Wilderness	wld	45	-1	-1	WLD 1	35		-1		-1		-1
+1 Wilderness	wtlr	8	0	0	TomeWall_utlr80	426		-1		-1		-1
+1 Catacombs	fl	5	3	3	Waypoint	307		-1		-1		-1
+1 Catacombs	wr	0	-1	-1	WR A	20	WR B	38		-1		-1
+1 Catacombs	wl	0	-1	-1	WL A	21	WL B	39		-1		-1
+1 Catacombs	wtlr	0	-1	-1	WTLL	24		-1		-1		-1
+1 Catacombs	wtll	0	-1	-1	WTLL	24		-1		-1		-1
+1 Catacombs	wbr	0	-1	-1	WBR	25		-1		-1		-1
+1 Catacombs	wtr	0	-1	-1	WTR	23		-1		-1		-1
+1 Catacombs	wbl	0	-1	-1	WBL	22		-1		-1		-1
+1 Catacombs	wrd	0	0	0	WRD B	27		-1		-1		-1
+1 Catacombs	wrd	0	1	1	WRD A	26		-1		-1		-1
+1 Catacombs	wld	0	1	1	WLD B	29		-1		-1		-1
+1 Catacombs	wld	0	0	0	WLD A	28		-1		-1		-1
+1 Catacombs	wre	0	0	0	WRE A	30		-1		-1		-1
+1 Catacombs	wre	0	1	1	WRE B	31		-1		-1		-1
+1 Catacombs	wle	1	0	0	WLE A	32		-1		-1		-1
+1 Catacombs	wle	1	1	1	WLE B	33		-1		-1		-1
+1 Catacombs	co	1	0	3	WBR	25		-1		-1		-1
+1 Catacombs	wr	2	-1	-1	WR A	20	WR B	38		-1		-1
+1 Catacombs	wl	2	-1	-1	WL A	21	WL B	39		-1		-1
+1 Catacombs	wtlr	2	-1	-1	WTLL	24		-1		-1		-1
+1 Catacombs	wtll	2	-1	-1	WTLL	24		-1		-1		-1
+1 Catacombs	wbr	2	-1	-1	WBR	25		-1		-1		-1
+1 Catacombs	wtr	2	-1	-1	WTR	23		-1		-1		-1
+1 Catacombs	wbl	2	-1	-1	WBL	22		-1		-1		-1
+1 Catacombs	wrd	2	0	0	WRD A	26		-1		-1		-1
+1 Catacombs	wrd	2	1	1	WRD B	27		-1		-1		-1
+1 Catacombs	wld	2	1	1	WLD A	28		-1		-1		-1
+1 Catacombs	wld	2	0	0	WLD B	29		-1		-1		-1
+1 Catacombs	fl	21	0	0	FLE 0 T	41		-1		-1		-1
+1 Catacombs	fl	21	1	1	FLE 1 R	42		-1		-1		-1
+1 Catacombs	fl	21	2	2	FLE 2 L	40		-1		-1		-1
+1 Catacombs	fl	21	3	3	FLE 3 B	43		-1		-1		-1
+1 Catacombs	wr	0	0	9	WR A	600	WR B	-1		-1		-1
+1 Catacombs	wl	0	0	9	WL A	601	WL B	-1		-1		-1
+1 Catacombs	wr	0	10	10	WTLL	602		-1		-1		-1
+1 Catacombs	wl	0	10	10	WTLL	603		-1		-1		-1
+1 Catacombs	wr	0	11	11	WBR	604		-1		-1		-1
+1 Catacombs	wr	0	12	-1	WTR	600		-1		-1		-1
+1 Catacombs	wl	0	12	-1	WBL	601		-1		-1		-1
+1 Catacombs	wtlr	0	-1	-1	WBR	604		-1		-1		-1
+1 Catacombs	wtll	0	-1	-1	WRD B	604		-1		-1		-1
+1 Catacombs	wbr	0	-1	-1	WRD A	605		-1		-1		-1
+1 Catacombs	wtr	0	-1	-1	WLD B	603		-1		-1		-1
+1 Catacombs	wbl	0	-1	-1	WLD A	602		-1		-1		-1
+1 Catacombs	co	0	-1	-1	WRE A	602		-1		-1		-1
+1 Catacombs	wr	1	-1	-1	WRE B	600		-1		-1		-1
+1 Catacombs	wl	1	-1	-1	WLE A	601		-1		-1		-1
+1 Catacombs	wtlr	1	-1	-1	WLE B	604		-1		-1		-1
+1 Catacombs	wtll	1	-1	-1	WLE A	604		-1		-1		-1
+1 Catacombs	wbr	1	-1	-1	WLE B	605		-1		-1		-1
+1 Catacombs	wtr	1	-1	-1	WRE B	603		-1		-1		-1
+1 Catacombs	wbl	1	-1	-1	WRE A	602		-1		-1		-1
+1 Catacombs	co	1	-1	-1	WRE B	605		-1		-1		-1
+1 Catacombs	wre	1	0	0	WRE A	610		-1		-1		-1
+1 Catacombs	wre	1	1	1	WLE B	611		-1		-1		-1
+1 Crypt	wr	0	-1	-1	WLE A	20		38		-1		-1
+1 Crypt	wl	0	-1	-1	WLE B	21		39		-1		-1
+1 Crypt	wtlr	0	-1	-1	WLE A	24		-1		-1		-1
+1 Crypt	wtll	0	-1	-1	WR A	24		-1		-1		-1
+1 Crypt	wbr	0	-1	-1	WL A	25		-1		-1		-1
+1 Crypt	wtr	0	-1	-1	WTLL	23		-1		-1		-1
+1 Crypt	wbl	0	-1	-1	WTLL	22		-1		-1		-1
+1 Crypt	co	0	0	0	WBR	25		-1		-1		-1
+1 Crypt	wrd	0	0	0	WTR	27		-1		-1		-1
+1 Crypt	wrd	0	1	1	WBL	26		-1		-1		-1
+1 Crypt	wld	0	1	1	WBR	29		-1		-1		-1
+1 Crypt	wld	0	0	0	WRD B	28		-1		-1		-1
+1 Crypt	wre	0	0	0	WRD A	30		-1		-1		-1
+1 Crypt	wre	0	1	1	WLD B	31		-1		-1		-1
+1 Crypt	wle	0	1	1	WLD A	32		-1		-1		-1
+1 Crypt	wle	0	0	0	WRD B	33		-1		-1		-1
+1 Crypt	wle	1	0	0	WRD A	32		-1		-1		-1
+1 Crypt	wle	1	1	1	WLD B	33		-1		-1		-1
+1 Barracks	wre	0	1	1	WLD A	31		-1		-1		-1
+1 Barracks	wre	0	0	0	WL A	30		-1		-1		-1
+1 Barracks	wre	1	1	1	WR A	31		-1		-1		-1
+1 Barracks	wre	1	0	0	WL A	30		-1		-1		-1
+1 Barracks	wle	0	1	1	WTLL	33		-1		-1		-1
+1 Barracks	wle	0	0	0	WTLL	32		-1		-1		-1
+1 Barracks	wle	1	1	1	WBR	33		-1		-1		-1
+1 Barracks	wle	1	0	0	WTR	32		-1		-1		-1
+1 Barracks	wr	4	-1	-1	WBL	20		-1		-1		-1
+1 Barracks	wl	4	-1	-1	WBR	21		-1		-1		-1
+1 Barracks	wtlr	4	-1	-1	WR A	24		-1		-1		-1
+1 Barracks	wtll	4	-1	-1	WL A	24		-1		-1		-1
+1 Barracks	wbr	4	-1	-1	WTLL	25		-1		-1		-1
+1 Barracks	wtr	4	-1	-1	WTLL	23		-1		-1		-1
+1 Barracks	wbl	4	-1	-1	WBR	22		-1		-1		-1
+1 Barracks	co	4	-1	-1	WTR	25		-1		-1		-1
+1 Barracks	wrd	4	-1	-1	WBL	27		-1		-1		-1
+1 Barracks	wrd	4	-1	-1	WRD A	26		-1		-1		-1
+1 Barracks	wld	4	-1	-1	WRD B	29		-1		-1		-1
+1 Barracks	wld	4	-1	-1	WLD A	28		-1		-1		-1
+1 Barracks	wrd	5	0	0	WLD B	27		-1		-1		-1
+1 Barracks	wrd	5	1	1	FLE 0 T	26		-1		-1		-1
+1 Barracks	wld	5	1	1	FLE 1 R	29		-1		-1		-1
+1 Barracks	wld	5	0	0	FLE 2 L	28		-1		-1		-1
+1 Barracks	wld	5	2	2	FLE 3 B	21		-1		-1		-1
+1 Barracks	wr	5	-1	-1	WRE B	20		-1		-1		-1
+1 Barracks	wl	5	-1	-1	WRE A	21		-1		-1		-1
+1 Barracks	wtlr	5	-1	-1	WRE B	24		-1		-1		-1
+1 Barracks	wtll	5	-1	-1	WRE A	24		-1		-1		-1
+1 Barracks	wbr	5	-1	-1	WLE B	25		-1		-1		-1
+1 Barracks	wtr	5	-1	-1	WLE A	23		-1		-1		-1
+1 Barracks	wbl	5	-1	-1	Waypoint	22		-1		-1		-1
+1 Barracks	co	5	-1	-1	WLE B	25		-1		-1		-1
+1 Barracks	wr	7	-1	-1	WLE A	20		-1		-1		-1
+1 Barracks	wl	7	-1	-1	WR A	21		-1		-1		-1
+1 Barracks	wtlr	7	-1	-1	WL A	24		-1		-1		-1
+1 Barracks	wtll	7	-1	-1	WTLL	24		-1		-1		-1
+1 Barracks	wbr	7	-1	-1	WTLL	25		-1		-1		-1
+1 Barracks	wtr	7	-1	-1	WBR	23		-1		-1		-1
+1 Barracks	wbl	7	-1	-1	WTR	22		-1		-1		-1
+1 Barracks	wrd	7	0	0	WBL	26		-1		-1		-1
+1 Barracks	wrd	7	1	1	WBR	27		-1		-1		-1
+1 Barracks	wld	7	1	1	WRD B	28		-1		-1		-1
+1 Barracks	wld	7	0	0	WRD A	29		-1		-1		-1
+1 Barracks	fl	21	0	0	WLD B	41		-1		-1		-1
+1 Barracks	fl	21	1	1	WLD A	42		-1		-1		-1
+1 Barracks	fl	21	2	2	WL A	40		-1		-1		-1
+1 Barracks	fl	21	3	3	WR A	43		-1		-1		-1
+1 Jail	wre	0	1	1	WL A	31		-1		-1		-1
+1 Jail	wre	0	0	0	WTLL	30		-1		-1		-1
+1 Jail	wre	1	1	1	WTLL	31		-1		-1		-1
+1 Jail	wre	1	0	0	WBR	30		-1		-1		-1
+1 Jail	wle	0	1	1	WTR	33		-1		-1		-1
+1 Jail	wle	0	0	0	WBL	32		-1		-1		-1
+1 Jail	fl	0	15	15	WBR	307		-1		-1		-1
+1 Jail	wle	1	1	1	WR A	33		-1		-1		-1
+1 Jail	wle	1	0	0	WL A	32		-1		-1		-1
+1 Jail	wr	4	-1	-1	WTLL	20		-1		-1		-1
+1 Jail	wl	4	-1	-1	WTLL	21		-1		-1		-1
+1 Jail	wtlr	4	-1	-1	WBR	24		-1		-1		-1
+1 Jail	wtll	4	-1	-1	WTR	24		-1		-1		-1
+1 Jail	wbr	4	-1	-1	WBL	25		-1		-1		-1
+1 Jail	wtr	4	-1	-1	WRD A	23		-1		-1		-1
+1 Jail	wbl	4	-1	-1	WRD B	22		-1		-1		-1
+1 Jail	co	4	-1	-1	WLD A	25		-1		-1		-1
+1 Jail	wrd	5	0	0	WLD B	27		-1		-1		-1
+1 Jail	wrd	5	1	1	FLE 0 T	26		-1		-1		-1
+1 Jail	wld	5	1	1	FLE 1 R	29		-1		-1		-1
+1 Jail	wld	5	0	0	FLE 2 L	28		-1		-1		-1
+1 Jail	wld	5	2	2	FLE 3 B	21		-1		-1		-1
+1 Jail	wr	5	-1	-1	Waypoint	20		-1		-1		-1
+1 Jail	wl	5	-1	-1	WR A	21	WR B	-1		-1		-1
+1 Jail	wtlr	5	-1	-1	WL A	24	WL B	-1		-1		-1
+1 Jail	wtll	5	-1	-1	WTLL	24		-1		-1		-1
+1 Jail	wbr	5	-1	-1	WTLL	25		-1		-1		-1
+1 Jail	wtr	5	-1	-1	WBR	23		-1		-1		-1
+1 Jail	wbl	5	-1	-1	WTR	22		-1		-1		-1
+1 Jail	co	5	-1	-1	WBL	25		-1		-1		-1
+1 Jail	wr	7	-1	-1	WR A	20	WR B	-1		-1		-1
+1 Jail	wl	7	-1	-1	WL A	21	WL B	-1		-1		-1
+1 Jail	wtlr	7	-1	-1	WTLL	24		-1		-1		-1
+1 Jail	wtll	7	-1	-1	WTLL	24		-1		-1		-1
+1 Jail	wbr	7	-1	-1	WBR	25		-1		-1		-1
+1 Jail	wtr	7	-1	-1	WTR	23		-1		-1		-1
+1 Jail	wbl	7	-1	-1	WBL	22		-1		-1		-1
+1 Jail	wrd	7	0	0	Waypoint	26		-1		-1		-1
+1 Jail	wrd	7	1	1	WR A	27	WR B	-1		-1		-1
+1 Jail	wld	7	1	1	WL A	28	WL B	-1		-1		-1
+1 Jail	wld	7	0	0	WTLL	29		-1		-1		-1
+1 Jail	fl	21	0	0	WTLL	41		-1		-1		-1
+1 Jail	fl	21	1	1	WBR	42		-1		-1		-1
+1 Jail	fl	21	2	2	WTR	40		-1		-1		-1
+1 Jail	fl	21	3	3	WBL	43		-1		-1		-1
+1 Courtyard	fl	0	54	54	WRD B	307		-1		-1		-1
+1 Courtyard	wr	1	-1	-1	WRD A	20		38		-1		-1
+1 Courtyard	wl	1	-1	-1	WR A	21		39		-1		-1
+1 Courtyard	wtlr	1	-1	-1	WRD A	24		-1		-1		-1
+1 Courtyard	wtll	1	-1	-1	WR A	24		-1		-1		-1
+1 Courtyard	wbr	1	-1	-1	WRD B	25		-1		-1		-1
+1 Courtyard	wtr	1	-1	-1	WLD B	23		-1		-1		-1
+1 Courtyard	wbl	1	-1	-1	WLD A	22		-1		-1		-1
+1 Courtyard	wr	2	-1	-1	P_WR	20		38		-1		-1
+1 Courtyard	wl	2	-1	-1	P_WL	21		39		-1		-1
+1 Courtyard	wtlr	2	-1	-1	P_WTLL	24		-1		-1		-1
+1 Courtyard	wtll	2	-1	-1	P_WTLL	24		-1		-1		-1
+1 Courtyard	wbr	2	-1	-1	P_WBR	25		-1		-1		-1
+1 Courtyard	wtr	2	-1	-1	P_WTR	23		-1		-1		-1
+1 Courtyard	wbl	2	-1	-1	P_WBL	22		-1		-1		-1
+1 Courtyard	fl	4	28	28	WR A	307		-1		-1		-1
+1 Courtyard	wr	4	-1	-1	WRD 1	20		38		-1		-1
+1 Courtyard	wl	4	-1	-1	WL A	21		39		-1		-1
+1 Courtyard	wtlr	4	-1	-1	WLD 1	24		-1		-1		-1
+1 Courtyard	wtll	4	-1	-1	WRD B	24		-1		-1		-1
+1 Courtyard	wbr	4	-1	-1	WRD A	25		-1		-1		-1
+1 Courtyard	wtr	4	-1	-1	WLD B	23		-1		-1		-1
+1 Courtyard	wbl	4	-1	-1	WLD A	22		-1		-1		-1
+1 Courtyard	wrd	4	0	0	WRD B	27		-1		-1		-1
+1 Courtyard	wrd	4	1	1	WRD A	26		-1		-1		-1
+1 Courtyard	wrd	4	2	2	WLD B	20		-1		-1		-1
+1 Courtyard	wrd	4	5	5	WLD A	26		-1		-1		-1
+1 Courtyard	wrd	4	4	4	Fountn_01	20		-1		-1		-1
+1 Courtyard	wrd	4	3	3	Fountn_02	27		-1		-1		-1
+1 Courtyard	wld	4	1	1	FLE 0 T	29		-1		-1		-1
+1 Courtyard	wld	4	0	0	FLE 1 R	28		-1		-1		-1
+1 Courtyard	wr	6	-1	-1	FLE 2 L	183		-1		-1		-1
+1 Courtyard	wl	6	-1	-1	FLE 3 B	184		-1		-1		-1
+1 Courtyard	wtlr	6	-1	-1	C_WLE 1	187		-1		-1		-1
+1 Courtyard	wtll	6	-1	-1	C_WLE 2	187		-1		-1		-1
+1 Courtyard	wbr	6	-1	-1	C_WLE 1	188		-1		-1		-1
+1 Courtyard	wtr	6	-1	-1	C_WLE 2	186		-1		-1		-1
+1 Courtyard	wbl	6	-1	-1	Cave Ltop	185		-1		-1		-1
+1 Courtyard	wrd	1	0	0	Cave LL	20		-1		-1		-1
+1 Courtyard	wrd	1	1	1	Cave LL	34		-1		-1		-1
+1 Courtyard	wld	1	1	1	Cave LL	21		-1		-1		-1
+1 Courtyard	wld	1	0	0	Cave LL	35		-1		-1		-1
+1 Courtyard	wrd	2	0	0	Cave LL	27		-1		-1		-1
+1 Courtyard	wrd	2	1	1	Cave LL	26		-1		-1		-1
+1 Courtyard	wld	2	1	1	Cave LR	29		-1		-1		-1
+1 Courtyard	wld	2	0	0	Cave LR	28		-1		-1		-1
+1 Courtyard	wrd	6	0	0	Cave LR	27		-1		-1		-1
+1 Courtyard	wrd	6	1	1	Cave LR	26		-1		-1		-1
+1 Courtyard	wld	6	1	1	Cave LR	29		-1		-1		-1
+1 Courtyard	wld	6	0	0	Cave LR	28		-1		-1		-1
+1 Courtyard	fl	4	23	23	Cave LR2L	433		-1		-1		-1
+1 Courtyard	fl	4	15	15	Cave R2LL	434		-1		-1		-1
+1 Courtyard	fl	21	0	0	URC	41		-1		-1		-1
+1 Courtyard	fl	21	1	1	LLC	42		-1		-1		-1
+1 Courtyard	fl	21	2	2	Cave Lbot	40		-1		-1		-1
+1 Courtyard	fl	21	3	3	Cave LTopLX	43		-1		-1		-1
+1 Cave	wre	0	1	1	Cave LTopLngR	56		-1		-1		-1
+1 Cave	wre	0	3	3	Cave LTopLngL	57		-1		-1		-1
+1 Cave	wre	0	0	0	Cave Lbot	56		-1		-1		-1
+1 Cave	wre	0	2	2	Cave LBotX	57		-1		-1		-1
+1 Cave	fl	0	0	0	Cave Lbot	127		-1		-1		-1
+1 Cave	fl	0	2	5	Cave fill	126		-1		-1		-1
+1 Cave	fl	0	12	12	Cave LA	126	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	0	14	15	Cave RA	126	Cave RB	-1	Cave RC	-1		-1
+1 Cave	fl	0	23	23	Cave Bot	126		-1		-1		-1
+1 Cave	fl	0	27	28	Cave fill	126		-1		-1		-1
+1 Cave	fl	0	31	31	Cave LA	126	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	0	1	1	Cave fill	128		-1		-1		-1
+1 Cave	fl	0	7	9	Cave LA	128	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	0	11	11	Cave fill	128		-1		-1		-1
+1 Cave	fl	0	18	19	Cave LA	128	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	0	24	26	Cave fill	128		-1		-1		-1
+1 Cave	fl	0	29	29	Cave LA	128	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	0	30	30	Cave fill	129		-1		-1		-1
+1 Cave	fl	0	32	32	Cave LA	125	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	0	36	36	Cave fill	135		-1		-1		-1
+1 Cave	fl	0	34	34	Cave LA	136	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	0	6	6	Cave fill	130		-1		-1		-1
+1 Cave	fl	0	10	10	Cave RA	133	Cave RB	-1	Cave RC	-1		-1
+1 Cave	fl	0	11	11	Cave fill	134		-1		-1		-1
+1 Cave	fl	0	12	12	Cave RA	132	Cave RB	-1	Cave RC	-1		-1
+1 Cave	fl	0	20	20	Cave fill	130		-1		-1		-1
+1 Cave	fl	0	16	16	Cave Top	131		-1		-1		-1
+1 Cave	fl	0	17	17	Cave fill	130		-1		-1		-1
+1 Cave	fl	2	0	0	Cave LA	124	Cave LB	-1	Cave LC	-1		-1
+1 Cave	fl	2	1	1	Cave fill	120		169		171		-1
+1 Cave	fl	2	2	2	Cave BlngXA	121		170		172		-1
+1 Cave	fl	2	3	3	Cave BlngL	122		-1		-1		-1
+1 Cave	fl	2	4	4	Cave fill	124		-1		-1		-1
+1 Cave	fl	2	5	5	Cave BlngXA	120		169		171		-1
+1 Cave	fl	2	6	6	Cave BlngXB	124		-1		-1		-1
+1 Cave	fl	2	7	7	Cave RA	120	Cave RB	169	Cave RC	171		-1
+1 Cave	fl	2	8	8	Cave BngR	124		-1		-1		-1
+1 Cave	fl	2	9	9	Cave LA	120	Cave LB	169	Cave LC	171		-1
+1 Cave	fl	2	10	10	Cave RA	124	Cave RB	-1	Cave RC	-1		-1
+1 Cave	fl	2	11	11	Cave fill	120		169		171		-1
+1 Cave	fl	2	12	12	Cave fill	124		-1		-1		-1
+1 Cave	fl	2	13	13	Cave fill	120		169		171		-1
+1 Cave	fl	2	14	14	TlngR	124		-1		-1		-1
+1 Cave	fl	2	15	15	Tlng2B	120		169		171		-1
+1 Cave	fl	2	16	19	Tlng2A	124		-1		-1		-1
+1 Cave	fl	2	20	23	Tlng2A	121		170		172		-1
+1 Cave	fl	2	24	25	TlngL	124		-1		-1		-1
+1 Cave	fl	2	26	27	Tlng2E	121		170		172		-1
+1 Cave	fl	2	28	30	TlngL	124		-1		-1		-1
+1 Cave	fl	2	31	31	Tlng2B	123		-1		-1		-1
+1 Cave	fl	2	46	46	Tlng2A	124		-1		-1		-1
+1 Cave	fl	2	47	47	TlngR	120		169		171		-1
+1 Cave	fl	2	49	49	CExt21_1	124		-1		-1		-1
+1 Cave	fl	2	50	50	CExt21_1	139		-1		-1		-1
+1 Cave	fl	2	51	51	CExt21_2	140		-1		-1		-1
+1 Cave	fl	2	52	52	CExt21_2	124		-1		-1		-1
+1 Cave	fl	2	53	53	CExt21_0	139		-1		-1		-1
+1 Cave	fl	2	54	54	CExt21_0	138		-1		-1		-1
+1 Cave	fl	2	55	55	CExt21_3	121		170		172		-1
+1 Cave	fl	2	56	56	CExt21_3	137		-1		-1		-1
+1 Cave	fl	2	59	59	Cave M LWT	120		169		171		-1
+1 Cave	fl	2	61	61	Cave M LWT	121		170		172		-1
+1 Cave	fl	2	33	34	Cave M LWT	124		-1		-1		-1
+1 Cave	fl	2	36	36	Cave M LWT	124		-1		-1		-1
+1 Cave	fl	2	43	43	Cave M LWT	124		-1		-1		-1
+1 Cave	fl	2	38	38	Cave M LWT	145		-1		-1		-1
+1 Cave	fl	2	41	41	Cave M LWB	144		-1		-1		-1
+1 Cave	fl	2	40	40	Cave M LWB	142		-1		-1		-1
+1 Cave	fl	2	37	37	Cave M LWB	142		-1		-1		-1
+1 Cave	fl	2	44	44	Cave M LWB	141		-1		-1		-1
+1 Cave	fl	2	42	42	Cave M LWB	143		-1		-1		-1
+1 Cave	fl	3	17	17	Cave M LWB	141		-1		-1		-1
+1 Cave	fl	3	13	13	Cave M RWB	144		-1		-1		-1
+1 Cave	fl	3	4	4	Cave M RWB	142		-1		-1		-1
+1 Cave	fl	3	11	11	Cave M RWB	145		-1		-1		-1
+1 Cave	fl	21	1	1	Cave M RWB	174		-1		-1		-1
+1 Cave	fl	21	5	5	Cave M RWT	174		-1		-1		-1
+1 Cave	fl	21	2	2	Cave M RWT	175		-1		-1		-1
+1 Cave	fl	21	6	6	Cave M RWT	175		-1		-1		-1
+1 Cave	fl	21	0	0	Cave M RWT	173		-1		-1		-1
+1 Cave	fl	21	4	4	Cave M LWS A	173		-1		-1		-1
+1 Cave	fl	21	3	3	Cave M LWS B	176		-1		-1		-1
+1 Cave	fl	21	7	7	Cave M LWS C	176		-1		-1		-1
+1 Cave	fl	1	4	4	Cave M LWS D	146		-1		-1		-1
+1 Cave	fl	1	6	6	Cave M RWS C	146		-1		-1		-1
+1 Cave	fl	1	12	12	Cave M RWS D	146		-1		-1		-1
+1 Cave	fl	1	14	14	Cave M RWS A	146		-1		-1		-1
+1 Cave	fl	1	16	16	Cave M RWS B	146		-1		-1		-1
+1 Cave	fl	1	34	34	Cave M BCT	146		-1		-1		-1
+1 Cave	fl	1	1	1	Cave M BCB	147		-1		-1		-1
+1 Cave	fl	1	5	5	Cave M TCT	147		-1		-1		-1
+1 Cave	fl	1	7	7	Cave M TCB	147		-1		-1		-1
+1 Cave	fl	1	13	13	Cave M LWI A	147		-1		-1		-1
+1 Cave	fl	1	15	15	Cave M LWI B	147		-1		-1		-1
+1 Cave	fl	1	17	17	Cave fill	147		-1		-1		-1
+1 Cave	fl	1	18	19	Cave fill	149		-1		-1		-1
+1 Cave	fl	1	22	23	Cave M RWI A	149		-1		-1		-1
+1 Cave	fl	1	30	30	Cave M RWI B	149		-1		-1		-1
+1 Cave	fl	1	33	33	Cave fill	149		-1		-1		-1
+1 Cave	fl	1	2	2	CDwn_0	150		-1		-1		-1
+1 Cave	fl	1	24	25	CDwn_1	150		-1		-1		-1
+1 Cave	fl	1	28	29	CDwn_2	150		-1		-1		-1
+1 Cave	fl	1	31	31	CDwn_3	150		-1		-1		-1
+1 Cave	fl	1	10	10	Cains Gibet	151		-1		-1		-1
+1 Cave	fl	1	8	8	WR A	152	WR B	-1		-1		-1
+1 Cave	fl	1	11	11	WL A	153	WL B	-1		-1		-1
+1 Cave	fl	1	9	9	WTLL	154		-1		-1		-1
+1 Cave	fl	1	20	20	WTLL	157		-1		-1		-1
+1 Cave	fl	1	21	21	WBR	158		-1		-1		-1
+1 Cave	fl	1	26	26	WTR	155		-1		-1		-1
+1 Cave	fl	1	27	27	WBL	156		-1		-1		-1
+1 Cave	fl	1	0	0	WR A	159	WR B	-1		-1		-1
+1 Cave	fl	1	3	3	WL A	160	WL B	-1		-1		-1
+1 Cave	fl	1	32	32	WTLL	161		-1		-1		-1
+1 Cave	fl	1	35	35	WTLL	162		-1		-1		-1
+1 Cave	fl	1	39	39	WBR	163		-1		-1		-1
+1 Cave	fl	1	37	37	WTR	164		-1		-1		-1
+1 Cave	fl	1	38	38	WBL	124		-1		-1		-1
+1 Cave	fl	1	36	36	WR A	124	WR B	-1		-1		-1
+1 Cave	fl	1	42	42	WL A	166	WL B	-1		-1		-1
+1 Cave	fl	1	43	43	WTLL	167		-1		-1		-1
+1 Cave	fl	1	40	41	WTLL	124		-1		-1		-1
+1 Cave	fl	4	0	0	WBR	177		-1		-1		-1
+1 Cave	fl	4	1	1	WTR	178		-1		-1		-1
+1 Cave	fl	4	2	2	WBL	179		-1		-1		-1
+1 Cave	fl	4	3	3	WR A	180	WR B	-1		-1		-1
+1 Tristram	fl	0	47	47	WL A	303	WL B	-1		-1		-1
+1 Tristram	wr	1	0	6	WTLL	20		38		-1		-1
+1 Tristram	wl	1	0	10	WTLL	21		39		-1		-1
+1 Tristram	wtlr	1	0	0	WBR	24		-1		-1		-1
+1 Tristram	wtll	1	0	0	WTR	24		-1		-1		-1
+1 Tristram	wbr	1	0	0	WBL	25		-1		-1		-1
+1 Tristram	wtr	1	0	0	Co	23		-1		-1		-1
+1 Tristram	wbl	1	0	0	WR A	22	WR B	-1		-1		-1
+1 Tristram	wr	4	0	4	WL A	20	WL B	38		-1		-1
+1 Tristram	wl	4	0	2	WTLL	21		39		-1		-1
+1 Tristram	wtlr	4	0	0	WTLL	24		-1		-1		-1
+1 Tristram	wtll	4	0	0	WBR	24		-1		-1		-1
+1 Tristram	wbr	4	0	0	WTR	25		-1		-1		-1
+1 Tristram	wtr	4	0	0	WBL	23		-1		-1		-1
+1 Tristram	wbl	4	0	0	WR A	22	WR B	-1		-1		-1
+1 Tristram	wr	5	0	2	WL A	20	WL B	38		-1		-1
+1 Tristram	wl	5	0	8	WTLL	21		39		-1		-1
+1 Tristram	wtlr	5	0	0	WTLL	24		-1		-1		-1
+1 Tristram	wtll	5	0	0	WBR	24		-1		-1		-1
+1 Tristram	wbr	5	0	0	WTR	25		-1		-1		-1
+1 Tristram	wtr	5	0	0	WBL	23		-1		-1		-1
+1 Tristram	wbl	5	0	0	Co	22		-1		-1		-1
+1 Tristram	wr	6	0	7	River T A	20		38		-1		-1
+1 Tristram	wl	6	4	6	River M A	21	River M B	39	River M C	-1		-1
+1 Tristram	wtlr	6	0	0	Floor Path A	24	Floor Path B	-1	Floor Path C	-1	Floor Path D	-1
+1 Tristram	wtll	6	0	0	River T A	24		-1		-1		-1
+1 Tristram	wbr	6	0	0	River M A	25	River M B	-1	River M C	-1		-1
+1 Tristram	wtr	6	0	0	Floor Path A	23	Floor Path B	-1	Floor Path C	-1	Floor Path D	-1
+1 Tristram	wbl	6	0	0	River B A	22		-1		-1		-1
+1 Tristram	co	6	4	4	Floor Path A	90	Floor Path B	-1	Floor Path C	-1	Floor Path D	-1
+1 Tristram	wr	7	0	5	River B A	20		38		-1		-1
+1 Tristram	wl	7	0	4	Stn_WR a	21	Stn_WR b	39		-1		-1
+1 Tristram	wtlr	7	0	2	Stn_L R E	24		-1		-1		-1
+1 Tristram	wtll	7	0	1	Stn_WL a	24	Stn_WL b	-1		-1		-1
+1 Tristram	wbr	7	0	1	Stn_L L E	25		-1		-1		-1
+1 Tristram	wtr	7	0	0	Stn_WL a	23	Stn_WL b	-1		-1		-1
+1 Tristram	wbl	7	0	0	Stn_X	22		-1		-1		-1
+1 Tristram	wr	10	0	7	Stn_X	20		38		-1		-1
+1 Tristram	wl	10	4	6	Stn_WR a	21	Stn_WR b	39		-1		-1
+1 Tristram	wtlr	10	0	0	Stn_WR a	24	Stn_WR b	-1		-1		-1
+1 Tristram	wtll	10	0	0	Stn_WL a	24	Stn_WL b	-1		-1		-1
+1 Tristram	wbr	10	0	0	WR A	25	WR B	-1		-1		-1
+1 Tristram	wtr	10	0	0	WL A	23	WL B	-1		-1		-1
+1 Tristram	wbl	10	0	0	WTLL	22		-1		-1		-1
+1 Tristram	co	10	4	4	WTLL	90		-1		-1		-1
+1 Tristram	fl	2	4	7	WBR	4		-1		-1		-1
+1 Tristram	fl	2	8	11	WTR	6		7		8		-1
+1 Tristram	fl	2	12	15	WBL	0		1		2		3
+1 Tristram	fl	2	16	19	WRD A	4		-1		-1		-1
+1 Tristram	fl	2	20	24	WRD B	6		7		8		-1
+1 Tristram	fl	3	0	3	WLD A	0		1		2		3
+1 Tristram	fl	3	4	7	WLD B	5		-1		-1		-1
+1 Tristram	fl	3	8	11	WRE A	0		1		2		3
+1 Tristram	fl	3	12	15	WRE B	5		-1		-1		-1
+1 Tristram	wr	2	0	3	WLE A	11		12		-1		-1
+1 Tristram	wr	2	4	4	WLE B	18		-1		-1		-1
+1 Tristram	wl	2	0	3	WBR	13		14		-1		-1
+1 Tristram	wl	2	4	4	Mona_ALTER A	17		-1		-1		-1
+1 Tristram	wtr	2	0	4	Mona_ALTER A	13		14		-1		-1
+1 Tristram	wtlr	2	0	4	WR A	16	WR B	-1		-1		-1
+1 Tristram	wtll	2	0	4	WL A	16	WL B	-1		-1		-1
+1 Tristram	wbl	2	0	4	WTLL	11		12		-1		-1
+1 Tristram	wr	2	14	23	WTLL	11		12		-1		-1
+1 Tristram	wl	2	14	23	WBR	13		14		-1		-1
+1 Cathedral	wr	0	-1	-1	WTR	20		38		-1		-1
+1 Cathedral	wl	0	-1	-1	WBL	21		39		-1		-1
+1 Cathedral	wtlr	0	-1	-1	WRD 1	24		-1		-1		-1
+1 Cathedral	wtll	0	-1	-1	WLD 1	24		-1		-1		-1
+1 Cathedral	wbr	0	-1	-1	WLD A	25		-1		-1		-1
+1 Cathedral	wtr	0	-1	-1	WLD B	23		-1		-1		-1
+1 Cathedral	wbl	0	-1	-1	WRE A	22		-1		-1		-1
+1 Cathedral	wrd	0	0	0	WRE B	26		-1		-1		-1
+1 Cathedral	wrd	0	1	1	Waypoint	27		-1		-1		-1
+1 Cathedral	wld	0	1	1	WR A	28	WR B	-1		-1		-1
+1 Cathedral	wld	0	0	0	WL A	29	WL B	-1		-1		-1
+1 Cathedral	wre	0	1	1	WTLL	30		-1		-1		-1
+1 Cathedral	wre	0	3	3	WTLL	31		-1		-1		-1
+1 Cathedral	wle	0	0	0	WBR	32		-1		-1		-1
+1 Cathedral	wle	0	2	2	WTR	33		-1		-1		-1
+1 Cathedral	co	0	0	0	WBL	25		-1		-1		-1
+1 Cathedral	fl	5	6	6	WR A	118		-1		-1		-1
+1 Cathedral	fl	5	8	8	WRD A	118		-1		-1		-1
+1 Cathedral	wr	1	0	3	WR A	20		38		-1		-1
+1 Cathedral	wl	1	-1	-1	WRD B	21		39		-1		-1
+1 Cathedral	wtlr	1	-1	-1	WR A	24	WR B	-1		-1		-1
+1 Cathedral	wtll	1	-1	-1	WL A	24	WL B	-1		-1		-1
+1 Cathedral	wbr	1	-1	-1	WTLL	25		-1		-1		-1
+1 Cathedral	wtr	1	-1	-1	WTLL	23		-1		-1		-1
+1 Cathedral	wbl	1	-1	-1	WBR	22		-1		-1		-1
+1 Cathedral	wrd	1	2	2	WTR	34		-1		-1		-1
+1 Cathedral	wld	1	2	2	WBL	35		-1		-1		-1
+1 Cathedral	wld	1	0	0	Floor Path A	28	Floor Path B	-1	Floor Path C	-1	Floor Path D	-1
+1 Cathedral	wld	1	1	1	WR A	29	WR B	-1		-1		-1
+1 Cathedral	wre	1	0	0	WL A	30	WL B	-1		-1		-1
+1 Cathedral	wre	1	1	1	WTLL	31		-1		-1		-1
+1 Cathedral	fl	4	28	28	WTLL	307		-1		-1		-1
+1 Cathedral	wr	4	-1	-1	WBR	20		38		-1		-1
+1 Cathedral	wl	4	-1	-1	WTR	21		39		-1		-1
+1 Cathedral	wtlr	4	-1	-1	WBL	24		-1		-1		-1
+1 Cathedral	wtll	4	-1	-1	WR A	24		-1		-1		-1
+1 Cathedral	wbr	4	-1	-1	WRD 1	25		-1		-1		-1
+1 Cathedral	wtr	4	-1	-1	WL A	23		-1		-1		-1
+1 Cathedral	wbl	4	-1	-1	WLD 1	22		-1		-1		-1
+1 Cathedral	wrd	4	2	2	Stn_WR a	20	Stn_WR b	-1		-1		-1
+1 Cathedral	wrd	4	5	5	Stn_L R E	26		-1		-1		-1
+1 Cathedral	wrd	4	4	4	Stn_WL a	20	Stn_WL b	-1		-1		-1
+1 Cathedral	wrd	4	3	3	Stn_L L E	27		-1		-1		-1
+1 Cathedral	wr	14	-1	-1	Stn_WL a	20	Stn_WL b	38		-1		-1
+1 Cathedral	wl	14	-1	-1	Stn_X	21		39		-1		-1
+1 Cathedral	wtlr	14	-1	-1	Stn_X	24		-1		-1		-1
+1 Cathedral	wtll	14	-1	-1	Stn_WR a	24	Stn_WR b	-1		-1		-1
+1 Cathedral	wbr	14	-1	-1	WR A	25	WR B	-1		-1		-1
+1 Cathedral	wtr	14	-1	-1	WL A	23	WL B	-1		-1		-1
+1 Cathedral	wbl	14	-1	-1	WTLL	22		-1		-1		-1
+1 Monestary	fl	0	1	46	WTLL	0		1		2		3
+1 Monestary	wr	1	-1	-1	WBR	20		38		-1		-1
+1 Monestary	wl	1	-1	-1	WTR	21		39		-1		-1
+1 Monestary	wtlr	1	-1	-1	WBL	24		-1		-1		-1
+1 Monestary	wtll	1	-1	-1	WRD B	24		-1		-1		-1
+1 Monestary	wbr	1	-1	-1	WRD A	25		-1		-1		-1
+1 Monestary	wtr	1	-1	-1	WLD A	23		-1		-1		-1
+1 Monestary	wbl	1	-1	-1	WLD B	22		-1		-1		-1
+1 Monestary	wrd	1	0	0	WR A	20	WR B	-1		-1		-1
+1 Monestary	wrd	1	1	1	WL A	34	WL B	-1		-1		-1
+1 Monestary	wld	1	0	0	WTLL	21		-1		-1		-1
+1 Monestary	wld	1	1	1	WTLL	35		-1		-1		-1
+1 Monestary	wr	2	0	3	WBR	11		12		-1		-1
+1 Monestary	wr	2	4	4	WTR	18		-1		-1		-1
+1 Monestary	wl	2	0	3	WBL	13		14		-1		-1
+1 Monestary	wl	2	4	4	WRE A	17		-1		-1		-1
+1 Monestary	wtr	2	0	4	WRE B	13		14		-1		-1
+1 Monestary	wtlr	2	0	4	WR A	16	WR B	-1		-1		-1
+1 Monestary	wtll	2	0	4	WL A	16	WL B	-1		-1		-1
+1 Monestary	wbl	2	0	4	WTLL	11		12		-1		-1
+1 Monestary	wr	4	-1	-1	WTLL	20		38		-1		-1
+1 Monestary	wl	4	-1	-1	WBR	21		39		-1		-1
+1 Monestary	wtlr	4	-1	-1	WTR	24		-1		-1		-1
+1 Monestary	wtll	4	-1	-1	WBL	24		-1		-1		-1
+1 Monestary	wbr	4	-1	-1	WLD A	25		-1		-1		-1
+1 Monestary	wtr	4	-1	-1	WLD B	23		-1		-1		-1
+1 Monestary	wbl	4	-1	-1	WRD B	22		-1		-1		-1
+1 Monestary	wrd	4	0	0	WRD A	27		-1		-1		-1
+1 Monestary	wrd	4	1	1	WLD A	26		-1		-1		-1
+1 Monestary	wld	4	0	0	WLD B	28		-1		-1		-1
+1 Monestary	wld	4	1	1	WRE A	29		-1		-1		-1
+1 Monestary	wr	6	-1	-1	WRE B	20		38		-1		-1
+1 Monestary	wl	6	-1	-1	WLE A	21		39		-1		-1
+1 Monestary	wtlr	6	-1	-1	WLE B	24		-1		-1		-1
+1 Monestary	wtll	6	-1	-1	WRE A	24		-1		-1		-1
+1 Monestary	wbr	6	-1	-1	WRE B	25		-1		-1		-1
+1 Monestary	wtr	6	-1	-1	WLE A	23		-1		-1		-1
+1 Monestary	wbl	6	-1	-1	WLE B	22		-1		-1		-1
+1 Monestary	wrd	6	0	0	rock2	30	rock3	-1	rock4	-1		-1
+1 Monestary	wrd	6	1	1	rock2	31	rock3	-1	rock4	-1		-1
+1 Monestary	wr	7	-1	-1	rock2	20	rock3	38	rock4	-1		-1
+1 Monestary	wl	7	-1	-1	rock2	21	rock3	39	rock4	-1		-1
+1 Monestary	wtlr	7	-1	-1	rock2	24	rock3	-1	rock4	-1		-1
+1 Monestary	wtll	7	-1	-1	rock2	24	rock3	-1	rock4	-1		-1
+1 Monestary	wbr	7	-1	-1	rock2	25	rock3	-1	rock4	-1		-1
+1 Monestary	wtr	7	-1	-1	rock2	23	rock3	-1	rock4	-1		-1
+1 Monestary	wbl	7	-1	-1	rock2	22	rock3	-1	rock4	-1		-1
+1 Monestary	wld	6	1	1	rock2	28	rock3	-1	rock4	-1		-1
+1 Monestary	wld	6	0	0	rock2	29	rock3	-1	rock4	-1		-1
+1 Monestary	wrd	7	0	0	rock2	27	rock3	-1	rock4	-1		-1
+1 Monestary	wrd	7	1	1	rock2	26	rock3	-1	rock4	-1		-1
+1 Monestary	wld	7	1	1	rock2	28	rock3	-1	rock4	-1		-1
+1 Monestary	wld	7	0	0	rock2	29	rock3	-1	rock4	-1		-1
+1 Monestary	wre	6	1	1	rock2	30	rock3	-1	rock4	-1		-1
+1 Monestary	wre	6	3	3	rock2	31	rock3	-1	rock4	-1		-1
+1 Monestary	wre	6	0	0	rock2	32	rock3	-1	rock4	-1		-1
+1 Monestary	wre	6	2	2	rock2	33	rock3	-1	rock4	-1		-1
+1 Monestary	wre	7	1	1	rock2	30	rock3	-1	rock4	-1		-1
+1 Monestary	wre	7	3	3	rock2	31	rock3	-1	rock4	-1		-1
+1 Monestary	wre	7	0	0	rock2	32	rock3	-1	rock4	-1		-1
+1 Monestary	wre	7	2	2	rock2	33	rock3	-1	rock4	-1		-1
+2 Town	fl	26	4	4	rock2	257	rock3	258	rock4	259		-1
+2 Town	fl	26	9	9	rock2	257	rock3	258	rock4	259		-1
+2 Town	fl	26	17	17	rock2	257	rock3	258	rock4	259		-1
+2 Town	fl	26	20	20	rock2	257	rock3	258	rock4	259		-1
+2 Town	fl	26	33	33	RD_WRD B	257		258		259		-1
+2 Town	fl	26	41	41	RD_WRD A	257		258		259		-1
+2 Town	fl	26	44	44	RD_WLD A	257		258		259		-1
+2 Town	fl	27	5	5	RD_WLD B	257		258		259		-1
+2 Town	fl	27	7	7	RD_WR	257		258		259		-1
+2 Town	fl	27	14	14	RD_WL	257		258		259		-1
+2 Town	fl	27	19	19	RD_WTLL	257		258		259		-1
+2 Town	fl	27	23	23	RD_WTLL	257		258		259		-1
+2 Town	fl	27	33	33	RD_WBR	257		258		259		-1
+2 Town	fl	27	37	37	RD_WTR	257		258		259		-1
+2 Town	fl	27	45	45	RD_WBL	257		258		259		-1
+2 Town	fl	27	48	48	RD_WRE B	257		258		259		-1
+2 Town	fl	28	6	6	RD_WRE A	257		258		259		-1
+2 Town	fl	28	10	10	RD_WLE A	257		258		259		-1
+2 Town	fl	28	13	13	RD_WLE B	257		258		259		-1
+2 Town	fl	28	16	16	RD_WRD 1	257		258		259		-1
+2 Town	fl	28	23	23	RD_WLD 1	257		258		259		-1
+2 Town	fl	28	28	28	red arch_WR	257		258		259		-1
+2 Town	fl	28	36	36	red arch_WL	257		258		259		-1
+2 Town	fl	28	39	39	red arch_WL	257		258		259		-1
+2 Town	fl	28	45	45	red arch_WBL	257		258		259		-1
+2 Town	fl	28	50	50	red arch_WR	257		258		259		-1
+2 Town	fl	28	57	57	red arch_WL	257		258		259		-1
+2 Harem	wr	0	5	5	red arch_WTLL	113		-1		-1		-1
+2 Harem	wr	0	4	4	red arch_WTLL	112		-1		-1		-1
+2 Harem	wl	0	5	5	red arch_WBR	110		-1		-1		-1
+2 Harem	wl	0	4	4	red arch_WTR	111		-1		-1		-1
+2 Harem	wr	0	-1	-1	red arch_WBL	100		-1		-1		-1
+2 Harem	wl	0	-1	-1	RD_WRE B	101		-1		-1		-1
+2 Harem	wtlr	0	-1	-1	RD_WRE A	104		-1		-1		-1
+2 Harem	wtll	0	-1	-1	RD_WLE A	104		-1		-1		-1
+2 Harem	wbr	0	-1	-1	RD_WLE B	105		-1		-1		-1
+2 Harem	wtr	0	-1	-1	red arch_WR	103		-1		-1		-1
+2 Harem	wbl	0	-1	-1	red arch_WL	102		-1		-1		-1
+2 Harem	wre	0	1	1	RD_WL	109		-1		-1		-1
+2 Harem	wre	0	0	0	RD_WLE A	108		-1		-1		-1
+2 Harem	wle	0	0	0	RD_WLE B	106		-1		-1		-1
+2 Harem	wle	0	1	1	RD_WL	107		-1		-1		-1
+2 Harem	wrd	0	-1	-1	red arch_WR	114		-1		-1		-1
+2 Harem	wld	0	-1	-1	red arch_WL	115		-1		-1		-1
+2 Harem	wr	1	2	2	RD_WBL	274		-1		-1		-1
+2 Harem	wl	1	2	2	RD_WBL	275		-1		-1		-1
+2 Harem	wl	1	0	0	RD_WTLL	275		-1		-1		-1
+2 Harem	wbl	1	0	0	RD_WBR	276		-1		-1		-1
+2 Harem	wr	1	-1	-1	RD_WR	274		-1		-1		-1
+2 Harem	wl	1	-1	-1	RD_WL	275		-1		-1		-1
+2 Harem	wtlr	1	-1	-1	RD_WTLL	278		-1		-1		-1
+2 Harem	wtll	1	-1	-1	RD_WTLL	278		-1		-1		-1
+2 Harem	wbr	1	-1	-1	RD_WTLL	279		-1		-1		-1
+2 Harem	wtr	1	-1	-1	RD_WBR	277		-1		-1		-1
+2 Harem	wbl	1	-1	-1	RD_WTR	276		-1		-1		-1
+2 Harem	wre	1	1	1	RD_WBL	109		-1		-1		-1
+2 Harem	wre	1	0	0	RD_WRD 1	108		-1		-1		-1
+2 Harem	wle	1	1	1	RD_WLD 1	106		-1		-1		-1
+2 Harem	wle	1	0	0	red arch_WR	107		-1		-1		-1
+2 Harem	wrd	1	-1	-1	red arch_WL	274		-1		-1		-1
+2 Harem	wld	1	-1	-1	RD_WTLL	275		-1		-1		-1
+2 Harem	wl	2	4	4	RD_WTLL	101		-1		-1		-1
+2 Harem	wl	2	3	3	RD_WBR	106		-1		-1		-1
+2 Harem	wl	2	2	2	RD_WTR	107		-1		-1		-1
+2 Harem	wl	2	0	1	RD_WBL	101		-1		-1		-1
+2 Harem	wr	3	2	2	RD_WR	274		-1		-1		-1
+2 Harem	wl	3	2	2	RD_WL	275		-1		-1		-1
+2 Harem	wbl	3	1	1	RD_WTLL	102		-1		-1		-1
+2 Harem	wbl	3	2	2	RD_WTLL	102		-1		-1		-1
+2 Harem	wtll	3	1	1	RD_WBR	104		-1		-1		-1
+2 Harem	co	3	0	0	RD_WTR	105		-1		-1		-1
+2 Harem	wr	3	0	0	RD_WBL	100		-1		-1		-1
+2 Harem	wl	3	0	0	RD_WRD 1	101		-1		-1		-1
+2 Harem	wtlr	3	0	0	RD_WLD 1	104		-1		-1		-1
+2 Harem	wtll	3	0	0	FLE_C1	104		-1		-1		-1
+2 Harem	wtll	3	2	2	FLE_C2	104		-1		-1		-1
+2 Harem	wbr	3	0	0	FLE_C3	105		-1		-1		-1
+2 Harem	wtr	3	0	0	FLE_C4	103		-1		-1		-1
+2 Harem	wbl	3	0	0	FLE 0 T	102		-1		-1		-1
+2 Harem	wrd	3	0	0	FLE 1 R	114		-1		-1		-1
+2 Harem	wld	3	0	0	FLE 2 L	115		-1		-1		-1
+2 Harem	wr	3	1	1	FLE 3 B	274		-1		-1		-1
+2 Harem	wl	3	1	1	FLE_C1	275		-1		-1		-1
+2 Harem	wtlr	3	1	1	FLE_C2	104		-1		-1		-1
+2 Harem	wtll	3	1	1	FLE_C3	104		-1		-1		-1
+2 Harem	wbr	3	1	1	FLE_C4	105		-1		-1		-1
+2 Harem	wtr	3	1	1	FLE_2A	103		-1		-1		-1
+2 Harem	wbl	3	1	1	FLE_2B	102		-1		-1		-1
+2 Harem	wr	4	-1	-1	RD_WTR	100		-1		-1		-1
+2 Harem	wl	4	-1	-1	Waypoint	101		-1		-1		-1
+2 Harem	wtlr	4	-1	-1	WR A	104		-1		-1		-1
+2 Harem	wtll	4	-1	-1	WL A	104		-1		-1		-1
+2 Harem	wbr	4	-1	-1	WTLL	105		-1		-1		-1
+2 Harem	wtr	4	-1	-1	WTLL	103		-1		-1		-1
+2 Harem	wbl	4	-1	-1	WBR	102		-1		-1		-1
+2 Harem	wrd	4	-1	-1	WTR	114		-1		-1		-1
+2 Harem	wld	4	-1	-1	WBL	115		-1		-1		-1
+2 Harem	fl	21	0	0	WRD 1	93		-1		-1		-1
+2 Harem	fl	21	1	1	WLD 1	94		-1		-1		-1
+2 Harem	fl	21	2	2	WRE 1	95		-1		-1		-1
+2 Harem	fl	21	3	3	WLE 1	96		-1		-1		-1
+2 Harem	fl	22	0	0	WR A	41		-1		-1		-1
+2 Harem	fl	22	1	1	WL A	42		-1		-1		-1
+2 Harem	fl	22	2	2	WTLL	40		-1		-1		-1
+2 Harem	fl	22	3	3	WTLL	43		-1		-1		-1
+2 Harem	fl	23	0	0	WBR	93		-1		-1		-1
+2 Harem	fl	23	1	1	WTR	94		-1		-1		-1
+2 Harem	fl	23	2	2	WBL	95		-1		-1		-1
+2 Harem	fl	23	3	3	WRD 1	96		-1		-1		-1
+2 Harem	fl	24	0	0	WLD 1	97		-1		-1		-1
+2 Harem	fl	24	1	1	WRE 1	98		-1		-1		-1
+2 Harem	wtr	33	33	33	WLE 1	103		-1		-1		-1
+2 Basement	fl	0	7	7	arch wr	307		-1		-1		-1
+2 Basement	wr	0	-1	-1	arch wl	20		-1		-1		-1
+2 Basement	wl	0	-1	-1	arch wtll	21		-1		-1		-1
+2 Basement	wtlr	0	-1	-1	arch wtll	24		-1		-1		-1
+2 Basement	wtll	0	-1	-1	WBR	24		-1		-1		-1
+2 Basement	wbr	0	-1	-1	arch wtr	25		-1		-1		-1
+2 Basement	wtr	0	-1	-1	arch wbl	23		-1		-1		-1
+2 Basement	wbl	0	-1	-1	WRD 1	22		-1		-1		-1
+2 Basement	wrd	0	-1	-1	WLD 1	34		-1		-1		-1
+2 Basement	wld	0	-1	-1	arch wr	35		-1		-1		-1
+2 Basement	wre	0	0	0	arch wl	36		-1		-1		-1
+2 Basement	wle	0	0	0	arch wtll	37		-1		-1		-1
+2 Basement	wr	1	-1	-1	arch wtll	20		-1		-1		-1
+2 Basement	wl	1	-1	-1	WBR	21		-1		-1		-1
+2 Basement	wtlr	1	-1	-1	arch wtr	24		-1		-1		-1
+2 Basement	wtll	1	-1	-1	arch wbl	24		-1		-1		-1
+2 Basement	wbr	1	-1	-1	WRD 1	25		-1		-1		-1
+2 Basement	wtr	1	-1	-1	WLD 1	23		-1		-1		-1
+2 Basement	wbl	1	-1	-1	WR A	22		-1		-1		-1
+2 Basement	wrd	1	-1	-1	WL A	34		-1		-1		-1
+2 Basement	wld	1	-1	-1	WTLL	35		-1		-1		-1
+2 Basement	wre	1	0	0	WTLL	36		-1		-1		-1
+2 Basement	wle	1	0	0	WBR	37		-1		-1		-1
+2 Basement	wr	2	-1	-1	WTR	480		-1		-1		-1
+2 Basement	wl	2	-1	-1	WBL	481		-1		-1		-1
+2 Basement	wtlr	2	-1	-1	WRD 1	484		-1		-1		-1
+2 Basement	wtll	2	-1	-1	WLD 1	484		-1		-1		-1
+2 Basement	wbr	2	-1	-1	WR A	25		-1		-1		-1
+2 Basement	wtr	2	-1	-1	WL A	483		-1		-1		-1
+2 Basement	wbl	2	-1	-1	WTLL	482		-1		-1		-1
+2 Basement	wrd	2	-1	-1	WTLL	34		-1		-1		-1
+2 Basement	wld	2	-1	-1	WBR	35		-1		-1		-1
+2 Basement	wr	3	-1	-1	WTR	480		-1		-1		-1
+2 Basement	wl	3	-1	-1	WBL	481		-1		-1		-1
+2 Basement	wtlr	3	-1	-1	WRD 1	484		-1		-1		-1
+2 Basement	wtll	3	-1	-1	WLD 1	484		-1		-1		-1
+2 Basement	wbr	3	-1	-1	FLE_C1	25		-1		-1		-1
+2 Basement	wtr	3	-1	-1	FLE_C2	483		-1		-1		-1
+2 Basement	wbl	3	-1	-1	FLE_C3	482		-1		-1		-1
+2 Basement	wrd	3	-1	-1	FLE_C4	34		-1		-1		-1
+2 Basement	wld	3	-1	-1	WBR	35		-1		-1		-1
+2 Basement	wr	4	-1	-1	WR A	20		-1		-1		-1
+2 Basement	wl	4	-1	-1	WL A	21		-1		-1		-1
+2 Basement	wtlr	4	-1	-1	WTLL	24		-1		-1		-1
+2 Basement	wtll	4	-1	-1	WTLL	24		-1		-1		-1
+2 Basement	wbr	4	-1	-1	WBR	25		-1		-1		-1
+2 Basement	wtr	4	-1	-1	WTR	23		-1		-1		-1
+2 Basement	wbl	4	-1	-1	WBL	22		-1		-1		-1
+2 Basement	wrd	4	-1	-1	WRD 1	34		-1		-1		-1
+2 Basement	wld	4	-1	-1	WLD 1	35		-1		-1		-1
+2 Basement	wr	5	-1	-1	WR A	20		-1		-1		-1
+2 Basement	wl	5	-1	-1	WL A	21		-1		-1		-1
+2 Basement	wtlr	5	-1	-1	arch wtlrR	24		-1		-1		-1
+2 Basement	wtll	5	-1	-1	arch wtllL	24		-1		-1		-1
+2 Basement	wbr	5	-1	-1	WTLL	25		-1		-1		-1
+2 Basement	wtr	5	-1	-1	WBR	23		-1		-1		-1
+2 Basement	wbl	5	-1	-1	WTR	22		-1		-1		-1
+2 Basement	wrd	5	-1	-1	WBL	34		-1		-1		-1
+2 Basement	wld	5	-1	-1	WRD 1	35		-1		-1		-1
+2 Basement	fl	5	0	0	WLD 1	93		-1		-1		-1
+2 Basement	fl	5	1	1	WR A	94		-1		-1		-1
+2 Basement	fl	5	2	2	WL A	95		-1		-1		-1
+2 Basement	fl	5	3	3	WTLL	96		-1		-1		-1
+2 Basement	co	5	0	0	WTLL	25		-1		-1		-1
+2 Basement	wr	6	-1	-1	WBR	20		-1		-1		-1
+2 Basement	wl	6	-1	-1	WTR	21		-1		-1		-1
+2 Basement	wtlr	6	-1	-1	WBL	24		-1		-1		-1
+2 Basement	wtll	6	-1	-1	WRD 1	24		-1		-1		-1
+2 Basement	wbr	6	-1	-1	WLD 1	25		-1		-1		-1
+2 Basement	wtr	6	-1	-1	WR A	23		-1		-1		-1
+2 Basement	wbl	6	-1	-1	WL A	22		-1		-1		-1
+2 Basement	wrd	6	-1	-1	arch wtlrR	34		-1		-1		-1
+2 Basement	wld	6	-1	-1	WTLL	35		-1		-1		-1
+2 Basement	wr	7	-1	-1	WTLL	20		-1		-1		-1
+2 Basement	wl	7	-1	-1	WBR	21		-1		-1		-1
+2 Basement	wtlr	7	-1	-1	WTR	488		-1		-1		-1
+2 Basement	wtll	7	0	0	WBL	487		-1		-1		-1
+2 Basement	wtll	7	1	-1	WRD 1	24		-1		-1		-1
+2 Basement	wbr	7	-1	-1	WLD 1	25		-1		-1		-1
+2 Basement	wtr	7	-1	-1	WR A	23		-1		-1		-1
+2 Basement	wbl	7	-1	-1	WL A	22		-1		-1		-1
+2 Basement	wrd	7	-1	-1	WTLL	34		-1		-1		-1
+2 Basement	wld	7	-1	-1	WTLL	35		-1		-1		-1
+2 Basement	wr	8	-1	-1	WBR	20		-1		-1		-1
+2 Basement	wl	8	-1	-1	WTR	21		-1		-1		-1
+2 Basement	wtlr	8	-1	-1	WBL	24		-1		-1		-1
+2 Basement	wtll	8	-1	-1	WRD 1	24		-1		-1		-1
+2 Basement	wbr	8	-1	-1	WLD 1	25		-1		-1		-1
+2 Basement	wtr	8	-1	-1	WR A	23		-1		-1		-1
+2 Basement	wbl	8	-1	-1	WL A	22		-1		-1		-1
+2 Basement	wrd	8	-1	-1	WTLL	34		-1		-1		-1
+2 Basement	wld	8	-1	-1	WTLL	35		-1		-1		-1
+2 Basement	wr	9	-1	-1	WBR	20		-1		-1		-1
+2 Basement	wl	9	-1	-1	WTR	21		-1		-1		-1
+2 Basement	wtlr	9	0	0	WBL	488		-1		-1		-1
+2 Basement	wtlr	9	1	-1	WRD 1	24		-1		-1		-1
+2 Basement	wtll	9	-1	-1	WLD 1	24		-1		-1		-1
+2 Basement	wbr	9	-1	-1	WR A	25		-1		-1		-1
+2 Basement	wtr	9	-1	-1	WL A	23		-1		-1		-1
+2 Basement	wbl	9	-1	-1	WTLL	22		-1		-1		-1
+2 Basement	wrd	9	-1	-1	WTLL	34		-1		-1		-1
+2 Basement	wld	9	-1	-1	WBR	35		-1		-1		-1
+2 Basement	wr	10	-1	-1	WTR	20		-1		-1		-1
+2 Basement	wl	10	-1	-1	WBL	21		-1		-1		-1
+2 Basement	wtlr	10	-1	-1	WRD 1	24		-1		-1		-1
+2 Basement	wtll	10	-1	-1	WLD 1	24		-1		-1		-1
+2 Basement	wbr	10	-1	-1	WR A	25		-1		-1		-1
+2 Basement	wtr	10	-1	-1	WL A	23		-1		-1		-1
+2 Basement	wbl	10	-1	-1	WTLL	22		-1		-1		-1
+2 Basement	wrd	10	-1	-1	WTLL	34		-1		-1		-1
+2 Basement	wld	10	-1	-1	WBR	35		-1		-1		-1
+2 Basement	wr	11	-1	-1	WTR	20		-1		-1		-1
+2 Basement	wl	11	-1	-1	WBL	21		-1		-1		-1
+2 Basement	wtlr	11	-1	-1	WRD 1	24		-1		-1		-1
+2 Basement	wtll	11	-1	-1	WLD 1	24		-1		-1		-1
+2 Basement	wbr	11	-1	-1	FLE_C1	25		-1		-1		-1
+2 Basement	wtr	11	-1	-1	FLE_C2	23		-1		-1		-1
+2 Basement	wbl	11	-1	-1	FLE_C3	22		-1		-1		-1
+2 Basement	wrd	11	-1	-1	FLE_C4	34		-1		-1		-1
+2 Basement	wld	11	-1	-1	FLE_C1	35		-1		-1		-1
+2 Basement	wr	12	-1	-1	FLE_C2	20		-1		-1		-1
+2 Basement	wl	12	-1	-1	FLE_C3	21		-1		-1		-1
+2 Basement	wtlr	12	-1	-1	FLE_C4	24		-1		-1		-1
+2 Basement	wtll	12	-1	-1	Waypoint	24		-1		-1		-1
+2 Basement	wbr	12	-1	-1	T_rtent1_wr4914	25		-1		-1		-1
+2 Basement	wtr	12	-1	-1	T_rtent1_wr4912	23		-1		-1		-1
+2 Basement	wbl	12	-1	-1	rock2	22	rock3	-1	rock4	-1		-1
+2 Basement	wrd	12	-1	-1	rock2	34	rock3	-1	rock4	-1		-1
+2 Basement	wld	12	-1	-1	rock2	35	rock3	-1	rock4	-1		-1
+2 Basement	wr	13	-1	-1	rock2	20	rock3	-1	rock4	-1		-1
+2 Basement	wl	13	-1	-1	rock2	21	rock3	-1	rock4	-1		-1
+2 Basement	wtlr	13	-1	-1	D_Hed_LR90	24		-1		-1		-1
+2 Basement	wtll	13	-1	-1	D_Hed_WR90	24		-1		-1		-1
+2 Basement	wbr	13	-1	-1	Act2 TRTFLR 33	25		-1		-1		-1
+2 Basement	wtr	13	-1	-1	Act2 TRTFLR 35	23		-1		-1		-1
+2 Basement	wbl	13	-1	-1	Act2 TRTFLR 27	22		-1		-1		-1
+2 Basement	wrd	13	-1	-1	rock2	34	rock3	-1	rock4	-1		-1
+2 Basement	wld	13	-1	-1	rock2	35	rock3	-1	rock4	-1		-1
+2 Basement	fl	21	4	4	rock2	93	rock3	-1	rock4	-1		-1
+2 Basement	fl	21	5	5	rock2	94	rock3	-1	rock4	-1		-1
+2 Basement	fl	21	6	6	rock2	95	rock3	-1	rock4	-1		-1
+2 Basement	fl	21	7	7	rock2	96	rock3	-1	rock4	-1		-1
+2 Basement	fl	23	4	4	rock2	93	rock3	-1	rock4	-1		-1
+2 Basement	fl	23	5	5	rock2	94	rock3	-1	rock4	-1		-1
+2 Basement	fl	23	6	6	rock2	95	rock3	-1	rock4	-1		-1
+2 Basement	fl	23	7	7	rock2	96	rock3	-1	rock4	-1		-1
+2 Desert	fl	0	35	35	rock2	307	rock3	-1	rock4	-1		-1
+2 Desert	wre	2	0	0	rock2	454	rock3	-1	rock4	-1		-1
+2 Desert	wre	2	1	1	rock2	455	rock3	-1	rock4	-1		-1
+2 Desert	fl	3	2	2	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	5	6	6	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	5	8	8	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	5	10	10	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	5	12	13	rock2	257	rock3	258	rock4	259		-1
+2 Desert	wbr	9	0	0	rock2	269	rock3	-1	rock4	-1		-1
+2 Desert	wr	9	0	0	rock2	270	rock3	-1	rock4	-1		-1
+2 Desert	fl	10	33	33	D_Hrd_1641	617		-1		-1		-1
+2 Desert	fl	10	35	35	D_Hed_1643	618		-1		-1		-1
+2 Desert	fl	10	27	27	rock2	619	rock3	-1	rock4	-1		-1
+2 Desert	fl	15	5	5	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	7	7	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	9	9	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	11	11	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	16	16	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	19	19	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	25	25	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	30	30	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	32	32	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	37	37	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	40	40	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	50	50	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	55	55	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	57	57	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	15	61	61	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	16	5	5	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	16	12	12	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	16	14	14	D_Str_1801	257		258		259		-1
+2 Desert	fl	16	19	19	D_Str_1802	257		258		259		-1
+2 Desert	fl	16	23	23	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	16	41	41	D_Str_1902	273		-1		-1		-1
+2 Desert	fl	16	43	43	D_Str_1903	268		-1		-1		-1
+2 Desert	fl	17	8	8	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	13	13	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	15	15	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	19	19	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	25	25	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	28	28	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	29	29	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	34	34	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	38	38	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	45	45	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	54	54	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	56	56	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	61	61	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	36	36	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	17	60	60	D_Hed_2211	257		258		259		-1
+2 Desert	fl	18	9	9	D_Hed_2207	257		258		259		-1
+2 Desert	fl	18	12	12	D_VK_2161	257		258		259		-1
+2 Desert	fl	18	14	14	D_VK_2159	257		258		259		-1
+2 Desert	fl	18	38	38	D_VK_2155	263		-1		-1		-1
+2 Desert	fl	18	41	41	rock2	264	rock3	-1	rock4	-1		-1
+2 Desert	fl	18	18	18	D_VK_2149	257		258		259		-1
+2 Desert	fl	19	25	25	rock2	261	rock3	-1	rock4	-1		-1
+2 Desert	fl	19	22	22	D_VK_2241	262		-1		-1		-1
+2 Desert	fl	19	23	23	D_VK_2238	257		258		259		-1
+2 Desert	fl	20	5	5	D_VK_2229	257		258		259		-1
+2 Desert	fl	20	9	9	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	20	20	20	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	20	22	22	D_VK_2329	257		258		259		-1
+2 Desert	fl	20	24	24	D_VK_2328	257		258		259		-1
+2 Desert	fl	20	55	55	D_VK_2320	257		258		259		-1
+2 Desert	fl	20	48	48	D_VK_2362	257		258		259		-1
+2 Desert	fl	20	41	41	D_VK_2361	257		258		259		-1
+2 Desert	fl	20	43	43	D_VK_2355	257		258		259		-1
+2 Desert	fl	20	49	49	D_VK_2350	257		258		259		-1
+2 Desert	fl	21	8	8	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	21	11	11	D_VK_2516	257		258		259		-1
+2 Desert	fl	21	13	13	D_VK_2526	257		258		259		-1
+2 Desert	fl	22	12	12	D_VK_2528	271		-1		-1		-1
+2 Desert	fl	22	10	10	D_VK_2548	272		-1		-1		-1
+2 Desert	fl	21	61	61	D_VK_2558	320		-1		-1		-1
+2 Desert	fl	21	59	59	D_VK_2563	321		-1		-1		-1
+2 Desert	fl	21	55	55	rock2	322	rock3	-1	rock4	-1		-1
+2 Desert	fl	21	48	48	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	21	49	49	rock2	323	rock3	-1	rock4	-1		-1
+2 Desert	fl	21	63	63	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	22	41	41	rock2	324	rock3	-1	rock4	-1		-1
+2 Desert	fl	22	38	38	rock2	325	rock3	-1	rock4	-1		-1
+2 Desert	fl	22	29	29	rock2	326	rock3	-1	rock4	-1		-1
+2 Desert	fl	23	8	8	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	23	31	31	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	23	29	29	rock2	327	rock3	-1	rock4	-1		-1
+2 Desert	fl	23	28	28	rock2	328	rock3	-1	rock4	-1		-1
+2 Desert	fl	23	20	20	rock2	329	rock3	-1	rock4	-1		-1
+2 Desert	fl	23	62	62	rock2	330	rock3	-1	rock4	-1		-1
+2 Desert	fl	23	61	61	rock2	331	rock3	-1	rock4	-1		-1
+2 Desert	fl	23	55	55	rock2	332	rock3	-1	rock4	-1		-1
+2 Desert	fl	23	50	50	rock2	333	rock3	-1	rock4	-1		-1
+2 Desert	fl	24	62	62	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	25	16	16	rock2	217	rock3	-1	rock4	-1		-1
+2 Desert	fl	25	26	26	rock2	218	rock3	-1	rock4	-1		-1
+2 Desert	fl	25	28	28	rock2	219	rock3	-1	rock4	-1		-1
+2 Desert	fl	25	48	48	rock2	377	rock3	-1	rock4	-1		-1
+2 Desert	fl	25	58	58	rock2	378	rock3	-1	rock4	-1		-1
+2 Desert	fl	25	63	63	rock2	379	rock3	-1	rock4	-1		-1
+2 Desert	fl	25	62	62	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	26	4	4	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	26	9	9	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	26	17	17	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	26	20	20	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	26	33	33	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	26	41	41	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	26	44	44	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	27	5	5	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	27	7	7	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	27	14	14	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	27	19	19	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	27	23	23	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	27	33	33	DsrtHd2a	257		258		259		-1
+2 Desert	fl	27	37	37	DsrtHd2b	257		258		259		-1
+2 Desert	fl	27	45	45	DsrtHd2c	257		258		259		-1
+2 Desert	fl	27	48	48	M_Ent_2103	257		258		259		-1
+2 Desert	fl	28	6	6	M_Ent_2103	257		258		259		-1
+2 Desert	fl	28	10	10	D_VK_3614	257		258		259		-1
+2 Desert	fl	28	13	13	D_VK_3626	257		258		259		-1
+2 Desert	fl	28	16	16	D_VK_3633	257		258		259		-1
+2 Desert	fl	28	23	23	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	28	28	28	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	28	36	36	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	28	39	39	rock2	257	rock3	258	rock4	259		-1
+2 Desert	fl	28	45	45	DsrtSt1a	257		258		259		-1
+2 Desert	fl	28	50	50	DsrtSt1b	257		258		259		-1
+2 Desert	fl	28	57	57	DsrtStFln1a	257		258		259		-1
+2 Desert	fl	29	4	4	DsrtStFln1b	257		258		259		-1
+2 Desert	fl	29	5	5	DsrtStFln1c	257		258		259		-1
+2 Desert	fl	29	15	15	DsrtTblt1	257		258		259		-1
+2 Desert	fl	29	17	17	DsrtTblt2	257		258		259		-1
+2 Desert	fl	30	1	17	DsrtSt2a	257		258		259		-1
+2 Desert	fl	30	17	31	DsrtSt2b	257		258		259		-1
+2 Desert	fl	30	32	46	A3 brdge end 4 33	257		258		259		-1
+2 Desert	fl	30	47	63	A3 brdge end 4 36	257		258		259		-1
+2 Desert	fl	34	11	11	Hell_X	504		-1		-1		-1
+2 Desert	fl	34	13	13	Hell_XX	505		-1		-1		-1
+2 Desert	fl	34	6	6	A3 brdge end 4 33	506		-1		-1		-1
+2 Desert	wle	47	12	12	RD_WBR	374		-1		-1		-1
+2 Desert	fl	47	3	3	D_Oasis_a	374	D_Oasis_b	-1		-1		-1
+2 Desert	fl	36	14	14	D_Oasis_a	214	D_Oasis_b	-1		-1		-1
+2 Desert	fl	36	26	26	D_Oasis_a	215	D_Oasis_b	-1		-1		-1
+2 Desert	fl	36	33	33	D_Oasis_a	216	D_Oasis_b	-1		-1		-1
+2 Desert	fl	36	34	34	D_Oasis_a	257	D_Oasis_b	258		259		-1
+2 Desert	fl	36	27	27	D_Oasis_a	257	D_Oasis_b	258		259		-1
+2 Desert	fl	36	43	43	D_Oasis_a	257	D_Oasis_b	258		259		-1
+2 Desert	fl	36	49	49	D_Oasis_a	257	D_Oasis_b	258		259		-1
+2 Desert	wbl	36	1	1	D_Oasis_a	507	D_Oasis_b	-1		-1		-1
+2 Desert	wr	36	4	4	D_Oasis_a	508	D_Oasis_b	-1		-1		-1
+2 Desert	wbl	36	0	0	D_Oasis_a	511	D_Oasis_b	-1		-1		-1
+2 Desert	wr	36	1	1	D_Oasis_a	512	D_Oasis_b	-1		-1		-1
+2 Desert	wr	36	3	3	dsrt ruin wr	513		-1		-1		-1
+2 Desert	co	36	3	3	dsrt ruin wr	509		-1		-1		-1
+2 Desert	co	36	4	4	dsrt ruin wr	510		-1		-1		-1
+2 Desert	wbr	36	0	0	Vpr_WR48_1	514		-1		-1		-1
+2 Desert	wl	36	1	1	Vpr_WRE1_1	515		-1		-1		-1
+2 Desert	wtlr	36	-1	-1	Vpr_WR48_2	491		-1		-1		-1
+2 Desert	wtll	36	-1	-1	RD_WR	492		-1		-1		-1
+2 Desert	wbr	36	-1	-1	RD_WR	489		-1		-1		-1
+2 Desert	wtr	36	-1	-1	RD_WRD 1	490		-1		-1		-1
+2 Desert	wbl	36	-1	-1	RD_WR	491		-1		-1		-1
+2 Desert	co	36	-1	-1	dsrt ruin wl	105		-1		-1		-1
+2 Desert	fl	38	33	33	dsrt ruin wl	266		267		-1		-1
+2 Desert	fl	38	37	37	dsrt ruin wl	266		267		-1		-1
+2 Desert	fl	39	0	0	RD_WL	266		267		-1		-1
+2 Desert	fl	39	10	11	RD_WLD 1	266		267		-1		-1
+2 Desert	fl	39	22	22	RD_WL	266		267		-1		-1
+2 Desert	fl	39	30	31	dsrt ruin wtll	266		267		-1		-1
+2 Desert	fl	39	33	34	RD_WTLL	266		267		-1		-1
+2 Desert	fl	39	36	39	RD_WTLL	266		267		-1		-1
+2 Desert	fl	39	40	41	RD_WBR	266		267		-1		-1
+2 Desert	fl	39	44	50	RD_WTR	266		267		-1		-1
+2 Desert	fl	40	3	3	RD_WBL	266		267		-1		-1
+2 Desert	fl	40	18	19	RD_WRD 1	266		267		-1		-1
+2 Desert	wr	48	18	19	RD_WLD 1	497		-1		-1		-1
+2 Desert	wr	48	26	26	RD_WR	497		-1		-1		-1
+2 Desert	wr	48	28	29	T_lftent3_wr491	497		-1		-1		-1
+2 Desert	wr	48	1	1	T_lftent3_wr490	445		-1		-1		-1
+2 Desert	wre	1	1	1	T_lftent3_wl490	446		-1		-1		-1
+2 Desert	wr	48	2	2	T_lftent4_wr494	447		-1		-1		-1
+2 Desert	wr	48	3	9	T_lftent4_wbr492	100		-1		-1		-1
+2 Desert	wr	48	13	20	T_lftent4_wl494	100		-1		-1		-1
+2 Desert	wr	48	21	21	T_rtent1_wr4914	114		-1		-1		-1
+2 Desert	wr	48	22	-1	T_rtent1_wr4912	100		-1		-1		-1
+2 Desert	wl	48	18	19	T_rtent1_WR4910	498		-1		-1		-1
+2 Desert	wl	48	26	26	t_rtent2_wr497	498		-1		-1		-1
+2 Desert	wl	48	28	29	T_rtent2_wbr494	498		-1		-1		-1
+2 Desert	wl	48	0	20	T_rtent2_wl497	101		-1		-1		-1
+2 Desert	wl	48	21	21	M_WR	115		-1		-1		-1
+2 Desert	wl	48	22	-1	M_WL	101		-1		-1		-1
+2 Desert	wtll	48	10	10	M_WR	499		-1		-1		-1
+2 Desert	wtlr	48	-1	-1	M_WL	104		-1		-1		-1
+2 Desert	wtll	48	-1	-1	M_WL_0_7	104		-1		-1		-1
+2 Desert	wbr	48	1	-1	M_UL_0_0	105		-1		-1		-1
+2 Desert	wtr	48	-1	-1	M_WR_0_7	103		-1		-1		-1
+2 Desert	wbl	48	-1	-1	M_UL_1_0	102		-1		-1		-1
+2 Desert	wrd	48	-1	-1	M_WL_0_5	114		-1		-1		-1
+2 Desert	wld	48	-1	-1	M_WL_0_4	115		-1		-1		-1
+2 Desert	co	48	10	12	M_WR_1_4	100		-1		-1		-1
+2 Desert	wr	49	1	1	M_LL_1_0	448		-1		-1		-1
+2 Desert	wbr	49	0	0	M_WL_1_4	449		-1		-1		-1
+2 Desert	wl	49	0	0	M_WR_0_4	450		-1		-1		-1
+2 Desert	wr	49	4	4	M_WR_0_5	451		-1		-1		-1
+2 Desert	wbr	49	2	2	M_WL_1_5	452		-1		-1		-1
+2 Desert	wl	49	4	4	M_UR_0_1	453		-1		-1		-1
+2 Desert	wr	49	14	14	M_WR_1_5	454		-1		-1		-1
+2 Desert	wr	49	12	12	M_WR_1_6	455		-1		-1		-1
+2 Desert	wr	49	10	10	M_WR_1_7	456		-1		-1		-1
+2 Desert	wr	49	7	7	M_WL_1_6	457		-1		-1		-1
+2 Desert	wbr	49	4	4	M_WL_1_7	458		-1		-1		-1
+2 Desert	wl	49	7	7	M_WR_0_6	459		-1		-1		-1
+2 Lair	wr	0	0	3	M_WL_0_6	340		-1		-1		-1
+2 Lair	wl	0	0	3	M_WR	341		-1		-1		-1
+2 Lair	wr	1	0	3	M_WBR	340		-1		-1		-1
+2 Lair	wl	1	0	3	M_WBL	341		-1		-1		-1
+2 Lair	wl	0	7	7	M_WTR	342		-1		-1		-1
+2 Lair	wtll	0	0	0	M_WL	343		-1		-1		-1
+2 Lair	wr	0	7	7	M_WR	344		-1		-1		-1
+2 Lair	wtll	1	0	0	M_WL	345		-1		-1		-1
+2 Lair	wl	0	5	5	M_UL_1_0	346		-1		-1		-1
+2 Lair	wl	0	4	4	M_UL_1_0	347		-1		-1		-1
+2 Lair	wr	1	4	4	M_WBL	348		-1		-1		-1
+2 Lair	wbl	1	0	0	M_UL_21	349		-1		-1		-1
+2 Lair	wl	1	4	4	M_WBL	350		-1		-1		-1
+2 Lair	wr	0	4	4	M_RE_00	351		-1		-1		-1
+2 Lair	wr	0	5	5	M_RE_01	352		-1		-1		-1
+2 Lair	wl	1	5	5	M_CO	353		-1		-1		-1
+2 Lair	wtr	0	1	1	L_FLE 1	354		-1		-1		-1
+2 Lair	wr	1	5	5	L_FLE 2	355		-1		-1		-1
+2 Lair	wr	1	6	6	L_FLE 3	356		-1		-1		-1
+2 Lair	wr	1	7	7	L_FLE 4	357		-1		-1		-1
+2 Lair	wl	1	6	6	Waypoint	359		-1		-1		-1
+2 Lair	wl	1	7	7	Tmb_WR A	360		-1		-1		-1
+2 Lair	wr	0	6	6	Tmb_WL A	361		-1		-1		-1
+2 Lair	wl	0	6	6	Tmb_WTLL	363		-1		-1		-1
+2 Lair	wrd	0	0	0	Tmb_WTLL	340		-1		-1		-1
+2 Lair	wrd	0	1	1	Tmb_WBR	369		-1		-1		-1
+2 Lair	wrd	0	2	2	Tmb_WTR	370		-1		-1		-1
+2 Lair	wld	0	0	0	Tmb_WBL	371		-1		-1		-1
+2 Lair	wld	0	2	2	Tmb_WRE 1	341		-1		-1		-1
+2 Lair	wr	2	0	3	Tmb_WLE 1	340		-1		-1		-1
+2 Lair	wl	2	0	3	Tmb_WR A	341		-1		-1		-1
+2 Lair	wtlr	2	2	2	Tmb_WRD 1	345		-1		-1		-1
+2 Lair	wtll	2	3	3	Tmb_WR A	345		-1		-1		-1
+2 Lair	wtlr	2	0	0	Tmb_WL A	370		-1		-1		-1
+2 Lair	wtll	2	1	1	Tmb_WLD 1	372		-1		-1		-1
+2 Lair	wtr	2	0	0	Tmb_WL A	370		-1		-1		-1
+2 Lair	wre	0	0	0	Tmb_WRE 1	366		-1		-1		-1
+2 Lair	wre	0	1	1	Tmb_WBL	367		-1		-1		-1
+2 Lair	co	0	0	1	Tmb_WBL	368		-1		-1		-1
+2 Lair	fl	22	0	0	Tmb_WTLL	206		-1		-1		-1
+2 Lair	fl	22	1	1	Tmb_WTLL	207		-1		-1		-1
+2 Lair	fl	22	2	2	Tmb_WR A	208		-1		-1		-1
+2 Lair	fl	22	3	3	Tmb_WL A	209		-1		-1		-1
+2 Tomb	fl	0	23	23	Tmb_WTLL	307		-1		-1		-1
+2 Tomb	wr	0	-1	-1	Tmb_WTLL	240		-1		-1		-1
+2 Tomb	wl	0	-1	-1	Tmb_WBR	241		-1		-1		-1
+2 Tomb	wtlr	0	-1	-1	Tmb_WTR	244		-1		-1		-1
+2 Tomb	wtll	0	-1	-1	Tmb_WBL	244		-1		-1		-1
+2 Tomb	wbr	0	-1	-1	Tmb_WRD 1	245		-1		-1		-1
+2 Tomb	wtr	0	-1	-1	Tmb_WRE 1	243		-1		-1		-1
+2 Tomb	wbl	0	-1	-1	Tmb_WLE 1	242		-1		-1		-1
+2 Tomb	wre	0	-1	-1	Tmb_WR A	248		-1		-1		-1
+2 Tomb	wle	0	-1	-1	Tmb_WL A	249		-1		-1		-1
+2 Tomb	wr	2	3	3	Tmb_WTLL	240		-1		-1		-1
+2 Tomb	wrd	2	4	4	Tmb_WTLL	246		-1		-1		-1
+2 Tomb	wr	2	5	5	Tmb_WBR	240		-1		-1		-1
+2 Tomb	wl	2	0	0	Tmb_WTR	241		-1		-1		-1
+2 Tomb	wld	2	1	1	Tmb_WBL	247		-1		-1		-1
+2 Tomb	wl	2	2	2	Tmb_WR A	241		-1		-1		-1
+2 Tomb	wre	2	-1	-1	Tmb_WL A	248		-1		-1		-1
+2 Tomb	wbl	2	3	3	Tmb_WTLL	242		-1		-1		-1
+2 Tomb	wbl	2	5	5	Tmb_WTLL	242		-1		-1		-1
+2 Tomb	wtll	2	3	11	Tmb_WBR	244		-1		-1		-1
+2 Tomb	wtlr	2	3	11	Tmb_WTR	244		-1		-1		-1
+2 Tomb	wr	1	-1	-1	Tmb_WBL	240		-1		-1		-1
+2 Tomb	wl	1	-1	-1	Tmb_WRD 1	241		-1		-1		-1
+2 Tomb	wtlr	1	-1	-1	Tmb_WR A	244		-1		-1		-1
+2 Tomb	wtll	1	-1	-1	Tmb_WRD 1	244		-1		-1		-1
+2 Tomb	wbr	1	-1	-1	Tmb_WL A	245		-1		-1		-1
+2 Tomb	wtr	1	-1	-1	Tmb_WLD 1	243		-1		-1		-1
+2 Tomb	wbl	1	-1	-1	Tmb_WL A	242		-1		-1		-1
+2 Tomb	wrd	2	-1	-1	Tmb_CO	246		-1		-1		-1
+2 Tomb	wre	4	-1	-1	Tmb_WR A	248		-1		-1		-1
+2 Tomb	wle	4	-1	-1	Tmb_WL A	249		-1		-1		-1
+2 Tomb	wr	5	-1	-1	Tmb_WTLL	240		-1		-1		-1
+2 Tomb	wl	5	-1	-1	Tmb_WTLL	241		-1		-1		-1
+2 Tomb	wtlr	5	-1	-1	Tmb_WBR	244		-1		-1		-1
+2 Tomb	wtll	5	-1	-1	Tmb_WTR	244		-1		-1		-1
+2 Tomb	wbr	5	-1	-1	Tmb_WBL	245		-1		-1		-1
+2 Tomb	wtr	5	-1	-1	Tmb_WLD 1	243		-1		-1		-1
+2 Tomb	wbl	5	-1	-1	Tmb_WR A	242		-1		-1		-1
+2 Tomb	wr	6	-1	-1	Tmb_WL A	240		-1		-1		-1
+2 Tomb	wl	6	-1	-1	Tmb_WTLL	241		-1		-1		-1
+2 Tomb	wtlr	6	-1	-1	Tmb_WTLL	244		-1		-1		-1
+2 Tomb	wtll	6	-1	-1	Tmb_WBR	244		-1		-1		-1
+2 Tomb	wbr	6	-1	-1	Tmb_WTR	245		-1		-1		-1
+2 Tomb	wtr	6	-1	-1	Tmb_WBL	243		-1		-1		-1
+2 Tomb	wbl	6	-1	-1	Tmb_WL A	242		-1		-1		-1
+2 Tomb	wrd	6	3	3	Tmb_WRE 1	246		-1		-1		-1
+2 Tomb	wrd	6	4	4	Tmb_WR A	240		-1		-1		-1
+2 Tomb	wrd	6	0	2	Tmb_STR R1	246		-1		-1		-1
+2 Tomb	wld	6	0	0	Tmb_STR R2	241		-1		-1		-1
+2 Tomb	wld	6	1	1	Tmb_STR R1	247		-1		-1		-1
+2 Tomb	wld	6	2	2	Tmb_STR R2	241		-1		-1		-1
+2 Tomb	co	0	0	0	Tmb_STR L2	250		-1		-1		-1
+2 Tomb	wr	7	-1	-1	Tmb_STR L1	240		-1		-1		-1
+2 Tomb	wl	7	-1	-1	Tmb_STR L2	241		-1		-1		-1
+2 Tomb	wtlr	7	-1	-1	Tmb_STR L1	244		-1		-1		-1
+2 Tomb	wtll	7	-1	-1	Bridge	244		-1		-1		-1
+2 Tomb	wbr	7	-1	-1	Bridge	245		-1		-1		-1
+2 Tomb	wtr	7	-1	-1	platform_16	243		-1		-1		-1
+2 Tomb	wbl	7	-1	-1	platform_17	242		-1		-1		-1
+2 Tomb	wld	7	0	0	platform_18	247		-1		-1		-1
+2 Tomb	wr	8	-1	-1	platform_13	240		-1		-1		-1
+2 Tomb	wl	8	-1	-1	platform_8	241		-1		-1		-1
+2 Tomb	wtlr	8	-1	-1	Tmb_Vpr_Alter49/43	244		-1		-1		-1
+2 Tomb	wtll	8	-1	-1	Tmb_Vpr_str48/30	244		-1		-1		-1
+2 Tomb	wbr	8	-1	-1	Tmb_WR A	245		-1		-1		-1
+2 Tomb	wtr	8	-1	-1	Tmb_WL A	243		-1		-1		-1
+2 Tomb	wbl	8	-1	-1	Tmb_WTLL	242		-1		-1		-1
+2 Tomb	wld	8	1	1	Tmb_WTLL	241		-1		-1		-1
+2 Tomb	wrd	0	1	1	Tmb_WBR	248		-1		-1		-1
+2 Tomb	wrd	0	0	0	Tmb_WTR	240		-1		-1		-1
+2 Tomb	wr	9	0	0	Tmb_WBL	253		-1		-1		-1
+2 Tomb	wr	9	1	1	Tmb_WBR	254		-1		-1		-1
+2 Tomb	wr	9	2	2	S WR2	253		-1		-1		-1
+2 Tomb	wr	9	3	3	S WL2	254		-1		-1		-1
+2 Tomb	wl	9	0	0	S WR	252		-1		-1		-1
+2 Tomb	wl	9	1	1	S WL	251		-1		-1		-1
+2 Tomb	wl	9	2	2	S WTLL	252		-1		-1		-1
+2 Tomb	wl	9	3	3	S WTLL	251		-1		-1		-1
+2 Tomb	wl	16	3	5	S CO	392		-1		-1		-1
+2 Tomb	wbr	16	1	1	S WTR	392		-1		-1		-1
+2 Tomb	fl	17	16	16	S WBL	395		-1		-1		-1
+2 Tomb	fl	17	17	17	WRD A	396		-1		-1		-1
+2 Tomb	fl	17	18	18	WRD B	397		-1		-1		-1
+2 Tomb	fl	17	13	13	WLD A	398		-1		-1		-1
+2 Tomb	fl	17	8	8	WLD B	399		-1		-1		-1
+2 Tomb	fl	49	43	43	S LE 01	336		-1		-1		-1
+2 Tomb	fl	48	30	30	S LE 02	255		-1		-1		-1
+2 Tomb	wr	48	-1	-1	S WR 24	240		-1		-1		-1
+2 Tomb	wl	48	-1	-1	S down00	241		-1		-1		-1
+2 Tomb	wtlr	48	-1	-1	S down03	244		-1		-1		-1
+2 Tomb	wtll	48	-1	-1	S down01	244		-1		-1		-1
+2 Tomb	wbr	48	-1	-1	S down02	245		-1		-1		-1
+2 Tomb	wtr	48	-1	-1	WRE A	243		-1		-1		-1
+2 Tomb	wbl	48	-1	-1	WRE B	242		-1		-1		-1
+2 Tomb	co	48	-1	-1	WLE A	245		-1		-1		-1
+2 Sewer	wr	0	1	1	WLE B	237		-1		-1		-1
+2 Sewer	wl	0	1	1	S WR2	238		-1		-1		-1
+2 Sewer	wr	0	-1	-1	S WL2	231		-1		-1		-1
+2 Sewer	wl	0	-1	-1	S WR	232		-1		-1		-1
+2 Sewer	wtlr	0	-1	-1	S WL	235		-1		-1		-1
+2 Sewer	wtll	0	-1	-1	S WTLL	235		-1		-1		-1
+2 Sewer	wbr	0	-1	-1	S WTLL	236		-1		-1		-1
+2 Sewer	wtr	0	-1	-1	S CO	234		-1		-1		-1
+2 Sewer	wbl	0	-1	-1	S WTR	233		-1		-1		-1
+2 Sewer	wrd	0	-1	-1	S WBL	26		-1		-1		-1
+2 Sewer	wrd	0	-1	-1	S WR	27		-1		-1		-1
+2 Sewer	wld	0	-1	-1	S WL	28		-1		-1		-1
+2 Sewer	wld	0	-1	-1	S WTLL	29		-1		-1		-1
+2 Sewer	wld	2	0	0	S wtlrexit	225		-1		-1		-1
+2 Sewer	wld	2	1	1	S WTLL	226		-1		-1		-1
+2 Sewer	wr	2	4	4	S CO	224		-1		-1		-1
+2 Sewer	fl	2	0	0	S CO	228		-1		-1		-1
+2 Sewer	fl	2	1	1	S WTR	229		-1		-1		-1
+2 Sewer	fl	2	2	2	S WBL	230		-1		-1		-1
+2 Sewer	fl	2	3	3	Waypoint	227		-1		-1		-1
+2 Sewer	wre	0	0	0	Arcane_fla	30	Arcane_flb	-1		-1		-1
+2 Sewer	wre	0	1	1	Arcane_str14	31		-1		-1		-1
+2 Sewer	wle	0	0	0	Arcane_str13	32		-1		-1		-1
+2 Sewer	wle	0	1	1	Arcane_str18	33		-1		-1		-1
+2 Sewer	wr	1	1	1	Arcane_str19	237		-1		-1		-1
+2 Sewer	wl	1	1	1	Arcane_str16	238		-1		-1		-1
+2 Sewer	wr	1	-1	-1	Arcane_str22	231		-1		-1		-1
+2 Sewer	wl	1	-1	-1	Arcane_Portal	232		-1		-1		-1
+2 Sewer	wtlr	1	-1	-1	Waypoint	235		-1		-1		-1
+2 Sewer	wtll	1	-1	-1	T3_pyra01	235		-1		-1		-1
+2 Sewer	wbr	1	-1	-1	T3_pyra02	236		-1		-1		-1
+2 Sewer	wtr	1	-1	-1	T3_wl_32	234		-1		-1		-1
+2 Sewer	wbl	1	-1	-1	T3_wl_33	233		-1		-1		-1
+2 Sewer	wr	2	-1	-1	T3_wr_32	231		-1		-1		-1
+2 Sewer	wl	2	-1	-1	T3_wr_33	232		-1		-1		-1
+2 Sewer	wtlr	2	0	1	T3_wr_36	235		-1		-1		-1
+2 Sewer	wtlr	2	2	2	T3_wr_37	239		-1		-1		-1
+2 Sewer	wtll	2	0	1	T3_wl_36	235		-1		-1		-1
+2 Sewer	wbr	2	-1	-1	T3_wl_37	236		-1		-1		-1
+2 Sewer	co	2	-1	-1	T3_wl_310	236		-1		-1		-1
+2 Sewer	wtr	2	-1	-1	T3_wr_310	234		-1		-1		-1
+2 Sewer	wbl	2	-1	-1	T3_wl_311	233		-1		-1		-1
+2 Sewer	fl	4	20	20	T3_wl_312	307		-1		-1		-1
+2 Arcane	fl	0	-1	-1	T3_wl_313	337		338		-1		-1
+2 Arcane	fl	1	3	3	T3_wl_314	503		-1		-1		-1
+2 Arcane	fl	1	4	4	T3_wl_315	502		-1		-1		-1
+2 Arcane	fl	1	7	7	T3_wl_316	501		-1		-1		-1
+2 Arcane	fl	1	9	9	T3_grnd01	500	T3_grnd02	-1		-1		-1
+2 Arcane	fl	1	16	16	T3_grnd01	518	T3_grnd02	-1		-1		-1
+2 Arcane	fl	1	22	22	T3_grnd01	519	T3_grnd02	-1		-1		-1
+2 Arcane	wrd	0	0	0	T3_grnd01	339	T3_grnd02	-1		-1		-1
+3 Town	fl	3	37	37	T3_grnd01	307	T3_grnd02	-1		-1		-1
+3 Town	wr	3	12	12	T3_grnd01	538	T3_grnd02	-1		-1		-1
+3 Town	wl	3	0	0	T3_grnd01	539	T3_grnd02	-1		-1		-1
+3 Town	wl	3	2	2	T3_grnd01	580	T3_grnd02	-1		-1		-1
+3 Town	wl	3	3	3	T3_WR	581		-1		-1		-1
+3 Town	wr	3	2	2	T3_grnd01	582	T3_grnd02	-1		-1		-1
+3 Town	wr	3	3	3	T3_grnd01	583	T3_grnd02	-1		-1		-1
+3 Town	wr	3	6	6	T3_grnd01	584	T3_grnd02	-1		-1		-1
+3 Town	wr	3	7	7	T3_grnd01	585	T3_grnd02	-1		-1		-1
+3 Town	wl	3	6	6	T3_grnd01	586	T3_grnd02	-1		-1		-1
+3 Town	wl	3	7	7	T3_grnd01	587	T3_grnd02	-1		-1		-1
+3 Town	wl	3	10	10	T3_grnd01	588	T3_grnd02	-1		-1		-1
+3 Town	wr	3	10	10	T3_grnd01	589	T3_grnd02	-1		-1		-1
+3 Town	wl	3	11	11	G_WR	590		-1		-1		-1
+3 Town	wl	3	12	12	G_WL	591		-1		-1		-1
+3 Town	wl	3	13	13	G_WTLL	592		-1		-1		-1
+3 Town	wl	3	14	14	G_WTLL	593		-1		-1		-1
+3 Town	wl	3	15	15	G_WBR	594		-1		-1		-1
+3 Town	wl	3	16	16	G_WTR	595		-1		-1		-1
+3 Town	fl	3	25	32	G_WBL	533		534		-1		-1
+3 Town	fl	3	40	47	River_A	533	River_B	534	River_C	-1		-1
+3 Town	fl	3	51	51	bridgeLt	533		534		-1		-1
+3 Town	fl	3	53	54	bridgeLt	533		534		-1		-1
+3 Town	fl	5	20	20	bridgeLt	533		534		-1		-1
+3 Town	fl	7	20	22	bridgeLt	533		534		-1		-1
+3 Town	fl	7	28	28	bridgeLt	533		534		-1		-1
+3 Town	fl	8	24	24	bridgeLt	533		534		-1		-1
+3 Town	fl	8	32	32	bridgeLt	381		-1		-1		-1
+3 Town	fl	8	44	45	bridgeLt	533		534		-1		-1
+3 Town	fl	9	0	0	bridgeLt	533		534		-1		-1
+3 Town	fl	9	25	25	bridgeLt	533		534		-1		-1
+3 Town	fl	9	27	27	bridgeLt	533		534		-1		-1
+3 Town	fl	9	36	37	bridgeLb	533		534		-1		-1
+3 Town	fl	9	41	41	bridgeLb	533		534		-1		-1
+3 Town	fl	9	39	39	bridgeLb	533		534		-1		-1
+3 Town	fl	9	29	29	bridgeLb	533		534		-1		-1
+3 Town	wr	4	-1	-1	bridgeLb	80		-1		-1		-1
+3 Town	wl	4	-1	-1	bridgeLb	81		-1		-1		-1
+3 Town	wtlr	4	-1	-1	RB_WL _T	84		-1		-1		-1
+3 Town	wtll	4	-1	-1	bridgeLb	84		-1		-1		-1
+3 Town	wbr	4	-1	-1	bridgeLb	85		-1		-1		-1
+3 Town	wtr	4	-1	-1	RB_WL _T	83		-1		-1		-1
+3 Town	wbl	4	-1	-1	River_A	82	River_B	-1	River_C	-1		-1
+3 Town	fl	10	0	0	bridgeLb	520		521		522		-1
+3 Town	fl	4	1	1	bridgeLb	568		-1		-1		-1
+3 Town	fl	4	5	5	bridgeLb	568		-1		-1		-1
+3 Town	fl	4	9	9	bridge Lt/jungle	568		-1		-1		-1
+3 Town	fl	4	12	12	bridge Lb/jungle	568		-1		-1		-1
+3 Town	fl	4	15	15	T3_BT_532	568		-1		-1		-1
+3 Town	fl	4	20	20	T3_BT_529	568		-1		-1		-1
+3 Town	fl	4	34	34	T3_BT_518	568		-1		-1		-1
+3 Town	fl	4	38	38	T3_BT_513	568		-1		-1		-1
+3 Town	fl	4	42	42	filler	568		-1		-1		-1
+3 Town	fl	4	46	46	filler	568		-1		-1		-1
+3 Town	fl	4	50	50	filler	568		-1		-1		-1
+3 Town	fl	4	2	2	G_WR	569		-1		-1		-1
+3 Town	fl	4	6	6	G_WR	569		-1		-1		-1
+3 Town	fl	4	10	10	G_WL	569		-1		-1		-1
+3 Town	fl	4	13	13	G_WBR	569		-1		-1		-1
+3 Town	fl	4	16	16	T3_RC	569		-1		-1		-1
+3 Town	fl	4	21	21	T3_WTR	569		-1		-1		-1
+3 Town	fl	4	33	33	T3_WR2	523		-1		-1		-1
+3 Town	fl	4	35	35	T3_WBR2	569		-1		-1		-1
+3 Town	fl	4	39	39	T3_WR2	569		-1		-1		-1
+3 Town	fl	4	36	36	T3_WL2	523		-1		-1		-1
+3 Town	fl	4	40	40	T3_WTLL	520		521		522		-1
+3 Town	fl	4	43	43	T3_WR	569		-1		-1		-1
+3 Town	fl	4	47	47	T3_WBR	569		-1		-1		-1
+3 Town	fl	4	51	51	T3_WBR	569		-1		-1		-1
+3 Town	fl	4	33	33	T3_WL	567		-1		-1		-1
+3 Town	fl	4	36	36	T3_WL2	596		-1		-1		-1
+3 Town	fl	5	32	32	T3_WL	576		-1		-1		-1
+3 Town	fl	5	29	29	T3_WL	577		-1		-1		-1
+3 Town	fl	5	18	18	T3_WL	578		-1		-1		-1
+3 Town	fl	5	13	13	T3_WR	579		-1		-1		-1
+3 Town	fl	5	12	13	T3_WR2	282		-1		-1		-1
+3 Town	fl	5	18	19	T3_WL2	282		-1		-1		-1
+3 Town	fl	5	24	25	T3_WR	282		-1		-1		-1
+3 Town	wr	5	10	12	G_WLE 2	80		-1		-1		-1
+3 Town	wr	5	13	14	T3_WR	80		-1		-1		-1
+3 Town	wl	5	53	53	G_WLE 2	81		-1		-1		-1
+3 Town	wbr	5	14	14	G_WLE 2	85		-1		-1		-1
+3 Town	fl	6	0	0	G_WLE 2	391		-1		-1		-1
+3 Town	fl	6	1	1	G_WLE 2	384		-1		-1		-1
+3 Town	fl	6	2	2	G_WLE 2	387		-1		-1		-1
+3 Town	fl	6	3	3	T3_WR	389		-1		-1		-1
+3 Town	fl	6	4	4	T3_WBL	387		-1		-1		-1
+3 Town	fl	6	5	5	G_WLE 2	386		-1		-1		-1
+3 Town	fl	6	7	7	G_WLE 2	382		-1		-1		-1
+3 Town	fl	6	8	8	T3_WL	381		-1		-1		-1
+3 Town	fl	6	9	9	T3_WL	383		-1		-1		-1
+3 Town	fl	6	13	13	T3_WL	383		-1		-1		-1
+3 Town	fl	6	10	10	wl_walkway	380		-1		-1		-1
+3 Town	fl	6	15	15	wl_walkway	386		-1		-1		-1
+3 Town	fl	6	18	18	wl_walkway	380		-1		-1		-1
+3 Town	fl	6	20	20	wl_walkway	380		-1		-1		-1
+3 Town	fl	6	22	22	T3_WR	380		-1		-1		-1
+3 Town	fl	6	24	26	wl_walkway	381		-1		-1		-1
+3 Town	fl	6	29	31	wl_walkway	387		-1		-1		-1
+3 Town	fl	6	32	33	wr_walkway	386		-1		-1		-1
+3 Town	fl	6	14	14	wr_walkway	381		-1		-1		-1
+3 Town	fl	6	15	15	wr_walkway	99		-1		-1		-1
+3 Town	fl	6	16	16	wr_walkway	381		-1		-1		-1
+3 Town	fl	6	18	18	wr_walkway	99		-1		-1		-1
+3 Town	fl	6	20	20	wl_walkway	99		-1		-1		-1
+3 Town	fl	6	22	22	wl_walkway	99		-1		-1		-1
+3 Town	fl	6	24	26	wl_walkway	99		-1		-1		-1
+3 Town	fl	6	29	33	wl_walkway	99		-1		-1		-1
+3 Town	fl	7	0	6	wl_walkway	381		-1		-1		-1
+3 Town	fl	7	23	23	wl_walkway	385		-1		-1		-1
+3 Town	wl	7	0	6	T3_WL	99		-1		-1		-1
+3 Town	wl	7	23	23	wr_walkway	99		-1		-1		-1
+3 Town	fl	7	34	34	G_WLE 2	380		-1		-1		-1
+3 Town	fl	7	32	32	wl_walkway	380		-1		-1		-1
+3 Town	fl	7	29	29	T3_WR	380		-1		-1		-1
+3 Town	wl	7	53	53	wl_walkway	280		-1		-1		-1
+3 Town	wl	7	55	55	wl_walkway	280		-1		-1		-1
+3 Town	wl	7	57	57	wl_walkway	280		-1		-1		-1
+3 Town	fl	7	53	53	T3_WR2	280		-1		-1		-1
+3 Town	fl	7	54	54	wr_walkway	381		-1		-1		-1
+3 Town	fl	7	55	55	wr_walkway	280		-1		-1		-1
+3 Town	fl	7	57	57	T3_WL2	280		-1		-1		-1
+3 Town	fl	8	0	0	filler	281		-1		-1		-1
+3 Town	fl	8	2	2	wr_walkway	281		-1		-1		-1
+3 Town	fl	8	4	4	wl_walkway	281		-1		-1		-1
+3 Town	fl	8	6	6	wr_walkway	281		-1		-1		-1
+3 Town	fl	8	8	8	wl_walkway	281		-1		-1		-1
+3 Town	fl	8	12	12	T3_WBR	280		-1		-1		-1
+3 Town	fl	8	14	14	T3_WL	280		-1		-1		-1
+3 Town	fl	8	16	16	T3_WL	280		-1		-1		-1
+3 Town	fl	8	18	18	T3_WR2	280		-1		-1		-1
+3 Town	fl	8	20	20	T3_WTLL2	280		-1		-1		-1
+3 Town	fl	8	25	25	G_WLE 2	280		-1		-1		-1
+3 Town	fl	8	26	26	T3_WL2	380		-1		-1		-1
+3 Town	fl	8	27	27	T3_WR	281		-1		-1		-1
+3 Town	fl	8	30	30	G_WLE 2	99		-1		-1		-1
+3 Town	fl	8	31	31	G_WLE 2	280		-1		-1		-1
+3 Town	fl	8	32	32	G_WLE 2	381		-1		-1		-1
+3 Town	fl	8	33	33	G_WLE 2	280		-1		-1		-1
+3 Town	fl	8	36	36	G_WLE 2	280		-1		-1		-1
+3 Town	fl	8	38	38	marker	280		-1		-1		-1
+3 Town	fl	8	39	39	marker	387		-1		-1		-1
+3 Town	fl	8	40	40	G_WLE 2	281		-1		-1		-1
+3 Town	fl	8	42	42	G_WLE 2	281		-1		-1		-1
+3 Town	fl	8	43	43	G_WLE 2	386		-1		-1		-1
+3 Town	fl	8	48	48	T3_WTLL	282		-1		-1		-1
+3 Town	fl	8	49	49	T3_RC	281		-1		-1		-1
+3 Town	fl	8	50	50	T3_LC	280		-1		-1		-1
+3 Town	fl	8	52	52	T3_WBR2	281		-1		-1		-1
+3 Town	fl	8	56	56	G_WLE 2	280		-1		-1		-1
+3 Town	fl	9	1	1	T3_WL	383		-1		-1		-1
+3 Town	fl	9	2	2	T3_WL	380		-1		-1		-1
+3 Town	fl	9	3	3	T3_WR	380		-1		-1		-1
+3 Town	fl	9	4	4	T3_WR	387		-1		-1		-1
+3 Town	fl	9	5	5	T3_WR2	388		-1		-1		-1
+3 Town	fl	9	6	6	T3_WL2	99		-1		-1		-1
+3 Town	fl	9	7	7	T3_WL2	386		-1		-1		-1
+3 Town	fl	9	8	9	HA_LL100	381		-1		-1		-1
+3 Town	fl	9	10	10	HA_WL101	99		-1		-1		-1
+3 Town	fl	9	11	11	HB_WR104	99		-1		-1		-1
+3 Town	fl	9	12	12	HB_WR102	99		-1		-1		-1
+3 Town	fl	9	13	13	HB_WL102	99		-1		-1		-1
+3 Town	fl	9	14	14	HC_WBL102	99		-1		-1		-1
+3 Town	fl	9	15	15	HC_WL104	334		-1		-1		-1
+3 Town	fl	9	16	16	wr_walkway	335		-1		-1		-1
+3 Town	fl	9	17	17	SMTH_WR120	99		-1		-1		-1
+3 Town	fl	9	18	18	SMTH_WR123	99		-1		-1		-1
+3 Town	fl	9	19	19	SMTH_WR121	99		-1		-1		-1
+3 Town	fl	9	20	20	SMTH_WR126	382		-1		-1		-1
+3 Town	fl	9	21	21	SMTH_WR121	391		-1		-1		-1
+3 Town	fl	9	22	22	SMTH_WL122	390		-1		-1		-1
+3 Town	fl	9	23	23	wl_walkway	389		-1		-1		-1
+3 Town	fl	9	24	24	wl_walkway	99		-1		-1		-1
+3 Town	fl	9	26	26	wl_walkway	380		-1		-1		-1
+3 Town	fl	9	28	28	T3_WR	380		-1		-1		-1
+3 Town	fl	9	31	31	T3_WR	381		-1		-1		-1
+3 Town	fl	9	32	32	T3_WBR	381		-1		-1		-1
+3 Town	fl	9	34	35	T3_WL	387		-1		-1		-1
+3 Town	fl	9	38	38	T3_WL	386		-1		-1		-1
+3 Town	fl	9	40	40	T3_grnd01	386	T3_grnd02	-1		-1		-1
+3 Town	wbl	10	0	0	T3_grnd01	540	T3_grnd02	-1		-1		-1
+3 Town	wl	10	1	1	T3_grnd01	541	T3_grnd02	-1		-1		-1
+3 Town	wr	10	4	4	T3_ASH_13_17	542		-1		-1		-1
+3 Town	wr	10	2	2	T3_ASH_13_24	543		-1		-1		-1
+3 Town	wl	10	2	2	T3_ASH_13_43	544		-1		-1		-1
+3 Town	wbl	10	1	1	T3_ASH_13_45	545		-1		-1		-1
+3 Town	wl	10	4	4	T3_ASH_13_19	546		-1		-1		-1
+3 Town	fl	10	41	41	T3_ASH_13_35	281		-1		-1		-1
+3 Town	wr	12	0	0	T3_ASH_13_21	547		-1		-1		-1
+3 Town	wl	12	3	3	T3_ASH_13_37	548		-1		-1		-1
+3 Town	wr	12	1	1	T3_ASH_13_30	549		-1		-1		-1
+3 Town	wr	12	6	6	AK_WR1301	550		-1		-1		-1
+3 Town	wr	12	1	1	AK_WL1302	551		-1		-1		-1
+3 Town	wl	12	0	0	G_WR	552		-1		-1		-1
+3 Town	fl	12	22	22	G_WL	280		-1		-1		-1
+3 Town	fl	12	28	28	G_WTLL	280		-1		-1		-1
+3 Town	fl	12	32	32	G_WTLL	280		-1		-1		-1
+3 Town	fl	12	20	21	G_WBR	381		-1		-1		-1
+3 Town	fl	12	23	24	G_WTR	381		-1		-1		-1
+3 Town	fl	12	25	25	G_WBL	383		-1		-1		-1
+3 Town	fl	12	11	11	Waypoint	380		-1		-1		-1
+3 Town	fl	12	18	18	River_A	380	River_B	-1	River_C	-1		-1
+3 Town	fl	12	29	29	A3 brdge end 4 33	533		534		-1		-1
+3 Town	fl	12	13	15	A3 brdge end 4 36	533		534		-1		-1
+3 Town	fl	12	7	9	A3 brdge end 4 38	533		534		-1		-1
+3 Town	fl	13	17	17	A3 brdge end 4 39	558		-1		-1		-1
+3 Town	fl	13	24	24	A3 brdge end 4 34	559		-1		-1		-1
+3 Town	fl	13	43	43	River_A	560	River_B	-1	River_C	-1		-1
+3 Town	fl	13	45	45	River_A	561	River_B	-1	River_C	-1		-1
+3 Town	fl	13	19	19	bridgeLt	562		-1		-1		-1
+3 Town	fl	13	35	35	bridgeLt	563		-1		-1		-1
+3 Town	fl	13	21	21	bridgeLt	564		-1		-1		-1
+3 Town	fl	13	37	37	bridgeLb	565		-1		-1		-1
+3 Town	fl	13	30	30	bridgeLb	566		-1		-1		-1
+3 Town	wr	13	1	1	bridgeLb	556		-1		-1		-1
+3 Town	wl	13	2	2	River_A	557	River_B	-1	River_C	-1		-1
+3 Town	wr	14	6	-1	RB_WL _T	80		-1		-1		-1
+3 Town	wl	14	4	-1	RB_WL _T	81		-1		-1		-1
+3 Town	wtlr	14	3	-1	RB_WL _T	84		-1		-1		-1
+3 Town	wtll	14	3	-1	RB_WR_T	84		-1		-1		-1
+3 Town	wbr	14	3	-1	RB_WBR_TB	85		-1		-1		-1
+3 Town	wtr	14	3	-1	RB_WBR_BW	83		-1		-1		-1
+3 Town	wbl	14	3	-1	RB_WTR_X	82		-1		-1		-1
+3 Jungle	fl	0	44	44	RB_WBL_X	307		-1		-1		-1
+3 Jungle	fl	4	18	18	RB_WBL_X	520		521		522		-1
+3 Jungle	fl	4	33	33	RB_WL_B	491		-1		-1		-1
+3 Jungle	fl	4	36	36	RB_WR_B	492		-1		-1		-1
+3 Jungle	fl	4	38	38	tree01	493	tree02	-1	tree03	-1	tree04	-1
+3 Jungle	fl	4	39	39	tree01	494	tree02	-1	tree03	-1	tree04	-1
+3 Jungle	fl	4	34	35	tree01	495	tree02	-1	tree03	-1	tree04	-1
+3 Jungle	fl	4	40	40	tree01	520	tree02	521	tree03	522	tree04	-1
+3 Jungle	fl	4	37	37	tree01	520	tree02	521	tree03	522	tree04	-1
+3 Jungle	fl	4	42	42	RB_WTLL_TW	568		-1		-1		-1
+3 Jungle	fl	4	46	46	RB_WL_B	568		-1		-1		-1
+3 Jungle	fl	4	50	50	RB_WL_B	568		-1		-1		-1
+3 Jungle	fl	4	43	43	RB_WL_B	569		-1		-1		-1
+3 Jungle	fl	4	47	47	RB_WL _T	569		-1		-1		-1
+3 Jungle	fl	4	51	51	RB_WL_B	569		-1		-1		-1
+3 Jungle	fl	10	0	0	RB_WL_B	520		521		522		-1
+3 Jungle	fl	10	37	37	RB_WL_B	523		-1		-1		-1
+3 Jungle	fl	10	41	41	RB_WL_B	523		-1		-1		-1
+3 Jungle	fl	10	45	45	RB_WTR_X	523		-1		-1		-1
+3 Jungle	fl	10	46	48	RB_WL _T	524		-1		-1		-1
+3 Jungle	fl	10	49	49	RB_WL _T	526		-1		-1		-1
+3 Jungle	fl	10	18	18	RB_WL _T	527		-1		-1		-1
+3 Jungle	fl	10	4	4	RB_WL _T	528		-1		-1		-1
+3 Jungle	fl	10	42	42	RB_WTLL_TW	530		-1		-1		-1
+3 Jungle	fl	10	56	56	RB_WTLL_TW	530		-1		-1		-1
+3 Jungle	fl	10	59	59	RB_WTLL_TB	531		-1		-1		-1
+3 Jungle	fl	10	1	3	RB_WTLL_TB	532		-1		-1		-1
+3 Jungle	wr	10	0	7	RB_WR_B	472		473		474		475
+3 Jungle	wl	10	0	7	RB_WR_B	472		473		474		475
+3 Jungle	wl	10	13	13	RB_WR_B	472		473		474		475
+3 Jungle	wtr	10	0	2	RB_WL_B	472		473		474		475
+3 Jungle	wbl	10	0	2	RB_WL_B	472		473		474		475
+3 Jungle	fl	11	42	42	RB_WBL_X	536		-1		-1		-1
+3 Jungle	fl	11	31	31	RB_WTR_X	531		-1		-1		-1
+3 Jungle	fl	11	35	35	RB_WTR	531		-1		-1		-1
+3 Jungle	fl	11	39	39	RB_WR_T	531		-1		-1		-1
+3 Jungle	fl	11	42	42	RB_WBL	523		-1		-1		-1
+3 Jungle	fl	11	47	47	River_A	531	River_B	-1	River_C	-1		-1
+3 Jungle	fl	11	51	51	RB_WL _T	531		-1		-1		-1
+3 Jungle	fl	11	55	55	RB_WL _T	531		-1		-1		-1
+3 Jungle	fl	11	59	59	RB_WL _T	531		-1		-1		-1
+3 Jungle	fl	11	20	20	RB_WTLL_TW	528		-1		-1		-1
+3 Jungle	fl	11	3	3	RB_WTLL_TW	523		-1		-1		-1
+3 Jungle	fl	11	7	7	RB_WR_B	523		-1		-1		-1
+3 Jungle	fl	11	11	11	RB_WR_B	523		-1		-1		-1
+3 Jungle	fl	11	15	15	RB_WL_B	523		-1		-1		-1
+3 Jungle	fl	12	27	27	RB_WBL_X	536		-1		-1		-1
+3 Jungle	fl	12	44	44	RB_WBL_X	536		-1		-1		-1
+3 Jungle	fl	12	49	49	RB_WBR_TB	537		-1		-1		-1
+3 Jungle	fl	12	52	52	RB_WR_T	537		-1		-1		-1
+3 Jungle	fl	12	0	1	RB_WR_T	532		-1		-1		-1
+3 Jungle	fl	12	5	5	RB_WR_T	532		-1		-1		-1
+3 Jungle	fl	12	50	50	RB_WBL	532		-1		-1		-1
+3 Jungle	fl	12	56	56	River_A	531	River_B	-1	River_C	-1		-1
+3 Jungle	fl	12	60	60	RB_WL _T	531		-1		-1		-1
+3 Jungle	fl	12	24	24	S Edwn in Twn	530		-1		-1		-1
+3 Jungle	fl	12	51	51	bridgeLt	528		-1		-1		-1
+3 Jungle	fl	12	6	6	bridgeLt	529		-1		-1		-1
+3 Jungle	fl	12	29	31	bridgeLt	524		-1		-1		-1
+3 Jungle	fl	12	28	28	bridgeLb	525		-1		-1		-1
+3 Jungle	fl	12	2	2	bridgeLb	520		521		522		-1
+3 Jungle	fl	12	10	10	bridgeLb	523		-1		-1		-1
+3 Jungle	fl	12	14	14	bridgeRb	523		-1		-1		-1
+3 Jungle	fl	12	48	48	bridgeRb	523		-1		-1		-1
+3 Jungle	fl	13	13	13	bridgeRb	536		-1		-1		-1
+3 Jungle	fl	13	28	28	bridgeRb	536		-1		-1		-1
+3 Jungle	fl	13	31	34	bridgeRb	532		-1		-1		-1
+3 Jungle	fl	13	47	47	bridgeRb	532		-1		-1		-1
+3 Jungle	fl	13	54	54	bridgeRt	531		-1		-1		-1
+3 Jungle	fl	13	10	10	bridgeRt	530		-1		-1		-1
+3 Jungle	fl	13	27	27	bridgeRt	530		-1		-1		-1
+3 Jungle	fl	13	17	17	bridgeRt	526		-1		-1		-1
+3 Jungle	fl	13	28	30	bridgeRt	524		-1		-1		-1
+3 Jungle	fl	13	53	53	bridgeRt	524		-1		-1		-1
+3 Jungle	fl	13	15	16	G_WR	524		-1		-1		-1
+3 Jungle	fl	13	14	14	G_WL	525		-1		-1		-1
+3 Jungle	fl	13	0	8	G_WL	520		521		522		-1
+3 Jungle	fl	13	61	61	G_wrd_a	523		-1		-1		-1
+3 Jungle	fl	14	60	60	G_wld_a	223		-1		-1		-1
+3 Jungle	fl	14	18	18	G_wrd_b	568		-1		-1		-1
+3 Jungle	fl	14	26	26	G_wld_b	568		-1		-1		-1
+3 Jungle	fl	14	28	28	G_wrd_a	568		-1		-1		-1
+3 Jungle	fl	14	19	19	G_wld_a	569		-1		-1		-1
+3 Jungle	fl	14	27	27	G_WTLL	569		-1		-1		-1
+3 Jungle	fl	14	29	29	G_WTLL	569		-1		-1		-1
+3 Jungle	fl	14	2	2	G_WBR	571		-1		-1		-1
+3 Jungle	fl	14	4	4	G_WTR	571		-1		-1		-1
+3 Jungle	fl	14	6	6	G_WBL	571		-1		-1		-1
+3 Jungle	fl	14	8	8	G_WBR	571		-1		-1		-1
+3 Jungle	fl	14	10	10	River_A	571	River_B	-1	River_C	-1		-1
+3 Jungle	fl	14	12	12	wl_walkway	571		-1		-1		-1
+3 Jungle	fl	14	3	3	wl_walkway	570		-1		-1		-1
+3 Jungle	fl	14	5	5	wl_walkway	570		-1		-1		-1
+3 Jungle	fl	14	7	7	wl_walkway	570		-1		-1		-1
+3 Jungle	fl	14	9	9	wl_walkway	570		-1		-1		-1
+3 Jungle	fl	14	11	11	wl_walkway	570		-1		-1		-1
+3 Jungle	fl	14	13	13	T3_WBL	570		-1		-1		-1
+3 Jungle	wr	14	0	24	T3_WR	80		-1		-1		-1
+3 Jungle	wl	14	0	18	T3_WR	81		-1		-1		-1
+3 Jungle	wl	14	20	24	T3_WBR	81		-1		-1		-1
+3 Jungle	wr	14	25	25	T3_WL	88		-1		-1		-1
+3 Jungle	wl	14	26	26	T3_WL	91		-1		-1		-1
+3 Jungle	wr	14	26	26	DungnEnt_wr151	89		-1		-1		-1
+3 Jungle	wl	14	25	25	DungnEnt_wl150	92		-1		-1		-1
+3 Jungle	wr	14	27	27	River_A	88	River_B	-1	River_C	-1		-1
+3 Jungle	wl	14	27	27	River_A	91	River_B	-1	River_C	-1		-1
+3 Jungle	wtlr	14	-1	-1	River_A	84	River_B	-1	River_C	-1		-1
+3 Jungle	wtll	14	-1	-1	River_A	84	River_B	-1	River_C	-1		-1
+3 Jungle	wbr	14	-1	-1	River_A	85	River_B	-1	River_C	-1		-1
+3 Jungle	wtr	14	-1	-1	River_A	83	River_B	-1	River_C	-1		-1
+3 Jungle	wbl	14	-1	-1	River_A	82	River_B	-1	River_C	-1		-1
+3 Jungle	co	14	-1	-1	River_A	85	River_B	-1	River_C	-1		-1
+3 Jungle	fl	15	49	57	River_A	520	River_B	521	River_C	522		-1
+3 Jungle	fl	15	36	36	River_A	280	River_B	-1	River_C	-1		-1
+3 Jungle	fl	15	38	38	River_A	280	River_B	-1	River_C	-1		-1
+3 Jungle	fl	15	40	40	act3 pyghut01	280		-1		-1		-1
+3 Jungle	fl	15	42	42	act3 pyghut02	280		-1		-1		-1
+3 Jungle	fl	15	33	33	GidbinnHolder	280		-1		-1		-1
+3 Jungle	fl	15	29	29	bridgeRb	280		-1		-1		-1
+3 Jungle	fl	15	22	22	bridgeRt	385		-1		-1		-1
+3 Jungle	fl	15	23	23	bridgeLt	381		-1		-1		-1
+3 Jungle	fl	15	25	25	bridgeLt	381		-1		-1		-1
+3 Jungle	fl	15	26	26	bridgeLb	383		-1		-1		-1
+3 Jungle	fl	15	20	20	bridgeLb	380		-1		-1		-1
+3 Jungle	fl	15	14	14	logbrdgeR	380		-1		-1		-1
+3 Jungle	wr	15	1	1	RB_WL _T	597		-1		-1		-1
+3 Jungle	wl	15	0	0	RB_WL_B	598		-1		-1		-1
+3 Jungle	fl	15	30	32	RB_WR_T	520		521		522		-1
+3 Jungle	fl	15	3	3	RB_WR_B	520		521		522		-1
+3 Jungle	fl	15	9	9	logbrdgeL	520		521		522		-1
+3 Jungle	fl	15	15	15	logbrdgeL	520		521		522		-1
+3 Jungle	fl	15	21	21	Spider_Lair_2204	520		521		522		-1
+3 Jungle	fl	15	34	34	RB_WTLL_TW	520		521		522		-1
+3 Jungle	fl	15	39	39	RB_WBL_X	520		521		522		-1
+3 Jungle	fl	15	41	41	RB_WBR_TB	520		521		522		-1
+3 Jungle	fl	15	43	43	RB_WR_T	520		521		522		-1
+3 Jungle	fl	15	35	35	RB_WL _T	520		521		522		-1
+3 Jungle	fl	15	27	27	RB_WL _T	520		521		522		-1
+3 Jungle	wbr	16	0	0	RB_WL _T	516		-1		-1		-1
+3 Jungle	wbr	16	1	1	River_A	517	River_B	-1	River_C	-1		-1
+3 Jungle	fl	16	44	44	River_A	478	River_B	-1	River_C	-1		-1
+3 Jungle	fl	16	24	25	River_A	571	River_B	-1	River_C	-1		-1
+3 Jungle	fl	16	28	29	Act3_SL_WR A	570		-1		-1		-1
+3 Jungle	fl	16	34	34	Act3_SL_WL A	568		-1		-1		-1
+3 Jungle	fl	16	36	36	Act3_SL_WBL	568		-1		-1		-1
+3 Jungle	fl	16	35	35	Act3_SL_WTR	569		-1		-1		-1
+3 Jungle	fl	16	37	37	Act3_SL_WTLL	569		-1		-1		-1
+3 Jungle	fl	16	6	7	Act3_SL_WR A	572		-1		-1		-1
+3 Jungle	fl	16	10	10	Act3_SL_WL A	523		-1		-1		-1
+3 Jungle	fl	16	11	11	Act3_SL_WTLL	531		-1		-1		-1
+3 Jungle	fl	16	16	16	Act3_SL_WTLL	524		-1		-1		-1
+3 Jungle	fl	16	18	18	Act3_SL_WBR	532		-1		-1		-1
+3 Jungle	fl	16	17	17	Act3_SL_WTR	573		-1		-1		-1
+3 Jungle	fl	16	19	19	Act3_SL_WBL	573		-1		-1		-1
+3 Jungle	fl	17	3	3	Act3_SL_WBL	375		-1		-1		-1
+3 Jungle	fl	18	15	15	Act3_SL_WR A	536		-1		-1		-1
+3 Jungle	fl	18	12	12	Act3_SL_WL A	530		-1		-1		-1
+3 Jungle	fl	18	19	19	Act3_SL_WTLL	526		-1		-1		-1
+3 Jungle	fl	18	17	18	Act3_SL_WTLL	524		-1		-1		-1
+3 Jungle	fl	18	1	1	Act3_SL_WBR	523		-1		-1		-1
+3 Jungle	fl	18	4	4	Act3_SL_WTR	523		-1		-1		-1
+3 Jungle	fl	18	7	7	Act3_SL_WBL	523		-1		-1		-1
+3 Jungle	fl	18	16	16	Act3_SL_WBR	520		521		522		-1
+3 Jungle	fl	18	5	5	Act3_SL_WRE A	520		521		522		-1
+3 Jungle	fl	18	2	2	Act3_SL_WRE B	520		521		522		-1
+3 Spider	wr	0	0	9	WRE A	600		-1		-1		-1
+3 Spider	wl	0	0	9	WRE B	601		-1		-1		-1
+3 Spider	wr	0	10	10	WLE A	602		-1		-1		-1
+3 Spider	wl	0	10	10	WLE B	603		-1		-1		-1
+3 Spider	wr	0	11	11	Waypoint	604		-1		-1		-1
+3 Spider	wr	0	12	-1	Waypoint	600		-1		-1		-1
+3 Spider	wl	0	12	-1	WRE A	601		-1		-1		-1
+3 Spider	wtlr	0	-1	-1	WRE B	604		-1		-1		-1
+3 Spider	wtll	0	-1	-1	WRE A	604		-1		-1		-1
+3 Spider	wbr	0	-1	-1	WRE B	605		-1		-1		-1
+3 Spider	wtr	0	-1	-1	WLE A	603		-1		-1		-1
+3 Spider	wbl	0	-1	-1	WLE B	602		-1		-1		-1
+3 Spider	co	0	-1	-1	WRE A	602		-1		-1		-1
+3 Spider	wr	1	-1	-1	WRE B	600		-1		-1		-1
+3 Spider	wl	1	-1	-1	WLE A	601		-1		-1		-1
+3 Spider	wtlr	1	-1	-1	WLE B	604		-1		-1		-1
+3 Spider	wtll	1	-1	-1	WRE A	604		-1		-1		-1
+3 Spider	wbr	1	-1	-1	WRE B	605		-1		-1		-1
+3 Spider	wtr	1	-1	-1	tree01	603	tree02	-1	tree03	-1	tree04	-1
+3 Spider	wbl	1	-1	-1	tree01	602	tree02	-1	tree03	-1	tree04	-1
+3 Spider	co	1	-1	-1	tree01	605	tree02	-1	tree03	-1	tree04	-1
+3 Spider	wre	1	0	0	tree01	610	tree02	-1	tree03	-1	tree04	-1
+3 Spider	wre	1	1	1	tree01	611	tree02	-1	tree03	-1	tree04	-1
+3 Kurast	wre	0	0	0	tree01	30	tree02	-1	tree03	-1	tree04	-1
+3 Kurast	wre	0	1	1	WR A	31	WR B	-1		-1		-1
+3 Kurast	wle	0	0	0	WL A	32	WL B	-1		-1		-1
+3 Kurast	wle	0	1	1	WTLL	33		-1		-1		-1
+3 Kurast	fl	0	44	44	WTLL	307		-1		-1		-1
+3 Kurast	fl	46	25	25	WBR	307		-1		-1		-1
+3 Kurast	wre	1	0	0	WTR	30		-1		-1		-1
+3 Kurast	wre	1	1	1	WBL	31		-1		-1		-1
+3 Kurast	wre	1	4	4	WR A	30	WR B	-1		-1		-1
+3 Kurast	wre	1	5	5	WL A	31	WL B	-1		-1		-1
+3 Kurast	wle	1	4	4	WTLL	32		-1		-1		-1
+3 Kurast	wle	1	5	5	WTLL	33		-1		-1		-1
+3 Kurast	wre	2	0	0	WBR	30		-1		-1		-1
+3 Kurast	wre	2	1	1	WTR	31		-1		-1		-1
+3 Kurast	wle	2	0	0	WBL	32		-1		-1		-1
+3 Kurast	wle	2	1	1	WRD 1	33		-1		-1		-1
+3 Kurast	wre	3	0	0	WLD 1	30		-1		-1		-1
+3 Kurast	wre	3	1	1	WR A	31	WR B	-1		-1		-1
+3 Kurast	wr	10	0	7	WL A	472	WL B	473		474		475
+3 Kurast	wl	10	0	7	WTLL	472		473		474		475
+3 Kurast	wl	10	13	13	WTLL	472		473		474		475
+3 Kurast	wtr	10	0	2	WBR	472		473		474		475
+3 Kurast	wbl	10	0	2	WTR	472		473		474		475
+3 Kurast	wl	10	30	30	WBL	472		473		474		475
+3 Kurast	wr	20	-1	-1	Kurast arch wr	20		38		-1		-1
+3 Kurast	wl	20	-1	-1	Kurast arch wr	21		39		-1		-1
+3 Kurast	wtlr	20	-1	-1	Kurast arch wl	24		-1		-1		-1
+3 Kurast	wtll	20	-1	-1	Kurast arch wbl	24		-1		-1		-1
+3 Kurast	wbr	20	-1	-1	Kurast arch wtr	25		-1		-1		-1
+3 Kurast	wtr	20	-1	-1	Kurast arch wtll	23		-1		-1		-1
+3 Kurast	wbl	20	-1	-1	WR A	22	WR B	-1		-1		-1
+3 Kurast	wr	20	-1	-1	WL A	20	WL B	38		-1		-1
+3 Kurast	wl	20	-1	-1	WTLL	21		39		-1		-1
+3 Kurast	wtlr	20	-1	-1	WTLL	24		-1		-1		-1
+3 Kurast	wtll	20	-1	-1	WBR	24		-1		-1		-1
+3 Kurast	wbr	20	-1	-1	WTR	25		-1		-1		-1
+3 Kurast	wtr	20	-1	-1	WBL	23		-1		-1		-1
+3 Kurast	wbl	20	-1	-1	WR A	22	WR B	-1		-1		-1
+3 Kurast	wrd	20	0	0	WL A	34	WL B	-1		-1		-1
+3 Kurast	wld	20	0	0	WTLL	35		-1		-1		-1
+3 Kurast	wr	21	-1	-1	WTLL	20		38		-1		-1
+3 Kurast	wl	21	-1	-1	WBR	21		39		-1		-1
+3 Kurast	wtlr	21	-1	-1	WTR	24		-1		-1		-1
+3 Kurast	wtll	21	-1	-1	WBL	24		-1		-1		-1
+3 Kurast	wbr	21	-1	-1	WRD 1	25		-1		-1		-1
+3 Kurast	wtr	21	-1	-1	WLD 1	23		-1		-1		-1
+3 Kurast	wbl	21	-1	-1	Kurast arch wr	22		-1		-1		-1
+3 Kurast	wr	22	0	0	Kurast arch wl	672		-1		-1		-1
+3 Kurast	wr	22	2	2	Kurast arch wbl	672		-1		-1		-1
+3 Kurast	wl	22	2	2	Kurast arch wtr	673		-1		-1		-1
+3 Kurast	wbl	22	2	2	Kurast arch wtll	674		-1		-1		-1
+3 Kurast	wtr	22	2	2	WR A	675	WR B	-1		-1		-1
+3 Kurast	wtll	22	2	2	WL A	676	WL B	-1		-1		-1
+3 Kurast	wr	22	-1	-1	A3 Ht wr 27	20		38		-1		-1
+3 Kurast	wl	22	-1	-1	A3 Ht wr 27	21		39		-1		-1
+3 Kurast	wtlr	22	-1	-1	A3 Ht wl 27	24		-1		-1		-1
+3 Kurast	wtll	22	-1	-1	A3 Ht wl 27	24		-1		-1		-1
+3 Kurast	wbr	22	-1	-1	A3 Ht wtll 27	25		-1		-1		-1
+3 Kurast	wtr	22	-1	-1	A3 Ht wtr 27	23		-1		-1		-1
+3 Kurast	wbl	22	-1	-1	A3 Ht wbl 27	22		-1		-1		-1
+3 Kurast	wr	24	-1	-1	A3 Ht wbr 27	20		38		-1		-1
+3 Kurast	wl	24	-1	-1	A3 Ht wl 27	21		39		-1		-1
+3 Kurast	wtlr	24	-1	-1	A3 Ht wr 27 1	24		-1		-1		-1
+3 Kurast	wtll	24	-1	-1	A3 Ht rd 27 0/1	24		-1		-1		-1
+3 Kurast	wbr	24	-1	-1	A3 Ht ld 27 0/1	25		-1		-1		-1
+3 Kurast	wtr	24	-1	-1	A3 Ht wl 27 5	23		-1		-1		-1
+3 Kurast	wbl	24	-1	-1	A3 Ht wl 27 6	22		-1		-1		-1
+3 Kurast	wrd	24	-1	-1	A3 Ht wr 27 5/7	34		-1		-1		-1
+3 Kurast	wld	24	-1	-1	A3 Ht wr 27 6	35		-1		-1		-1
+3 Kurast	wr	25	2	2	A3 Ht wr 27 5/7	672		-1		-1		-1
+3 Kurast	wl	25	2	2	A3 Ht wtll 27 1	673		-1		-1		-1
+3 Kurast	wbl	25	2	2	A3 Ht wtll 27 2	674		-1		-1		-1
+3 Kurast	wtr	25	2	2	A3 Khts wr28 0	675		-1		-1		-1
+3 Kurast	wtll	25	2	2	A3 Khts wr28 1	676		-1		-1		-1
+3 Kurast	wr	26	2	-1	A3 Khts wr28 1	20		38		-1		-1
+3 Kurast	wl	26	2	-1	A3 Khts wr28 0	21		39		-1		-1
+3 Kurast	wr	27	0	0	A3 Khts wr28 1	780		-1		-1		-1
+3 Kurast	wr	27	3	8	A3 Khts wl28 0	780		-1		-1		-1
+3 Kurast	wl	27	0	0	A3 Khts wl28 1	781		-1		-1		-1
+3 Kurast	wl	27	3	8	A3 Khts wl28 1	781		-1		-1		-1
+3 Kurast	wtll	27	0	0	A3 Khts wl28 0	782		-1		-1		-1
+3 Kurast	wtr	27	0	0	A3 Khts wl28 1	783		-1		-1		-1
+3 Kurast	wbl	27	0	0	A3 Khts wtll28 0	784		-1		-1		-1
+3 Kurast	wbr	27	0	0	A3XX Khts wbr	785		-1		-1		-1
+3 Kurast	wl	27	1	1	A3 Khts wtr28 0	786		-1		-1		-1
+3 Kurast	wr	27	1	1	A3 Khts wbl28 0	788		-1		-1		-1
+3 Kurast	wrd	27	0	1	Act3_TRC_wr	795		-1		-1		-1
+3 Kurast	wld	27	0	2	Act3_TRC_wl	796		-1		-1		-1
+3 Kurast	wl	27	5	5	Act3_TRC_wtll	787		-1		-1		-1
+3 Kurast	wl	27	6	6	Act3_TRC_wtll	792		-1		-1		-1
+3 Kurast	wr	27	5	5	Act3_TRC_wbr	789		-1		-1		-1
+3 Kurast	wr	27	6	6	Act3_TRC_wtr	793		-1		-1		-1
+3 Kurast	wr	27	7	7	Act3_TRC_wbl	789		-1		-1		-1
+3 Kurast	wtll	27	0	0	River_A	797	River_B	-1	River_C	-1		-1
+3 Kurast	wtll	27	0	0	River_A	798	River_B	-1	River_C	-1		-1
+3 Kurast	wr	28	0	0	River_A	712	River_B	-1	River_C	-1		-1
+3 Kurast	wr	28	1	1	River_A	711	River_B	-1	River_C	-1		-1
+3 Kurast	wr	28	2	2	A3_trc_wbr	711		-1		-1		-1
+3 Kurast	wr	28	4	6	A3_trc_wbr	712		-1		-1		-1
+3 Kurast	wr	28	3	3	A3_trc_wbl	711		-1		-1		-1
+3 Kurast	wl	28	0	0	A3_trc_wbl	710		-1		-1		-1
+3 Kurast	wl	28	1	1	A3_trc_wbl	709		-1		-1		-1
+3 Kurast	wl	28	2	2	A3_trc_wtr	709		-1		-1		-1
+3 Kurast	wl	28	4	6	A3_trc_wtr	710		-1		-1		-1
+3 Kurast	wl	28	3	3	A3_trc_wr	709		-1		-1		-1
+3 Kurast	wtll	28	0	0	A3_trc_wr	717		-1		-1		-1
+3 Kurast	wbr	28	0	0	A3_trc_wl	708		-1		-1		-1
+3 Kurast	wtr	28	0	0	A3_trc_wl	714		-1		-1		-1
+3 Kurast	wbl	28	0	0	A3_trc_wtll	713		-1		-1		-1
+3 Kurast	wr	30	-1	-1	A3_trc_wrstr01	620		-1		-1		-1
+3 Kurast	wl	30	-1	-1	A3_trc_wrstr02	621		-1		-1		-1
+3 Kurast	wtlr	30	-1	-1	A3_trc_wrstr03	624		-1		-1		-1
+3 Kurast	wtll	30	-1	-1	A3_trc_wlstr01	624		-1		-1		-1
+3 Kurast	wbr	30	-1	-1	A3_trc_wlstr02	625		-1		-1		-1
+3 Kurast	wtr	30	-1	-1	A3_trc_wlstr03	623		-1		-1		-1
+3 Kurast	wbl	30	-1	-1	A3_trc_wbr	622		-1		-1		-1
+3 Kurast	fl	29	-1	-1	A3_trc_wbl	520		521		522		-1
+3 Kurast	fl	4	53	55	A3_trc_wtr	520		521		522		-1
+3 Kurast	fl	4	59	61	A3_trc_wr	520		521		522		-1
+3 Kurast	fl	15	49	57	A3_trc_wl	520		521		522		-1
+3 Kurast	fl	30	3	3	A3_trc_wtll	660		-1		-1		-1
+3 Kurast	fl	30	6	6	A3_trc_wbr	660		-1		-1		-1
+3 Kurast	fl	30	1	1	A3_trc_wbl	661		-1		-1		-1
+3 Kurast	fl	30	7	7	A3_trc_wtr	661		-1		-1		-1
+3 Kurast	fl	30	21	21	A3_trc_wr	661		-1		-1		-1
+3 Kurast	fl	30	8	8	A3_trc_wl	662		-1		-1		-1
+3 Kurast	fl	30	2	2	A3_trc_wtll	662		-1		-1		-1
+3 Kurast	fl	30	9	9	A3_trc_wrstr01	663		-1		-1		-1
+3 Kurast	fl	30	4	4	A3_trc_wrstr02	663		-1		-1		-1
+3 Kurast	fl	30	10	10	A3_trc_wrstr03	664		-1		-1		-1
+3 Kurast	fl	30	5	5	A3_trc_wlstr01	664		-1		-1		-1
+3 Kurast	fl	30	20	20	A3_trc_wlstr02	665		-1		-1		-1
+3 Kurast	fl	30	11	11	A3_trc_wlstr03	666		-1		-1		-1
+3 Kurast	fl	30	12	12	A3_trc_wrstr01	667		-1		-1		-1
+3 Kurast	fl	30	13	13	A3_trc_wrstr02	668		-1		-1		-1
+3 Kurast	fl	30	14	14	A3_trc_wrstr03	669		-1		-1		-1
+3 Kurast	fl	30	15	15	A3_trc_wlstr01	670		-1		-1		-1
+3 Kurast	fl	30	16	16	A3_trc_wlstr02	671		-1		-1		-1
+3 Kurast	fl	31	3	3	A3_trc_wlstr03	660		-1		-1		-1
+3 Kurast	fl	31	1	1	Act3_edge_wr	661		-1		-1		-1
+3 Kurast	fl	31	2	2	Act3_edge_wl	662		-1		-1		-1
+3 Kurast	fl	31	4	4	Act3_edge_wtll	663		-1		-1		-1
+3 Kurast	fl	31	5	5	Act3_edge_wtll	664		-1		-1		-1
+3 Kurast	fl	31	0	0	Act3_edge_wbr	665		-1		-1		-1
+3 Kurast	fl	31	19	19	Act3_edge_wtr	660		-1		-1		-1
+3 Kurast	fl	31	17	17	Act3_edge_wbl	661		-1		-1		-1
+3 Kurast	fl	31	18	18	A3_trc_wtll	662		-1		-1		-1
+3 Kurast	fl	31	20	20	A3_trc_wbl	663		-1		-1		-1
+3 Kurast	fl	31	21	21	A3_trc_wl	664		-1		-1		-1
+3 Kurast	fl	31	16	16	FTwr_marker	665		-1		-1		-1
+3 Kurast	fl	31	6	6	WBL_D1	666		-1		-1		-1
+3 Kurast	fl	31	7	7	WTR_D1	667		-1		-1		-1
+3 Kurast	fl	31	8	8	WR A	668		-1		-1		-1
+3 Kurast	fl	31	9	9	WL A	669		-1		-1		-1
+3 Kurast	fl	31	10	10	WTLL	670		-1		-1		-1
+3 Kurast	fl	31	11	11	WTLL	671		-1		-1		-1
+3 Kurast	fl	31	22	22	WBR	666		-1		-1		-1
+3 Kurast	fl	31	23	23	WTR_D1	667		-1		-1		-1
+3 Kurast	fl	31	24	24	WTR	668		-1		-1		-1
+3 Kurast	fl	31	25	25	WBL_D1	669		-1		-1		-1
+3 Kurast	fl	31	26	26	WBL	670		-1		-1		-1
+3 Kurast	fl	31	27	27	Act3_edge_wr	671		-1		-1		-1
+3 Kurast	wr	31	-1	-1	Act3_edge_wr	640		-1		-1		-1
+3 Kurast	wl	31	-1	-1	Act3_edge_wr	641		-1		-1		-1
+3 Kurast	wtlr	31	-1	-1	Act3_edge_wr	644		-1		-1		-1
+3 Kurast	wtll	31	-1	-1	Act3_edge_wr	644		-1		-1		-1
+3 Kurast	wbr	31	-1	-1	Act3_edge_wllong	645		-1		-1		-1
+3 Kurast	wtr	31	-1	-1	Act3_edge_wl	643		-1		-1		-1
+3 Kurast	wbl	31	-1	-1	Act3_edge_wl	642		-1		-1		-1
+3 Kurast	fl	32	0	0	Act3_edge_wl	665		-1		-1		-1
+3 Kurast	fl	32	1	1	Act3_edge_wtr	661		-1		-1		-1
+3 Kurast	fl	32	2	2	Act3_edge_wtr	664		-1		-1		-1
+3 Kurast	fl	32	3	3	Act3_edge_wbr	432		-1		-1		-1
+3 Kurast	wr	48	5	6	Act3_edge_wtll	292		-1		-1		-1
+3 Kurast	wl	48	5	6	Act3_hellgate_24	293		-1		-1		-1
+3 Kurast	wr	48	-1	-1	Act3_hellgate_21	20		-1		-1		-1
+3 Kurast	wl	48	-1	-1	Act3_hellgate_19	21		-1		-1		-1
+3 Kurast	wtlr	48	-1	-1	Act3_edge_wr	24		-1		-1		-1
+3 Kurast	wtll	48	-1	-1	Act3_edge_wl	24		-1		-1		-1
+3 Kurast	wbr	48	-1	-1	Act3_edge_wtll	25		-1		-1		-1
+3 Kurast	wtr	48	1	1	Act3_edge_wtll	293		-1		-1		-1
+3 Kurast	wtr	48	-1	-1	Act3_edge_wbr	23		-1		-1		-1
+3 Kurast	wbl	48	0	1	Act3_edge_wtr	292		-1		-1		-1
+3 Kurast	wbl	48	-1	-1	Act3_edge_wbl	22		-1		-1		-1
+3 Kurast	fl	48	0	0	Act3_edge_wrstr	640		-1		-1		-1
+3 Kurast	fl	48	2	2	Act3_edge_wrstr	640		-1		-1		-1
+3 Kurast	fl	48	6	6	Act3_edge_wrstr	640		-1		-1		-1
+3 Kurast	fl	48	8	8	Act3_edge_wrstr	640		-1		-1		-1
+3 Kurast	fl	48	12	12	Act3_edge_wlstr	640		-1		-1		-1
+3 Kurast	fl	48	1	1	Act3_edge_wlstr	647		-1		-1		-1
+3 Kurast	fl	48	9	9	Act3_edge_wlstr	641		-1		-1		-1
+3 Kurast	fl	48	11	11	Act3_edge_wlstr	641		-1		-1		-1
+3 Kurast	fl	48	13	13	Act3_edge_wr	641		-1		-1		-1
+3 Kurast	fl	48	3	3	Act3_edge_wr	643		-1		-1		-1
+3 Kurast	fl	48	20	20	Act3_edge_wr	643		-1		-1		-1
+3 Kurast	fl	48	23	23	Act3_edge_wl	645		-1		-1		-1
+3 Kurast	fl	48	5	5	Act3_edge_wl	644		-1		-1		-1
+3 Kurast	fl	48	24	24	Act3_edge_wl	656		-1		-1		-1
+3 Kurast	fl	48	21	21	Act3_edge_wbl	657		-1		-1		-1
+3 Kurast	fl	48	19	19	Act3_edge_wbl	658		-1		-1		-1
+3 Kurast	wr	47	-1	-1	Act3_edge_wbl	640		-1		-1		-1
+3 Kurast	wl	47	-1	-1	Act3_edge_wtr	641		-1		-1		-1
+3 Kurast	wtlr	47	-1	-1	Act3_edge_wtr	644		-1		-1		-1
+3 Kurast	wtll	47	-1	-1	Act3_edge_wtr	644		-1		-1		-1
+3 Kurast	wbr	47	-1	-1	Act3_circlstr_33	645		-1		-1		-1
+3 Kurast	wtr	47	-1	-1	Act3_circlstr_34	643		-1		-1		-1
+3 Kurast	wbl	47	-1	-1	Act3_circlstr_36	642		-1		-1		-1
+3 Kurast	fl	47	6	8	Act3_edge_wtr	695		-1		-1		-1
+3 Kurast	fl	47	22	24	Act3_edge_wbr	695		-1		-1		-1
+3 Kurast	fl	47	12	13	Act3_edge_wbr	695		-1		-1		-1
+3 Kurast	fl	47	28	29	Act3_edge_wbr	695		-1		-1		-1
+3 Kurast	fl	47	9	11	Act3_edge_wtll	696		-1		-1		-1
+3 Kurast	fl	47	25	27	Act3_edge_wtll	696		-1		-1		-1
+3 Kurast	fl	47	14	15	Act3_edge_wtll	696		-1		-1		-1
+3 Kurast	fl	47	30	31	3Sewer exit wr02	696		-1		-1		-1
+3 Kurast	fl	47	0	0	3S exit wr01	640		-1		-1		-1
+3 Kurast	fl	47	16	16	3S exit wl01	640		-1		-1		-1
+3 Kurast	fl	47	52	52	S3 exit wl02	640		-1		-1		-1
+3 Kurast	fl	47	1	1	3Sewer exit wr02	641		-1		-1		-1
+3 Kurast	fl	47	17	17	3S exit wr01	641		-1		-1		-1
+3 Kurast	fl	47	53	53	3S exit wl01	641		-1		-1		-1
+3 Kurast	fl	47	2	2	S3 exit wl02	642		-1		-1		-1
+3 Kurast	fl	47	18	18	3Sewer WR	642		-1		-1		-1
+3 Kurast	fl	47	54	54	3Sewer WL	642		-1		-1		-1
+3 Kurast	fl	47	3	3	3Sewer WTLL	643		-1		-1		-1
+3 Kurast	fl	47	19	19	3Sewer WTLL	643		-1		-1		-1
+3 Kurast	fl	47	32	32	3Sewer WBR	643		-1		-1		-1
+3 Kurast	fl	47	33	33	3Sewer WTR	655		-1		-1		-1
+3 Kurast	fl	47	34	34	3Sewer WBL	653		-1		-1		-1
+3 Kurast	fl	47	36	36	3Sewer exit wr02	654		-1		-1		-1
+3 Kurast	fl	47	55	55	3S exit wr01	643		-1		-1		-1
+3 Kurast	fl	47	4	4	3S exit wl01	645		-1		-1		-1
+3 Kurast	fl	47	20	20	S3 exit wl02	645		-1		-1		-1
+3 Kurast	fl	47	56	56	3Sewer Bridge	645		-1		-1		-1
+3 Kurast	fl	47	5	5	3Sewer Bridge	644		-1		-1		-1
+3 Kurast	fl	47	21	21	3Sewer Drain	644		-1		-1		-1
+3 Kurast	fl	47	57	57	Act3Dngn Shrtwall2	644		-1		-1		-1
+3 Sewer	wre	2	0	0	Act3Dngn Shrtwall1	291		-1		-1		-1
+3 Sewer	wre	2	1	1	G_WR	265		-1		-1		-1
+3 Sewer	wle	2	0	0	G_WL	393		-1		-1		-1
+3 Sewer	wle	2	1	1	G_WR	394		-1		-1		-1
+3 Sewer	wre	3	0	0	G_WL	291		-1		-1		-1
+3 Sewer	wre	3	1	1	G_WTLL	265		-1		-1		-1
+3 Sewer	wle	3	0	0	G_WTLL	393		-1		-1		-1
+3 Sewer	wle	3	1	1	G_WBR	394		-1		-1		-1
+3 Sewer	wr	45	-1	-1	G_WTR	283		-1		-1		-1
+3 Sewer	wl	45	-1	-1	G_WBL	284		-1		-1		-1
+3 Sewer	wtlr	45	-1	-1	Co	287		-1		-1		-1
+3 Sewer	wtll	45	-1	-1	WRD A	287		-1		-1		-1
+3 Sewer	wbr	45	-1	-1	WRD B	288		-1		-1		-1
+3 Sewer	wtr	45	-1	-1	WLD B	286		-1		-1		-1
+3 Sewer	wbl	45	-1	-1	WLD A	285		-1		-1		-1
+3 Sewer	wre	1	0	0	WRD A	291		-1		-1		-1
+3 Sewer	wre	1	1	1	WRD B	265		-1		-1		-1
+3 Sewer	wle	0	0	0	WLD B	393		-1		-1		-1
+3 Sewer	wle	0	1	1	WLD A	394		-1		-1		-1
+3 Sewer	fl	45	1	1	WR_door	290		-1		-1		-1
+3 Sewer	fl	45	3	3	WL_door	290		-1		-1		-1
+3 Sewer	fl	45	-1	-1	G_WR	289		-1		-1		-1
+3 Dungeon	wtr	0	0	0	G_WL	679		-1		-1		-1
+3 Dungeon	wbl	0	0	0	WTLL_DRR	678		-1		-1		-1
+3 Dungeon	wr	0	0	17	WTLL_DRL	80		-1		-1		-1
+3 Dungeon	wl	0	0	17	WTLL_DRR	81		-1		-1		-1
+3 Dungeon	wr	0	20	-1	WTLL_DRL	80		-1		-1		-1
+3 Dungeon	wl	0	20	-1	G_WBR	81		-1		-1		-1
+3 Dungeon	wtlr	0	-1	-1	G_WTR	84		-1		-1		-1
+3 Dungeon	wtll	0	-1	-1	G_WBL	84		-1		-1		-1
+3 Dungeon	wbr	0	-1	-1	WRE A	85		-1		-1		-1
+3 Dungeon	wtr	0	-1	-1	WRE B	83		-1		-1		-1
+3 Dungeon	wbl	0	-1	-1	FLE 0 T	82		-1		-1		-1
+3 Dungeon	co	0	-1	-1	FLE 1 R	90		-1		-1		-1
+3 Dungeon	wr	0	18	18	FLE 2 L	26		-1		-1		-1
+3 Dungeon	wr	0	19	19	FLE 3 B	27		-1		-1		-1
+3 Dungeon	wl	0	18	18	A3 P wtll	29		-1		-1		-1
+3 Dungeon	wl	0	19	19	A3 P wra	28		-1		-1		-1
+3 Dungeon	wr	1	0	0	A3 P wtr	26		-1		-1		-1
+3 Dungeon	wr	1	1	1	A3 P wla	27		-1		-1		-1
+3 Dungeon	wl	1	0	0	A3 P wlb	29		-1		-1		-1
+3 Dungeon	wl	1	1	1	A3 P wbl	28		-1		-1		-1
+3 Dungeon	wr	1	3	3	A3 P wrb	295		-1		-1		-1
+3 Dungeon	wl	1	3	3	A3 P wbr	296		-1		-1		-1
+3 Dungeon	wr	1	-1	-1	A3 P wtllx	80		-1		-1		-1
+3 Dungeon	wl	1	-1	-1	A3 P wtrx	81		-1		-1		-1
+3 Dungeon	wtlr	1	1	1	A3 P wblx	299		-1		-1		-1
+3 Dungeon	wtll	1	0	0	A3 P wbrx	298		-1		-1		-1
+3 Dungeon	wtlr	1	4	4	A3 P full	299		-1		-1		-1
+3 Dungeon	wtll	1	2	2	G_WRE 1	298		-1		-1		-1
+3 Dungeon	wbr	1	-1	-1	G_WRE 2	85		-1		-1		-1
+3 Dungeon	wtr	1	-1	-1	G_WLE 1	83		-1		-1		-1
+3 Dungeon	wbl	1	-1	-1	G_WLE 2	82		-1		-1		-1
+3 Dungeon	wre	1	0	0	G_WR	30		-1		-1		-1
+3 Dungeon	wre	1	1	1	G_WL	31		-1		-1		-1
+3 Dungeon	fl	1	0	0	G_WTLL	41		-1		-1		-1
+3 Dungeon	fl	1	1	1	G_WTLL	42		-1		-1		-1
+3 Dungeon	fl	1	2	2	G_WBR	40		-1		-1		-1
+3 Dungeon	fl	1	3	3	G_WTR	43		-1		-1		-1
+3 Dungeon	fl	2	0	0	G_WBL	680		-1		-1		-1
+3 Dungeon	fl	2	1	2	Mesa Strs 12 32	681		-1		-1		-1
+3 Dungeon	fl	2	3	3	Mesa Strs 12 33	682		-1		-1		-1
+3 Dungeon	fl	2	4	5	Mesa Strs 12 34	683		-1		-1		-1
+3 Dungeon	fl	2	6	7	Mesa Strs 12 35	684		-1		-1		-1
+3 Dungeon	fl	2	8	8	Mesa Strs 12 4	685		-1		-1		-1
+3 Dungeon	fl	2	9	10	Mesa Strs 12 5	686		-1		-1		-1
+3 Dungeon	fl	2	11	11	Mesa Strs 12 6	687		-1		-1		-1
+3 Dungeon	fl	2	12	12	Mesa Strs 12 7	688		-1		-1		-1
+3 Dungeon	fl	2	13	13	Mesa Strs 12 9	689		-1		-1		-1
+3 Dungeon	fl	2	14	14	Mesa Strs 12 10	690		-1		-1		-1
+3 Dungeon	fl	2	15	15	Mesa Strs 12 11	691		-1		-1		-1
+3 Dungeon	fl	2	16	16	Mesa Strs 12 13	692		-1		-1		-1
+3 Dungeon	wre	2	0	0	Mesa Strs 12 12	44		-1		-1		-1
+3 Dungeon	wre	2	1	1	Mesa Strs 12 14	45		-1		-1		-1
+3 Dungeon	wle	2	0	0	Mesa Strs 12 15	72		-1		-1		-1
+3 Dungeon	wle	2	1	1	Mesa strs 12 16	99		-1		-1		-1
+3 Dungeon	wr	2	-1	-1	Mesa Strs 12 18	80		-1		-1		-1
+3 Dungeon	wl	2	-1	-1	Mesa Strs 12 36	81		-1		-1		-1
+3 Dungeon	wtlr	2	-1	-1	Mesa Strs 12 37	84		-1		-1		-1
+3 Dungeon	wtll	2	-1	-1	Waypoint	84		-1		-1		-1
+3 Dungeon	wbr	2	-1	-1	Waypoint	85		-1		-1		-1
+3 Dungeon	wtr	2	-1	-1	Hell_00	83		-1		-1		-1
+3 Dungeon	wbl	2	-1	-1	Hell_01	82		-1		-1		-1
+4 Town	fl	12	32	32	Hell_02	1080		-1		-1		-1
+4 Town	fl	12	33	33	Hell_03	1081		-1		-1		-1
+4 Town	fl	12	34	34	Hell_04	1082		-1		-1		-1
+4 Town	fl	12	35	35	Hell_05	1083		-1		-1		-1
+4 Town	fl	12	4	4	Hell_06	1084		-1		-1		-1
+4 Town	fl	12	5	5	Hell_07	1085		-1		-1		-1
+4 Town	fl	12	6	6	Hell_09	1086		-1		-1		-1
+4 Town	fl	12	7	7	Hell_10	1087		-1		-1		-1
+4 Town	fl	12	9	9	Hell_11	1088		-1		-1		-1
+4 Town	fl	12	10	10	Hell_12	1089		-1		-1		-1
+4 Town	fl	12	11	11	Mesa 11 14	1090		-1		-1		-1
+4 Town	fl	12	13	13	Mesa 11 15	1091		-1		-1		-1
+4 Town	fl	12	12	12	Mesa 11 16	1092		-1		-1		-1
+4 Town	fl	12	14	14	Mesa 11 17	1093		-1		-1		-1
+4 Town	fl	12	15	15	Mesa 11 19	1094		-1		-1		-1
+4 Town	fl	12	16	16	Mesa 11 20	1156		-1		-1		-1
+4 Town	fl	12	18	18	Mesa 11 21	1095		-1		-1		-1
+4 Town	fl	12	36	36	Mesa 11 22	1096		-1		-1		-1
+4 Town	fl	12	37	37	Mesa 11 23	1097		-1		-1		-1
+4 Mesa	fl	26	43	43	Mesa 11 24	307		-1		-1		-1
+4 Mesa	fl	18	24	24	Mesa 11 25	307		-1		-1		-1
+4 Mesa	fl	11	0	0	Mesa 11 26	460		-1		-1		-1
+4 Mesa	fl	11	1	1	Mesa 11 27	461		-1		-1		-1
+4 Mesa	fl	11	2	2	Mesa 11 28	462		-1		-1		-1
+4 Mesa	fl	11	3	3	Mesa Strs 12 32	463		-1		-1		-1
+4 Mesa	fl	11	4	4	Mesa Strs 12 33	464		-1		-1		-1
+4 Mesa	fl	11	5	5	Mesa Strs 12 34	465		-1		-1		-1
+4 Mesa	fl	11	6	6	Mesa Strs 12 35	466		-1		-1		-1
+4 Mesa	fl	11	7	8	Mesa Strs 12 4	467		-1		-1		-1
+4 Mesa	fl	11	9	9	Mesa Strs 12 5	468		-1		-1		-1
+4 Mesa	fl	11	10	10	Mesa Strs 12 6	469		-1		-1		-1
+4 Mesa	fl	11	11	11	Mesa Strs 12 7	470		-1		-1		-1
+4 Mesa	fl	11	12	12	Mesa Strs 12 9	471		-1		-1		-1
+4 Mesa	fl	11	14	14	Mesa Strs 12 10	1161		-1		-1		-1
+4 Mesa	fl	11	15	15	Mesa Strs 12 11	1162		-1		-1		-1
+4 Mesa	fl	11	16	16	Mesa Strs 12 13	1163		-1		-1		-1
+4 Mesa	fl	11	17	17	Mesa Strs 12 12	1164		-1		-1		-1
+4 Mesa	fl	11	19	19	Mesa Strs 12 14	1166		-1		-1		-1
+4 Mesa	fl	11	20	20	Mesa Strs 12 15	1167		-1		-1		-1
+4 Mesa	fl	11	21	21	Mesa strs 12 16	1168		-1		-1		-1
+4 Mesa	fl	11	22	22	Mesa Strs 12 18	1169		-1		-1		-1
+4 Mesa	fl	11	23	23	Mesa Strs 12 36	1170		-1		-1		-1
+4 Mesa	fl	11	24	24	Mesa Strs 12 37	1171		-1		-1		-1
+4 Mesa	fl	11	25	25	Act4 13 29 brdge	1172		-1		-1		-1
+4 Mesa	fl	11	26	26	Act4 13 24 brdge	1173		-1		-1		-1
+4 Mesa	fl	11	27	27	ACt4 13 31 brdge	1174		-1		-1		-1
+4 Mesa	fl	11	28	28	Act4 12 22 brdge	1175		-1		-1		-1
+4 Mesa	fl	12	32	32	Act4 12 17 brdge	1080		-1		-1		-1
+4 Mesa	fl	12	33	33	Act4 13 30 brdge	1081		-1		-1		-1
+4 Mesa	fl	12	34	34	Act4 13 32 brdge	1082		-1		-1		-1
+4 Mesa	fl	12	35	35	Act4 13 20 brdge	1083		-1		-1		-1
+4 Mesa	fl	12	4	4	Act4 14 32 brdge	1084		-1		-1		-1
+4 Mesa	fl	12	5	5	Act4 14 31 brdge	1085		-1		-1		-1
+4 Mesa	fl	12	6	6	Act4 12 24 brdge	1086		-1		-1		-1
+4 Mesa	fl	12	7	7	Act4 12 20 brdge	1087		-1		-1		-1
+4 Mesa	fl	12	9	9	Act4 14 30 brdge	1088		-1		-1		-1
+4 Mesa	fl	12	10	10	Act4 14 17 brdge	1089		-1		-1		-1
+4 Mesa	fl	12	11	11	Act4 14 29 brdge	1090		-1		-1		-1
+4 Mesa	fl	12	13	13	Act4 14 22 brdge	1091		-1		-1		-1
+4 Mesa	fl	12	12	12	Mesa flr 15 17	1092		-1		-1		-1
+4 Mesa	fl	12	14	14	Mesa flr 15 18	1093		-1		-1		-1
+4 Mesa	fl	12	15	15	Mesa flr 15 19	1094		-1		-1		-1
+4 Mesa	fl	12	16	16	Mesa flr 15 20	1156		-1		-1		-1
+4 Mesa	fl	12	18	18	Mesa flr 15 21	1095		-1		-1		-1
+4 Mesa	fl	12	36	36	Mesa flr 15 22	1096		-1		-1		-1
+4 Mesa	fl	12	37	37	Mesa flr 15 23	1097		-1		-1		-1
+4 Mesa	fl	13	29	29	Mesa flr 15 24	1060		-1		-1		-1
+4 Mesa	fl	13	24	24	Diaz URE	1061		-1		-1		-1
+4 Mesa	fl	13	31	31	Mesa flr 15 29	1062		-1		-1		-1
+4 Mesa	fl	12	22	22	Mesa flr 15 30	1063		-1		-1		-1
+4 Mesa	fl	12	17	17	Mesa flr 15 31	1064		-1		-1		-1
+4 Mesa	fl	13	30	30	Mesa flr 15 32	1065		-1		-1		-1
+4 Mesa	fl	13	32	32	Mesa flr 15 39	1066		-1		-1		-1
+4 Mesa	fl	13	20	20	Mesa flr 15 40	1067		-1		-1		-1
+4 Mesa	fl	14	32	32	arch wtll 11 6	1068		-1		-1		-1
+4 Mesa	fl	14	31	31	arch co 11 6	1069		-1		-1		-1
+4 Mesa	fl	12	24	24	arch wtr 11 7	1070		-1		-1		-1
+4 Mesa	fl	12	20	20	arch wbl 11 6	1071		-1		-1		-1
+4 Mesa	fl	14	30	30	arch wbr 11 6	1072		-1		-1		-1
+4 Mesa	fl	14	17	17	arch wbr 11 7	1073		-1		-1		-1
+4 Mesa	fl	14	29	29	arch wtr 11 9	1074		-1		-1		-1
+4 Mesa	fl	14	22	22	arch wbl 11 7	1075		-1		-1		-1
+4 Mesa	fl	15	17	17	arch wbr 11 8	1098		-1		-1		-1
+4 Mesa	fl	15	18	18	arch wbl 11 8	1099		-1		-1		-1
+4 Mesa	fl	15	19	19	arch wtr 11 8	1100		-1		-1		-1
+4 Mesa	fl	15	20	20	archz wr 12 0	1101		-1		-1		-1
+4 Mesa	fl	15	21	21	archz wl 12 0	1102		-1		-1		-1
+4 Mesa	fl	15	22	22	archz wtr 12 0	1103		-1		-1		-1
+4 Mesa	fl	15	23	23	archz wbl 12 0	1104		-1		-1		-1
+4 Mesa	fl	15	24	24	archz wtr 12 1	1105		-1		-1		-1
+4 Mesa	fl	15	26	26	archz wbl 12 1	1028		-1		-1		-1
+4 Mesa	fl	15	29	29	archz wl 12 1	1108		-1		-1		-1
+4 Mesa	fl	15	30	30	archz wr 12 1	1109		-1		-1		-1
+4 Mesa	fl	15	31	31	archz wtll 12 0	1110		-1		-1		-1
+4 Mesa	fl	15	32	32	archz wtlr 12 0	1111		-1		-1		-1
+4 Mesa	fl	15	39	39	brick co 13 0	1112		-1		-1		-1
+4 Mesa	fl	15	40	40	brick wbl 13 0	1113		-1		-1		-1
+4 Mesa	wtll	11	6	6	brick wr 13 0	1244		-1		-1		-1
+4 Mesa	co	11	6	6	brick wl 13 0	1245		-1		-1		-1
+4 Mesa	wtr	11	7	7	brick wtr 13 0	1246		-1		-1		-1
+4 Mesa	wbl	11	6	6	brick wbl 13 1	1247		-1		-1		-1
+4 Mesa	wbr	11	6	6	brick wr 13 1	1248		-1		-1		-1
+4 Mesa	wbr	11	7	7	brick wr 13 2	1249		-1		-1		-1
+4 Mesa	wtr	11	9	9	brick wbr 13 1	1250		-1		-1		-1
+4 Mesa	wbl	11	7	7	brick wtr 13 2	1251		-1		-1		-1
+4 Mesa	wbr	11	8	8	brick wl 13 1	1252		-1		-1		-1
+4 Mesa	wbl	11	8	8	brick wl 13 2	1253		-1		-1		-1
+4 Mesa	wtr	11	8	8	brick wtr 13 1	1254		-1		-1		-1
+4 Mesa	wr	12	0	0	brick wbr 13 3	1200		-1		-1		-1
+4 Mesa	wl	12	0	0	brick wbr 13 4	1201		-1		-1		-1
+4 Mesa	wtr	12	0	0	brick wl 13 3	1202		-1		-1		-1
+4 Mesa	wbl	12	0	0	brick wtll 13 1	1203		-1		-1		-1
+4 Mesa	wtr	12	1	1	brick wr 13 3	1204		-1		-1		-1
+4 Mesa	wbl	12	1	1	chain wl 14 1	1205		-1		-1		-1
+4 Mesa	wl	12	1	2	chain wtll 14 1	1206		-1		-1		-1
+4 Mesa	wr	12	1	2	chain wtlr 14 1	1207		-1		-1		-1
+4 Mesa	wtll	12	0	0	chain wtll 14 2	1208		-1		-1		-1
+4 Mesa	wtlr	12	0	0	chain wtlr 14 2	1209		-1		-1		-1
+4 Mesa	co	13	0	0	chain wr 14 1	1210		-1		-1		-1
+4 Mesa	wbl	13	0	0	chain wbl 14 3/4	1211		-1		-1		-1
+4 Mesa	wr	13	0	0	chain wtr 14 3/4	1212		-1		-1		-1
+4 Mesa	wl	13	0	0	chain wr 14 6	1213		-1		-1		-1
+4 Mesa	wtr	13	0	0	chain wl 14 5	1214		-1		-1		-1
+4 Mesa	wbl	13	1	1	chain wtr 14 6	1215		-1		-1		-1
+4 Mesa	wr	13	1	1	chain wbl 14 6	1216		-1		-1		-1
+4 Mesa	wr	13	2	2	chain wl 14 8/9	1217		-1		-1		-1
+4 Mesa	wbr	13	1	1	chain wtll 14 9	1218		-1		-1		-1
+4 Mesa	wtr	13	2	2	chain wtll 14 9	1219		-1		-1		-1
+4 Mesa	wl	13	1	1	chain wtlr 14 9	1220		-1		-1		-1
+4 Mesa	wl	13	2	2	mesa dwn 18 18	1221		-1		-1		-1
+4 Mesa	wtr	13	1	1	mesa dwn 18 20	1222		-1		-1		-1
+4 Mesa	wbr	13	3	3	mesa dwn 18 16	1223		-1		-1		-1
+4 Mesa	wbr	13	4	4	Waypoint	1224		-1		-1		-1
+4 Mesa	wl	13	3	3	WR A	1225		-1		-1		-1
+4 Mesa	wtll	13	0	1	WL A	1226		-1		-1		-1
+4 Mesa	wr	13	3	3	WTLL	1227		-1		-1		-1
+4 Mesa	wl	14	1	1	WTLL	1228		-1		-1		-1
+4 Mesa	wtll	14	1	1	WBR	1229		-1		-1		-1
+4 Mesa	wtlr	14	1	1	WTR	1230		-1		-1		-1
+4 Mesa	wtll	14	2	2	WBR	1231		-1		-1		-1
+4 Mesa	wtlr	14	2	2	WBL	1232		-1		-1		-1
+4 Mesa	wr	14	1	1	Act4 16	1233		-1		-1		-1
+4 Mesa	wtr	14	3	4	Act4 17	1234		-1		-1		-1
+4 Mesa	wtr	14	3	4	Act4 18	1235		-1		-1		-1
+4 Mesa	wr	14	6	6	Act4 19	1236		-1		-1		-1
+4 Mesa	wl	14	5	5	Act4 20	1237		-1		-1		-1
+4 Mesa	wtr	14	6	6	Act4 21	1238		-1		-1		-1
+4 Mesa	wbl	14	6	6	Act4 24	1239		-1		-1		-1
+4 Mesa	wl	14	8	9	Act4 26	1240		-1		-1		-1
+4 Mesa	wr	14	8	9	Act4 27	1242		-1		-1		-1
+4 Mesa	wtll	14	9	9	Act4 28	1242		-1		-1		-1
+4 Mesa	wtlr	14	9	9	Act4 29	1243		-1		-1		-1
+4 Mesa	fl	18	20	20	Act4 30	1077		-1		-1		-1
+4 Mesa	fl	18	18	18	Act4 31	1078		-1		-1		-1
+4 Mesa	fl	18	16	16	Act4 32	1079		-1		-1		-1
+4 Lava	fl	26	43	43	Act4 33	307		-1		-1		-1
+4 Lava	wr	13	-1	-1	Act4 34	20		-1		-1		-1
+4 Lava	wl	13	-1	-1	Act4 35	21		-1		-1		-1
+4 Lava	wtll	13	-1	-1	Act4 36	24		-1		-1		-1
+4 Lava	wtlr	13	-1	-1	Act4 37	24		-1		-1		-1
+4 Lava	wbr	13	-1	-1	Act4 38	25		-1		-1		-1
+4 Lava	wtr	13	-1	-1	Act4 39	23		-1		-1		-1
+4 Lava	co	13	-1	-1	Act4 40	25		-1		-1		-1
+4 Lava	wbl	13	-1	-1	Act4 42	22		-1		-1		-1
+4 Lava	fl	22	16	16	Act4 45	800		-1		-1		-1
+4 Lava	fl	22	17	17	Act4 46	801		-1		-1		-1
+4 Lava	fl	22	18	18	Act4 47	802		-1		-1		-1
+4 Lava	fl	22	19	19	Act4 48	803		-1		-1		-1
+4 Lava	fl	22	20	20	Act4 49	804		-1		-1		-1
+4 Lava	fl	22	21	21	Act4 50	805		-1		-1		-1
+4 Lava	fl	22	24	24	Act4 51	806		-1		-1		-1
+4 Lava	fl	22	26	26	Act4 52	807		-1		-1		-1
+4 Lava	fl	22	27	27	Act4 53	808		-1		-1		-1
+4 Lava	fl	22	28	28	Act4 54	809		-1		-1		-1
+4 Lava	fl	22	29	29	Act4 55	810		-1		-1		-1
+4 Lava	fl	22	30	30	Act4 56	811		-1		-1		-1
+4 Lava	fl	22	31	31	Act4 57	812		-1		-1		-1
+4 Lava	fl	22	32	32	Act4 58	813		-1		-1		-1
+4 Lava	fl	22	33	33	Act4 59	814		-1		-1		-1
+4 Lava	fl	22	34	34	Act4 60	815		-1		-1		-1
+4 Lava	fl	22	35	35	23 3	816		-1		-1		-1
+4 Lava	fl	22	36	36	23 4	817		-1		-1		-1
+4 Lava	fl	22	37	37	23 6	818		-1		-1		-1
+4 Lava	fl	22	38	38	23 7	819		-1		-1		-1
+4 Lava	fl	22	39	39	23 8	820		-1		-1		-1
+4 Lava	fl	22	40	40	23 9	821		-1		-1		-1
+4 Lava	fl	22	42	42	23 11	822		-1		-1		-1
+4 Lava	fl	22	45	45	23 12	823		-1		-1		-1
+4 Lava	fl	22	46	46	23 13	824		-1		-1		-1
+4 Lava	fl	22	47	47	23 14	825		-1		-1		-1
+4 Lava	fl	22	48	48	23 15	826		-1		-1		-1
+4 Lava	fl	22	49	49	23 17	827		-1		-1		-1
+4 Lava	fl	22	50	50	23 18	828		-1		-1		-1
+4 Lava	fl	22	51	51	23 19	829		-1		-1		-1
+4 Lava	fl	22	52	52	23 20	830		-1		-1		-1
+4 Lava	fl	22	53	53	23 21	831		-1		-1		-1
+4 Lava	fl	22	54	54	23 22	832		-1		-1		-1
+4 Lava	fl	22	55	55	23 23	833		-1		-1		-1
+4 Lava	fl	22	56	56	23 24	834		-1		-1		-1
+4 Lava	fl	22	57	57	23 25	835		-1		-1		-1
+4 Lava	fl	22	58	58	23 28	836		-1		-1		-1
+4 Lava	fl	22	59	59	23 29	837		-1		-1		-1
+4 Lava	fl	22	60	60	23 31	838		-1		-1		-1
+4 Lava	fl	23	3	3	23 32	840		-1		-1		-1
+4 Lava	fl	23	4	4	23 34	841		-1		-1		-1
+4 Lava	fl	23	6	6	23 35	842		-1		-1		-1
+4 Lava	fl	23	7	7	23 36	843		-1		-1		-1
+4 Lava	fl	23	8	8	23 37	844		-1		-1		-1
+4 Lava	fl	23	9	9	23 38	845		-1		-1		-1
+4 Lava	fl	23	11	11	23 39	846		-1		-1		-1
+4 Lava	fl	23	12	12	23 40	847		-1		-1		-1
+4 Lava	fl	23	13	13	23 41	848		-1		-1		-1
+4 Lava	fl	23	14	14	23 42	849		-1		-1		-1
+4 Lava	fl	23	15	15	23 46	850		-1		-1		-1
+4 Lava	fl	23	17	17	23 47	851		-1		-1		-1
+4 Lava	fl	23	18	18	23 49	852		-1		-1		-1
+4 Lava	fl	23	19	19	23 50	853		-1		-1		-1
+4 Lava	fl	23	20	20	23 51	854		-1		-1		-1
+4 Lava	fl	23	21	21	23 53	855		-1		-1		-1
+4 Lava	fl	23	22	22	23 54	856		-1		-1		-1
+4 Lava	fl	23	23	23	23 57	857		-1		-1		-1
+4 Lava	fl	23	24	24	23 58	858		-1		-1		-1
+4 Lava	fl	23	25	25	23 59	859		-1		-1		-1
+4 Lava	fl	23	28	28	23 60	860		-1		-1		-1
+4 Lava	fl	23	29	29	23 62	861		-1		-1		-1
+4 Lava	fl	23	31	31	23 63	862		-1		-1		-1
+4 Lava	fl	23	32	32	24 1	863		-1		-1		-1
+4 Lava	fl	23	34	34	24 4	864		-1		-1		-1
+4 Lava	fl	23	35	35	24 5	865		-1		-1		-1
+4 Lava	fl	23	36	36	24 6	866		-1		-1		-1
+4 Lava	fl	23	37	37	24 8	867		-1		-1		-1
+4 Lava	fl	23	38	38	24 9	868		-1		-1		-1
+4 Lava	fl	23	39	39	24 10	869		-1		-1		-1
+4 Lava	fl	23	40	40	24 11	870		-1		-1		-1
+4 Lava	fl	23	41	41	24 12	871		-1		-1		-1
+4 Lava	fl	23	42	42	24 13	872		-1		-1		-1
+4 Lava	fl	23	46	46	24 14	873		-1		-1		-1
+4 Lava	fl	23	47	47	24 20	874		-1		-1		-1
+4 Lava	fl	23	49	49	24 21	875		-1		-1		-1
+4 Lava	fl	23	50	50	24 22	876		-1		-1		-1
+4 Lava	fl	23	51	51	24 23	877		-1		-1		-1
+4 Lava	fl	23	53	53	24 24	878		-1		-1		-1
+4 Lava	fl	23	54	54	24 26	879		-1		-1		-1
+4 Lava	fl	23	57	57	24 27	880		-1		-1		-1
+4 Lava	fl	23	58	58	24 28	881		-1		-1		-1
+4 Lava	fl	23	59	59	24 29	882		-1		-1		-1
+4 Lava	fl	23	60	60	24 30	883		-1		-1		-1
+4 Lava	fl	23	62	62	24 32	884		-1		-1		-1
+4 Lava	fl	23	63	63	24 33	885		-1		-1		-1
+4 Lava	fl	24	1	1	24 34	886		-1		-1		-1
+4 Lava	fl	24	4	4	XX 24 36 XX	887		-1		-1		-1
+4 Lava	fl	24	5	5	24 37	888		-1		-1		-1
+4 Lava	fl	24	6	6	24 38	889		-1		-1		-1
+4 Lava	fl	24	8	8	24 39	890		-1		-1		-1
+4 Lava	fl	24	9	9	24 40	891		-1		-1		-1
+4 Lava	fl	24	10	10	24 41	892		-1		-1		-1
+4 Lava	fl	24	11	11	24 43	893		-1		-1		-1
+4 Lava	fl	24	12	12	24 44	894		-1		-1		-1
+4 Lava	fl	24	13	13	24 45	895		-1		-1		-1
+4 Lava	fl	24	14	14	24 47	896		-1		-1		-1
+4 Lava	fl	24	20	20	24 49	897		-1		-1		-1
+4 Lava	fl	24	21	21	24 50	898		-1		-1		-1
+4 Lava	fl	24	22	22	24 50	899		-1		-1		-1
+4 Lava	fl	24	23	23	24 51	900		-1		-1		-1
+4 Lava	fl	24	24	24	25 2	901		-1		-1		-1
+4 Lava	fl	24	26	26	25 3	902		-1		-1		-1
+4 Lava	fl	24	27	27	25 4	903		-1		-1		-1
+4 Lava	fl	24	28	28	25 9	904		-1		-1		-1
+4 Lava	fl	24	29	29	25 9	905		-1		-1		-1
+4 Lava	fl	24	30	30	25 10	906		-1		-1		-1
+4 Lava	fl	24	32	32	25 12	907		-1		-1		-1
+4 Lava	fl	24	33	33	25 13	908		-1		-1		-1
+4 Lava	fl	24	34	34	25 14	909		-1		-1		-1
+4 Lava	fl	24	36	36	25 15	839		-1		-1		-1
+4 Lava	fl	24	37	37	25 22	910		-1		-1		-1
+4 Lava	fl	24	38	38	25 23	911		-1		-1		-1
+4 Lava	fl	24	39	39	25 25	912		-1		-1		-1
+4 Lava	fl	24	40	40	lava up 26 9	913		-1		-1		-1
+4 Lava	fl	24	41	41	lava up 26 21	914		-1		-1		-1
+4 Lava	fl	24	43	43	lava up 26 23	915		-1		-1		-1
+4 Lava	fl	24	44	44	26 33	916		-1		-1		-1
+4 Lava	fl	24	45	45	26 34	917		-1		-1		-1
+4 Lava	fl	24	47	47	26 37	918		-1		-1		-1
+4 Lava	fl	24	48	48	26 38	919		-1		-1		-1
+4 Lava	fl	24	49	49	29 1	920		-1		-1		-1
+4 Lava	fl	24	50	50	29 2	920		-1		-1		-1
+4 Lava	fl	24	51	51	Waypoint	921		-1		-1		-1
+4 Lava	fl	25	2	2	Hforge 27 20	922		-1		-1		-1
+4 Lava	fl	25	3	3	Hforge 27 21	923		-1		-1		-1
+4 Lava	fl	25	5	5	Hforge 27 22	924		-1		-1		-1
+4 Lava	fl	25	8	8	Hforge 27 18	927		-1		-1		-1
+4 Lava	fl	25	9	9	Hforge 27 13	928		-1		-1		-1
+4 Lava	fl	25	10	10	29 3	929		-1		-1		-1
+4 Lava	fl	25	12	12	29 5	930		-1		-1		-1
+4 Lava	fl	25	13	13	29 6	931		-1		-1		-1
+4 Lava	fl	25	14	14	29 7	932		-1		-1		-1
+4 Lava	fl	25	15	15	29 10	933		-1		-1		-1
+4 Lava	fl	25	22	22	29 14	935		-1		-1		-1
+4 Lava	fl	25	23	23	29 26	936		-1		-1		-1
+4 Lava	fl	25	25	25	29 30	938		-1		-1		-1
+4 Lava	fl	26	9	9	29 31	1076		-1		-1		-1
+4 Lava	fl	26	21	21	29 36	1052		-1		-1		-1
+4 Lava	fl	26	23	23	29 37	1053		-1		-1		-1
+4 Lava	fl	26	29	29	29 40	941		-1		-1		-1
+4 Lava	fl	26	30	30	29 41	942		-1		-1		-1
+4 Lava	fl	26	33	33	29 42	943		-1		-1		-1
+4 Lava	fl	26	34	34	29 44	944		-1		-1		-1
+4 Lava	fl	26	37	37	29 46	945		-1		-1		-1
+4 Lava	fl	26	38	38	29 53	946		-1		-1		-1
+4 Lava	fl	26	43	43	29 54	307		-1		-1		-1
+4 Lava	fl	27	20	20	29 55	1055		-1		-1		-1
+4 Lava	fl	27	21	21	29 57	1056		-1		-1		-1
+4 Lava	fl	27	22	22	29 58	1057		-1		-1		-1
+4 Lava	fl	27	18	18	29 58	1058		-1		-1		-1
+4 Lava	fl	27	13	13	XX29 57	1059		-1		-1		-1
+4 Lava	fl	29	1	1	XX29 58	947		-1		-1		-1
+4 Lava	fl	29	2	2	11 13	948		-1		-1		-1
+4 Lava	fl	29	3	3	11 14	949		-1		-1		-1
+4 Lava	fl	29	5	5	35_0	950		-1		-1		-1
+4 Lava	fl	29	6	6	35_3/36	951		-1		-1		-1
+4 Lava	fl	29	10	10	35_12	953		-1		-1		-1
+4 Lava	fl	29	14	14	35_13	955		-1		-1		-1
+4 Lava	fl	29	22	22	35_14	957		-1		-1		-1
+4 Lava	fl	29	23	23	35_16	958		-1		-1		-1
+4 Lava	fl	29	26	26	35_17	959		-1		-1		-1
+4 Lava	fl	29	27	27	35_18	960		-1		-1		-1
+4 Lava	fl	29	30	30	35_20	961		-1		-1		-1
+4 Lava	fl	29	31	31	35_22	962		-1		-1		-1
+4 Lava	fl	29	36	36	35_23	963		-1		-1		-1
+4 Lava	fl	29	37	37	35_24	964		-1		-1		-1
+4 Lava	fl	29	40	40	35_25	965		-1		-1		-1
+4 Lava	fl	29	41	41	35_26/41	966		-1		-1		-1
+4 Lava	fl	29	42	42	35_38	967		-1		-1		-1
+4 Lava	fl	29	44	44	35_33/39	968		-1		-1		-1
+4 Lava	fl	29	46	46	35_26/41	969		-1		-1		-1
+4 Lava	fl	29	53	53	35_42	970		-1		-1		-1
+4 Lava	fl	29	54	54	35_21	971		-1		-1		-1
+4 Lava	fl	29	57	57	35_33/39	972		-1		-1		-1
+4 Lava	fl	29	58	58	35_3/36	973		-1		-1		-1
+4 Lava	fl	29	61	61	Act4 35 33	974		-1		-1		-1
+4 Lava	fl	29	62	62	Act4 35 34	975		-1		-1		-1
+4 Lava	fl	35	0	0	Act4 35 38	980		-1		-1		-1
+4 Lava	fl	35	3	3	Act4 36 0	981		-1		-1		-1
+4 Lava	fl	35	12	12	Act4 36 1	982		-1		-1		-1
+4 Lava	fl	35	13	13	Act4 36 6	983		-1		-1		-1
+4 Lava	fl	35	14	14	Act4 36 10	984		-1		-1		-1
+4 Lava	fl	35	16	16	Act4 36 14	985		-1		-1		-1
+4 Lava	fl	35	17	17	Act4 36 12	986		-1		-1		-1
+4 Lava	fl	35	18	18	Act4 36 13	987		-1		-1		-1
+4 Lava	fl	35	20	20	Act4 36 16	988		-1		-1		-1
+4 Lava	fl	35	22	22	Act4 36 19	990		-1		-1		-1
+4 Lava	fl	35	23	23	Act4 36 22	991		-1		-1		-1
+4 Lava	fl	35	24	24	Act4 36 25	992		-1		-1		-1
+4 Lava	fl	35	25	25	Act4 36 26	993		-1		-1		-1
+4 Lava	fl	35	26	26	lava up 26 21	994		-1		-1		-1
+4 Lava	fl	35	38	38	Lava Brdg 39 21	997		-1		-1		-1
+4 Lava	fl	35	39	39	Lava Brdg 39 22	995		-1		-1		-1
+4 Lava	fl	35	41	41	Lava Brdg 39 23	994		-1		-1		-1
+4 Lava	fl	35	42	42	Lava Brdg 37 14	998		-1		-1		-1
+4 Lava	fl	35	21	21	Lava Brdg 37 15	989		-1		-1		-1
+4 Lava	fl	35	33	33	Lava Brdg 39 16	995		-1		-1		-1
+4 Lava	fl	35	36	36	Lava Brdg 37 15	981		-1		-1		-1
+4 Lava	fl	35	33	33	Lava Brdg 39 18	1016		-1		-1		-1
+4 Lava	fl	35	34	34	Lava Brdg 39 19	1017		-1		-1		-1
+4 Lava	fl	35	38	38	Lava Brdg 39 20	1018		-1		-1		-1
+4 Lava	fl	36	0	0	Lava Brdg 37 4	1040		-1		-1		-1
+4 Lava	fl	36	1	1	Lava Brdg 37 0	1041		-1		-1		-1
+4 Lava	fl	36	6	6	Lava Brdg 39 24	1042		-1		-1		-1
+4 Lava	fl	36	10	10	Lava Brdg 39 25	1043		-1		-1		-1
+4 Lava	fl	36	14	14	Lava Brdg 37 12	1044		-1		-1		-1
+4 Lava	fl	36	12	12	Lava Brdg 37 5	1045		-1		-1		-1
+4 Lava	fl	36	13	13	Lava Brdg 37 1	1046		-1		-1		-1
+4 Lava	fl	36	16	16	Lava Brdg 37 10	1047		-1		-1		-1
+4 Lava	fl	36	19	19	Lava Brdg 37 2	1048		-1		-1		-1
+4 Lava	fl	36	22	22	Lava Brdg 37 17	1049		-1		-1		-1
+4 Lava	fl	36	25	25	Lava Brdg 37 18	1050		-1		-1		-1
+4 Lava	fl	36	26	26	Lava Brdg 37 21	1051		-1		-1		-1
+4 Lava	fl	36	27	27	Lava Brdg 37 22	1052		-1		-1		-1
+4 Lava	fl	39	21	21	Lava Brdg 37 23	1114		-1		-1		-1
+4 Lava	fl	39	22	22	Lava Brdg 37 24	1115		-1		-1		-1
+4 Lava	fl	39	23	23	Lava Brdg 39 26	1116		-1		-1		-1
+4 Lava	fl	37	14	14	Lava Brdg 39 27	1117		-1		-1		-1
+4 Lava	fl	37	15	15	Lava Brdg 39 30	1118		-1		-1		-1
+4 Lava	fl	39	16	16	Lava Brdg 39 31	1119		-1		-1		-1
+4 Lava	fl	39	17	17	Lava Brdg 39 32	1118		-1		-1		-1
+4 Lava	fl	39	18	18	Lava Brdg 39 33	1121		-1		-1		-1
+4 Lava	fl	39	19	19	P	1122		-1		-1		-1
+4 Lava	fl	39	20	20	Q	1123		-1		-1		-1
+4 Lava	fl	37	4	4	R	1124		-1		-1		-1
+4 Lava	fl	37	0	0	S	1125		-1		-1		-1
+4 Lava	fl	39	24	24	T	1126		-1		-1		-1
+4 Lava	fl	39	25	25	Act4 39 0	1127		-1		-1		-1
+4 Lava	fl	37	12	12	Act4 39 1	1128		-1		-1		-1
+4 Lava	fl	37	5	5	Act4 39 2	1129		-1		-1		-1
+4 Lava	fl	37	1	1	Act4 39 3	1130		-1		-1		-1
+4 Lava	fl	37	10	10	Act4 39 4	1131		-1		-1		-1
+4 Lava	fl	37	2	2	Act4 39 5	1132		-1		-1		-1
+4 Lava	fl	37	17	17	Act4 39 6	1133		-1		-1		-1
+4 Lava	fl	37	18	18	Act4 39 7	1134		-1		-1		-1
+4 Lava	fl	37	21	21	Act4 39 8	1135		-1		-1		-1
+4 Lava	fl	37	22	22	Act4 39 9	1136		-1		-1		-1
+4 Lava	fl	37	23	23	Act4 39 10	1137		-1		-1		-1
+4 Lava	fl	37	24	24	Act4 39 11	1138		-1		-1		-1
+4 Lava	fl	39	26	26	Act4 39 12	1139		-1		-1		-1
+4 Lava	fl	39	27	27	Act4 39 13	1140		-1		-1		-1
+4 Lava	fl	39	30	30	Act4 39 14	1141		-1		-1		-1
+4 Lava	fl	39	31	31	Act4 39 15	1142		-1		-1		-1
+4 Lava	fl	39	32	32	Diablo wbl 30 0	1143		-1		-1		-1
+4 Lava	fl	39	33	33	Diablo wtr 30 0	1144		-1		-1		-1
+4 Lava	fl	39	40	40	Diablo wr 30	1195		-1		-1		-1
+4 Lava	fl	39	41	41	Diablo wl 30	1196		-1		-1		-1
+4 Lava	fl	39	42	42	Diablo wr 30	1197		-1		-1		-1
+4 Lava	fl	39	43	43	Diablo wl 30	1198		-1		-1		-1
+4 Lava	fl	39	45	45	Diablo wrend	1199		-1		-1		-1
+4 Lava	fl	39	0	0	Diablo wlend	1000		-1		-1		-1
+4 Lava	fl	39	1	1	Diablo wtll 30	1001		-1		-1		-1
+4 Lava	fl	39	2	2	Diablo wl 30 22	1002		-1		-1		-1
+4 Lava	fl	39	3	3	Diablo wbr 30 0	1003		-1		-1		-1
+4 Lava	fl	39	4	4	Diablo wr 30 22	1004		-1		-1		-1
+4 Lava	fl	39	5	5	Diablo wl 30 22	1005		-1		-1		-1
+4 Lava	fl	39	6	6	Diablo wbr 30 0	1006		-1		-1		-1
+4 Lava	fl	39	7	7	Diablo wr 30 22	1007		-1		-1		-1
+4 Lava	fl	39	8	8	Diablo wr 30	1008		-1		-1		-1
+4 Lava	fl	39	9	9	Diablo wrd1 30 0	1009		-1		-1		-1
+4 Lava	fl	39	10	10	WLD 1	1010		-1		-1		-1
+4 Lava	fl	39	11	11	WRE 1	1011		-1		-1		-1
+4 Lava	fl	39	12	12	WLE 1	1012		-1		-1		-1
+4 Lava	fl	39	13	13	Diablo wbr 30 0	1013		-1		-1		-1
+4 Lava	fl	39	14	14	WL_BttmEdge	1014		-1		-1		-1
+4 Lava	fl	39	15	15	WR A	1015		-1		-1		-1
+4 Lava	wbl	30	0	0	WL A	1145		-1		-1		-1
+4 Lava	wtr	30	0	0	WTLL	1146		-1		-1		-1
+4 Lava	wr	30	0	5	WTLL	1147		-1		-1		-1
+4 Lava	wl	30	0	5	WBR	1148		-1		-1		-1
+4 Lava	wr	30	7	8	WTR	1147		-1		-1		-1
+4 Lava	wl	30	6	7	WBL	1148		-1		-1		-1
+4 Lava	wr	30	6	6	WRD 1	1149		-1		-1		-1
+4 Lava	wl	30	8	8	WLD 1	1150		-1		-1		-1
+4 Lava	wtll	30	0	0	WRE 1	1151		-1		-1		-1
+4 Lava	wl	30	9	10	WLE 1	1152		-1		-1		-1
+4 Lava	wtll	30	1	2	WBR	1153		-1		-1		-1
+4 Lava	wr	30	10	11	Diaz ULE	1154		-1		-1		-1
+4 Lava	wl	30	22	22	Diaz WTLLE	1152		-1		-1		-1
+4 Lava	wbr	30	0	0	Diaz URE	1153		-1		-1		-1
+4 Lava	wr	30	22	22	Diaz WBLE	1154		-1		-1		-1
+4 Lava	wr	30	13	18	Diaz LRE	1147		-1		-1		-1
+4 Lava	wrd	30	-1	-1	Diaz LLE	1155		-1		-1		-1
+4 Lava	wld	30	-1	-1	Diaz WTRE	35		-1		-1		-1
+4 Lava	wre	30	-1	-1	Diaz WBRE	36		-1		-1		-1
+4 Lava	wle	30	-1	-1	Diaz ULE	37		-1		-1		-1
+4 Lava	co	30	-1	-1	Diaz ULE	1153		-1		-1		-1
+4 Lava	fl	31	20	23	Diaz URE	9		-1		-1		-1
+4 Lava	wr	31	-1	-1	Diaz URE	20		-1		-1		-1
+4 Lava	wl	31	-1	-1	Diaz LRE	21		-1		-1		-1
+4 Lava	wtlr	31	-1	-1	Diaz LRE	24		-1		-1		-1
+4 Lava	wtll	31	-1	-1	Diaz LLE	24		-1		-1		-1
+4 Lava	wbr	31	-1	-1	Diaz LLE	25		-1		-1		-1
+4 Lava	wtr	31	-1	-1	Diaz LLE	23		-1		-1		-1
+4 Lava	wbl	31	-1	-1	Diaz LLE	22		-1		-1		-1
+4 Lava	wrd	31	-1	-1	WTRIE	34		-1		-1		-1
+4 Lava	wld	31	-1	-1	WBLIE	35		-1		-1		-1
+4 Lava	wre	31	-1	-1	WBRIE	36		-1		-1		-1
+4 Lava	wle	31	-1	-1	WTLLIE	37		-1		-1		-1
+4 Lava	co	31	-1	-1	Penta 33 07	25		-1		-1		-1
+4 Lava	fl	30	17	19	Penta 33 13	1026		-1		-1		-1
+4 Lava	fl	30	23	23	Penta 33 15	1027		-1		-1		-1
+4 Lava	fl	30	20	22	WR A	1028		-1		-1		-1
+4 Lava	fl	30	24	24	WBR	1029		-1		-1		-1
+4 Lava	fl	30	25	27	WL A	1030		-1		-1		-1
+4 Lava	fl	30	36	38	WL A	1031		-1		-1		-1
+4 Lava	fl	30	39	39	WL A	1032		-1		-1		-1
+4 Lava	fl	30	48	48	WTLL	1033		-1		-1		-1
+4 Lava	fl	31	0	3	WTLL	1026		-1		-1		-1
+4 Lava	fl	31	32	34	WBR	1026		-1		-1		-1
+4 Lava	fl	31	4	7	WTR	1028		-1		-1		-1
+4 Lava	fl	31	37	39	WBL	1028		-1		-1		-1
+4 Lava	fl	31	8	11	trench owbr 10 0	1030		-1		-1		-1
+4 Lava	fl	31	42	44	trench owl 10 4	1030		-1		-1		-1
+4 Lava	fl	31	20	23	trench owtr 10 1	1031		-1		-1		-1
+4 Lava	fl	31	45	45	trench owbl 10 3	1031		-1		-1		-1
+4 Lava	fl	31	49	49	trench owr 10 5	1031		-1		-1		-1
+4 Lava	fl	31	53	53	trench bowl 10 6	1031		-1		-1		-1
+4 Lava	fl	31	35	35	trench bowr 10 7	1034		-1		-1		-1
+4 Lava	fl	31	36	36	trench owtll 10 2	1035		-1		-1		-1
+4 Lava	fl	31	40	40	trench iwbl 10 11	1036		-1		-1		-1
+4 Lava	fl	31	41	41	trench iwtr 10 9	1037		-1		-1		-1
+4 Lava	fl	33	7	7	trench iwbr 10 8	1159		-1		-1		-1
+4 Lava	fl	33	13	13	trench iwtll 10 12	1157		-1		-1		-1
+4 Lava	fl	33	15	15	trench wle 10 13	1158		-1		-1		-1
+5 Siege	wr	2	3	6	trench wle 10 14	20		-1		-1		-1
+5 Siege	wr	2	12	12	trench wle 10 15	25		-1		-1		-1
+5 Siege	wl	2	3	4	trench wle 10 16	21		-1		-1		-1
+5 Siege	wl	2	10	11	trench wre 10 17	21		-1		-1		-1
+5 Siege	wtr	2	2	2	trench wre 10 18	21		-1		-1		-1
+5 Siege	wtlr	2	-1	-1	trench wre 10 19	24		-1		-1		-1
+5 Siege	wtll	2	-1	-1	trench wre 10 20	24		-1		-1		-1
+5 Siege	wbr	2	-1	-1	C_WR a	25	C_WR b	-1	C_WR c	-1	C_WR d	-1
+5 Siege	wtr	2	6	6	C_WL a	23	C_WL b	-1	C_WL c	-1	C_WL d	-1
+5 Siege	wbl	2	6	6	C_WTLL	22		-1		-1		-1
+5 Siege	fl	10	0	0	C_WTLL	1260		-1		-1		-1
+5 Siege	fl	10	4	4	C_WBR	1261		-1		-1		-1
+5 Siege	fl	10	1	1	trench2 bowl 8 4,6	1262		-1		-1		-1
+5 Siege	fl	10	3	3	trench2 bowr 8 8,9	1263		-1		-1		-1
+5 Siege	fl	10	5	5	trench2 bowr 8 8,9	1264		-1		-1		-1
+5 Siege	fl	10	6	6	trench2 owtr 8 32	1265		-1		-1		-1
+5 Siege	fl	10	7	7	trench2 owtr 8 34	1266		-1		-1		-1
+5 Siege	fl	10	2	2	trench2 owtr 8 34	1267		-1		-1		-1
+5 Siege	fl	10	11	11	trench2 owbl 8 24	1268		-1		-1		-1
+5 Siege	fl	10	9	9	trench2 owbl 8 25	1269		-1		-1		-1
+5 Siege	fl	10	8	8	trench2 owr 8 16,17,44,45	1270		-1		-1		-1
+5 Siege	fl	10	10	10	trench2 owr 8 16,17,44,45	1271		-1		-1		-1
+5 Siege	fl	10	15	15	trench2 owl 8 12,13,48	1272		-1		-1		-1
+5 Siege	fl	10	16	16	trench2 owbr 8 28	1273		-1		-1		-1
+5 Siege	fl	10	17	17	trench2 wre 8 47	1274		-1		-1		-1
+5 Siege	fl	10	18	18	trench2 owr 8 16,17,44,45	1275		-1		-1		-1
+5 Siege	fl	10	19	19	trench2 wle 8 48	1276		-1		-1		-1
+5 Siege	fl	10	20	20	trench2 wle 8 42	1277		-1		-1		-1
+5 Siege	fl	10	21	21	trench2 wre 8 36	1278		-1		-1		-1
+5 Siege	fl	10	22	22	trench2 wle 8 50	1279		-1		-1		-1
+5 Siege	wr	3	-1	-1	trench2 bowl 8 4,6	46		47		48		49
+5 Siege	wl	3	-1	-1	trench2 bowl 8 4,6	51		52		53		54
+5 Siege	wtlr	3	-1	-1	trench2 bowl 8 4,6	55		-1		-1		-1
+5 Siege	wtll	3	-1	-1	trench2 wbr 9 25	55		-1		-1		-1
+5 Siege	wbr	3	-1	-1	trench2 bowl 8 4,6	50		-1		-1		-1
+5 Siege	fl	8	4	4	trench2 bowr 8 8,9	1280		-1		-1		-1
+5 Siege	fl	9	32	32	trench2 bowr 8 8,9	1281		-1		-1		-1
+5 Siege	fl	8	8	9	trench2 wtlr 8 20	1281		-1		-1		-1
+5 Siege	fl	8	32	32	trench2 owl 8 12,13,48	1282		-1		-1		-1
+5 Siege	fl	8	34	34	trench2 owl 8 12,13,48	1283		-1		-1		-1
+5 Siege	fl	9	34	34	trench2 owr 8 16,17,44,45	1283		-1		-1		-1
+5 Siege	fl	8	24	24	trench2 wtr 9 19	1284		-1		-1		-1
+5 Siege	fl	8	25	25	trench2 wtr 9 22	1285		-1		-1		-1
+5 Siege	fl	9	36	36	clfedge ld	1286		-1		-1		-1
+5 Siege	fl	8	16	17	clfedge 3 7	1286		-1		-1		-1
+5 Siege	fl	8	12	12	clfedge	1287		-1		-1		-1
+5 Siege	fl	8	28	28	clfedge 3 2	1288		-1		-1		-1
+5 Siege	fl	8	45	45	clfedge 3 8	1289		-1		-1		-1
+5 Siege	fl	8	44	44	clfedge rd	1286		-1		-1		-1
+5 Siege	fl	8	48	48	clfedge 3 9	1294		-1		-1		-1
+5 Siege	fl	8	42	42	clfedge 3 3	1290		-1		-1		-1
+5 Siege	fl	8	36	36	clfedge 3 6	1291		-1		-1		-1
+5 Siege	fl	8	51	51	clfedge 3 4	1292		-1		-1		-1
+5 Siege	fl	8	6	6	clfedge 3 5	1280		-1		-1		-1
+5 Siege	fl	9	30	30	clfedge rd	1280		-1		-1		-1
+5 Siege	fl	8	40	40	clfedge 3 13	1280		-1		-1		-1
+5 Siege	fl	9	25	25	lowwall 4 0,2	1298		-1		-1		-1
+5 Siege	fl	8	22	22	lowwall 4 0,2	1280		-1		-1		-1
+5 Siege	fl	8	21	21	lowwall 4 0,2	1281		-1		-1		-1
+5 Siege	fl	8	37	37	lowwall 4 0,2	1281		-1		-1		-1
+5 Siege	fl	8	20	20	lowwall 4 0,2	1293		-1		-1		-1
+5 Siege	fl	8	14	14	lowwall 4 0,2	1287		-1		-1		-1
+5 Siege	fl	9	15	15	lowwall 4 0,2	1287		-1		-1		-1
+5 Siege	fl	9	14	14	lowwall 4 0,2	1286		-1		-1		-1
+5 Siege	fl	9	19	19	lowwall 4 34	1296		-1		-1		-1
+5 Siege	fl	9	22	22	lowwall 4 14,15,31	1297		-1		-1		-1
+5 Siege	fl	3	1	1	lowwall 4 14,15,31	1303		-1		-1		-1
+5 Siege	fl	3	7	7	lowwall 4 30	1304		-1		-1		-1
+5 Siege	fl	33	0	0	lowwall 4 14,15,31	1300		-1		-1		-1
+5 Siege	fl	3	2	2	lowwall 5 10	1301		-1		-1		-1
+5 Siege	fl	3	8	8	lowwall 5  8	1302		-1		-1		-1
+5 Siege	fl	3	0	0	lowwall 4 16	1305		-1		-1		-1
+5 Siege	fl	3	9	9	lowwall 4 17	1306		-1		-1		-1
+5 Siege	fl	3	3	3	lowwall 4 17	1307		-1		-1		-1
+5 Siege	fl	3	6	6	lowwall 4 17	1308		-1		-1		-1
+5 Siege	fl	3	4	4	lowwall 4 9,11,22	1309		-1		-1		-1
+5 Siege	fl	3	5	5	lowwall 4 9,11,22	1310		-1		-1		-1
+5 Siege	fl	3	14	14	lowwall 4 37	1305		-1		-1		-1
+5 Siege	fl	3	13	13	lowwall 4 53	1312		-1		-1		-1
+5 Siege	fl	3	11	11	lowwall 5 12	1313		-1		-1		-1
+5 Siege	fl	5	17	17	lowwall 5 13	1313		-1		-1		-1
+5 Siege	fl	4	0	0	lowwall 4 20	1313		-1		-1		-1
+5 Siege	fl	4	2	2	transition 32 21,23	1313		-1		-1		-1
+5 Siege	fl	4	46	46	transition 32 32,34	1313		-1		-1		-1
+5 Siege	fl	4	18	18	transition 32 21,23	1313		-1		-1		-1
+5 Siege	fl	5	0	0	transition 32 32,34	1313		-1		-1		-1
+5 Siege	fl	4	28	28	trans rocks1	1313		-1		-1		-1
+5 Siege	fl	4	34	34	trans rocks1	1314		-1		-1		-1
+5 Siege	fl	4	14	15	trans rocks1	1315		-1		-1		-1
+5 Siege	fl	4	31	31	trans rocks1	1315		-1		-1		-1
+5 Siege	fl	4	30	30	trans rocks1	1316		-1		-1		-1
+5 Siege	fl	5	24	24	trans rocks1	1315		-1		-1		-1
+5 Siege	fl	5	10	10	trans rocks2	1317		-1		-1		-1
+5 Siege	fl	5	8	8	trans rocks2	1318		-1		-1		-1
+5 Siege	fl	4	16	16	trans rocks2	1319		-1		-1		-1
+5 Siege	fl	4	4	5	trans rocks2	1320		-1		-1		-1
+5 Siege	fl	4	17	17	trans rocks2	1320		-1		-1		-1
+5 Siege	fl	5	19	19	trans rocks1	1320		-1		-1		-1
+5 Siege	fl	4	9	9	trans rocks1	1325		-1		-1		-1
+5 Siege	fl	4	11	11	trans rocks2	1325		-1		-1		-1
+5 Siege	fl	4	37	37	trans rocks2	1324		-1		-1		-1
+5 Siege	fl	4	53	53	trans rocks2	1323		-1		-1		-1
+5 Siege	fl	5	12	12	trans rocks1	1321		-1		-1		-1
+5 Siege	fl	5	13	13	trans rocks1	1322		-1		-1		-1
+5 Siege	fl	4	51	51	trans rocks3	1326		-1		-1		-1
+5 Siege	fl	32	21	23	fence wl	1338		-1		-1		-1
+5 Siege	fl	32	32	34	fence wl	1339		-1		-1		-1
+5 Siege	fl	32	58	60	fence wr	1338		-1		-1		-1
+5 Siege	fl	33	1	3	fence wr	1339		-1		-1		-1
+5 Siege	fl	33	9	12	fence wtll	1360		-1		-1		-1
+5 Siege	fl	32	32	34	fence wtll	1360		-1		-1		-1
+5 Siege	fl	33	33	43	tent1L wbl 20 0	1360		-1		-1		-1
+5 Siege	fl	33	45	53	tent1R wl 20 0	1360		-1		-1		-1
+5 Siege	fl	32	62	63	tent2L wbl 20 1	1360		-1		-1		-1
+5 Siege	fl	33	6	6	tent2R wbr 20 1	1360		-1		-1		-1
+5 Siege	fl	33	0	0	shenk pit 10 37	1361		-1		-1		-1
+5 Siege	fl	32	5	8	shenk pit 10 34	1361		-1		-1		-1
+5 Siege	fl	32	16	17	bar lowwr 2 10,11	1361		-1		-1		-1
+5 Siege	fl	32	26	28	WR A	1361		-1		-1		-1
+5 Siege	fl	32	37	40	WBL	1361		-1		-1		-1
+5 Siege	fl	32	0	4	WL A	1360		-1		-1		-1
+5 Siege	fl	32	43	45	WL A	1360		-1		-1		-1
+5 Siege	fl	32	54	56	WTR	1361		-1		-1		-1
+5 Siege	wr	30	2	2	WTLL	1361		-1		-1		-1
+5 Siege	wr	30	4	4	WBR	1361		-1		-1		-1
+5 Siege	wr	30	3	3	WTR	1360		-1		-1		-1
+5 Siege	wtll	30	4	4	bar lowwr 2 10,11	1360		-1		-1		-1
+5 Siege	wl	30	8	8	bar lowwr 2 12	1362		-1		-1		-1
+5 Siege	wl	2	20	23	bar lowwr 2 12	1256		-1		-1		-1
+5 Siege	wtr	2	20	23	trans rocks2	1256		-1		-1		-1
+5 Siege	wr	2	20	23	trans rocks2	1257		-1		-1		-1
+5 Siege	wbl	2	20	23	trans rocks2	1257		-1		-1		-1
+5 Siege	wtll	2	20	23	trans rocks2	1255		-1		-1		-1
+5 Siege	wtlr	2	20	23	trans rocks2	1255		-1		-1		-1
+5 Siege	wbl	20	0	0	trans rocks2	1407		-1		-1		-1
+5 Siege	wl	20	0	0	trans rocks2	1408		-1		-1		-1
+5 Siege	wbl	20	1	1	trans rocks2	1409		-1		-1		-1
+5 Siege	wtr	20	1	1	trans rocks2	1410		-1		-1		-1
+5 Siege	fl	10	37	37	trans rocks2	1492		-1		-1		-1
+5 Siege	fl	10	34	34	trans rocks2	1493		-1		-1		-1
+5 Barricade	wbl	2	6	6	trans rocks2	1412		-1		-1		-1
+5 Barricade	wr	2	6	6	trans rocks2	20		-1		-1		-1
+5 Barricade	wr	2	3	4	trans rocks2	22		-1		-1		-1
+5 Barricade	wl	2	3	4	trans rocks2	21		-1		-1		-1
+5 Barricade	wl	2	10	10	trans rocks2	21		-1		-1		-1
+5 Barricade	wtr	2	6	6	trans rocks2	23		-1		-1		-1
+5 Barricade	wtll	2	2	6	fence wl	24		-1		-1		-1
+5 Barricade	wbr	2	2	2	fence wl	25		-1		-1		-1
+5 Barricade	wtr	2	2	2	fence wr	23		-1		-1		-1
+5 Barricade	wr	2	10	11	fence wr	1412		-1		-1		-1
+5 Barricade	wr	2	12	12	fence wtll	1413		-1		-1		-1
+5 Barricade	wbr	2	10	11	fence wtll	1413		-1		-1		-1
+5 Barricade	wl	30	0	0	wl 22 1,21	1361		-1		-1		-1
+5 Barricade	wl	30	3	4	wl 22 1,21	1361		-1		-1		-1
+5 Barricade	wr	30	2	3	wl 22 23	1361		-1		-1		-1
+5 Barricade	wl	30	1	1	wl 22 22	1361		-1		-1		-1
+5 Barricade	wl	30	8	8	wr 22 20	1361		-1		-1		-1
+5 Barricade	wtll	30	0	0	wr 22 21	1361		-1		-1		-1
+5 Barricade	wtll	30	4	4	wr 22 20	1361		-1		-1		-1
+5 Barricade	fl	47	32	32	wr 22 21	1361		-1		-1		-1
+5 Barricade	fl	47	7	7	wr 22 22	1361		-1		-1		-1
+5 Barricade	fl	47	9	9	wtll 22 0	1361		-1		-1		-1
+5 Barricade	fl	47	45	45	wtll 22 0	1361		-1		-1		-1
+5 Barricade	tr	0	4	4	wtll 22 2	1361		-1		-1		-1
+5 Barricade	tr	0	11	13	wtll 22 2	1361		-1		-1		-1
+5 Barricade	tr	30	2	2	wbl 22 2 wr 22 15	1361		-1		-1		-1
+5 Barricade	tr	30	5	5	wbl 22 2 wr 22 15	1361		-1		-1		-1
+5 Barricade	tr	10	2	2	wr 22 20	1361		-1		-1		-1
+5 Barricade	tr	10	6	7	wr 22 22	1361		-1		-1		-1
+5 Barricade	wl	2	20	23	wl 22 7,8	1256		-1		-1		-1
+5 Barricade	wtr	2	20	23	wl 22 7,8	1256		-1		-1		-1
+5 Barricade	wr	2	20	23	wl 22 7,8	1257		-1		-1		-1
+5 Barricade	wbl	2	20	23	wl wtr 22 2	1257		-1		-1		-1
+5 Barricade	wtll	2	20	23	wl wtr 22 2	1255		-1		-1		-1
+5 Barricade	wtlr	2	20	23	trench owbr 10 0	1255		-1		-1		-1
+5 Barricade	wl	22	1	1	trench owl 10 4	1363		-1		-1		-1
+5 Barricade	wl	22	21	21	trench owtr 10 1	1363		-1		-1		-1
+5 Barricade	wl	22	23	23	trench owbl 10 3	1401		-1		-1		-1
+5 Barricade	wl	22	22	22	trench owr 10 5	1402		-1		-1		-1
+5 Barricade	wr	22	20	20	trench bowl 10 6	1364		-1		-1		-1
+5 Barricade	wr	22	21	21	trench bowr 10 7	1365		-1		-1		-1
+5 Barricade	wr	22	8	8	trench owtll 10 2	1364		-1		-1		-1
+5 Barricade	wr	22	9	9	trench iwbl 10 11	1365		-1		-1		-1
+5 Barricade	wr	22	10	10	trench iwtr 10 9	1366		-1		-1		-1
+5 Barricade	wtll	22	0	0	trench iwbr 10 8	1375		-1		-1		-1
+5 Barricade	wtlr	22	0	0	trench iwtll 10 12	1375		-1		-1		-1
+5 Barricade	wtll	22	2	2	trench wle 10 13	1400		-1		-1		-1
+5 Barricade	wtlr	22	2	2	trench wle 10 14	1400		-1		-1		-1
+5 Barricade	wr	22	13	15	trench wle 10 15	1368		-1		-1		-1
+5 Barricade	wbl	22	2	2	trench wle 10 16	1368		-1		-1		-1
+5 Barricade	wbl	22	3	3	trench wre 10 17	1364		-1		-1		-1
+5 Barricade	wr	22	22	22	trench wre 10 18	1366		-1		-1		-1
+5 Barricade	wl	22	7	8	trench wre 10 19	1367		-1		-1		-1
+5 Barricade	wl	22	0	0	trench wre 10 20	1367		-1		-1		-1
+5 Barricade	wtr	22	0	0	clfedge	1367		-1		-1		-1
+5 Barricade	wtr	22	2	3	clfedge 3 2	1370		-1		-1		-1
+5 Barricade	wl	22	2	2	clfedge 3 2	1370		-1		-1		-1
+5 Barricade	fl	10	0	0	clfedge 3 8	1260		-1		-1		-1
+5 Barricade	fl	10	4	4	clfedge 3 8	1261		-1		-1		-1
+5 Barricade	fl	10	1	1	clfedge ld	1262		-1		-1		-1
+5 Barricade	fl	10	3	3	bar clif edge 3 16	1263		-1		-1		-1
+5 Barricade	fl	10	5	5	clfedge ld	1264		-1		-1		-1
+5 Barricade	fl	10	6	6	clfedge ld	1265		-1		-1		-1
+5 Barricade	fl	10	7	7	clfedge ld	1266		-1		-1		-1
+5 Barricade	fl	10	2	2	clfedge ld	1267		-1		-1		-1
+5 Barricade	fl	10	11	11	clfedge ld	1268		-1		-1		-1
+5 Barricade	fl	10	9	9	clfedge ld	1269		-1		-1		-1
+5 Barricade	fl	10	8	8	clfedge ld	1270		-1		-1		-1
+5 Barricade	fl	10	10	10	clfedge ld	1271		-1		-1		-1
+5 Barricade	fl	10	15	15	clfedge ld	1272		-1		-1		-1
+5 Barricade	fl	10	16	16	clfedge 3 7	1273		-1		-1		-1
+5 Barricade	fl	10	17	17	clfedge 3 7	1274		-1		-1		-1
+5 Barricade	fl	10	18	18	clfedge 3 9	1275		-1		-1		-1
+5 Barricade	fl	10	19	19	clfedge 3 9	1276		-1		-1		-1
+5 Barricade	fl	10	20	20	clfedge 3 3	1277		-1		-1		-1
+5 Barricade	fl	10	21	21	clfedge 3 3	1278		-1		-1		-1
+5 Barricade	fl	10	22	22	clfedge 3 6	1279		-1		-1		-1
+5 Barricade	fl	37	7	7	clfedge 3 6	1300		-1		-1		-1
+5 Barricade	fl	3	2	2	clfedge 3 4	1301		-1		-1		-1
+5 Barricade	fl	37	3	3	clfedge 3 4	1301		-1		-1		-1
+5 Barricade	fl	3	8	8	clfedge 3 5	1302		-1		-1		-1
+5 Barricade	fl	37	12	12	clfedge 3 5	1302		-1		-1		-1
+5 Barricade	fl	3	1	1	clfedge 37 4	1303		-1		-1		-1
+5 Barricade	fl	3	16	16	clfedge rd	1478		-1		-1		-1
+5 Barricade	fl	37	0	0	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	37	11	11	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	37	14	14	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	37	20	22	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	37	24	26	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	37	42	43	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	37	40	40	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	6	13	15	clfedge rd	1303		-1		-1		-1
+5 Barricade	fl	3	18	18	clfedge 3 13	1303		-1		-1		-1
+5 Barricade	fl	3	7	7	transition 32 21,23	1304		-1		-1		-1
+5 Barricade	fl	37	9	9	transition 32 21,23	1304		-1		-1		-1
+5 Barricade	fl	3	9	9	transition 32 32,34	1306		-1		-1		-1
+5 Barricade	fl	37	8	8	transition 32 32,34	1306		-1		-1		-1
+5 Barricade	fl	3	3	3	clfedge ld	1307		-1		-1		-1
+5 Barricade	fl	37	2	2	clfedge rd	1307		-1		-1		-1
+5 Barricade	fl	3	6	6	clfedge 3 8	1308		-1		-1		-1
+5 Barricade	fl	37	15	15	clfedge 3 2	1308		-1		-1		-1
+5 Barricade	fl	3	4	4	clfedge 3 4	1309		-1		-1		-1
+5 Barricade	fl	37	6	6	clfedge 3 9	1309		-1		-1		-1
+5 Barricade	fl	3	5	5	clfedge 3 7	1310		-1		-1		-1
+5 Barricade	fl	37	5	5	clfedge 3 3	1310		-1		-1		-1
+5 Barricade	fl	37	4	4	clfedge 3 5	1311		-1		-1		-1
+5 Barricade	fl	3	0	0	clfedge 3 6	1305		-1		-1		-1
+5 Barricade	fl	37	1	1	WR A	1305		-1		-1		-1
+5 Barricade	fl	37	16	16	WL A	1305		-1		-1		-1
+5 Barricade	fl	37	28	30	WL A	1305		-1		-1		-1
+5 Barricade	fl	37	32	34	WTLL	1305		-1		-1		-1
+5 Barricade	fl	37	45	47	WTLL	1305		-1		-1		-1
+5 Barricade	fl	37	51	51	WBR	1305		-1		-1		-1
+5 Barricade	fl	6	16	17	WTR	1305		-1		-1		-1
+5 Barricade	fl	3	14	14	WBL	1305		-1		-1		-1
+5 Barricade	fl	3	13	13	WRD A	1312		-1		-1		-1
+5 Barricade	fl	32	21	23	barr rd 2 5	1338		-1		-1		-1
+5 Barricade	fl	32	58	60	barr rd 2 4	1338		-1		-1		-1
+5 Barricade	fl	32	32	34	barr ld 2 4	1339		-1		-1		-1
+5 Barricade	fl	33	1	3	barr ld 2 5	1339		-1		-1		-1
+5 Barricade	fl	6	55	55	WRD B	1303		-1		-1		-1
+5 Barricade	fl	6	56	56	WLD A	1305		-1		-1		-1
+5 Barricade	fl	6	58	58	WLD B	1302		-1		-1		-1
+5 Barricade	fl	6	54	54	tower wrd 2 1	1301		-1		-1		-1
+5 Barricade	fl	6	52	52	pool island 7 1,2	1309		-1		-1		-1
+5 Barricade	fl	6	60	60	lowwall 4 0,2	1306		-1		-1		-1
+5 Barricade	fl	6	59	59	lowwall 4 0,2	1304		-1		-1		-1
+5 Barricade	fl	6	57	57	lowwall 4 0,2	1307		-1		-1		-1
+5 Barricade	fl	6	50	50	lowwall 4 0,2	1310		-1		-1		-1
+5 Barricade	fl	6	51	51	lowwall 4 0,2	1308		-1		-1		-1
+5 Barricade	wr	11	-1	-1	lowwall 4 0,2	20		-1		-1		-1
+5 Barricade	wl	11	0	10	lowwall 4 0,2	21		-1		-1		-1
+5 Barricade	wl	11	12	30	lowwall 4 34	21		-1		-1		-1
+5 Barricade	wtlr	11	-1	-1	lowwall 4 14,15,31	24		-1		-1		-1
+5 Barricade	wtll	11	-1	-1	lowwall 4 14,15,31	24		-1		-1		-1
+5 Barricade	wbr	11	-1	-1	lowwall 4 14,15,31	25		-1		-1		-1
+5 Barricade	wtr	11	-1	-1	lowwall 4 30	23		-1		-1		-1
+5 Barricade	wbl	11	-1	-1	lowwall 5 10	22		-1		-1		-1
+5 Barricade	wrd	2	2	2	lowwall 5  8	26		-1		-1		-1
+5 Barricade	wrd	2	5	5	lowwall 4 16	1422		-1		-1		-1
+5 Barricade	wrd	2	4	4	lowwall 4 0,2	1423		-1		-1		-1
+5 Barricade	wld	2	4	4	lowwall 4 16	1424		-1		-1		-1
+5 Barricade	wld	2	5	5	lowwall 4 17	1425		-1		-1		-1
+5 Barricade	wrd	2	3	3	lowwall 5 12	27		-1		-1		-1
+5 Barricade	wld	2	2	2	lowwall 5 13	28		-1		-1		-1
+5 Barricade	wld	2	3	3	lowwall 4 53	29		-1		-1		-1
+5 Barricade	wrd	2	1	1	lowwall 4 17	1258		-1		-1		-1
+5 Barricade	wld	2	1	1	lowwall 4 17	1259		-1		-1		-1
+5 Barricade	fl	3	11	11	lowwall 4 17	1313		-1		-1		-1
+5 Barricade	fl	5	17	17	lowwall 4 17	1313		-1		-1		-1
+5 Barricade	fl	4	0	0	lowwall 4 17	1313		-1		-1		-1
+5 Barricade	fl	4	2	2	lowwall 4 37	1313		-1		-1		-1
+5 Barricade	fl	4	18	18	lowwall 4 9,11,22	1313		-1		-1		-1
+5 Barricade	fl	4	28	28	lowwall 4 9,11,22	1313		-1		-1		-1
+5 Barricade	fl	5	0	0	lowwall 4 9,11,22	1313		-1		-1		-1
+5 Barricade	fl	4	34	34	lowwall 4 20	1314		-1		-1		-1
+5 Barricade	fl	4	14	15	C_WR a	1315	C_WR b	-1	C_WR c	-1	C_WR d	-1
+5 Barricade	fl	5	24	24	C_WL a	1315	C_WL b	-1	C_WL c	-1	C_WL d	-1
+5 Barricade	fl	4	31	31	C_WTLL	1315		-1		-1		-1
+5 Barricade	fl	4	30	30	C_WTLL	1316		-1		-1		-1
+5 Barricade	fl	5	10	10	C_WBR	1317		-1		-1		-1
+5 Barricade	fl	5	8	8	C_WTLL	1318		-1		-1		-1
+5 Barricade	fl	4	16	16	C_WTLL	1319		-1		-1		-1
+5 Barricade	fl	4	46	46	C_WBR	1313		-1		-1		-1
+5 Barricade	fl	4	44	44	C_WR a	1319	C_WR b	-1	C_WR c	-1	C_WR d	-1
+5 Barricade	fl	4	17	17	C_WL a	1320	C_WL b	-1	C_WL c	-1	C_WL d	-1
+5 Barricade	fl	5	12	12	temple ent co	1321		-1		-1		-1
+5 Barricade	fl	5	13	13	arch co 11 6	1322		-1		-1		-1
+5 Barricade	fl	4	53	53	arch 1a	1323		-1		-1		-1
+5 Barricade	fl	4	4	5	arch 1b	1320		-1		-1		-1
+5 Barricade	fl	5	4	5	temple wbl 20 5	1320		-1		-1		-1
+5 Barricade	fl	4	40	41	temple wbr 21 0	1320		-1		-1		-1
+5 Barricade	fl	3	15	15	temple wtr 20 7	1320		-1		-1		-1
+5 Barricade	fl	4	37	37	temple wl 20 1	1320		-1		-1		-1
+5 Barricade	fl	4	36	36	temple wl 20 1	1324		-1		-1		-1
+5 Barricade	fl	4	8	8	temple wl 20 1	1325		-1		-1		-1
+5 Barricade	fl	4	10	10	temple wr 20 1	1325		-1		-1		-1
+5 Barricade	fl	4	22	22	temple wr 20 1	1325		-1		-1		-1
+5 Barricade	fl	4	20	20	temple wr 20 1	1326		-1		-1		-1
+5 Barricade	wr	3	-1	-1	temple wtr 20 7	46		47		48		49
+5 Barricade	wl	3	-1	-1	temple wbr 21 0	51		52		53		54
+5 Barricade	wtlr	3	-1	-1	temple wbl 20 5	55		-1		-1		-1
+5 Barricade	wtll	3	-1	-1	temple wr 20 1	55		-1		-1		-1
+5 Barricade	wbr	3	-1	-1	temple wr 21 0	50		-1		-1		-1
+5 Barricade	wtlr	0	-1	-1	temple ent wre 1 1	55		-1		-1		-1
+5 Barricade	wtll	0	-1	-1	shrine 22 3	55		-1		-1		-1
+5 Barricade	wbr	0	-1	-1	ice cave rt ent	50		-1		-1		-1
+5 Barricade	wr	0	-1	-1	C_WR a	46	C_WR b	47	C_WR c	48	C_WR d	49
+5 Barricade	wl	0	-1	-1	C_WR a	51	C_WR b	52	C_WR c	53	C_WR d	54
+5 Barricade	co	20	3	3	ice cave lt ent	1299		-1		-1		-1
+5 Barricade	co	22	0	0	C_WL a	1245	C_WL b	-1	C_WL c	-1	C_WL d	-1
+5 Barricade	wr	20	7	7	C_WL a	1327	C_WL b	-1	C_WL c	-1	C_WL d	-1
+5 Barricade	wr	20	8	8	ice ent lt ent a	1328		-1		-1		-1
+5 Barricade	wbl	20	5	5	ice ent lt ent b	1329		-1		-1		-1
+5 Barricade	wbr	21	0	0	ice ent lt ent c	1331		-1		-1		-1
+5 Barricade	wtr	20	7	7	ice ent rt ent a	1333		-1		-1		-1
+5 Barricade	wl	20	0	1	ice ent rt ent b	1334		-1		-1		-1
+5 Barricade	wl	21	0	1	ice ent rt ent c	1334		-1		-1		-1
+5 Barricade	wtr	20	0	0	pens wl	1334		-1		-1		-1
+5 Barricade	wr	20	0	1	pens wl	1336		-1		-1		-1
+5 Barricade	wr	21	0	0	pens wr	1336		-1		-1		-1
+5 Barricade	wr	20	4	4	pens wr	1336		-1		-1		-1
+5 Barricade	wl	24	0	0	pens wtll lr	1333		-1		-1		-1
+5 Barricade	co	21	2	2	pens wtll lr	1331		-1		-1		-1
+5 Barricade	fl	20	46	46	pens door wbr 26 0	1329		-1		-1		-1
+5 Barricade	fl	20	43	43	baal col 0 1	1336		-1		-1		-1
+5 Barricade	wr	20	3	3	baal broken col	1330		-1		-1		-1
+5 Barricade	wre	1	1	1	mtn stair wr 23 0	1419		-1		-1		-1
+5 Barricade	co	20	4	4	mtn stair wtr 23 0	1337		-1		-1		-1
+5 Barricade	wre	2	1	1	mtn arch wbl 24 0	1352		-1		-1		-1
+5 Barricade	wre	2	0	0	mtn arch wbl 24 0	46		47		48		49
+5 Barricade	wre	2	2	2	mtn arch wr 24 1	46		47		48		49
+5 Barricade	wle	2	1	1	mtn arch wr 24 1	1353		-1		-1		-1
+5 Barricade	wle	2	0	0	baal ent l 22 1	51		52		53		54
+5 Barricade	wle	2	2	2	baal ent r 22 2	51		52		53		54
+5 Barricade	fl	17	2	2	housea wbr 7 14	1449		-1		-1		-1
+5 Barricade	fl	17	3	3	housea wl 7 15	1450		-1		-1		-1
+5 Barricade	fl	17	1	1	house2 7 21	1451		-1		-1		-1
+5 Barricade	fl	18	2	2	house2 7 17	1452		-1		-1		-1
+5 Barricade	fl	18	3	3	house2 7 13	1453		-1		-1		-1
+5 Barricade	fl	18	1	1	treeb tr 2 0	1454		-1		-1		-1
+5 Barricade	wl	26	0	4	treeb tr 2 1	1354		-1		-1		-1
+5 Barricade	wtr	26	0	0	treeb tr 2 0	1354		-1		-1		-1
+5 Barricade	wr	26	0	5	treeb tr 2 1	1355		-1		-1		-1
+5 Barricade	wbl	26	0	0	tree tr	1355		-1		-1		-1
+5 Barricade	wtll	26	0	0	tree tr	1356		-1		-1		-1
+5 Barricade	wtlr	26	0	0	treeb tr 2 0	1356		-1		-1		-1
+5 Barricade	wld	26	0	0	treeb tr 2 1	1357		-1		-1		-1
+5 Barricade	co	24	0	1	hellgate r 26 32	1379		-1		-1		-1
+5 Barricade	co	24	2	4	hellgate r 26 27	1376		-1		-1		-1
+5 Barricade	wbl	23	0	0	hellgate r 26 22	1403		-1		-1		-1
+5 Barricade	wtr	23	0	0	hellgate r 26 17	1404		-1		-1		-1
+5 Barricade	wbl	24	0	0	hellgate r 26 6	1405		-1		-1		-1
+5 Barricade	wbl	24	3	3	hellgate r 26 1	1405		-1		-1		-1
+5 Barricade	wr	24	1	1	hellgate l 27 32	1406		-1		-1		-1
+5 Barricade	wr	24	4	4	hellgate l 27 27	1406		-1		-1		-1
+5 Barricade	wbr	25	0	0	hellgate l 27 22	1420		-1		-1		-1
+5 Barricade	wr	25	2	2	hellgate l 27 17	1421		-1		-1		-1
+5 Barricade	wbr	7	14	14	hellgate l 27 6	1415		-1		-1		-1
+5 Barricade	wl	7	15	15	hellgate l 27 1	1416		-1		-1		-1
+5 Barricade	fl	7	21	21	wl 0 2,3	1480		-1		-1		-1
+5 Barricade	fl	7	17	17	wr 0 7,8	1481		-1		-1		-1
+5 Barricade	fl	7	13	13	wr 0 7,8	1482		-1		-1		-1
+5 Barricade	tr	2	6	6	wr bot 0 10	1417		-1		-1		-1
+5 Barricade	tr	2	7	7	wr 0 7,8	1418		-1		-1		-1
+5 Barricade	tr	2	8	8	wl 0 2,3	1417		-1		-1		-1
+5 Barricade	tr	2	9	9	wlr 1 0,1	1418		-1		-1		-1
+5 Barricade	tr	2	0	0	wlr 1 0,1	1414		-1		-1		-1
+5 Barricade	tr	2	1	1	wr bot 0 10	1414		-1		-1		-1
+5 Barricade	tr	2	3	3	wr bot 0 10	1417		-1		-1		-1
+5 Barricade	tr	2	4	4	wr bot 0 10	1418		-1		-1		-1
+5 Barricade	fl	26	32	32	ice cave c 5 5,6	1455		-1		-1		-1
+5 Barricade	fl	26	27	27	wr 0 7,8	1456		-1		-1		-1
+5 Barricade	fl	26	22	22	wr 0 7,8	1457		-1		-1		-1
+5 Barricade	fl	26	17	17	wl 0 10	1458		-1		-1		-1
+5 Barricade	fl	26	6	6	wl 0 10	1459		-1		-1		-1
+5 Barricade	fl	26	1	1	wle 0 1,3	1460		-1		-1		-1
+5 Barricade	fl	27	32	32	wle 0 1,3	1461		-1		-1		-1
+5 Barricade	fl	27	27	27	wle 0 0,2	1462		-1		-1		-1
+5 Barricade	fl	27	22	22	wle 0 0,2	1463		-1		-1		-1
+5 Barricade	fl	27	17	17	wle 0 1,3	1464		-1		-1		-1
+5 Barricade	fl	27	6	6	wle 0 1,3	1465		-1		-1		-1
+5 Barricade	fl	27	1	1	wle 0 0,2	1466		-1		-1		-1
+5 Ice	wl	0	-1	-1	wle 0 0,2	1340		-1		-1		-1
+5 Ice	wr	0	0	8	wre 2 0	1341		-1		-1		-1
+5 Ice	wr	0	13	24	wre 2 1	1341		-1		-1		-1
+5 Ice	wr	0	10	10	wre 2 0	1342		-1		-1		-1
+5 Ice	wr	1	-1	-1	wre 2 1	1341		-1		-1		-1
+5 Ice	wl	1	-1	-1	wre 2 0	1340		-1		-1		-1
+5 Ice	wtll	1	-1	-1	wre 2 1	1343		-1		-1		-1
+5 Ice	wtll	0	-1	-1	ice dots	1343	ice dots	-1	ice dots	-1		-1
+5 Ice	wbr	1	0	3	ice dots	1342	ice dots	-1	ice dots	-1		-1
+5 Ice	co	2	0	2	ice dots	1342	ice dots	-1	ice dots	-1		-1
+5 Ice	co	5	1	1	ice dots	1342	ice dots	-1	ice dots	-1		-1
+5 Ice	co	5	5	6	pool fl 7 3	1448		-1		-1		-1
+5 Ice	wbl	1	0	3	pool fl 7 3	1341		-1		-1		-1
+5 Ice	wbl	0	0	3	pool fl 7 4	1341		-1		-1		-1
+5 Ice	wtr	1	0	3	pool fl 7 4	1344		-1		-1		-1
+5 Ice	wtr	0	0	3	pool fl 7 5	1344		-1		-1		-1
+5 Ice	wle	0	1	1	pool fl 7 5	1345		-1		-1		-1
+5 Ice	wle	0	3	3	pool fl 7 6	1345		-1		-1		-1
+5 Ice	wle	0	0	0	pool fl 7 6	1346		-1		-1		-1
+5 Ice	wle	0	2	2	pool fl 7 8	1346		-1		-1		-1
+5 Ice	wle	1	1	1	pool fl 7 8	1345		-1		-1		-1
+5 Ice	wle	1	3	3	pool fl 7 9	1345		-1		-1		-1
+5 Ice	wle	1	0	0	pool fl 7 9	1346		-1		-1		-1
+5 Ice	wle	1	2	2	pool fl 7 10	1346		-1		-1		-1
+5 Ice	wre	2	0	0	pool fl 7 10	1347		-1		-1		-1
+5 Ice	wre	2	1	1	pool fl 7 11	1348		-1		-1		-1
+5 Ice	wre	1	0	0	pool fl 7 13	1347		-1		-1		-1
+5 Ice	wre	1	1	1	pool fl 7 15	1348		-1		-1		-1
+5 Ice	wre	0	0	0	pool fl 7 17	1347		-1		-1		-1
+5 Ice	wre	0	1	1	pool fl 7 7	1348		-1		-1		-1
+5 Ice	fl	1	1	1	pool fl 7 7	1349		1350		1351		-1
+5 Ice	fl	2	-1	-1	pool fl 7 0	1349	pool fl 7 0	1350		1351		-1
+5 Ice	fl	5	-1	-1	pool island 7 1,2	1349		1350		1351		-1
+5 Ice	fl	6	-1	-1	bridge fl 7 30,32,34	1349		1350		1351		-1
+5 Ice	fl	7	3	3	bridge fl 7 31,33,35	1426		-1		-1		-1
+5 Ice	fl	7	20	20	bridge fl 7 30,32,34	1426		-1		-1		-1
+5 Ice	fl	7	4	4	bridge fl 7 31,33,35	1427		-1		-1		-1
+5 Ice	fl	7	21	21	bridge fl 7 30,32,34	1427		-1		-1		-1
+5 Ice	fl	7	5	5	bridge fl 7 31,33,35	1428		-1		-1		-1
+5 Ice	fl	7	22	22	bridge fl 7 39-41	1428		-1		-1		-1
+5 Ice	fl	7	6	6	bridge fl 7 36-38	1429		-1		-1		-1
+5 Ice	fl	7	23	23	temple pltfm 5 31	1429		-1		-1		-1
+5 Ice	fl	7	8	8	temple pltfm 5 27	1430		-1		-1		-1
+5 Ice	fl	7	25	25	temple pltfm 5 23	1430		-1		-1		-1
+5 Ice	fl	7	9	9	temple pltfm 5 19	1431		-1		-1		-1
+5 Ice	fl	7	27	27	temple floor	1431	temple floor	-1	temple floor	-1		-1
+5 Ice	fl	7	10	10	temple floor	1432	temple floor	-1	temple floor	-1		-1
+5 Ice	fl	7	26	26	G_WL	1432		-1		-1		-1
+5 Ice	fl	7	11	11	G_WL	1433		-1		-1		-1
+5 Ice	fl	7	13	13	G_WL	1434		-1		-1		-1
+5 Ice	fl	7	15	15	G_WL	1435		-1		-1		-1
+5 Ice	fl	7	17	17	G_WL	1436		-1		-1		-1
+5 Ice	fl	7	7	7	G_WR	1437		-1		-1		-1
+5 Ice	fl	7	24	24	G_WR	1437		-1		-1		-1
+5 Ice	fl	7	0	0	G_WR	1438		1439		-1		-1
+5 Ice	fl	7	1	2	G_WR	1259		-1		-1		-1
+5 Ice	fl	7	30	30	G_WTLL	1440		-1		-1		-1
+5 Ice	fl	7	31	31	G_WTLL	1441		-1		-1		-1
+5 Ice	fl	7	32	32	G_WTLL	1440		-1		-1		-1
+5 Ice	fl	7	33	33	G_WTLL	1441		-1		-1		-1
+5 Ice	fl	7	34	34	G_WBR	1440		-1		-1		-1
+5 Ice	fl	7	35	35	G_WTR	1441		-1		-1		-1
+5 Ice	fl	7	39	41	G_WBL	1442		-1		-1		-1
+5 Ice	fl	7	36	38	G_WL	1443		-1		-1		-1
+5 Temple	fl	6	0	0	G_WR	1474		-1		-1		-1
+5 Temple	fl	6	1	1	G_WTLL	1475		-1		-1		-1
+5 Temple	fl	6	2	2	G_WTLL	1476		-1		-1		-1
+5 Temple	fl	6	3	3	G_WBR	1477		-1		-1		-1
+5 Temple	fl	1	0	2	G_WBR	1469		1470		1471		-1
+5 Temple	fl	5	0	5	temple sm col	1469		1470		1471		-1
+5 Temple	wl	0	0	9	temple sm col	81		-1		-1		-1
+5 Temple	wl	0	11	30	G_WTR	81		-1		-1		-1
+5 Temple	wl	2	0	0	G_WBL	81		-1		-1		-1
+5 Temple	wl	3	0	9	temple wre A	81		-1		-1		-1
+5 Temple	wl	3	12	30	temple wre B	81		-1		-1		-1
+5 Temple	wr	0	0	9	temple str dwn	80		-1		-1		-1
+5 Temple	wr	0	11	30	baal low rw 1 0-3	80		-1		-1		-1
+5 Temple	wr	3	0	9	baal low rw 1 0-3	80		-1		-1		-1
+5 Temple	wr	3	14	30	baal low lw 2 0-3	80		-1		-1		-1
+5 Temple	wtlr	0	-1	-1	baal low lw 2 0-3	84		-1		-1		-1
+5 Temple	wtll	0	-1	-1	baal low rw 1 5	84		-1		-1		-1
+5 Temple	wtlr	3	-1	-1	baal low rw 1 5	84		-1		-1		-1
+5 Temple	wtll	3	-1	-1	baal low rw 1 5	84		-1		-1		-1
+5 Temple	wbr	0	-1	-1	baal low rw 1 5	85		-1		-1		-1
+5 Temple	wtr	0	-1	-1	baal low lw 1 5	83		-1		-1		-1
+5 Temple	wbl	0	-1	-1	baal low lw 1 5	82		-1		-1		-1
+5 Temple	wl	1	-1	-1	baal low lw 1 5	81		-1		-1		-1
+5 Temple	wr	1	-1	-1	baal low lw 1 5	80		-1		-1		-1
+5 Temple	wtlr	1	-1	-1	baal low lw 1 5	84		-1		-1		-1
+5 Temple	wtll	1	-1	-1	baal low col	84		-1		-1		-1
+5 Temple	wbr	1	-1	-1	baal low wbr 1 0	85		-1		-1		-1
+5 Temple	co	2	4	6	baal low wbr 1 0	85		-1		-1		-1
+5 Temple	co	2	0	3	baal low wtll	1374		-1		-1		-1
+5 Temple	co	3	2	2	baal wtll 0 0	1374		-1		-1		-1
+5 Temple	wtr	1	-1	-1	baal wtll 2 0	83		-1		-1		-1
+5 Temple	wbl	1	-1	-1	baal wtll tran	82		-1		-1		-1
+5 Temple	wre	0	0	0	baal wtll tran	1371		-1		-1		-1
+5 Temple	wre	0	1	1	baal low wtll,wtlr	1372		-1		-1		-1
+5 Temple	fl	21	2	2	baal low wtll,wtlr	1373		-1		-1		-1
+5 Baal	wr	1	0	0	baal low wr 1 5	1380		-1		-1		-1
+5 Baal	wr	1	2	2	baal low wr 1 5	1380		-1		-1		-1
+5 Baal	wl	1	2	2	baal rw	1381		-1		-1		-1
+5 Baal	wl	1	0	0	baal rw	1381		-1		-1		-1
+5 Baal	wr	1	1	1	baal wtll 2 0	1382		-1		-1		-1
+5 Baal	wr	1	3	3	baal rw	1382		-1		-1		-1
+5 Baal	wr	1	10	10	baal rw	1382		-1		-1		-1
+5 Baal	wr	2	1	1	baal lw	1382		-1		-1		-1
+5 Baal	wl	1	5	5	baal lw	1383		-1		-1		-1
+5 Baal	wl	1	1	1	baal lw	1383		-1		-1		-1
+5 Baal	wl	1	3	3	baal lw	1383		-1		-1		-1
+5 Baal	wl	1	10	10	baal wle	1383		-1		-1		-1
+5 Baal	wl	2	1	1	baal wle	1383		-1		-1		-1
+5 Baal	wr	2	3	3	baal wle	1385		-1		-1		-1
+5 Baal	wbr	1	0	0	baal wle	1390		-1		-1		-1
+5 Baal	wl	2	3	3	baal broken col	1390		-1		-1		-1
+5 Baal	wtll	1	0	0	baal col 0 1	1384		-1		-1		-1
+5 Baal	wtll	0	0	0	throne col co 7 2	1392		-1		-1		-1
+5 Baal	wtll	2	0	0	flag co 7 0	1411		-1		-1		-1
+5 Baal	wtll	2	1	1	baal col 0 1	1393		-1		-1		-1
+5 Baal	wtlr	2	1	1	baal col 0 1	1393		-1		-1		-1
+5 Baal	wtll	2	3	3	baal column 2	1395		-1		-1		-1
+5 Baal	wtlr	2	3	3	baal column 2	1395		-1		-1		-1
+5 Baal	wr	1	5	5	baal rw	1394		-1		-1		-1
+5 Baal	wr	0	7	7	baal col 0 1	1394		-1		-1		-1
+5 Baal	wr	0	0	3	baal col 0 1	1396		-1		-1		-1
+5 Baal	wr	7	4	4	baal col 0 1	1396		-1		-1		-1
+5 Baal	wtll	6	4	5	baal col 0 1	1411		-1		-1		-1
+5 Baal	wtll	4	4	4	baal col 0 1	1396		-1		-1		-1
+5 Baal	wtll	4	10	10	baal col 0 1	1396		-1		-1		-1
+5 Baal	wl	0	0	3	baal wre	1397		-1		-1		-1
+5 Baal	wl	0	9	9	baal wre	1397		-1		-1		-1
+5 Baal	wtll	4	6	6	baal wre	1397		-1		-1		-1
+5 Baal	wtll	4	8	8	baal wre	1397		-1		-1		-1
+5 Baal	wle	0	1	1	Act4 39 6	1398		-1		-1		-1
+5 Baal	wle	0	0	0	35_0	1399		-1		-1		-1
+5 Baal	wle	1	1	1	bridge left out	1398		-1		-1		-1
+5 Baal	wle	1	0	0	bridge left out	1399		-1		-1		-1
+5 Baal	co	0	2	2	bridge left out	1376		-1		-1		-1
+5 Baal	co	0	-1	-1	bridge left out	1379		-1		-1		-1
+5 Baal	co	7	2	6	bridge left out	1444		-1		-1		-1
+5 Baal	co	7	0	0	bridge left out	1445		-1		-1		-1
+5 Baal	wl	3	1	1	Act4 39 4	1379		-1		-1		-1
+5 Baal	wl	3	4	4	Act4 39 4	1379		-1		-1		-1
+5 Baal	wl	3	12	12	Act4 39 4	1495		-1		-1		-1
+5 Baal	wl	3	16	16	Act4 39 4	1495		-1		-1		-1
+5 Baal	wr	0	9	9	Act4 39 4	1396		-1		-1		-1
+5 Baal	wr	5	7	7	Act4 39 4	1379		-1		-1		-1
+5 Baal	wr	5	11	11	lava	1379	lava	-1		-1		-1
+5 Baal	wr	5	13	13	lava	1379	lava	-1		-1		-1
+5 Baal	wr	5	17	17	lava	1379	lava	-1		-1		-1
+5 Baal	wl	5	11	11	lava	1379	lava	-1		-1		-1
+5 Baal	wl	5	4	4	lava	1379	lava	-1		-1		-1
+5 Baal	wre	1	0	0	lava	1377	lava	-1		-1		-1
+5 Baal	wre	1	1	1	lava	1378	lava	-1		-1		-1
+5 Baal	wre	0	0	0	lava	1377	lava	-1		-1		-1
+5 Baal	wre	0	1	1	baal low lw 2 0-3	1378		-1		-1		-1
+5 Baal	fl	4	37	42	baal low rw 1 0-3	1006		-1		-1		-1
+5 Baal	fl	4	25	30	bridge left out	999		-1		-1		-1
+5 Baal	fl	4	0	0	bridge left out	1019		-1		-1		-1
+5 Baal	fl	4	4	4	bridge left out	1019		-1		-1		-1
+5 Baal	fl	4	8	8	bridge left out	1019		-1		-1		-1
+5 Baal	fl	4	12	12	bridge left out	1019		-1		-1		-1
+5 Baal	fl	4	16	16	bridge left out	1019		-1		-1		-1
+5 Baal	fl	4	20	20	Act4 35 38	1019		-1		-1		-1
+5 Baal	fl	4	2	2	Act4 39 4	1004		-1		-1		-1
+5 Baal	fl	4	6	6	Act4 39 4	1004		-1		-1		-1
+5 Baal	fl	4	10	10	Act4 39 4	1004		-1		-1		-1
+5 Baal	fl	4	14	14	Act4 39 4	1004		-1		-1		-1
+5 Baal	fl	4	18	18	Act4 39 4	1004		-1		-1		-1
+5 Baal	fl	4	22	22	Act4 39 12	1004		-1		-1		-1
+5 Baal	fl	4	23	23	Act4 39 10	1486		1487		-1		-1
+5 Baal	fl	4	19	19	Act4 39 10	1486		1487		-1		-1
+5 Baal	fl	4	15	15	Act4 39 11	1486		1487		-1		-1
+5 Baal	fl	4	11	11	Act4 39 11	1486		1487		-1		-1
+5 Baal	fl	4	7	7	baal corner	1486		1487		-1		-1
+5 Baal	fl	4	43	48	35_0	1486		1487		-1		-1
+5 Baal	fl	4	3	3	bridge left out	1486		1487		-1		-1
+5 Baal	fl	3	31	55	throne a 7 26	1486		1487		-1		-1
+5 Baal	wl	6	0	8	throne a 7 23	1381		-1		-1		-1
+5 Baal	wr	6	5	10	worldstone rd 5 6	1380		-1		-1		-1
+5 Baal	fl	10	49	49	worldstone rd 5 8	1019		-1		-1		-1
+5 Baal	fl	10	43	43	Act4 36 0	1019		-1		-1		-1
+5 Baal	fl	10	37	37	Act4 36 1	1019		-1		-1		-1
+5 Baal	fl	10	32	32	Act4 36 6	1019		-1		-1		-1
+5 Baal	fl	10	24	24	Act4 36 10	1019		-1		-1		-1
+5 Baal	fl	10	19	19	Act4 36 14	1019		-1		-1		-1
+5 Baal	fl	10	13	13	Act4 36 12	1018		-1		-1		-1
+5 Baal	fl	10	45	45	Act4 36 13	1004		-1		-1		-1
+5 Baal	fl	10	39	39	Act4 36 16	1004		-1		-1		-1
+5 Baal	fl	10	34	34	Act4 36 19	1004		-1		-1		-1
+5 Baal	fl	10	26	26	Act4 36 22	1004		-1		-1		-1
+5 Baal	fl	10	21	21	Act4 36 25	1004		-1		-1		-1
+5 Baal	fl	10	15	15	Act4 36 26	1012		-1		-1		-1
+5 Baal	fl	10	16	16	lava up 26 21	1010		-1		-1		-1
+5 Baal	fl	10	12	12	Lava Brdg 39 21	1010		-1		-1		-1
+5 Baal	fl	10	11	11	Lava Brdg 39 22	1011		-1		-1		-1
+5 Baal	fl	10	5	5	Lava Brdg 39 23	1011		-1		-1		-1
+5 Baal	fl	10	0	0	Lava Brdg 37 14	1496		-1		-1		-1
+5 Baal	fl	10	1	4	Lava Brdg 37 15	999		-1		-1		-1
+5 Baal	fl	10	6	6	Lava Brdg 39 16	1019		-1		-1		-1
+5 Baal	fl	7	26	26	Lava Brdg 37 15	1446		-1		-1		-1
+5 Baal	fl	7	23	23	Lava Brdg 39 18	1447		-1		-1		-1
+5 Baal	wr	5	2	2	Lava Brdg 39 19	1497		-1		-1		-1
+5 Baal	wr	5	4	4	Lava Brdg 39 20	1498		-1		-1		-1
+5 Lava	fl	36	0	0	Lava Brdg 37 4	1040		-1		-1		-1
+5 Lava	fl	36	1	1	Lava Brdg 37 0	1041		-1		-1		-1
+5 Lava	fl	36	6	6	Lava Brdg 37 4	1042		-1		-1		-1
+5 Lava	fl	36	10	10	Lava Brdg 37 0	1043		-1		-1		-1
+5 Lava	fl	36	14	14	Lava Brdg 39 24	1044		-1		-1		-1
+5 Lava	fl	36	12	12	Lava Brdg 39 25	1045		-1		-1		-1
+5 Lava	fl	36	13	13	Lava Brdg 37 12	1046		-1		-1		-1
+5 Lava	fl	36	16	16	Lava Brdg 37 5	1047		-1		-1		-1
+5 Lava	fl	36	19	19	Lava Brdg 37 1	1048		-1		-1		-1
+5 Lava	fl	36	22	22	Lava Brdg 37 10	1049		-1		-1		-1
+5 Lava	fl	36	25	25	Lava Brdg 37 2	1050		-1		-1		-1
+5 Lava	fl	36	26	26	Lava Brdg 37 17	1051		-1		-1		-1
+5 Lava	fl	36	27	27	Lava Brdg 37 18	1052		-1		-1		-1
+5 Lava	fl	39	21	21	Lava Brdg 37 21	1114		-1		-1		-1
+5 Lava	fl	39	22	22	Lava Brdg 37 22	1115		-1		-1		-1
+5 Lava	fl	39	23	23	Lava Brdg 37 23	1116		-1		-1		-1
+5 Lava	fl	37	14	14	Lava Brdg 37 24	1117		-1		-1		-1
+5 Lava	fl	37	15	15	Lava Brdg 37 14	1118		-1		-1		-1
+5 Lava	fl	39	16	16	Lava Brdg 39 27	1119		-1		-1		-1
+5 Lava	fl	39	17	17	Lava Brdg 39 30	1118		-1		-1		-1
+5 Lava	fl	39	18	18	Lava Brdg 39 31	1121		-1		-1		-1
+5 Lava	fl	39	19	19	Lava Brdg 39 32	1122		-1		-1		-1
+5 Lava	fl	39	20	20	Lava Brdg 39 33	1123		-1		-1		-1
+5 Lava	fl	37	4	4	R	1124		-1		-1		-1
+5 Lava	fl	37	0	0	S	1125		-1		-1		-1
+5 Lava	fl	39	40	40	T	1124		-1		-1		-1
+5 Lava	fl	39	41	41	Act4 39 0	1125		-1		-1		-1
+5 Lava	fl	39	24	24	Act4 39 1	1126		-1		-1		-1
+5 Lava	fl	39	25	25	Act4 39 2	1127		-1		-1		-1
+5 Lava	fl	37	12	12	Act4 39 3	1128		-1		-1		-1
+5 Lava	fl	37	5	5	Act4 39 4	1129		-1		-1		-1
+5 Lava	fl	37	1	1	Act4 39 5	1130		-1		-1		-1
+5 Lava	fl	37	10	10	Act4 39 6	1131		-1		-1		-1
+5 Lava	fl	37	2	2	Act4 39 7	1132		-1		-1		-1
+5 Lava	fl	37	17	17	Act4 39 8	1133		-1		-1		-1
+5 Lava	fl	37	18	18	Act4 39 9	1134		-1		-1		-1
+5 Lava	fl	37	21	21	Act4 39 10	1135		-1		-1		-1
+5 Lava	fl	37	22	22	Act4 39 11	1136		-1		-1		-1
+5 Lava	fl	37	23	23	Act4 39 12	1137		-1		-1		-1
+5 Lava	fl	37	24	24	Act4 39 13	1138		-1		-1		-1
+5 Lava	fl	39	26	26	Act4 39 14	1117		-1		-1		-1
+5 Lava	fl	39	27	27	Act4 39 15	1140		-1		-1		-1
+5 Lava	fl	39	30	30	lava portal	1141		-1		-1		-1
+5 Lava	fl	39	31	31	lava portal	1142		-1		-1		-1
+5 Lava	fl	39	32	32	wagon 40 7	1143		-1		-1		-1
+5 Lava	fl	39	33	33	wagon 40 9	1144		-1		-1		-1
+5 Lava	fl	39	42	42	wagon 40 11	1197		-1		-1		-1
+5 Lava	fl	39	43	43	lava	1198	lava	-1		-1		-1
+5 Lava	fl	39	45	45	lava	1199	lava	-1		-1		-1
+5 Lava	fl	39	0	0	chariot1 40 0	1000		-1		-1		-1
+5 Lava	fl	39	1	1	chariot1 40 1	1001		-1		-1		-1
+5 Lava	fl	39	2	2	chariot2 40 3	1002		-1		-1		-1
+5 Lava	fl	39	3	3	chariot2 40 5	1003		-1		-1		-1
+5 Lava	fl	39	4	4		1004		-1		-1		-1
+5 Lava	fl	39	5	5		1005		-1		-1		-1
+5 Lava	fl	39	6	6		1006		-1		-1		-1
+5 Lava	fl	39	7	7		1007		-1		-1		-1
+5 Lava	fl	39	8	8		1008		-1		-1		-1
+5 Lava	fl	39	9	9		1009		-1		-1		-1
+5 Lava	fl	39	10	10		1010		-1		-1		-1
+5 Lava	fl	39	11	11		1011		-1		-1		-1
+5 Lava	fl	39	12	12		1012		-1		-1		-1
+5 Lava	fl	39	13	13		1013		-1		-1		-1
+5 Lava	fl	39	14	14		1014		-1		-1		-1
+5 Lava	fl	39	15	15		1015		-1		-1		-1
+5 Lava	fl	41	4	4		1472		-1		-1		-1
+5 Lava	fl	41	9	9		1473		-1		-1		-1
+5 Lava	wl	40	7	7		1483		-1		-1		-1
+5 Lava	wl	40	9	9		1484		-1		-1		-1
+5 Lava	wl	40	11	11		1485		-1		-1		-1
+5 Lava	fl	38	48	49		1486		1487		-1		-1
+5 Lava	fl	38	52	53		1486		1487		-1		-1
+5 Lava	wl	40	0	0		1488		-1		-1		-1
+5 Lava	wl	40	1	1		1489		-1		-1		-1
+5 Lava	wl	40	3	3		1490		-1		-1		-1
+5 Lava	wl	40	5	5		1491		-1		-1		-1

@@ -1,0 +1,100 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 112,
+  "record_count": 8,
+  "fields": {
+    "mod1code": {
+      "type": "ref-u32",
+      "offset": 12,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "mod1param": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "mod1min": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "mod1max": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 1.0
+    },
+    "mod2code": {
+      "type": "ref-u32",
+      "offset": 28,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "mod2param": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 1.0
+    },
+    "mod2min": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 1.0
+    },
+    "mod2max": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "armor": {
+      "type": "u8",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "weapon": {
+      "type": "u8",
+      "offset": 1,
+      "anchor_score": 1.0
+    },
+    "shield": {
+      "type": "u8",
+      "offset": 2,
+      "anchor_score": 1.0
+    },
+    "scepter": {
+      "type": "u8",
+      "offset": 3,
+      "anchor_score": 1.0
+    },
+    "wand": {
+      "type": "u8",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "staff": {
+      "type": "u8",
+      "offset": 5,
+      "anchor_score": 1.0
+    },
+    "bow": {
+      "type": "u8",
+      "offset": 6,
+      "anchor_score": 1.0
+    },
+    "boots": {
+      "type": "u8",
+      "offset": 7,
+      "anchor_score": 1.0
+    },
+    "gloves": {
+      "type": "u8",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "belt": {
+      "type": "u8",
+      "offset": 9,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

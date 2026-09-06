@@ -1,0 +1,103 @@
+{
+ "uniquemod": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "id": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "enabled": {
+  "type": "u8",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "version": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "xfer": {
+  "type": "u8",
+  "off": 7,
+  "score": 0.9767441860465116,
+  "src": "decoy"
+ },
+ "champion": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "fPick": {
+  "type": "u8",
+  "off": 9,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "exclude1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "exclude2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cpick": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cpick (N)": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cpick (H)": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "upick": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "upick (N)": {
+  "type": "u8",
+  "off": 22,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "upick (H)": {
+  "type": "u8",
+  "off": 22,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "fInit": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "constants": {
+  "type": "MISS",
+  "score": 0.2558139534883721,
+  "best": [
+   "u8",
+   1
+  ]
+ }
+}

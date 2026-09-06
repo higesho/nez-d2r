@@ -1,0 +1,122 @@
+name	letter	transform	code	nummods	weaponMod1Code	weaponMod1Param	weaponMod1Min	weaponMod1Max	weaponMod2Code	weaponMod2Param	weaponMod2Min	weaponMod2Max	weaponMod3Code	weaponMod3Param	weaponMod3Min	weaponMod3Max	helmMod1Code	helmMod1Param	helmMod1Min	helmMod1Max	helmMod2Code	helmMod2Param	helmMod2Min	helmMod2Max	helmMod3Code	helmMod3Param	helmMod3Min	helmMod3Max	shieldMod1Code	shieldMod1Param	shieldMod1Min	shieldMod1Max	shieldMod2Code	shieldMod2Param	shieldMod2Min	shieldMod2Max	shieldMod3Code	shieldMod3Param	shieldMod3Min	shieldMod3Max
+Chipped Amethyst		18	gcv	3	att	0	40	40									str	0	3	3		0				0	0	0		0	8	8		0	0	0		0	0	0
+Flawed Amethyst		18	gfv	3	att	0	60	60									str	0	4	4		0				0	0	0		0	12	12		0	0	0		0	0	0
+Amethyst		18	gsv	3	att	0	80	80	att%		5	5					str	0	6	6	str/lvl	1	1	1		0	0	0		0	18	18	ac/lvl	4	4	4	red-mag	0	2	2
+Flawless Amethyst		18	gzv	3	att	0	100	100	att%		10	10	swing1		10	10	str	0	8	8	str/lvl	2	2	2		0	0	0		0	24	24	ac/lvl	6	6	6	red-mag	0	3	3
+Perfect Amethyst		17	gpv	3	att	0	150	150	att%		15	15	swing2		20	20	str	0	10	10	str/lvl	4	4	4	red-dmg%	0	3	3		0	30	30	ac/lvl	8	8	8	red-mag	0	4	4
+Chipped Saphire		5	gcb	3	dmg-cold	25	1	3									mana	0	10	10		0				0	0	0	res-cold	0	12	12		0	0	0		0	0	0
+Flawed Saphire		5	gfb	3	dmg-cold	35	3	5									mana	0	17	17		0				0	0	0	res-cold	0	16	16		0	0	0		0	0	0
+Saphire		5	gsb	3	dmg-cold	50	4	7	manasteal		1	1					mana	0	24	24	abs-cold%	0	1	1		0	0	0	res-cold	0	22	22	res-cold-max	0	3	3		0	0	0
+Flwless Saphire		5	glb	3	dmg-cold	60	6	10	manasteal		2	2					mana	0	31	31	abs-cold%	0	2	2		0	0	0	res-cold	0	28	28	res-cold-max	0	5	5		0	0	0
+Perfect Saphire		6	gpb	3	dmg-cold	75	10	14	manasteal		3	3	dmg-cold/lvl	2	2	2	mana	0	38	38	abs-cold%	0	3	3	mana/lvl	8	8	8	res-cold	0	40	40	res-cold-max	0	8	8	res-cold/lvl	2	2	2
+Chipped Emerald		11	gcg	3	dmg-pois	25	40	40									dex	0	3	3		0				0	0	0	res-pois	0	12	12		0	0	0		0	0	0
+Flawed Emerald		11	gfg	3	dmg-pois	25	90	90									dex	0	4	4		0				0	0	0	res-pois	0	16	16		0	0	0		0	0	0
+Emerald		11	gsg	3	dmg-pois	25	140	140	dex		3	3					dex	0	6	6	res-pois-len	0	1	1		0	0	0	res-pois	0	22	22	res-pois-max	0	3	3		0	0	0
+Flawless Emerald		11	glg	3	dmg-pois	25	180	180	dex		4	4					dex	0	8	8	res-pois-len	0	2	2		0	0	0	res-pois	0	28	28	res-pois-max	0	5	5		0	0	0
+Perfect Emerald		12	gpg	3	dmg-pois	25	220	220	dex		6	6	dmg-pois/lvl	3	3	3	dex	0	10	10	res-pois-len	0	3	3	dex/lvl	4	0	0	res-pois	0	40	40	res-pois-max	0	8	8	res-pois/lvl	2	2	2
+Chipped Ruby		8	gcr	3	dmg-fire	0	3	4									hp	0	10	10		0				0	0	0	res-fire	0	12	12		0	0	0		0	0	0
+Flawed Ruby		8	gfr	3	dmg-fire	0	5	8									hp	0	17	17		0				0	0	0	res-fire	0	16	16		0	0	0		0	0	0
+Ruby		8	gsr	3	dmg-fire	0	8	12	lifesteal		1	1					hp	0	24	24	abs-fire%	0	1	1		0	0	0	res-fire	0	22	22	res-fire-max	0	3	3		0	0	0
+Flawless Ruby		8	glr	3	dmg-fire	0	10	16	lifesteal		2	2					hp	0	31	31	abs-fire%	0	2	2		0	0	0	res-fire	0	28	28	res-fire-max	0	5	5		0	0	0
+Perfect Ruby		9	gpr	3	dmg-fire	0	15	20	lifesteal		3	3	dmg-fire/lvl	4	4	4	hp	0	38	38	abs-fire%	0	3	3	hp/lvl	8	8	8	res-fire	0	40	40	res-fire-max	0	8	8	res-fire/lvl	2	2	2
+Chipped Diamond		1	gcw	3	dmg-undead	0	28	28	att-undead		15	15					att	0	20	20		0				0	0	0	res-all	0	6	6		0	0	0		0	0	0
+Flawed Diamond		1	gfw	3	dmg-undead	0	34	34	att-undead		25	25					att	0	40	40		0				0	0	0	res-all	0	8	8		0	0	0		0	0	0
+Diamond		1	gsw	3	dmg-undead	0	44	44	att-undead		35	35	deadly		8	8	att	0	60	60	move1	0	10	10		0	0	0	res-all	0	11	11	res-all-max	0	2	2		0	0	0
+Flawless Diamond		1	glw	3	dmg-undead	0	54	54	att-undead		45	45	deadly		12	12	att	0	80	80	move2	0	15	15		0	0	0	res-all	0	14	14	res-all-max	0	4	4	block	0	5	5
+Perfect Diamond			gpw	3	dmg-undead	0	68	68	att-undead		55	55	deadly		18	18	att	0	100	100	move3	0	20	20	att/lvl	16	0	0	res-all	0	19	19	res-all-max	0	6	6	block	0	8	8
+Chipped Topaz		14	gcy	3	dmg-ltng	0	1	8									mag%	0	9	9		0				0	0	0	res-ltng	0	12	12		0	0	0		0	0	0
+Flawed Topaz		14	gfy	3	dmg-ltng	0	1	14									mag%	0	13	13		0				0	0	0	res-ltng	0	16	16		0	0	0		0	0	0
+Topaz		14	gsy	3	dmg-ltng	0	1	22	mag%		10	10					mag%	0	16	16	abs-ltng%	0	1	1		0	0	0	res-ltng	0	22	22	res-ltng-max	0	3	3		0	0	0
+Flawless Topaz		14	gly	3	dmg-ltng	0	1	30	mag%		15	15					mag%	0	20	20	abs-ltng%	0	2	2		0	0	0	res-ltng	0	28	28	res-ltng-max	0	5	5		0	0	0
+Perfect Topaz		13	gpy	3	dmg-ltng	0	1	40	mag%		20	20	dmg-ltng/lvl	6			mag%	0	24	24	abs-ltng%	0	3	3	mag%/lvl	4	0	0	res-ltng	0	40	40	res-ltng-max	0	8	8	res-ltng/lvl	2	2	2
+Chipped Skull		2	skc	3	nez_prop443	0	1	1									regen	0	2	2	regen-mana	0	8	8		0	0	0	thorns	0	4	4		0	0	0		0	0	0
+Flawed Skull		2	skf	3	nez_prop443	0	2	2									regen	0	3	3	regen-mana	0	8	8		0	0	0	thorns	0	8	8		0	0	0		0	0	0
+Skull		2	sku	3	nez_prop443	0	3	3	crush		5	5	dmg-mag		4	7	regen	0	3	3	regen-mana	0	12	12	nez_prop367	0	4	4	thorns	0	12	12	red-dmg	0	2	2	addxp	0	2	2
+Flawless Skull		2	skl	3	nez_prop443	0	5	5	crush		10	10	dmg-mag		6	10	regen	0	4	4	regen-mana	0	12	12	nez_prop367	0	6	6	thorns	0	16	16	red-dmg	0	3	3	addxp	0	3	3
+Perfect Skull		3	skz	3	nez_prop443	0	8	8	crush		12	12	dmg-mag		10	14	regen	0	5	5	regen-mana	0	19	19	nez_prop367	0	8	8	thorns	0	20	20	red-dmg	0	5	5	addxp	0	5	5
+El Rune	El	18	r01	1	light	0	1	1	att		50	50					light	0	1	1	ac	0	15	15		0	0	0	light	0	1	1	ac	0	15	15		0	0	0
+Eld Rune	Eld	18	r02	1	att-undead	0	50	50	dmg-undead		75	75					stamdrain	0	15	15		0				0	0	0	block	0	7	7		0	0	0		0	0	0
+Tir Rune	Tir	18	r03	1	mana-kill	0	2	2									mana-kill	0	2	2		0				0	0	0	mana-kill	0	2	2		0	0	0		0	0	0
+Nef Rune	Nef	18	r04	1	knock	0	1	1									ac-miss	0	30	30		0				0	0	0	ac-miss	0	30	30		0	0	0		0	0	0
+Eth Rune	Eth	18	r05	1	reduce-ac	0	25	25									regen-mana	0	15	15		0				0	0	0	regen-mana	0	15	15		0	0	0		0	0	0
+Ith Rune	Ith	18	r06	1	dmg-max	0	9	9									dmg-to-mana	0	15	15		0				0	0	0	dmg-to-mana	0	15	15		0	0	0		0	0	0
+Tal Rune	Tal	18	r07	1	dmg-pois	125	154	154									res-pois	0	30	30		0				0	0	0	res-pois	0	35	35		0	0	0		0	0	0
+Ral Rune	Ral	18	r08	1	dmg-fire	0	5	30									res-fire	0	30	30		0				0	0	0	res-fire	0	35	35		0	0	0		0	0	0
+Ort Rune	Ort	18	r09	1	dmg-ltng	0	1	50									res-ltng	0	30	30		0				0	0	0	res-ltng	0	35	35		0	0	0		0	0	0
+Thul Rune	Thul	18	r10	1	dmg-cold	75	3	14									res-cold	0	30	30		0				0	0	0	res-cold	0	35	35		0	0	0		0	0	0
+Amn Rune	Amn	18	r11	1	lifesteal	0	7	7									thorns	0	14	14		0				0	0	0	thorns	0	14	14		0	0	0		0	0	0
+Sol Rune	Sol	18	r12	1	dmg-min	0	9	9									red-dmg	0	7	7		0				0	0	0	red-dmg	0	7	7		0	0	0		0	0	0
+Shael Rune	Shael	18	r13	1	swing2	0	20	20									balance2	0	20	20		0				0	0	0	block2	0	20	20		0	0	0		0	0	0
+Dol Rune	Dol	18	r14	1	howl	0	32	32									regen	0	7	7		0				0	0	0	regen	0	7	7		0	0	0		0	0	0
+Hel Rune	Hel	18	r15	1	ease	0	-20	-20									ease	0	-15	-15		0				0	0	0	ease	0	-15	-15		0	0	0		0	0	0
+Io Rune	Io	18	r16	1	vit	0	10	10									vit	0	10	10		0				0	0	0	vit	0	10	10		0	0	0		0	0	0
+Lum Rune	Lum	18	r17	1	enr	0	10	10									enr	0	10	10		0				0	0	0	enr	0	10	10		0	0	0		0	0	0
+Ko Rune	Ko	18	r18	1	dex	0	10	10									dex	0	10	10		0				0	0	0	dex	0	10	10		0	0	0		0	0	0
+Fal Rune	Fal	18	r19	1	str	0	10	10									str	0	10	10		0				0	0	0	str	0	10	10		0	0	0		0	0	0
+Lem Rune	Lem	18	r20	1	gold%	0	75	75									gold%	0	50	50		0				0	0	0	gold%	0	50	50		0	0	0		0	0	0
+Pul Rune	Pul	18	r21	1	att-demon	0	100	100	dmg-demon		75	75					ac%	0	30	30		0				0	0	0	ac%	0	30	30		0	0	0		0	0	0
+Um Rune	Um	18	r22	1	openwounds	0	25	25									res-all	0	15	15		0				0	0	0	res-all	0	22	22		0	0	0		0	0	0
+Mal Rune	Mal	18	r23	1	noheal	0	1	1									red-mag	0	7	7		0				0	0	0	red-mag	0	7	7		0	0	0		0	0	0
+Ist Rune	Ist	18	r24	1	mag%	0	30	30									mag%	0	25	25		0				0	0	0	mag%	0	25	25		0	0	0		0	0	0
+Gul Rune	Gul	18	r25	1	att%	0	20	20									res-pois-max	0	5	5		0				0	0	0	res-pois-max	0	5	5		0	0	0		0	0	0
+Vex Rune	Vex	18	r26	1	manasteal	0	7	7									res-fire-max	0	5	5		0				0	0	0	res-fire-max	0	5	5		0	0	0		0	0	0
+Ohm Rune	Ohm	18	r27	1	dmg%	0	50	50									res-cold-max	0	5	5		0				0	0	0	res-cold-max	0	5	5		0	0	0		0	0	0
+Lo Rune	Lo	18	r28	1	deadly	0	20	20									res-ltng-max	0	5	5		0				0	0	0	res-ltng-max	0	5	5		0	0	0		0	0	0
+Sur Rune	Sur	18	r29	1	stupidity	0	1	1									mana%	0	5	5		0				0	0	0	mana	0	50	50		0	0	0		0	0	0
+Ber Rune	Ber	18	r30	1	crush	0	20	20									red-dmg%	0	8	8		0				0	0	0	red-dmg%	0	8	8		0	0	0		0	0	0
+Jah Rune	Jah	18	r31	1	ignore-ac	0	1	1									hp%	0	5	5		0				0	0	0	hp	0	50	50		0	0	0		0	0	0
+Cham Rune	Cham	18	r32	1	freeze	0	3	3									nofreeze	0	1	1		0				0	0	0	nofreeze	0	1	1		0	0	0		0	0	0
+Zod Rune	Zod	18	r33	2	indestruct	0	1	1	nez_prop271		3	3					indestruct	0	1	1	nez_prop271	0	3	3		0	0	0	indestruct	0	1	1	nez_prop271	0	3	3		0	0	0
+Faerie Flower		2	f01	3	sor	0	1	1	cast1		10	10	res-cold/lvl	1	1	1	mana%	0	10	10	sor	0	1	1	res-fire/lvl	1	1	1	sor	0	1	1	red-mag	0	2	2	res-ltng/lvl	1	1	1
+Faerie Love		2	f02	3	sor	0	2	2	cast2		15	15	res-cold/lvl	2	2	2	mana%	0	15	15	sor	0	2	2	res-fire/lvl	2	2	2	sor	0	2	2	red-mag	0	4	4	res-ltng/lvl	2	2	2
+Faerie Blessing		2	f03	3	sor	0	3	3	cast3		20	20	res-cold/lvl	3	3	3	mana%	0	20	20	sor	0	3	3	res-fire/lvl	3	3	3	sor	0	3	3	red-mag	0	8	8	res-ltng/lvl	3	3	3
+Faerie Kingdom		2	f04	3	sor	0	4	4	cast3		25	25	res-cold/lvl	4	4	4	mana%	0	25	25	sor	0	4	4	res-fire/lvl	4	4	4	sor	0	4	4	red-mag	0	12	12	res-ltng/lvl	4	4	4
+Bone Collection		2	n01	3	nec	0	1	1	cast1		10	10	nez_prop332		10	10	mana%	0	10	10	nec	0	1	1	regen-mana	0	6	6	nec	0	1	1	red-mag	0	2	2	res-pois/lvl	1	1	1
+Bone Meal		2	n02	3	nec	0	2	2	cast2		15	15	nez_prop332		20	20	mana%	0	15	15	nec	0	2	2	regen-mana	0	12	12	nec	0	2	2	red-mag	0	4	4	res-pois/lvl	2	2	2
+Cerimonial Bones		2	n03	3	nec	0	3	3	cast3		20	20	nez_prop332		30	30	mana%	0	20	20	nec	0	3	3	regen-mana	0	16	16	nec	0	3	3	red-mag	0	8	8	res-pois/lvl	3	3	3
+Bone Set		2	n04	3	nec	0	4	4	cast3		25	25	nez_prop332		40	40	mana%	0	25	25	nec	0	4	4	regen-mana	0	22	22	nec	0	4	4	red-mag	0	12	12	res-pois/lvl	4	4	4
+Chipped Materia		2	p01	3	pal	0	1	1	dmg%		12	12	vit/lvl	2	2	2	regen	0	1	1	pal	0	1	1	res-all	0	5	5	pal	0	1	1	ac%	0	15	15	light-thorns	0	6	6
+Flawed Materia		2	p02	3	pal	0	2	2	dmg%		15	15	vit/lvl	3	3	3	regen	0	2	2	pal	0	2	2	res-all	0	8	8	pal	0	2	2	ac%	0	25	25	light-thorns	0	10	10
+Holy Materia		2	p03	3	pal	0	3	3	dmg%		20	20	vit/lvl	4	4	4	regen	0	3	3	pal	0	3	3	res-all	0	12	12	pal	0	3	3	ac%	0	35	35	light-thorns	0	15	15
+Ultimate Holy Materia		2	p04	3	pal	0	4	4	dmg%		25	25	vit/lvl	7	7	7	regen	0	4	4	pal	0	4	4	res-all	0	15	15	pal	0	4	4	ac%	0	50	50	light-thorns	0	20	20
+Chipped Amazonite		2	a01	3	ama	0	1	1	swing1		10	10	att%/lvl	2	2	2	att%	0	11	11	ama	0	1	1	mag%/lvl	2	2	2	ama	0	1	1	red-dmg	0	2	2	dmg-throw	0	10	10
+Flawed Amazonite		2	a02	3	ama	0	2	2	swing1		15	15	att%/lvl	4	4	4	att%	0	16	16	ama	0	2	2	mag%/lvl	4	4	4	ama	0	2	2	red-dmg	0	3	3	dmg-throw	0	20	20
+Amazonite		2	a03	3	ama	0	3	3	swing2		20	20	att%/lvl	6	6	6	att%	0	23	23	ama	0	3	3	mag%/lvl	4	4	4	ama	0	3	3	red-dmg	0	5	5	dmg-throw	0	30	30
+Perfect Amazonite		2	a04	3	ama	0	4	4	swing2		25	25	att%/lvl	8	8	8	att%	0	28	28	ama	0	4	4	mag%/lvl	6	6	6	ama	0	4	4	red-dmg	0	7	7	dmg-throw	0	35	35
+Chipped Opal		2	a11	3	ass	0	1	1	nez_prop312		4	4	att%/lvl	2	2	2	kick	0	10	10	ass	0	1	1	ac%/lvl	1	1	1	ass	0	1	1	block	0	5	5	res-mag	0	15	15
+Flawed Opal		2	a12	3	ass	0	2	2	nez_prop312		6	6	att%/lvl	4	4	4	kick	0	15	15	ass	0	2	2	ac%/lvl	2	2	2	ass	0	2	2	block	0	7	7	res-mag	0	22	22
+Opal		2	a13	3	ass	0	3	3	nez_prop312		8	8	att%/lvl	6	6	6	kick	0	20	20	ass	0	3	3	ac%/lvl	3	3	3	ass	0	3	3	block	0	10	10	res-mag	0	29	29
+Perfect Opal		2	a14	3	ass	0	4	4	nez_prop312		10	10	att%/lvl	8	8	8	kick	0	25	25	ass	0	4	4	ac%/lvl	5	5	5	ass	0	4	4	block	0	13	13	res-mag	0	36	36
+Chipped Tanzanite		18	b01	3	bar	0	1	1	nez_prop310		4	4	dmg%		12	12	hp%	0	5	5	bar	0	1	1	ac%/lvl	2	2	2	bar	0	1	1	red-dmg	0	2	2	gold%	0	25	25
+Flawed Tanzanite		18	b02	3	bar	0	2	2	nez_prop310		6	6	dmg%		15	15	hp%	0	8	8	bar	0	2	2	ac%/lvl	3	3	3	bar	0	2	2	red-dmg	0	4	4	gold%	0	30	30
+Tanzanite		18	b03	3	bar	0	3	3	nez_prop310		8	8	dmg%		20	20	hp%	0	14	14	bar	0	3	3	ac%/lvl	5	5	5	bar	0	3	3	red-dmg	0	8	8	gold%	0	40	40
+Perfect Tanzanite		18	b04	3	bar	0	4	4	nez_prop310		10	10	dmg%		25	25	hp%	0	20	20	bar	0	4	4	ac%/lvl	6	6	6	bar	0	4	4	red-dmg	0	12	12	gold%	0	50	50
+Chipped Peridot		9	d01	3	dru	0	1	1	str/lvl	1	1	1	nez_prop332		10	10	mana%	0	10	10	dru	0	1	1	res-all	0	5	5	dru	0	1	1	red-dmg	0	3	3	red-mag	0	2	2
+Flawed Peridot		9	d02	3	dru	0	2	2	str/lvl	2	2	2	nez_prop332		20	20	mana%	0	15	15	dru	0	2	2	res-all	0	8	8	dru	0	2	2	red-dmg	0	5	5	red-mag	0	4	4
+Peridot		9	d03	3	dru	0	3	3	str/lvl	3	3	3	nez_prop332		30	30	mana%	0	20	20	dru	0	3	3	res-all	0	12	12	dru	0	3	3	red-dmg	0	9	9	red-mag	0	8	8
+Perfect Peridot		9	d04	3	dru	0	4	4	str/lvl	4	4	4	nez_prop332		40	40	mana%	0	25	25	dru	0	4	4	res-all	0	15	15	dru	0	4	4	red-dmg	0	14	14	red-mag	0	12	12
+Divine Amethyst		17	gdv	3	att	0	180	180	att%		18	18	swing3		30	30	str	0	12	12	str/lvl	6	6	6	red-dmg%	0	4	4		0	35	35	ac/lvl	10	10	10	red-mag	0	6	6
+Divine Sapphire		6	gdb	3	dmg-cold	85	12	18	manasteal		4	4	dmg-cold/lvl	3	3	3	mana	0	43	43	abs-cold%	0	4	4	mana/lvl	10	10	10	res-cold	0	46	46	res-cold-max	0	9	9	res-cold/lvl	3	3	3
+Divine Emerald		12	gdg	3	dmg-pois	25	300	300	dex		8	8	dmg-pois/lvl	5	5	5	dex	0	13	13	res-pois-len	0	4	4	dex/lvl	6	6	6	res-pois	0	46	46	res-pois-max	0	9	9	res-pois/lvl	3	3	3
+Divine Ruby		9	gdr	3	dmg-fire	0	17	23	lifesteal		4	4	dmg-fire/lvl	6	6	6	hp	0	43	43	abs-fire%	0	4	4	hp/lvl	10	10	10	res-fire	0	46	46	res-fire-max	0	9	9	res-fire/lvl	3	3	3
+Divine Topaz		13	gdy	3	dmg-ltng	0	1	45	mag%		25	25	dmg-ltng/lvl	8	8	8	mag%	0	27	27	abs-ltng%	0	4	4	mag%/lvl	6	6	6	res-ltng	0	46	46	res-ltng-max	0	9	9	res-ltng/lvl	3	3	3
+Divine Diamond			gdw	3	dmg-undead	0	75	75	att-undead		65	65	deadly		20	20	att	0	120	120	move3	0	25	25	att/lvl	18	18	18	res-all	0	22	22	res-all-max	0	6	6	block	0	10	10
+Divine Skull		3	skd	3	nez_prop443	0	10	10	crush		16	16	dmg-mag		12	18	regen	0	6	6	regen-mana	0	19	19	nez_prop367	0	10	10	thorns	0	24	24	red-dmg	0	6	6	addxp	0	6	6
+Shift Glyph	Shift	18	r34	2	dmg-und/time	2	15	200	att-und/time	2	15	200					ac/time	2	10	50		0				0	0	0	ac/time	2	10	50		0	0	0		0	0	0
+Force Glyph	Force	18	r35	1	knock	0	1	1	str		7	7					red-dmg	0	2	2	str	0	7	7		0	0	0	red-dmg	0	2	2	str	0	7	7		0	0	0
+Stone Glyph	Stone	18	r36	1	red-dmg	0	6	6									red-dmg	0	6	6		0				0	0	0	red-dmg	0	6	6		0	0	0		0	0	0
+Sound Glyph	Sound	18	r37	2	howl	0	2	2	dmg-mag		10	20					howl	0	2	2	dmg-mag	0	10	20		0	0	0	howl	0	2	2	dmg-mag	0	10	20		0	0	0
+Water Glyph	Water	18	r38	2	dmg-cold	0	30	50	extra-cold		7	7					dmg-cold	0	30	50	extra-cold	0	7	7		0	0	0	dmg-cold	0	30	50	extra-cold	0	7	7		0	0	0
+Fire Glyph	Fire 	18	r39	3	dmg-fire	0	35	65	dmg-fire/lvl	4			extra-fire		8	8	dmg-fire	0	35	65	dmg-fire/lvl	4			extra-fire	0	8	8	dmg-fire	0	35	65	dmg-fire/lvl	4	0	0	extra-fire	0	8	8
+Sunlight Glyph	Sunli	18	r40	3	dmg-fire	0	50	90	dmg-fire/lvl	6			extra-fire		11	11	dmg-fire	0	50	90	dmg-fire/lvl	6			extra-fire	0	11	11	dmg-fire	0	50	90	dmg-fire/lvl	6	0	0	extra-fire	0	11	11
+Fortune Rune	Fortu	18	r41	1	addxp	0	100	100									addxp	0	100	100		0				0	0	0	addxp	0	100	100		0	0	0		0	0	0
+Gale Rune	Gale 	18	r42	1	move3	0	30	30									move3	0	30	30		0				0	0	0	move3	0	30	30		0	0	0		0	0	0
+Killer Rune	Kille	18	r43	1	deadly	0	50	50									deadly	0	50	50		0				0	0	0	deadly	0	50	50		0	0	0		0	0	0
+Prosperity Rune	Prosp	18	r44	1	gold%	0	100	100									gold%	0	100	100		0				0	0	0	gold%	0	100	100		0	0	0		0	0	0
+Sunbeam Rune	Sunbe	18	r45	1	regen	0	15	15									regen	0	15	15		0				0	0	0	regen	0	15	15		0	0	0		0	0	0
+Ultimo Rune	Ultim	18	r46	2	nez_prop425	0	10	10	nez_prop281		5	5					nez_prop425	0	10	10	nez_prop281	0	2	2		0	0	0	nez_prop425	0	10	10	nez_prop281	0	5	5		0	0	0
+Chipped Diversity Stone		2	dgm1	1	allskills	0	1	1									allskills	0	1	1		0				0	0	0	allskills	0	1	1		0	0	0		0	0	0
+Flawed Diversity Stone		2	dgm2	1	allskills	0	2	2									allskills	0	2	2		0				0	0	0	allskills	0	2	2		0	0	0		0	0	0
+Amethyst Diversity Stone		2	dgm3	1	allskills	0	3	3									allskills	0	3	3		0				0	0	0	allskills	0	3	3		0	0	0		0	0	0
+Flawless Diversity Stone		2	dgm4	1	allskills	0	4	4									allskills	0	4	4		0				0	0	0	allskills	0	4	4		0	0	0		0	0	0
+Perfect Diversity Stone		2	dgm5	1	allskills	0	5	5									allskills	0	5	5		0				0	0	0	allskills	0	5	5		0	0	0		0	0	0

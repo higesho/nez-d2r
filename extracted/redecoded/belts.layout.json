@@ -1,0 +1,333 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\BeltsTbls.cpp",
+  "record_size": 264,
+  "record_count": 14,
+  "fields": {
+    "numboxes": {
+      "type": "u8",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "box1left": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "box1right": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "box1top": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "box1bottom": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "box2left": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 1.0
+    },
+    "box2right": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 1.0
+    },
+    "box2top": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 1.0
+    },
+    "box2bottom": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 1.0
+    },
+    "box3left": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "box3right": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "box3top": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "box3bottom": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 1.0
+    },
+    "box4left": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "box4right": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "box4top": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "box4bottom": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "box5left": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "box5right": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "box5top": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 1.0
+    },
+    "box5bottom": {
+      "type": "i32",
+      "offset": 84,
+      "anchor_score": 1.0
+    },
+    "box6left": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 1.0
+    },
+    "box6right": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 1.0
+    },
+    "box6top": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 1.0
+    },
+    "box6bottom": {
+      "type": "i32",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "box7left": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 1.0
+    },
+    "box7right": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "box7top": {
+      "type": "i32",
+      "offset": 112,
+      "anchor_score": 1.0
+    },
+    "box7bottom": {
+      "type": "i32",
+      "offset": 116,
+      "anchor_score": 1.0
+    },
+    "box8left": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 1.0
+    },
+    "box8right": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 1.0
+    },
+    "box8top": {
+      "type": "i32",
+      "offset": 128,
+      "anchor_score": 1.0
+    },
+    "box8bottom": {
+      "type": "i32",
+      "offset": 132,
+      "anchor_score": 1.0
+    },
+    "box9left": {
+      "type": "i32",
+      "offset": 136,
+      "anchor_score": 1.0
+    },
+    "box9right": {
+      "type": "i32",
+      "offset": 140,
+      "anchor_score": 1.0
+    },
+    "box9top": {
+      "type": "i32",
+      "offset": 144,
+      "anchor_score": 1.0
+    },
+    "box9bottom": {
+      "type": "i32",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "box10left": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 1.0
+    },
+    "box10right": {
+      "type": "i32",
+      "offset": 156,
+      "anchor_score": 1.0
+    },
+    "box10top": {
+      "type": "i32",
+      "offset": 160,
+      "anchor_score": 1.0
+    },
+    "box10bottom": {
+      "type": "i32",
+      "offset": 164,
+      "anchor_score": 1.0
+    },
+    "box11left": {
+      "type": "i32",
+      "offset": 168,
+      "anchor_score": 1.0
+    },
+    "box11right": {
+      "type": "i32",
+      "offset": 172,
+      "anchor_score": 1.0
+    },
+    "box11top": {
+      "type": "i32",
+      "offset": 176,
+      "anchor_score": 1.0
+    },
+    "box11bottom": {
+      "type": "i32",
+      "offset": 180,
+      "anchor_score": 1.0
+    },
+    "box12left": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 1.0
+    },
+    "box12right": {
+      "type": "i32",
+      "offset": 188,
+      "anchor_score": 1.0
+    },
+    "box12top": {
+      "type": "i32",
+      "offset": 192,
+      "anchor_score": 1.0
+    },
+    "box12bottom": {
+      "type": "i32",
+      "offset": 196,
+      "anchor_score": 1.0
+    },
+    "box13left": {
+      "type": "i32",
+      "offset": 200,
+      "anchor_score": 1.0
+    },
+    "box13right": {
+      "type": "i32",
+      "offset": 204,
+      "anchor_score": 1.0
+    },
+    "box13top": {
+      "type": "i32",
+      "offset": 208,
+      "anchor_score": 1.0
+    },
+    "box13bottom": {
+      "type": "i32",
+      "offset": 212,
+      "anchor_score": 1.0
+    },
+    "box14left": {
+      "type": "i32",
+      "offset": 216,
+      "anchor_score": 1.0
+    },
+    "box14right": {
+      "type": "i32",
+      "offset": 220,
+      "anchor_score": 1.0
+    },
+    "box14top": {
+      "type": "i32",
+      "offset": 224,
+      "anchor_score": 1.0
+    },
+    "box14bottom": {
+      "type": "i32",
+      "offset": 228,
+      "anchor_score": 1.0
+    },
+    "box15left": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 1.0
+    },
+    "box15right": {
+      "type": "i32",
+      "offset": 236,
+      "anchor_score": 1.0
+    },
+    "box15top": {
+      "type": "i32",
+      "offset": 240,
+      "anchor_score": 1.0
+    },
+    "box15bottom": {
+      "type": "i32",
+      "offset": 244,
+      "anchor_score": 1.0
+    },
+    "box16left": {
+      "type": "i32",
+      "offset": 248,
+      "anchor_score": 1.0
+    },
+    "box16right": {
+      "type": "i32",
+      "offset": 252,
+      "anchor_score": 1.0
+    },
+    "box16top": {
+      "type": "i32",
+      "offset": 256,
+      "anchor_score": 1.0
+    },
+    "box16bottom": {
+      "type": "i32",
+      "offset": 260,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

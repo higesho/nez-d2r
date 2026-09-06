@@ -1,0 +1,221 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 144,
+  "record_count": 681,
+  "fields": {
+    "Name": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 32
+    },
+    "version": {
+      "type": "u16",
+      "offset": 34,
+      "anchor_score": 1.0
+    },
+    "spawnable": {
+      "type": "u8",
+      "offset": 84,
+      "anchor_score": 0.8181818181818182
+    },
+    "rare": {
+      "type": "u8",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "level": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 1.0
+    },
+    "maxlevel": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 0.0
+    },
+    "levelreq": {
+      "type": "u8",
+      "offset": 101,
+      "anchor_score": 1.0
+    },
+    "classspecific": {
+      "type": "ref-u8",
+      "offset": 102,
+      "target": "playerclass",
+      "anchor_score": 0.0
+    },
+    "class": {
+      "type": "ref-u8",
+      "offset": 103,
+      "target": "playerclass",
+      "anchor_score": 0.0
+    },
+    "classlevelreq": {
+      "type": "u8",
+      "offset": 104,
+      "anchor_score": 0.0
+    },
+    "frequency": {
+      "type": "u8",
+      "offset": 130,
+      "anchor_score": 1.0
+    },
+    "group": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 1.0
+    },
+    "mod1code": {
+      "type": "ref-u32",
+      "offset": 36,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "mod1param": {
+      "type": "item-param-i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "mod1min": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "mod1max": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "mod2code": {
+      "type": "ref-u32",
+      "offset": 52,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "mod2param": {
+      "type": "item-param-i32",
+      "offset": 56,
+      "anchor_score": 0.0
+    },
+    "mod2min": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "mod2max": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "mod3code": {
+      "type": "ref-u32",
+      "offset": 68,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "mod3param": {
+      "type": "item-param-i32",
+      "offset": 72,
+      "anchor_score": 0.0
+    },
+    "mod3min": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "mod3max": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 1.0
+    },
+    "transformcolor": {
+      "type": "ref-u8",
+      "offset": 86,
+      "target": "colors",
+      "anchor_score": 1.0
+    },
+    "itype1": {
+      "type": "ref-u16",
+      "offset": 106,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "itype2": {
+      "type": "ref-u16",
+      "offset": 108,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "itype3": {
+      "type": "ref-u16",
+      "offset": 110,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "itype4": {
+      "type": "ref-u16",
+      "offset": 112,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "itype5": {
+      "type": "ref-u16",
+      "offset": 114,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "itype6": {
+      "type": "ref-u16",
+      "offset": 116,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "itype7": {
+      "type": "ref-u16",
+      "offset": 118,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etype1": {
+      "type": "ref-u16",
+      "offset": 120,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etype2": {
+      "type": "ref-u16",
+      "offset": 122,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etype3": {
+      "type": "ref-u16",
+      "offset": 124,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etype4": {
+      "type": "ref-u16",
+      "offset": 126,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etype5": {
+      "type": "ref-u16",
+      "offset": 128,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "multiply": {
+      "type": "i32",
+      "offset": 136,
+      "anchor_score": 1.0
+    },
+    "add": {
+      "type": "i32",
+      "offset": 140,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

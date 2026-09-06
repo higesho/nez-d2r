@@ -1,0 +1,378 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\DataTbls.cpp",
+  "record_size": 196,
+  "record_count": 7,
+  "fields": {
+    "class": {
+      "type": "ascii",
+      "offset": 32,
+      "length": 16
+    },
+    "str": {
+      "type": "u8",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "dex": {
+      "type": "u8",
+      "offset": 49,
+      "anchor_score": 1.0
+    },
+    "int": {
+      "type": "u8",
+      "offset": 50,
+      "anchor_score": 1.0
+    },
+    "vit": {
+      "type": "u8",
+      "offset": 51,
+      "anchor_score": 1.0
+    },
+    "stamina": {
+      "type": "u8",
+      "offset": 52,
+      "anchor_score": 1.0
+    },
+    "hpadd": {
+      "type": "u8",
+      "offset": 53,
+      "anchor_score": 1.0
+    },
+    "PercentStr": {
+      "type": "u8",
+      "offset": 54,
+      "anchor_score": 1.0
+    },
+    "PercentDex": {
+      "type": "u8",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "PercentInt": {
+      "type": "u8",
+      "offset": 55,
+      "anchor_score": 1.0
+    },
+    "PercentVit": {
+      "type": "u8",
+      "offset": 57,
+      "anchor_score": 1.0
+    },
+    "ManaRegen": {
+      "type": "u8",
+      "offset": 58,
+      "anchor_score": 0.0
+    },
+    "ToHitFactor": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "WalkVelocity": {
+      "type": "u8",
+      "offset": 64,
+      "anchor_score": 0.0
+    },
+    "RunVelocity": {
+      "type": "u8",
+      "offset": 65,
+      "anchor_score": 0.0
+    },
+    "RunDrain": {
+      "type": "u8",
+      "offset": 66,
+      "anchor_score": 0.0
+    },
+    "LifePerLevel": {
+      "type": "u8",
+      "offset": 67,
+      "anchor_score": 1.0
+    },
+    "StaminaPerLevel": {
+      "type": "u8",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "ManaPerLevel": {
+      "type": "u8",
+      "offset": 69,
+      "anchor_score": 1.0
+    },
+    "LifePerVitality": {
+      "type": "u8",
+      "offset": 70,
+      "anchor_score": 1.0
+    },
+    "StaminaPerVitality": {
+      "type": "u8",
+      "offset": 71,
+      "anchor_score": 1.0
+    },
+    "ManaPerMagic": {
+      "type": "u8",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "StatPerLevel": {
+      "type": "u8",
+      "offset": 80,
+      "anchor_score": 0.0
+    },
+    "BlockFactor": {
+      "type": "u8",
+      "offset": 73,
+      "anchor_score": 0.0
+    },
+    "StartSkill": {
+      "type": "ref-u16",
+      "offset": 172,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 1": {
+      "type": "ref-u16",
+      "offset": 174,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 2": {
+      "type": "ref-u16",
+      "offset": 176,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 3": {
+      "type": "ref-u16",
+      "offset": 178,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 4": {
+      "type": "ref-u16",
+      "offset": 180,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 5": {
+      "type": "ref-u16",
+      "offset": 182,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 6": {
+      "type": "ref-u16",
+      "offset": 184,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 7": {
+      "type": "ref-u16",
+      "offset": 186,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 8": {
+      "type": "ref-u16",
+      "offset": 188,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 9": {
+      "type": "ref-u16",
+      "offset": 190,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Skill 10": {
+      "type": "ref-u16",
+      "offset": 192,
+      "target": "skills",
+      "anchor_score": 0.0
+    },
+    "StrAllSkills": {
+      "type": "ref-u16",
+      "offset": 82,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "StrSkillTab1": {
+      "type": "ref-u16",
+      "offset": 84,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "StrSkillTab2": {
+      "type": "ref-u16",
+      "offset": 86,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "StrSkillTab3": {
+      "type": "ref-u16",
+      "offset": 88,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "StrClassOnly": {
+      "type": "ref-u16",
+      "offset": 90,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "baseWClass": {
+      "type": "raw4",
+      "offset": 76
+    },
+    "item1": {
+      "type": "raw4",
+      "offset": 92
+    },
+    "item1loc": {
+      "type": "ref-u8",
+      "offset": 96,
+      "target": "bodylocs",
+      "anchor_score": 1.0
+    },
+    "item1count": {
+      "type": "u8",
+      "offset": 97,
+      "anchor_score": 1.0
+    },
+    "item2": {
+      "type": "raw4",
+      "offset": 100
+    },
+    "item2loc": {
+      "type": "ref-u8",
+      "offset": 104,
+      "target": "bodylocs",
+      "anchor_score": 1.0
+    },
+    "item2count": {
+      "type": "u8",
+      "offset": 105,
+      "anchor_score": 1.0
+    },
+    "item3": {
+      "type": "raw4",
+      "offset": 108
+    },
+    "item3loc": {
+      "type": "ref-u8",
+      "offset": 112,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item3count": {
+      "type": "u8",
+      "offset": 113,
+      "anchor_score": 1.0
+    },
+    "item4": {
+      "type": "raw4",
+      "offset": 116
+    },
+    "item4loc": {
+      "type": "ref-u8",
+      "offset": 120,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item4count": {
+      "type": "u8",
+      "offset": 121,
+      "anchor_score": 1.0
+    },
+    "item5": {
+      "type": "raw4",
+      "offset": 124
+    },
+    "item5loc": {
+      "type": "ref-u8",
+      "offset": 128,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item5count": {
+      "type": "u8",
+      "offset": 129,
+      "anchor_score": 0.7142857142857143
+    },
+    "item6": {
+      "type": "raw4",
+      "offset": 132
+    },
+    "item6loc": {
+      "type": "ref-u8",
+      "offset": 136,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item6count": {
+      "type": "u8",
+      "offset": 137,
+      "anchor_score": 0.0
+    },
+    "item7": {
+      "type": "raw4",
+      "offset": 140
+    },
+    "item7loc": {
+      "type": "ref-u8",
+      "offset": 144,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item7count": {
+      "type": "u8",
+      "offset": 145,
+      "anchor_score": 0.2857142857142857
+    },
+    "item8": {
+      "type": "raw4",
+      "offset": 148
+    },
+    "item8loc": {
+      "type": "ref-u8",
+      "offset": 152,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item8count": {
+      "type": "u8",
+      "offset": 153,
+      "anchor_score": 1.0
+    },
+    "item9": {
+      "type": "raw4",
+      "offset": 156
+    },
+    "item9loc": {
+      "type": "ref-u8",
+      "offset": 160,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item9count": {
+      "type": "u8",
+      "offset": 161,
+      "anchor_score": 1.0
+    },
+    "item10": {
+      "type": "raw4",
+      "offset": 164
+    },
+    "item10loc": {
+      "type": "ref-u8",
+      "offset": 168,
+      "target": "bodylocs",
+      "anchor_score": 0.0
+    },
+    "item10count": {
+      "type": "u8",
+      "offset": 169,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

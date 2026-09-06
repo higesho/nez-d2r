@@ -1,0 +1,149 @@
+{
+ "Filename": {
+  "type": "str",
+  "off": 2,
+  "score": 1.0
+ },
+ "version": {
+  "type": "u8",
+  "off": 66,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Frames": {
+  "type": "u8",
+  "off": 68,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Character": {
+  "type": "MISS",
+  "score": 0
+ },
+ "PreDraw": {
+  "type": "u8",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "1ofN": {
+  "type": "u8",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Dir": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Open": {
+  "type": "u8",
+  "off": 81,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Beta": {
+  "type": "u8",
+  "off": 82,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Xoffset": {
+  "type": "i32",
+  "off": 84,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Yoffset": {
+  "type": "i32",
+  "off": 88,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Height1": {
+  "type": "i32",
+  "off": 92,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Height2": {
+  "type": "i32",
+  "off": 96,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Height3": {
+  "type": "i32",
+  "off": 100,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Height4": {
+  "type": "i32",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AnimRate": {
+  "type": "u8",
+  "off": 108,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LoopWaitTime": {
+  "type": "u16",
+  "off": 120,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Trans": {
+  "type": "u8",
+  "off": 124,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "InitRadius": {
+  "type": "u8",
+  "off": 112,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Radius": {
+  "type": "u8",
+  "off": 116,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Red": {
+  "type": "u8",
+  "off": 125,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Green": {
+  "type": "u8",
+  "off": 126,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Blue": {
+  "type": "u8",
+  "off": 127,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NumDirections": {
+  "type": "u8",
+  "off": 128,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LocalBlood": {
+  "type": "u8",
+  "off": 129,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

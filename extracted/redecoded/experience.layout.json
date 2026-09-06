@@ -1,0 +1,48 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\DataTbls.cpp",
+  "record_size": 32,
+  "record_count": 752,
+  "fields": {
+    "Amazon": {
+      "type": "u32",
+      "offset": 0,
+      "anchor_score": 0.0297029702970297
+    },
+    "Sorceress": {
+      "type": "u32",
+      "offset": 4,
+      "anchor_score": 0.0297029702970297
+    },
+    "Necromancer": {
+      "type": "u32",
+      "offset": 8,
+      "anchor_score": 0.0297029702970297
+    },
+    "Paladin": {
+      "type": "u32",
+      "offset": 12,
+      "anchor_score": 0.0297029702970297
+    },
+    "Barbarian": {
+      "type": "u32",
+      "offset": 16,
+      "anchor_score": 0.0297029702970297
+    },
+    "Druid": {
+      "type": "u32",
+      "offset": 20,
+      "anchor_score": 0.0297029702970297
+    },
+    "Assassin": {
+      "type": "u32",
+      "offset": 24,
+      "anchor_score": 0.0297029702970297
+    },
+    "ExpRatio": {
+      "type": "u32",
+      "offset": 28,
+      "anchor_score": 0.5247524752475248
+    }
+  },
+  "errors": []
+}

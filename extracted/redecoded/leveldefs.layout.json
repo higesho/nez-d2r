@@ -1,0 +1,218 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\LevelsTbls.cpp",
+  "record_size": 156,
+  "record_count": 133,
+  "fields": {
+    "QuestFlag": {
+      "type": "i32",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "QuestFlagEx": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "Layer": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "SizeX": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 0.9624060150375939
+    },
+    "SizeY": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 0.9624060150375939
+    },
+    "SizeX(N)": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 0.9624060150375939
+    },
+    "SizeY(N)": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 0.9624060150375939
+    },
+    "SizeX(H)": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 0.9624060150375939
+    },
+    "SizeY(H)": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.9624060150375939
+    },
+    "OffsetX": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 1.0
+    },
+    "OffsetY": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "Depend": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "LOSDraw": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 1.0
+    },
+    "DrlgType": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 0.9849624060150376
+    },
+    "LevelType": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 1.0
+    },
+    "SubType": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "SubTheme": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "SubWaypoint": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "SubShrine": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "Vis0": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 0.9323308270676691
+    },
+    "Vis1": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 0.9398496240601504
+    },
+    "Vis2": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 1.0
+    },
+    "Vis3": {
+      "type": "i32",
+      "offset": 84,
+      "anchor_score": 0.9924812030075187
+    },
+    "Vis4": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 0.9849624060150376
+    },
+    "Vis5": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 0.9924812030075187
+    },
+    "Vis6": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 0.9924812030075187
+    },
+    "Vis7": {
+      "type": "i32",
+      "offset": 100,
+      "anchor_score": 0.9849624060150376
+    },
+    "Warp0": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 0.9849624060150376
+    },
+    "Warp1": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 0.9924812030075187
+    },
+    "Warp2": {
+      "type": "i32",
+      "offset": 112,
+      "anchor_score": 1.0
+    },
+    "Warp3": {
+      "type": "i32",
+      "offset": 116,
+      "anchor_score": 1.0
+    },
+    "Warp4": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 1.0
+    },
+    "Warp5": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 1.0
+    },
+    "Warp6": {
+      "type": "i32",
+      "offset": 128,
+      "anchor_score": 1.0
+    },
+    "Warp7": {
+      "type": "i32",
+      "offset": 132,
+      "anchor_score": 0.9849624060150376
+    },
+    "Intensity": {
+      "type": "u8",
+      "offset": 136,
+      "anchor_score": 1.0
+    },
+    "Red": {
+      "type": "u8",
+      "offset": 137,
+      "anchor_score": 1.0
+    },
+    "Green": {
+      "type": "u8",
+      "offset": 138,
+      "anchor_score": 1.0
+    },
+    "Blue": {
+      "type": "u8",
+      "offset": 139,
+      "anchor_score": 1.0
+    },
+    "Portal": {
+      "type": "i32",
+      "offset": 140,
+      "anchor_score": 1.0
+    },
+    "Position": {
+      "type": "i32",
+      "offset": 144,
+      "anchor_score": 1.0
+    },
+    "SaveMonsters": {
+      "type": "i32",
+      "offset": 148,
+      "anchor_score": 0.9924812030075187
+    }
+  },
+  "errors": []
+}

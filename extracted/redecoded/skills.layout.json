@@ -1,0 +1,1278 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\SkillsTbls.cpp",
+  "record_size": 572,
+  "record_count": 897,
+  "fields": {
+    "skill": {
+      "type": "identity",
+      "offset": 0
+    },
+    "Id": {
+      "type": "u16",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "charclass": {
+      "type": "ref-u8",
+      "offset": 12,
+      "target": "playerclass",
+      "anchor_score": 1.0
+    },
+    "skilldesc": {
+      "type": "ref-u16",
+      "offset": 404,
+      "target": "skilldesc",
+      "anchor_score": 1.0
+    },
+    "srvstfunc": {
+      "type": "u16",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "srvdofunc": {
+      "type": "u16",
+      "offset": 46,
+      "anchor_score": 1.0
+    },
+    "prgstack": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 7
+    },
+    "srvprgfunc1": {
+      "type": "u16",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "srvprgfunc2": {
+      "type": "u16",
+      "offset": 50,
+      "anchor_score": 1.0
+    },
+    "srvprgfunc3": {
+      "type": "u16",
+      "offset": 52,
+      "anchor_score": 1.0
+    },
+    "prgcalc1": {
+      "type": "calc",
+      "offset": 56,
+      "blob": "skillscode.bin"
+    },
+    "prgcalc2": {
+      "type": "calc",
+      "offset": 60,
+      "blob": "skillscode.bin"
+    },
+    "prgcalc3": {
+      "type": "calc",
+      "offset": 64,
+      "blob": "skillscode.bin"
+    },
+    "prgdam": {
+      "type": "u8",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "srvmissile": {
+      "type": "ref-u16",
+      "offset": 70,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "decquant": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 0
+    },
+    "lob": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 1
+    },
+    "srvmissilea": {
+      "type": "ref-u16",
+      "offset": 72,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "srvmissileb": {
+      "type": "ref-u16",
+      "offset": 74,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "srvmissilec": {
+      "type": "ref-u16",
+      "offset": 76,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "srvoverlay": {
+      "type": "ref-u16",
+      "offset": 78,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "aurafilter": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 1.0
+    },
+    "aurastate": {
+      "type": "ref-u16",
+      "offset": 128,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "auratargetstate": {
+      "type": "ref-u16",
+      "offset": 130,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "auralencalc": {
+      "type": "calc",
+      "offset": 96,
+      "blob": "skillscode.bin"
+    },
+    "aurarangecalc": {
+      "type": "calc",
+      "offset": 100,
+      "blob": "skillscode.bin"
+    },
+    "aurastat1": {
+      "type": "ref-u16",
+      "offset": 84,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "aurastatcalc1": {
+      "type": "calc",
+      "offset": 104,
+      "blob": "skillscode.bin"
+    },
+    "aurastat2": {
+      "type": "ref-u16",
+      "offset": 86,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "aurastatcalc2": {
+      "type": "calc",
+      "offset": 108,
+      "blob": "skillscode.bin"
+    },
+    "aurastat3": {
+      "type": "ref-u16",
+      "offset": 88,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "aurastatcalc3": {
+      "type": "calc",
+      "offset": 112,
+      "blob": "skillscode.bin"
+    },
+    "aurastat4": {
+      "type": "ref-u16",
+      "offset": 90,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "aurastatcalc4": {
+      "type": "calc",
+      "offset": 116,
+      "blob": "skillscode.bin"
+    },
+    "aurastat5": {
+      "type": "ref-u16",
+      "offset": 92,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "aurastatcalc5": {
+      "type": "calc",
+      "offset": 120,
+      "blob": "skillscode.bin"
+    },
+    "aurastat6": {
+      "type": "ref-u16",
+      "offset": 94,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "aurastatcalc6": {
+      "type": "calc",
+      "offset": 124,
+      "blob": "skillscode.bin"
+    },
+    "auraevent1": {
+      "type": "ref-u16",
+      "offset": 132,
+      "target": "events",
+      "anchor_score": 1.0
+    },
+    "auraeventfunc1": {
+      "type": "u16",
+      "offset": 138,
+      "anchor_score": 1.0
+    },
+    "auraevent2": {
+      "type": "ref-u16",
+      "offset": 134,
+      "target": "events",
+      "anchor_score": 1.0
+    },
+    "auraeventfunc2": {
+      "type": "u16",
+      "offset": 140,
+      "anchor_score": 1.0
+    },
+    "auraevent3": {
+      "type": "ref-u16",
+      "offset": 136,
+      "target": "events",
+      "anchor_score": 1.0
+    },
+    "auraeventfunc3": {
+      "type": "u16",
+      "offset": 142,
+      "anchor_score": 1.0
+    },
+    "auratgtevent": {
+      "type": "ref-u16",
+      "offset": 144,
+      "target": "events",
+      "anchor_score": 0.0
+    },
+    "auratgteventfunc": {
+      "type": "u16",
+      "offset": 146,
+      "anchor_score": 0.0
+    },
+    "passivestate": {
+      "type": "ref-u16",
+      "offset": 148,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "passiveitype": {
+      "type": "ref-u16",
+      "offset": 150,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "passivestat1": {
+      "type": "ref-u16",
+      "offset": 152,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "passivecalc1": {
+      "type": "calc",
+      "offset": 164,
+      "blob": "skillscode.bin"
+    },
+    "passivestat2": {
+      "type": "ref-u16",
+      "offset": 154,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "passivecalc2": {
+      "type": "calc",
+      "offset": 168,
+      "blob": "skillscode.bin"
+    },
+    "passivestat3": {
+      "type": "ref-u16",
+      "offset": 156,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "passivecalc3": {
+      "type": "calc",
+      "offset": 172,
+      "blob": "skillscode.bin"
+    },
+    "passivestat4": {
+      "type": "ref-u16",
+      "offset": 158,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "passivecalc4": {
+      "type": "calc",
+      "offset": 176,
+      "blob": "skillscode.bin"
+    },
+    "passivestat5": {
+      "type": "ref-u16",
+      "offset": 160,
+      "target": "itemstatcost",
+      "anchor_score": 0.0
+    },
+    "passivecalc5": {
+      "type": "calc",
+      "offset": 180,
+      "blob": "skillscode.bin"
+    },
+    "passiveevent": {
+      "type": "ref-u16",
+      "offset": 184,
+      "target": "events",
+      "anchor_score": 0.0
+    },
+    "passiveeventfunc": {
+      "type": "u16",
+      "offset": 186,
+      "anchor_score": 0.0
+    },
+    "summon": {
+      "type": "ref-u16",
+      "offset": 188,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "pettype": {
+      "type": "ref-u8",
+      "offset": 190,
+      "target": "pettype",
+      "anchor_score": 1.0
+    },
+    "petmax": {
+      "type": "calc",
+      "offset": 192,
+      "blob": "skillscode.bin"
+    },
+    "summode": {
+      "type": "ref-u8",
+      "offset": 191,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "sumskill1": {
+      "type": "ref-u16",
+      "offset": 196,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "sumsk1calc": {
+      "type": "calc",
+      "offset": 208,
+      "blob": "skillscode.bin"
+    },
+    "sumskill2": {
+      "type": "ref-u16",
+      "offset": 198,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "sumsk2calc": {
+      "type": "calc",
+      "offset": 212,
+      "blob": "skillscode.bin"
+    },
+    "sumskill3": {
+      "type": "ref-u16",
+      "offset": 200,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "sumsk3calc": {
+      "type": "calc",
+      "offset": 216,
+      "blob": "skillscode.bin"
+    },
+    "sumskill4": {
+      "type": "ref-u16",
+      "offset": 202,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "sumsk4calc": {
+      "type": "calc",
+      "offset": 220,
+      "blob": "skillscode.bin"
+    },
+    "sumskill5": {
+      "type": "ref-u16",
+      "offset": 204,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "sumsk5calc": {
+      "type": "calc",
+      "offset": 224,
+      "blob": "skillscode.bin"
+    },
+    "sumumod": {
+      "type": "u16",
+      "offset": 228,
+      "anchor_score": 1.0
+    },
+    "sumoverlay": {
+      "type": "ref-u16",
+      "offset": 230,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "stsuccessonly": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 4
+    },
+    "stsound": {
+      "type": "ref-u16",
+      "offset": 252,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "stsoundclass": {
+      "type": "ref-u16",
+      "offset": 254,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "stsounddelay": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 5
+    },
+    "weaponsnd": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 6
+    },
+    "dosound": {
+      "type": "ref-u16",
+      "offset": 256,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "dosound a": {
+      "type": "ref-u16",
+      "offset": 258,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "dosound b": {
+      "type": "ref-u16",
+      "offset": 260,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "tgtoverlay": {
+      "type": "ref-u16",
+      "offset": 264,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "tgtsound": {
+      "type": "ref-u16",
+      "offset": 266,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "prgoverlay": {
+      "type": "ref-u16",
+      "offset": 268,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "prgsound": {
+      "type": "ref-u16",
+      "offset": 270,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "castoverlay": {
+      "type": "ref-u16",
+      "offset": 262,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "cltoverlaya": {
+      "type": "ref-u16",
+      "offset": 272,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "cltoverlayb": {
+      "type": "ref-u16",
+      "offset": 274,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "cltstfunc": {
+      "type": "u16",
+      "offset": 242,
+      "anchor_score": 1.0
+    },
+    "cltdofunc": {
+      "type": "u16",
+      "offset": 244,
+      "anchor_score": 1.0
+    },
+    "cltprgfunc1": {
+      "type": "u16",
+      "offset": 246,
+      "anchor_score": 1.0
+    },
+    "cltprgfunc2": {
+      "type": "u16",
+      "offset": 248,
+      "anchor_score": 1.0
+    },
+    "cltprgfunc3": {
+      "type": "u16",
+      "offset": 250,
+      "anchor_score": 1.0
+    },
+    "cltmissile": {
+      "type": "ref-u16",
+      "offset": 232,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "cltmissilea": {
+      "type": "ref-u16",
+      "offset": 234,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "cltmissileb": {
+      "type": "ref-u16",
+      "offset": 236,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "cltmissilec": {
+      "type": "ref-u16",
+      "offset": 238,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "cltmissiled": {
+      "type": "ref-u16",
+      "offset": 240,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "cltcalc1": {
+      "type": "calc",
+      "offset": 276,
+      "blob": "skillscode.bin"
+    },
+    "cltcalc2": {
+      "type": "calc",
+      "offset": 280,
+      "blob": "skillscode.bin"
+    },
+    "cltcalc3": {
+      "type": "calc",
+      "offset": 284,
+      "blob": "skillscode.bin"
+    },
+    "warp": {
+      "type": "bit",
+      "offset": 8,
+      "bit": 6
+    },
+    "immediate": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 7
+    },
+    "enhanceable": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 1
+    },
+    "attackrank": {
+      "type": "u8",
+      "offset": 398,
+      "anchor_score": 1.0
+    },
+    "noammo": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 0
+    },
+    "range": {
+      "type": "ref-u8",
+      "offset": 20,
+      "target": "range",
+      "anchor_score": 1.0
+    },
+    "weapsel": {
+      "type": "u8",
+      "offset": 360,
+      "anchor_score": 1.0
+    },
+    "itypea1": {
+      "type": "ref-u16",
+      "offset": 24,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "itypea2": {
+      "type": "ref-u16",
+      "offset": 26,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "itypea3": {
+      "type": "ref-u16",
+      "offset": 28,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etypea1": {
+      "type": "ref-u16",
+      "offset": 36,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "etypea2": {
+      "type": "ref-u16",
+      "offset": 38,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "itypeb1": {
+      "type": "ref-u16",
+      "offset": 30,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "itypeb2": {
+      "type": "ref-u16",
+      "offset": 32,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "itypeb3": {
+      "type": "ref-u16",
+      "offset": 34,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etypeb1": {
+      "type": "ref-u16",
+      "offset": 40,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "etypeb2": {
+      "type": "ref-u16",
+      "offset": 42,
+      "target": "itemtypes",
+      "anchor_score": 0.0
+    },
+    "anim": {
+      "type": "ref-u8",
+      "offset": 16,
+      "target": "plrmode",
+      "anchor_score": 0.4041916167664671
+    },
+    "seqtrans": {
+      "type": "ref-u8",
+      "offset": 18,
+      "target": "plrmode",
+      "anchor_score": 0.3532934131736527
+    },
+    "monanim": {
+      "type": "ref-u8",
+      "offset": 17,
+      "target": "monmode",
+      "anchor_score": 0.742296918767507
+    },
+    "seqnum": {
+      "type": "u8",
+      "offset": 19,
+      "anchor_score": 1.0
+    },
+    "seqinput": {
+      "type": "u8",
+      "offset": 22,
+      "anchor_score": 1.0
+    },
+    "durability": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 2
+    },
+    "UseAttackRate": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 3
+    },
+    "LineOfSight": {
+      "type": "u8",
+      "offset": 399,
+      "anchor_score": 1.0
+    },
+    "TargetableOnly": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 4
+    },
+    "SearchEnemyXY": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 5
+    },
+    "SearchEnemyNear": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 6
+    },
+    "SearchOpenXY": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 7
+    },
+    "SelectProc": {
+      "type": "u8",
+      "offset": 21,
+      "anchor_score": 1.0
+    },
+    "TargetCorpse": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 0
+    },
+    "TargetPet": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 1
+    },
+    "TargetAlly": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 2
+    },
+    "TargetItem": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 3
+    },
+    "AttackNoMana": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 4
+    },
+    "TgtPlaceCheck": {
+      "type": "bit",
+      "offset": 8,
+      "bit": 0
+    },
+    "ItemEffect": {
+      "type": "u16",
+      "offset": 362,
+      "anchor_score": 1.0
+    },
+    "ItemCltEffect": {
+      "type": "u16",
+      "offset": 364,
+      "anchor_score": 1.0
+    },
+    "ItemTgtDo": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 5
+    },
+    "ItemTarget": {
+      "type": "u8",
+      "offset": 288,
+      "anchor_score": 1.0
+    },
+    "ItemCheckStart": {
+      "type": "bit",
+      "offset": 8,
+      "bit": 1
+    },
+    "ItemCltCheckStart": {
+      "type": "bit",
+      "offset": 8,
+      "bit": 2
+    },
+    "ItemCastSound": {
+      "type": "ref-u16",
+      "offset": 290,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "ItemCastOverlay": {
+      "type": "ref-u16",
+      "offset": 292,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "skpoints": {
+      "type": "calc",
+      "offset": 368,
+      "blob": "skillscode.bin"
+    },
+    "reqlevel": {
+      "type": "u16",
+      "offset": 372,
+      "anchor_score": 0.5126050420168067
+    },
+    "maxlvl": {
+      "type": "u16",
+      "offset": 300,
+      "anchor_score": 0.0
+    },
+    "reqstr": {
+      "type": "u16",
+      "offset": 374,
+      "anchor_score": 0.0
+    },
+    "reqdex": {
+      "type": "u16",
+      "offset": 376,
+      "anchor_score": 0.0
+    },
+    "reqint": {
+      "type": "u16",
+      "offset": 378,
+      "anchor_score": 0.0
+    },
+    "reqvit": {
+      "type": "u16",
+      "offset": 380,
+      "anchor_score": 0.0
+    },
+    "reqskill1": {
+      "type": "ref-u16",
+      "offset": 382,
+      "target": "skills",
+      "anchor_score": 0.0
+    },
+    "reqskill2": {
+      "type": "ref-u16",
+      "offset": 384,
+      "target": "skills",
+      "anchor_score": 0.0
+    },
+    "reqskill3": {
+      "type": "ref-u16",
+      "offset": 386,
+      "target": "skills",
+      "anchor_score": 0.0
+    },
+    "restrict": {
+      "type": "u8",
+      "offset": 552,
+      "anchor_score": 1.0
+    },
+    "State1": {
+      "type": "ref-u16",
+      "offset": 554,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "State2": {
+      "type": "ref-u16",
+      "offset": 556,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "State3": {
+      "type": "ref-u16",
+      "offset": 558,
+      "target": "states",
+      "anchor_score": 0.0
+    },
+    "delay": {
+      "type": "calc",
+      "offset": 400,
+      "blob": "skillscode.bin"
+    },
+    "leftskill": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 6
+    },
+    "repeat": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 3
+    },
+    "usemanaondo": {
+      "type": "bit",
+      "offset": 8,
+      "bit": 5
+    },
+    "startmana": {
+      "type": "u16",
+      "offset": 388,
+      "anchor_score": 1.0
+    },
+    "minmana": {
+      "type": "u16",
+      "offset": 390,
+      "anchor_score": 0.9861111111111112
+    },
+    "manashift": {
+      "type": "u16",
+      "offset": 392,
+      "anchor_score": 0.7638888888888888
+    },
+    "mana": {
+      "type": "u16",
+      "offset": 394,
+      "anchor_score": 0.6851851851851852
+    },
+    "lvlmana": {
+      "type": "i16",
+      "offset": 396,
+      "anchor_score": 0.30092592592592593
+    },
+    "interrupt": {
+      "type": "bit",
+      "offset": 7,
+      "bit": 7
+    },
+    "InTown": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 0
+    },
+    "aura": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 5
+    },
+    "periodic": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 6
+    },
+    "perdelay": {
+      "type": "calc",
+      "offset": 296,
+      "blob": "skillscode.bin"
+    },
+    "finishing": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 3
+    },
+    "passive": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 4
+    },
+    "progressive": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 2
+    },
+    "general": {
+      "type": "bit",
+      "offset": 8,
+      "bit": 3
+    },
+    "scroll": {
+      "type": "bit",
+      "offset": 8,
+      "bit": 4
+    },
+    "calc1": {
+      "type": "calc",
+      "offset": 312,
+      "blob": "skillscode.bin"
+    },
+    "calc2": {
+      "type": "calc",
+      "offset": 316,
+      "blob": "skillscode.bin"
+    },
+    "calc3": {
+      "type": "calc",
+      "offset": 320,
+      "blob": "skillscode.bin"
+    },
+    "calc4": {
+      "type": "calc",
+      "offset": 324,
+      "blob": "skillscode.bin"
+    },
+    "Param1": {
+      "type": "i32",
+      "offset": 328,
+      "anchor_score": 0.8384615384615385
+    },
+    "Param2": {
+      "type": "i32",
+      "offset": 332,
+      "anchor_score": 0.8403361344537815
+    },
+    "Param3": {
+      "type": "i32",
+      "offset": 336,
+      "anchor_score": 0.9166666666666666
+    },
+    "Param4": {
+      "type": "i32",
+      "offset": 340,
+      "anchor_score": 0.8950276243093923
+    },
+    "Param5": {
+      "type": "i32",
+      "offset": 344,
+      "anchor_score": 0.9152542372881356
+    },
+    "Param6": {
+      "type": "i32",
+      "offset": 348,
+      "anchor_score": 0.89
+    },
+    "Param7": {
+      "type": "i32",
+      "offset": 352,
+      "anchor_score": 0.9487179487179487
+    },
+    "Param8": {
+      "type": "i32",
+      "offset": 356,
+      "anchor_score": 0.9166666666666666
+    },
+    "InGame": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 2
+    },
+    "ToHit": {
+      "type": "i32",
+      "offset": 408,
+      "anchor_score": 1.0
+    },
+    "LevToHit": {
+      "type": "i32",
+      "offset": 412,
+      "anchor_score": 1.0
+    },
+    "ToHitCalc": {
+      "type": "calc",
+      "offset": 416,
+      "blob": "skillscode.bin"
+    },
+    "ResultFlags": {
+      "type": "u16",
+      "offset": 302,
+      "anchor_score": 1.0
+    },
+    "HitFlags": {
+      "type": "u32",
+      "offset": 304,
+      "anchor_score": 1.0
+    },
+    "HitClass": {
+      "type": "u32",
+      "offset": 308,
+      "anchor_score": 1.0
+    },
+    "Kick": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 1
+    },
+    "HitShift": {
+      "type": "u8",
+      "offset": 420,
+      "anchor_score": 0.9771428571428571
+    },
+    "SrcDam": {
+      "type": "u8",
+      "offset": 421,
+      "anchor_score": 0.9841269841269841
+    },
+    "MinDam": {
+      "type": "i32",
+      "offset": 424,
+      "anchor_score": 0.9655172413793104
+    },
+    "MinLevDam1": {
+      "type": "i32",
+      "offset": 432,
+      "anchor_score": 0.8928571428571429
+    },
+    "MinLevDam2": {
+      "type": "i32",
+      "offset": 436,
+      "anchor_score": 0.6785714285714286
+    },
+    "MinLevDam3": {
+      "type": "i32",
+      "offset": 440,
+      "anchor_score": 0.5357142857142857
+    },
+    "MinLevDam4": {
+      "type": "i32",
+      "offset": 444,
+      "anchor_score": 0.4642857142857143
+    },
+    "MinLevDam5": {
+      "type": "i32",
+      "offset": 448,
+      "anchor_score": 0.4642857142857143
+    },
+    "MaxDam": {
+      "type": "i32",
+      "offset": 428,
+      "anchor_score": 0.9655172413793104
+    },
+    "MaxLevDam1": {
+      "type": "i32",
+      "offset": 452,
+      "anchor_score": 0.8928571428571429
+    },
+    "MaxLevDam2": {
+      "type": "i32",
+      "offset": 456,
+      "anchor_score": 0.6428571428571429
+    },
+    "MaxLevDam3": {
+      "type": "i32",
+      "offset": 460,
+      "anchor_score": 0.5357142857142857
+    },
+    "MaxLevDam4": {
+      "type": "i32",
+      "offset": 464,
+      "anchor_score": 0.4642857142857143
+    },
+    "MaxLevDam5": {
+      "type": "i32",
+      "offset": 468,
+      "anchor_score": 0.4642857142857143
+    },
+    "DmgSymPerCalc": {
+      "type": "calc",
+      "offset": 472,
+      "blob": "skillscode.bin"
+    },
+    "EType": {
+      "type": "ref-u8",
+      "offset": 476,
+      "target": "elemtypes",
+      "anchor_score": 1.0
+    },
+    "EMin": {
+      "type": "i32",
+      "offset": 480,
+      "anchor_score": 0.9565217391304348
+    },
+    "EMinLev1": {
+      "type": "i32",
+      "offset": 488,
+      "anchor_score": 0.9560439560439561
+    },
+    "EMinLev2": {
+      "type": "i32",
+      "offset": 492,
+      "anchor_score": 0.8021978021978022
+    },
+    "EMinLev3": {
+      "type": "i32",
+      "offset": 496,
+      "anchor_score": 0.6593406593406593
+    },
+    "EMinLev4": {
+      "type": "i32",
+      "offset": 500,
+      "anchor_score": 0.5824175824175825
+    },
+    "EMinLev5": {
+      "type": "i32",
+      "offset": 504,
+      "anchor_score": 0.5604395604395604
+    },
+    "EMax": {
+      "type": "i32",
+      "offset": 484,
+      "anchor_score": 0.9772727272727273
+    },
+    "EMaxLev1": {
+      "type": "i32",
+      "offset": 508,
+      "anchor_score": 0.9545454545454546
+    },
+    "EMaxLev2": {
+      "type": "i32",
+      "offset": 512,
+      "anchor_score": 0.7045454545454546
+    },
+    "EMaxLev3": {
+      "type": "i32",
+      "offset": 516,
+      "anchor_score": 0.5568181818181818
+    },
+    "EMaxLev4": {
+      "type": "i32",
+      "offset": 520,
+      "anchor_score": 0.48863636363636365
+    },
+    "EMaxLev5": {
+      "type": "i32",
+      "offset": 524,
+      "anchor_score": 0.4772727272727273
+    },
+    "EDmgSymPerCalc": {
+      "type": "calc",
+      "offset": 528,
+      "blob": "skillscode.bin"
+    },
+    "ELen": {
+      "type": "i32",
+      "offset": 532,
+      "anchor_score": 0.9375
+    },
+    "ELevLen1": {
+      "type": "i32",
+      "offset": 536,
+      "anchor_score": 0.9130434782608695
+    },
+    "ELevLen2": {
+      "type": "i32",
+      "offset": 540,
+      "anchor_score": 0.84
+    },
+    "ELevLen3": {
+      "type": "i32",
+      "offset": 544,
+      "anchor_score": 0.84
+    },
+    "ELenSymPerCalc": {
+      "type": "calc",
+      "offset": 548,
+      "blob": "skillscode.bin"
+    },
+    "aitype": {
+      "type": "u8",
+      "offset": 560,
+      "anchor_score": 0.96875
+    },
+    "aibonus": {
+      "type": "i16",
+      "offset": 562,
+      "anchor_score": 1.0
+    },
+    "cost mult": {
+      "type": "i32",
+      "offset": 564,
+      "anchor_score": 0.0
+    },
+    "cost add": {
+      "type": "i32",
+      "offset": 568,
+      "anchor_score": 0.4117647058823529
+    }
+  },
+  "errors": []
+}

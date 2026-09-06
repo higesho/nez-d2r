@@ -1,0 +1,232 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 148,
+  "record_count": 141,
+  "fields": {
+    "Id": {
+      "type": "identity",
+      "offset": 0
+    },
+    "Attack1": {
+      "type": "ref-u32",
+      "offset": 4,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Weapon1": {
+      "type": "ref-u32",
+      "offset": 16,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Att1Del": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "Wea1Del": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "Att1Prb": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "Wea1Vol": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 1.0
+    },
+    "Attack2": {
+      "type": "ref-u32",
+      "offset": 28,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Weapon2": {
+      "type": "ref-u32",
+      "offset": 40,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Att2Del": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 1.0
+    },
+    "Wea2Del": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "Att2Prb": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 1.0
+    },
+    "Wea2Vol": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "HitSound": {
+      "type": "ref-u32",
+      "offset": 52,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "DeathSound": {
+      "type": "ref-u32",
+      "offset": 60,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "HitDelay": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "DeaDelay": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "Skill1": {
+      "type": "ref-u32",
+      "offset": 68,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Skill2": {
+      "type": "ref-u32",
+      "offset": 72,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Skill3": {
+      "type": "ref-u32",
+      "offset": 76,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Skill4": {
+      "type": "ref-u32",
+      "offset": 80,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Footstep": {
+      "type": "ref-u32",
+      "offset": 84,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "FootstepLayer": {
+      "type": "ref-u32",
+      "offset": 88,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "FsCnt": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 1.0
+    },
+    "FsOff": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 1.0
+    },
+    "FsPrb": {
+      "type": "i32",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "Neutral": {
+      "type": "ref-u32",
+      "offset": 104,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "NeuTime": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "Init": {
+      "type": "ref-u32",
+      "offset": 112,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Taunt": {
+      "type": "ref-u32",
+      "offset": 116,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "Flee": {
+      "type": "ref-u32",
+      "offset": 120,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "CvtMo1": {
+      "type": "ref-u8",
+      "offset": 124,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "CvtSk1": {
+      "type": "ref-u32",
+      "offset": 128,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "CvtTgt1": {
+      "type": "ref-u8",
+      "offset": 125,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "CvtMo2": {
+      "type": "ref-u8",
+      "offset": 132,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "CvtSk2": {
+      "type": "ref-u32",
+      "offset": 136,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "CvtTgt2": {
+      "type": "ref-u8",
+      "offset": 133,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "CvtMo3": {
+      "type": "ref-u8",
+      "offset": 140,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "CvtSk3": {
+      "type": "ref-u32",
+      "offset": 144,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "CvtTgt3": {
+      "type": "ref-u8",
+      "offset": 141,
+      "target": "monmode",
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

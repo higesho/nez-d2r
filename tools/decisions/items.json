@@ -1,0 +1,1463 @@
+{
+ "_comment": "Dropped-item model per Nez inventory art asset (decided 2026-09-05: best same-kind official model, user picks on the decision page, herb for the rest). unit = official unit definition <class>/<asset> whose file is copied verbatim (name changed) by build_d2r33.py rebuild_nez_item_units().",
+ "items": {
+  "glove_1": {
+   "model": "dropped_items/m_braces.model",
+   "unit": "armor/glove/bracers_m",
+   "donor_item": "mgl",
+   "source": "user"
+  },
+  "gauntlet_3": {
+   "model": "dropped_items/light_gauntlets.model",
+   "unit": "armor/glove/light_gauntlets",
+   "donor_item": "tgl",
+   "source": "user"
+  },
+  "redbelt": {
+   "model": "dropped_items/belt_m.model",
+   "unit": "armor/belt/belt_m",
+   "donor_item": "mbl",
+   "source": "user"
+  },
+  "gemmed_belt": {
+   "model": "dropped_items/belt_m.model",
+   "unit": "armor/belt/belt_m",
+   "donor_item": "mbl",
+   "source": "user"
+  },
+  "invbelt002": {
+   "model": "dropped_items/girdle_h.model",
+   "unit": "armor/belt/girdle_h",
+   "donor_item": "hbl",
+   "source": "user"
+  },
+  "sigilbelt": {
+   "model": "dropped_items/girdle_h.model",
+   "unit": "armor/belt/girdle_h",
+   "donor_item": "hbl",
+   "source": "user"
+  },
+  "boot001": {
+   "model": "dropped_items/light_plate_boots.model",
+   "unit": "armor/boot/light_plate_boots",
+   "donor_item": "tbt",
+   "source": "user"
+  },
+  "invboots001": {
+   "model": "dropped_items/light_plate_boots.model",
+   "unit": "armor/boot/light_plate_boots",
+   "donor_item": "tbt",
+   "source": "user"
+  },
+  "sevenleaguesboots": {
+   "model": "dropped_items/chain_boots.model",
+   "unit": "armor/boot/chain_boots",
+   "donor_item": "mbt",
+   "source": "user"
+  },
+  "dd_leg_guards1": {
+   "model": "dropped_items/gloves_l.model",
+   "unit": "armor/glove/gloves_l",
+   "donor_item": "lgl",
+   "source": "user"
+  },
+  "invcloak": {
+   "model": "dropped_items/ancient_armor.model",
+   "unit": "armor/armor/ancient_armor",
+   "donor_item": "aar",
+   "source": "auto-same-kind"
+  },
+  "spikedgloves": {
+   "model": "dropped_items/light_gauntlets.model",
+   "unit": "armor/glove/light_gauntlets",
+   "donor_item": "tgl",
+   "source": "user"
+  },
+  "gloves002": {
+   "model": "dropped_items/light_gauntlets.model",
+   "unit": "armor/glove/light_gauntlets",
+   "donor_item": "tgl",
+   "source": "user"
+  },
+  "invgloves002": {
+   "model": "dropped_items/gaunlets_h.model",
+   "unit": "armor/glove/gaunlets_h",
+   "donor_item": "hgl",
+   "source": "user"
+  },
+  "bracer001": {
+   "model": "dropped_items/heavy_gloves.model",
+   "unit": "armor/glove/heavy_gloves",
+   "donor_item": "vgl",
+   "source": "user"
+  },
+  "invhelm007": {
+   "model": "armor/helmet/assault_helmet/assault_helmet.model",
+   "unit": "armor/helmet/assault_helmet",
+   "donor_item": "ba4",
+   "source": "user"
+  },
+  "invboot18": {
+   "model": "dropped_items/light_plate_boots.model",
+   "unit": "armor/boot/light_plate_boots",
+   "donor_item": "tbt",
+   "source": "user"
+  },
+  "dd_boots4": {
+   "model": "dropped_items/heavy_boots.model",
+   "unit": "armor/boot/heavy_boots",
+   "donor_item": "vbt",
+   "source": "user"
+  },
+  "invshield01": {
+   "model": "armor/shield/tower_shield/tower_shield.model",
+   "unit": "armor/shield/tower_shield",
+   "donor_item": "tow",
+   "source": "user"
+  },
+  "robe02": {
+   "model": "dropped_items/full_plate_mail.model",
+   "unit": "armor/armor/full_plate_mail",
+   "donor_item": "ful",
+   "source": "auto-same-kind"
+  },
+  "invarmor21": {
+   "model": "dropped_items/plate_mail.model",
+   "unit": "armor/armor/plate_mail",
+   "donor_item": "plt",
+   "source": "user"
+  },
+  "robe01": {
+   "model": "dropped_items/gothicPlate.model",
+   "unit": "armor/armor/gothic_plate",
+   "donor_item": "gth",
+   "source": "auto-same-kind"
+  },
+  "invandariel": {
+   "model": "armor/voodoo_head/demon_head/demon_head.model",
+   "unit": "armor/voodoo_head/demon_head",
+   "donor_item": "ne5",
+   "source": "user"
+  },
+  "invamulet03h": {
+   "model": "misc/amulet/amulet/amulet.model",
+   "unit": "misc/amulet/amulet",
+   "donor_item": "amu",
+   "source": "user"
+  },
+  "dd_amulet4": {
+   "model": "misc/amulet/amulet/amulet.model",
+   "unit": "misc/amulet/amulet",
+   "donor_item": "amu",
+   "source": "user"
+  },
+  "dd_ring3": {
+   "model": "misc/ring/ring/ring.model",
+   "unit": "misc/ring/ring",
+   "donor_item": "rin",
+   "source": "user"
+  },
+  "invshotgunshells": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invgunclip": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invgrenade1": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invammo3": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "railgunslugs": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invlaserammo": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invmagnumbullets": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invammo2": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invchill": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invcross": {
+   "model": "misc/amulet/viper_amulet/viper_amulet.model",
+   "unit": "misc/amulet/viper_amulet",
+   "donor_item": "vip",
+   "source": "auto-same-kind"
+  },
+  "dd_ring2": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "blue_plastic_egg": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "gem8": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "invredsun": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "moneybags": {
+   "model": "misc/potion/full_mana_potion/full_mana_potion.model",
+   "unit": "misc/potion/full_mana_potion",
+   "donor_item": "mpf",
+   "source": "auto-same-kind"
+  },
+  "pot03": {
+   "model": "misc/potion/mana_potion/mana_potion.model",
+   "unit": "misc/potion/mana_potion",
+   "donor_item": "mpo",
+   "source": "auto-same-kind"
+  },
+  "claygolembottle": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "bloodgolembottle": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "metalgolembottle": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "firegolembottle": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "icegolempot": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "goldbar1": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "og1": {
+   "model": "misc/gem/chipped_amethyst/chipped_amethyst.model",
+   "unit": "misc/gem/chipped_amethyst",
+   "donor_item": "gcv",
+   "source": "auto-same-kind"
+  },
+  "og3": {
+   "model": "misc/gem/amethyst/amethyst.model",
+   "unit": "misc/gem/amethyst",
+   "donor_item": "gsv",
+   "source": "auto-same-kind"
+  },
+  "og2": {
+   "model": "misc/gem/flawed_amethyst/flawed_amethyst.model",
+   "unit": "misc/gem/flawed_amethyst",
+   "donor_item": "gfv",
+   "source": "auto-same-kind"
+  },
+  "og4": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "og5": {
+   "model": "misc/gem/perfect_amethyst/perfect_amethyst.model",
+   "unit": "misc/gem/perfect_amethyst",
+   "donor_item": "gpv",
+   "source": "auto-same-kind"
+  },
+  "invtanzanite1": {
+   "model": "misc/gem/chipped_emerald/chipped_emerald.model",
+   "unit": "misc/gem/chipped_emerald",
+   "donor_item": "gcg",
+   "source": "auto-same-kind"
+  },
+  "invtanzanite2": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invtanzanite4": {
+   "model": "misc/gem/flawless_amethyst/flawless_amethyst.model",
+   "unit": "misc/gem/flawless_amethyst",
+   "donor_item": "gzv",
+   "source": "auto-same-kind"
+  },
+  "invtanzanite3": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invamazon3": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invamazon1": {
+   "model": "misc/gem/flawed_emerald/flawed_emerald.model",
+   "unit": "misc/gem/flawed_emerald",
+   "donor_item": "gfg",
+   "source": "auto-same-kind"
+  },
+  "invamazon2": {
+   "model": "misc/gem/flawed_emerald/flawed_emerald.model",
+   "unit": "misc/gem/flawed_emerald",
+   "donor_item": "gfg",
+   "source": "auto-same-kind"
+  },
+  "invamazon4": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invopal1": {
+   "model": "misc/gem/flawed_emerald/flawed_emerald.model",
+   "unit": "misc/gem/flawed_emerald",
+   "donor_item": "gfg",
+   "source": "auto-same-kind"
+  },
+  "invopal2": {
+   "model": "misc/gem/diamond/diamond.model",
+   "unit": "misc/gem/diamond",
+   "donor_item": "gsw",
+   "source": "auto-same-kind"
+  },
+  "invopal3": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invopal4": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invpearl": {
+   "model": "misc/gem/flawless_amethyst/flawless_amethyst.model",
+   "unit": "misc/gem/flawless_amethyst",
+   "donor_item": "gzv",
+   "source": "auto-same-kind"
+  },
+  "invwhitepearl": {
+   "model": "misc/gem/diamond/diamond.model",
+   "unit": "misc/gem/diamond",
+   "donor_item": "gsw",
+   "source": "auto-same-kind"
+  },
+  "invmoonstone": {
+   "model": "misc/gem/flawless_amethyst/flawless_amethyst.model",
+   "unit": "misc/gem/flawless_amethyst",
+   "donor_item": "gzv",
+   "source": "auto-same-kind"
+  },
+  "invholymateria": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invperidot1": {
+   "model": "misc/gem/flawed_emerald/flawed_emerald.model",
+   "unit": "misc/gem/flawed_emerald",
+   "donor_item": "gfg",
+   "source": "auto-same-kind"
+  },
+  "invperidot2": {
+   "model": "misc/gem/flawed_emerald/flawed_emerald.model",
+   "unit": "misc/gem/flawed_emerald",
+   "donor_item": "gfg",
+   "source": "auto-same-kind"
+  },
+  "invperidot4": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "invperidot3": {
+   "model": "misc/gem/flawless_emerald/flawless_emerald.model",
+   "unit": "misc/gem/flawless_emerald",
+   "donor_item": "glg",
+   "source": "auto-same-kind"
+  },
+  "skull4": {
+   "model": "misc/gem/perfect_amethyst/perfect_amethyst.model",
+   "unit": "misc/gem/perfect_amethyst",
+   "donor_item": "gpv",
+   "source": "auto-same-kind"
+  },
+  "charm20": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "golemgear1": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "amulet01": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "gem5": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "andarieldoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "angel": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "misc01": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "arieldoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "rune26": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invbaal": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invbananas": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invstripedopal": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "ghostbear_helm": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invclaw": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "misc05": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "blank_c": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invbloodraven": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "scorpio": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "chrm06b": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "fireball2": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invcoltopaz": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "black_cat": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invcherries": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "chimeradoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "book01": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "coldwormdoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "countessdoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "crowbar": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "damiendoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invdiablo": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "misc04": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invmisc08h": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invduriel": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "arrow_6_1x2": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "sagittarius": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "beetle_charm": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "small_fire_golem": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "chrm07e": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "golden_egg": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invgrapes": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invgrisy": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invhephasto": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invcolsapphire": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "leo": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "bretherenclaw": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invizual": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "lazarusdoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "lightning": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "snow_flake": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "magicmirror": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "four_gods_set": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "aquarius": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "virgo": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "marilithdoll": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "taurus": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "cancer": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invmephisto": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "ballnskulls": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invnihlathak": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invorange": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "pear": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invpineapple": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "book02": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "capricorn": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invcolemerald": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invradament": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invradish": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invphillipscrew": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "misc1": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "rosediamond": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "aeries": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "aquamarine": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "pisces": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "chrm09f": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invmisc26": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "little_hammer": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "chrm01f": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invmisc16": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "book07": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "whorl_2": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "gemini": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invmisc13": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "coldmasterstone": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "firemasterstone": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invcolruby": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "ltngmasterstone": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "magicmasterstone": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "poisonmasterstone": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invcolamy": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "rose_quartz": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "serpentarius": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "oval4": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "summoner": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "misc_weapon4": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "incubustalisman": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "tarot_of_ben": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "candle": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "wing": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "book01b": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invtyreal": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "helm03": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "libra": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invjewel": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "invogem": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "royalscepter": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "misc11h": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "auto-same-kind"
+  },
+  "tombkey": {
+   "model": "misc/key/skeleton_key/skeleton_key.model",
+   "unit": "misc/key/skeleton_key",
+   "donor_item": "key",
+   "source": "auto-same-kind"
+  },
+  "key2sets": {
+   "model": "misc/key/mephisto_key/mephisto_key.model",
+   "unit": "misc/key/mephisto_key",
+   "donor_item": "luv",
+   "source": "auto-same-kind"
+  },
+  "invengbl": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "pot02": {
+   "model": "misc/potion/mana_potion/mana_potion.model",
+   "unit": "misc/potion/mana_potion",
+   "donor_item": "mpo",
+   "source": "auto-same-kind"
+  },
+  "town_portal": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "invexpbag": {
+   "model": "misc/potion/strong_healing_potion/strong_healing_potion.model",
+   "unit": "misc/potion/strong_healing_potion",
+   "donor_item": "hp4",
+   "source": "auto-same-kind"
+  },
+  "boostbar": {
+   "model": "misc/potion/full_rejuv_potion/full_rejuv_potion.model",
+   "unit": "misc/potion/full_rejuv_potion",
+   "donor_item": "rvl",
+   "source": "auto-same-kind"
+  },
+  "potion07": {
+   "model": "misc/potion/mana_potion/mana_potion.model",
+   "unit": "misc/potion/mana_potion",
+   "donor_item": "mpo",
+   "source": "auto-same-kind"
+  },
+  "invpotion13": {
+   "model": "misc/potion/mana_potion/mana_potion.model",
+   "unit": "misc/potion/mana_potion",
+   "donor_item": "mpo",
+   "source": "auto-same-kind"
+  },
+  "potion12": {
+   "model": "misc/potion/strong_healing_potion/strong_healing_potion.model",
+   "unit": "misc/potion/strong_healing_potion",
+   "donor_item": "hp4",
+   "source": "auto-same-kind"
+  },
+  "invmisc03": {
+   "model": "misc/potion/full_rejuv_potion/full_rejuv_potion.model",
+   "unit": "misc/potion/full_rejuv_potion",
+   "donor_item": "rvl",
+   "source": "auto-same-kind"
+  },
+  "invtreasurechest": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "amulet_golden": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "invring07h": {
+   "model": "misc/ring/ring/ring.model",
+   "unit": "misc/ring/ring",
+   "donor_item": "rin",
+   "source": "auto-same-kind"
+  },
+  "fairytear": {
+   "model": "misc/potion/greater_mana_potion/greater_mana_potion.model",
+   "unit": "misc/potion/greater_mana_potion",
+   "donor_item": "mp5",
+   "source": "auto-same-kind"
+  },
+  "goddess_tears": {
+   "model": "misc/potion/greater_mana_potion/greater_mana_potion.model",
+   "unit": "misc/potion/greater_mana_potion",
+   "donor_item": "mp5",
+   "source": "auto-same-kind"
+  },
+  "lowerrejuv": {
+   "model": "misc/potion/stamina_potion/stamina_potion.model",
+   "unit": "misc/potion/stamina_potion",
+   "donor_item": "vps",
+   "source": "auto-same-kind"
+  },
+  "turkey": {
+   "model": "misc/potion/full_healing_potion/full_healing_potion.model",
+   "unit": "misc/potion/full_healing_potion",
+   "donor_item": "hpf",
+   "source": "auto-same-kind"
+  },
+  "chicken_leg": {
+   "model": "misc/potion/greater_mana_potion/greater_mana_potion.model",
+   "unit": "misc/potion/greater_mana_potion",
+   "donor_item": "mp5",
+   "source": "auto-same-kind"
+  },
+  "armorshrine": {
+   "model": "misc/potion/full_rejuv_potion/full_rejuv_potion.model",
+   "unit": "misc/potion/full_rejuv_potion",
+   "donor_item": "rvl",
+   "source": "auto-same-kind"
+  },
+  "combatshrine": {
+   "model": "misc/potion/full_rejuv_potion/full_rejuv_potion.model",
+   "unit": "misc/potion/full_rejuv_potion",
+   "donor_item": "rvl",
+   "source": "auto-same-kind"
+  },
+  "experienceshrine": {
+   "model": "misc/potion/mana_potion2/mana_potion2.model",
+   "unit": "misc/potion/mana_potion2",
+   "donor_item": "mp3",
+   "source": "auto-same-kind"
+  },
+  "skillshrine": {
+   "model": "misc/potion/full_rejuv_potion/full_rejuv_potion.model",
+   "unit": "misc/potion/full_rejuv_potion",
+   "donor_item": "rvl",
+   "source": "auto-same-kind"
+  },
+  "pot11": {
+   "model": "misc/potion/strong_healing_potion/strong_healing_potion.model",
+   "unit": "misc/potion/strong_healing_potion",
+   "donor_item": "hp4",
+   "source": "auto-same-kind"
+  },
+  "invfireglyph": {
+   "model": "misc/rune/tal_rune/tal_rune.model",
+   "unit": "misc/rune/tal_rune",
+   "donor_item": "r07",
+   "source": "auto-same-kind"
+  },
+  "invforceglyph": {
+   "model": "misc/rune/ber_rune/ber_rune.model",
+   "unit": "misc/rune/ber_rune",
+   "donor_item": "r30",
+   "source": "auto-same-kind"
+  },
+  "invfortune": {
+   "model": "misc/rune/shael_rune/shael_rune.model",
+   "unit": "misc/rune/shael_rune",
+   "donor_item": "r13",
+   "source": "auto-same-kind"
+  },
+  "invgale": {
+   "model": "misc/rune/tal_rune/tal_rune.model",
+   "unit": "misc/rune/tal_rune",
+   "donor_item": "r07",
+   "source": "auto-same-kind"
+  },
+  "invkiller": {
+   "model": "misc/rune/lum_rune/lum_rune.model",
+   "unit": "misc/rune/lum_rune",
+   "donor_item": "r17",
+   "source": "auto-same-kind"
+  },
+  "invprosperity": {
+   "model": "misc/rune/lem_rune/lem_rune.model",
+   "unit": "misc/rune/lem_rune",
+   "donor_item": "r20",
+   "source": "auto-same-kind"
+  },
+  "invshiftglyph": {
+   "model": "misc/rune/tal_rune/tal_rune.model",
+   "unit": "misc/rune/tal_rune",
+   "donor_item": "r07",
+   "source": "auto-same-kind"
+  },
+  "invsoundglyph": {
+   "model": "misc/rune/lum_rune/lum_rune.model",
+   "unit": "misc/rune/lum_rune",
+   "donor_item": "r17",
+   "source": "auto-same-kind"
+  },
+  "invstoneglyph": {
+   "model": "misc/rune/tal_rune/tal_rune.model",
+   "unit": "misc/rune/tal_rune",
+   "donor_item": "r07",
+   "source": "auto-same-kind"
+  },
+  "invsunbeam": {
+   "model": "misc/rune/ber_rune/ber_rune.model",
+   "unit": "misc/rune/ber_rune",
+   "donor_item": "r30",
+   "source": "auto-same-kind"
+  },
+  "invsunglyph": {
+   "model": "misc/rune/lum_rune/lum_rune.model",
+   "unit": "misc/rune/lum_rune",
+   "donor_item": "r17",
+   "source": "auto-same-kind"
+  },
+  "rune4": {
+   "model": "misc/rune/ber_rune/ber_rune.model",
+   "unit": "misc/rune/ber_rune",
+   "donor_item": "r30",
+   "source": "auto-same-kind"
+  },
+  "invwaterglyph": {
+   "model": "misc/rune/lem_rune/lem_rune.model",
+   "unit": "misc/rune/lem_rune",
+   "donor_item": "r20",
+   "source": "auto-same-kind"
+  },
+  "invmisc03h": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "invcornucopia": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "cup": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "invsmackdown": {
+   "model": "misc/charm/charm_small/charm_small.model",
+   "unit": "misc/charm/charm_small",
+   "donor_item": "cm1",
+   "source": "auto-same-kind"
+  },
+  "pot13": {
+   "model": "misc/potion/strong_healing_potion/strong_healing_potion.model",
+   "unit": "misc/potion/strong_healing_potion",
+   "donor_item": "hp4",
+   "source": "auto-same-kind"
+  },
+  "manarechargeshrine": {
+   "model": "misc/potion/strong_healing_potion/strong_healing_potion.model",
+   "unit": "misc/potion/strong_healing_potion",
+   "donor_item": "hp4",
+   "source": "auto-same-kind"
+  },
+  "pot01": {
+   "model": "misc/potion/mana_potion/mana_potion.model",
+   "unit": "misc/potion/mana_potion",
+   "donor_item": "mpo",
+   "source": "auto-same-kind"
+  },
+  "hatchet1": {
+   "model": "weapon/axe/throwing_axe/throwing_axe.model",
+   "unit": "weapon/axe/throwing_axe",
+   "donor_item": "tax",
+   "source": "auto-same-kind"
+  },
+  "invcells": {
+   "model": "misc/herb/herb/herb.model",
+   "unit": "misc/herb/herb",
+   "donor_item": "hrb",
+   "source": "default-herb"
+  },
+  "corpse_mine": {
+   "model": "weapon/potion/rancid_gas_potion/rancid_gas_potion.model",
+   "unit": "weapon/potion/rancid_gas_potion",
+   "donor_item": "gps",
+   "source": "auto-same-kind"
+  },
+  "invshotgun1": {
+   "model": "weapon/bow/short_battle_bow/short_battle_bow.model",
+   "unit": "weapon/bow/short_battle_bow",
+   "donor_item": "sbb",
+   "source": "auto-same-kind"
+  },
+  "invm203": {
+   "model": "weapon/bow/short_war_bow/short_war_bow.model",
+   "unit": "weapon/bow/short_war_bow",
+   "donor_item": "swb",
+   "source": "auto-same-kind"
+  },
+  "invm79": {
+   "model": "weapon/bow/short_war_bow/short_war_bow.model",
+   "unit": "weapon/bow/short_war_bow",
+   "donor_item": "swb",
+   "source": "auto-same-kind"
+  },
+  "invgatlinggun": {
+   "model": "weapon/bow/light_crossbow/light_crossbow.model",
+   "unit": "weapon/bow/light_crossbow",
+   "donor_item": "lxb",
+   "source": "auto-same-kind"
+  },
+  "railgun_dark": {
+   "model": "weapon/bow/heavy_crossbow/heavy_crossbow.model",
+   "unit": "weapon/bow/heavy_crossbow",
+   "donor_item": "hxb",
+   "source": "auto-same-kind"
+  },
+  "invlasergun": {
+   "model": "weapon/bow/repeating_crossbow/repeating_crossbow.model",
+   "unit": "weapon/bow/repeating_crossbow",
+   "donor_item": "rxb",
+   "source": "auto-same-kind"
+  },
+  "invpsorifle": {
+   "model": "weapon/bow/reflex_bow/reflex_bow.model",
+   "unit": "weapon/bow/reflex_bow",
+   "donor_item": "am2",
+   "source": "auto-same-kind"
+  },
+  "invm629c": {
+   "model": "weapon/bow/light_crossbow/light_crossbow.model",
+   "unit": "weapon/bow/light_crossbow",
+   "donor_item": "lxb",
+   "source": "auto-same-kind"
+  },
+  "invm92f": {
+   "model": "weapon/bow/repeating_crossbow/repeating_crossbow.model",
+   "unit": "weapon/bow/repeating_crossbow",
+   "donor_item": "rxb",
+   "source": "auto-same-kind"
+  },
+  "holywater1": {
+   "model": "weapon/potion/rancid_gas_potion/rancid_gas_potion.model",
+   "unit": "weapon/potion/rancid_gas_potion",
+   "donor_item": "gps",
+   "source": "auto-same-kind"
+  },
+  "invspec": {
+   "model": "weapon/orb/dragon_stone/dragon_stone.model",
+   "unit": "weapon/orb/dragon_stone",
+   "donor_item": "ob5",
+   "source": "auto-same-kind"
+  },
+  "staff04": {
+   "model": "weapon/scepter/war_scepter/war_scepter.model",
+   "unit": "weapon/scepter/war_scepter",
+   "donor_item": "wsp",
+   "source": "auto-same-kind"
+  },
+  "invisibilitystaff": {
+   "model": "weapon/scepter/war_scepter/war_scepter.model",
+   "unit": "weapon/scepter/war_scepter",
+   "donor_item": "wsp",
+   "source": "auto-same-kind"
+  },
+  "invtstar1": {
+   "model": "weapon/knife/gidbinn/gidbinn.model",
+   "unit": "weapon/knife/gidbinn",
+   "donor_item": "g33",
+   "source": "auto-same-kind"
+  },
+  "invpsosword1": {
+   "model": "weapon/sword/bastard_sword/bastard_sword.model",
+   "unit": "weapon/sword/bastard_sword",
+   "donor_item": "bsw",
+   "source": "auto-same-kind"
+  },
+  "invkatana": {
+   "model": "weapon/sword/crystal_sword/crystal_sword.model",
+   "unit": "weapon/sword/crystal_sword",
+   "donor_item": "crs",
+   "source": "auto-same-kind"
+  }
+ }
+}

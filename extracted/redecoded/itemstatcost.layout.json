@@ -1,0 +1,275 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 324,
+  "record_count": 511,
+  "fields": {
+    "Stat": {
+      "type": "identity",
+      "offset": 0
+    },
+    "Send Other": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 0
+    },
+    "Signed": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 1
+    },
+    "Send Bits": {
+      "type": "u8",
+      "offset": 8,
+      "anchor_score": 0.780952380952381
+    },
+    "Send Param Bits": {
+      "type": "u8",
+      "offset": 9,
+      "anchor_score": 0.8636363636363636
+    },
+    "UpdateAnimRate": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 1
+    },
+    "Saved": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 4
+    },
+    "CSvSigned": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 5
+    },
+    "CSvBits": {
+      "type": "u8",
+      "offset": 10,
+      "anchor_score": 0.625
+    },
+    "CSvParam": {
+      "type": "u8",
+      "offset": 11,
+      "anchor_score": 0.0
+    },
+    "fCallback": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 3
+    },
+    "fMin": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 2
+    },
+    "MinAccr": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "Encode": {
+      "type": "u8",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "Add": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 0.005405405405405406
+    },
+    "Multiply": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 0.18502202643171806
+    },
+    "Divide": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "ValShift": {
+      "type": "u8",
+      "offset": 24,
+      "anchor_score": 1.0
+    },
+    "1.09-Save Bits": {
+      "type": "u8",
+      "offset": 26,
+      "anchor_score": 0.9558823529411765
+    },
+    "1.09-Save Add": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.9888888888888889
+    },
+    "Save Bits": {
+      "type": "u8",
+      "offset": 25,
+      "anchor_score": 0.6356275303643725
+    },
+    "Save Add": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 0.9497907949790795
+    },
+    "Save Param Bits": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 0.7647058823529411
+    },
+    "keepzero": {
+      "type": "u8",
+      "offset": 80,
+      "anchor_score": 1.0
+    },
+    "op": {
+      "type": "u8",
+      "offset": 84,
+      "anchor_score": 0.9404761904761905
+    },
+    "op param": {
+      "type": "u8",
+      "offset": 85,
+      "anchor_score": 0.0
+    },
+    "op base": {
+      "type": "ref-u16",
+      "offset": 86,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "op stat1": {
+      "type": "ref-u16",
+      "offset": 88,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "op stat2": {
+      "type": "ref-u16",
+      "offset": 90,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "op stat3": {
+      "type": "ref-u16",
+      "offset": 92,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "direct": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 4
+    },
+    "maxstat": {
+      "type": "ref-u16",
+      "offset": 50,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "itemspecific": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 3
+    },
+    "damagerelated": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 2
+    },
+    "itemevent1": {
+      "type": "ref-u16",
+      "offset": 72,
+      "target": "events",
+      "anchor_score": 1.0
+    },
+    "itemeventfunc1": {
+      "type": "u16",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "itemevent2": {
+      "type": "ref-u16",
+      "offset": 74,
+      "target": "events",
+      "anchor_score": 1.0
+    },
+    "itemeventfunc2": {
+      "type": "u16",
+      "offset": 78,
+      "anchor_score": 1.0
+    },
+    "descpriority": {
+      "type": "u16",
+      "offset": 52,
+      "anchor_score": 0.9951690821256038
+    },
+    "descfunc": {
+      "type": "u8",
+      "offset": 54,
+      "anchor_score": 0.9951690821256038
+    },
+    "descval": {
+      "type": "u8",
+      "offset": 55,
+      "anchor_score": 0.9949238578680203
+    },
+    "descstrpos": {
+      "type": "ref-u16",
+      "offset": 56,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "descstrneg": {
+      "type": "ref-u16",
+      "offset": 58,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "descstr2": {
+      "type": "ref-u16",
+      "offset": 60,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "dgrp": {
+      "type": "u16",
+      "offset": 62,
+      "anchor_score": 1.0
+    },
+    "dgrpfunc": {
+      "type": "u8",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "dgrpval": {
+      "type": "u8",
+      "offset": 65,
+      "anchor_score": 1.0
+    },
+    "dgrpstrpos": {
+      "type": "ref-u16",
+      "offset": 66,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "dgrpstrneg": {
+      "type": "ref-u16",
+      "offset": 68,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "dgrpstr2": {
+      "type": "ref-u16",
+      "offset": 70,
+      "target": "@tbl",
+      "anchor_score": 0.0
+    },
+    "stuff": {
+      "type": "i32",
+      "offset": 320,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

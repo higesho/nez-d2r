@@ -1,0 +1,74 @@
+{
+ "Shrine Type": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Shrine name": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "Effect": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "Code": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Arg0": {
+  "type": "u8",
+  "off": 4,
+  "score": 0.8695652173913043,
+  "src": "decoy"
+ },
+ "Arg1": {
+  "type": "u16",
+  "off": 8,
+  "score": 0.9565217391304348,
+  "src": "decoy"
+ },
+ "Duration in frames": {
+  "type": "u16",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "reset time in minutes": {
+  "type": "u8",
+  "off": 16,
+  "score": 0.9130434782608695,
+  "src": "decoy"
+ },
+ "rarity": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "view name": {
+  "type": "code4",
+  "off": 18,
+  "score": 1.0
+ },
+ "niftyphrase": {
+  "type": "code4",
+  "off": 18,
+  "score": 1.0
+ },
+ "effectclass": {
+  "type": "u8",
+  "off": 178,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LevelMin": {
+  "type": "u8",
+  "off": 180,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

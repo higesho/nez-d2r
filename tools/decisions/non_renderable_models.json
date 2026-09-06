@@ -1,0 +1,27 @@
+{
+ "_comment": "Official HD models whose unit definition exists under data/hd/character/enemy but references no renderable mesh (all referenced .model files absent, LOD-aware) or no model at all. Models with no definition under enemy/ (NPCs, hirelings, town critters) live under other folders such as data/hd/character/npc and are NOT listed: substituting them broke Kashya's rogue hireling (2026-09-05). Computed from the d2r_data CASC expansion.",
+ "models": [
+  "baaltaunt",
+  "bird2",
+  "catapultspotter1",
+  "compellingorb",
+  "cycleoflife",
+  "eagle",
+  "fish",
+  "gorgon1",
+  "hellmeteor",
+  "invisopet",
+  "invisospawner",
+  "plaguepoppy",
+  "quillbear1",
+  "seventombs",
+  "trap-firebolt",
+  "trap-horzmissile",
+  "trap-lightning",
+  "trap-nova",
+  "trap-poisoncloud",
+  "trap-vertmissile",
+  "vinecreature",
+  "worldstoneeffect"
+ ]
+}

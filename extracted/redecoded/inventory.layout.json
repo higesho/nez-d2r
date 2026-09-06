@@ -1,0 +1,368 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\InvTbls.cpp",
+  "record_size": 240,
+  "record_count": 32,
+  "fields": {
+    "invLeft": {
+      "type": "i32",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "invRight": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "invTop": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "invBottom": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "gridX": {
+      "type": "i8",
+      "offset": 16,
+      "anchor_score": 0.875
+    },
+    "gridY": {
+      "type": "i8",
+      "offset": 17,
+      "anchor_score": 0.4375
+    },
+    "gridLeft": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 0.84375
+    },
+    "gridRight": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 0.84375
+    },
+    "gridTop": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 0.46875
+    },
+    "gridBottom": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.40625
+    },
+    "gridBoxWidth": {
+      "type": "u8",
+      "offset": 36,
+      "anchor_score": 0.96875
+    },
+    "gridBoxHeight": {
+      "type": "u8",
+      "offset": 37,
+      "anchor_score": 1.0
+    },
+    "rArmLeft": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "rArmRight": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "rArmTop": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 0.5625
+    },
+    "rArmBottom": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 0.5625
+    },
+    "rArmWidth": {
+      "type": "i8",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "rArmHeight": {
+      "type": "i8",
+      "offset": 57,
+      "anchor_score": 1.0
+    },
+    "torsoLeft": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "torsoRight": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "torsoTop": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "torsoBottom": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "torsoWidth": {
+      "type": "i8",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "torsoHeight": {
+      "type": "i8",
+      "offset": 77,
+      "anchor_score": 1.0
+    },
+    "lArmLeft": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 0.5625
+    },
+    "lArmRight": {
+      "type": "i32",
+      "offset": 84,
+      "anchor_score": 0.5625
+    },
+    "lArmTop": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 0.5625
+    },
+    "lArmBottom": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 0.5625
+    },
+    "lArmWidth": {
+      "type": "i8",
+      "offset": 96,
+      "anchor_score": 1.0
+    },
+    "lArmHeight": {
+      "type": "i8",
+      "offset": 97,
+      "anchor_score": 1.0
+    },
+    "headLeft": {
+      "type": "i32",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "headRight": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 1.0
+    },
+    "headTop": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "headBottom": {
+      "type": "i32",
+      "offset": 112,
+      "anchor_score": 1.0
+    },
+    "headWidth": {
+      "type": "i8",
+      "offset": 116,
+      "anchor_score": 1.0
+    },
+    "headHeight": {
+      "type": "i8",
+      "offset": 117,
+      "anchor_score": 1.0
+    },
+    "neckLeft": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 0.5625
+    },
+    "neckRight": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 0.5625
+    },
+    "neckTop": {
+      "type": "i32",
+      "offset": 128,
+      "anchor_score": 1.0
+    },
+    "neckBottom": {
+      "type": "i32",
+      "offset": 132,
+      "anchor_score": 1.0
+    },
+    "neckWidth": {
+      "type": "i8",
+      "offset": 136,
+      "anchor_score": 1.0
+    },
+    "neckHeight": {
+      "type": "i8",
+      "offset": 137,
+      "anchor_score": 1.0
+    },
+    "rHandLeft": {
+      "type": "i32",
+      "offset": 140,
+      "anchor_score": 1.0
+    },
+    "rHandRight": {
+      "type": "i32",
+      "offset": 144,
+      "anchor_score": 1.0
+    },
+    "rHandTop": {
+      "type": "i32",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "rHandBottom": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 1.0
+    },
+    "rHandWidth": {
+      "type": "i8",
+      "offset": 156,
+      "anchor_score": 1.0
+    },
+    "rHandHeight": {
+      "type": "i8",
+      "offset": 157,
+      "anchor_score": 1.0
+    },
+    "lHandLeft": {
+      "type": "i32",
+      "offset": 160,
+      "anchor_score": 1.0
+    },
+    "lHandRight": {
+      "type": "i32",
+      "offset": 164,
+      "anchor_score": 1.0
+    },
+    "lHandTop": {
+      "type": "i32",
+      "offset": 168,
+      "anchor_score": 1.0
+    },
+    "lHandBottom": {
+      "type": "i32",
+      "offset": 172,
+      "anchor_score": 1.0
+    },
+    "lHandWidth": {
+      "type": "i8",
+      "offset": 176,
+      "anchor_score": 1.0
+    },
+    "lHandHeight": {
+      "type": "i8",
+      "offset": 177,
+      "anchor_score": 1.0
+    },
+    "beltLeft": {
+      "type": "i32",
+      "offset": 180,
+      "anchor_score": 1.0
+    },
+    "beltRight": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 1.0
+    },
+    "beltTop": {
+      "type": "i32",
+      "offset": 188,
+      "anchor_score": 1.0
+    },
+    "beltBottom": {
+      "type": "i32",
+      "offset": 192,
+      "anchor_score": 1.0
+    },
+    "beltWidth": {
+      "type": "i8",
+      "offset": 196,
+      "anchor_score": 1.0
+    },
+    "beltHeight": {
+      "type": "i8",
+      "offset": 197,
+      "anchor_score": 1.0
+    },
+    "feetLeft": {
+      "type": "i32",
+      "offset": 200,
+      "anchor_score": 1.0
+    },
+    "feetRight": {
+      "type": "i32",
+      "offset": 204,
+      "anchor_score": 1.0
+    },
+    "feetTop": {
+      "type": "i32",
+      "offset": 208,
+      "anchor_score": 0.5625
+    },
+    "feetBottom": {
+      "type": "i32",
+      "offset": 212,
+      "anchor_score": 0.5625
+    },
+    "feetWidth": {
+      "type": "i8",
+      "offset": 216,
+      "anchor_score": 1.0
+    },
+    "feetHeight": {
+      "type": "i8",
+      "offset": 217,
+      "anchor_score": 1.0
+    },
+    "glovesLeft": {
+      "type": "i32",
+      "offset": 220,
+      "anchor_score": 1.0
+    },
+    "glovesRight": {
+      "type": "i32",
+      "offset": 224,
+      "anchor_score": 1.0
+    },
+    "glovesTop": {
+      "type": "i32",
+      "offset": 228,
+      "anchor_score": 0.5625
+    },
+    "glovesBottom": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 0.5625
+    },
+    "glovesWidth": {
+      "type": "i8",
+      "offset": 236,
+      "anchor_score": 1.0
+    },
+    "glovesHeight": {
+      "type": "i8",
+      "offset": 237,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

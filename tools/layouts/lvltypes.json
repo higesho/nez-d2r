@@ -1,0 +1,225 @@
+{
+ "Name": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Id": {
+  "type": "MISS",
+  "score": 0.05555555555555555,
+  "best": [
+   "u8",
+   1920
+  ]
+ },
+ "File 1": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 2": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 3": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 4": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 5": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 6": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 7": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 8": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 9": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 10": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 11": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 12": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 13": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 14": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 15": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 16": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 17": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 18": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 19": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 20": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 21": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 22": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 23": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 24": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 25": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 26": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 27": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 28": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 29": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 30": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 31": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File 32": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Beta": {
+  "type": "bit",
+  "off": 905,
+  "score": 0.9444444444444444,
+  "src": "decoy",
+  "bit": 3
+ },
+ "Act": {
+  "type": "u8",
+  "off": 1920,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Expansion": {
+  "type": "u8",
+  "off": 1924,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

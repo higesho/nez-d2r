@@ -1,0 +1,535 @@
+{
+ "prop1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "chance1": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par1": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min1": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.7692307692307693,
+  "src": "decoy"
+ },
+ "max1": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.7692307692307693,
+  "src": "decoy"
+ },
+ "prop2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop1 (N)": {
+  "type": "ref-u16",
+  "off": 99,
+  "score": 1.0
+ },
+ "chance1 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par1 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min1 (N)": {
+  "type": "u8",
+  "off": 108,
+  "score": 0.8461538461538461,
+  "src": "decoy"
+ },
+ "max1 (N)": {
+  "type": "u8",
+  "off": 112,
+  "score": 0.8461538461538461,
+  "src": "decoy"
+ },
+ "prop2 (N)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "chance2 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par2 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min2 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9230769230769231,
+  "src": "decoy"
+ },
+ "max2 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9230769230769231,
+  "src": "decoy"
+ },
+ "prop3 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance3 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par3 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min3 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max3 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop4 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance4 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par4 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min4 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max4 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop5 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance5 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par5 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min5 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max5 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop6 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance6 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par6 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min6 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max6 (N)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop1 (H)": {
+  "type": "ref-u16",
+  "off": 100,
+  "score": 1.0,
+  "dedup": true
+ },
+ "chance1 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par1 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min1 (H)": {
+  "type": "u8",
+  "off": 204,
+  "score": 0.8461538461538461,
+  "src": "decoy"
+ },
+ "max1 (H)": {
+  "type": "u8",
+  "off": 208,
+  "score": 0.8461538461538461,
+  "src": "decoy"
+ },
+ "prop2 (H)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "chance2 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par2 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min2 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9230769230769231,
+  "src": "decoy"
+ },
+ "max2 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9230769230769231,
+  "src": "decoy"
+ },
+ "prop3 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance3 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par3 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min3 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max3 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop4 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance4 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par4 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min4 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max4 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop5 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance5 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par5 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min5 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max5 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prop6 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "chance6 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "par6 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "min6 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max6 (H)": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

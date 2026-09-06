@@ -1,0 +1,119 @@
+{
+ "npc": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "buy mult": {
+  "type": "MISS",
+  "score": 0.23529411764705882,
+  "best": [
+   "u16",
+   32
+  ]
+ },
+ "sell mult": {
+  "type": "u16",
+  "off": 40,
+  "score": 0.6470588235294118,
+  "src": "decoy-weak"
+ },
+ "rep mult": {
+  "type": "MISS",
+  "score": 0.23529411764705882,
+  "best": [
+   "u8",
+   68
+  ]
+ },
+ "questflag A": {
+  "type": "u8",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questbuymult A": {
+  "type": "u16",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questsellmult A": {
+  "type": "u16",
+  "off": 28,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questrepmult A": {
+  "type": "u16",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questflag B": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questbuymult B": {
+  "type": "u16",
+  "off": 44,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questsellmult B": {
+  "type": "u16",
+  "off": 32,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questrepmult B": {
+  "type": "u16",
+  "off": 44,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questflag C": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questbuymult C": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questsellmult C": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questrepmult C": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "max buy": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "max buy (N)": {
+  "type": "MISS",
+  "score": 0.23529411764705882,
+  "best": [
+   "u16",
+   64
+  ]
+ },
+ "max buy (H)": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ }
+}

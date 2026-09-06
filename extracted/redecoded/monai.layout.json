@@ -1,0 +1,12 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\DataTbls.cpp",
+  "record_size": 2,
+  "record_count": 144,
+  "fields": {
+    "AI": {
+      "type": "identity",
+      "offset": 0
+    }
+  },
+  "errors": []
+}

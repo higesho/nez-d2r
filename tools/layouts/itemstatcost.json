@@ -1,0 +1,313 @@
+{
+ "ID": {
+  "type": "u16",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Send Other": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "Signed": {
+  "type": "bit",
+  "off": 4,
+  "score": 0.9888579387186629,
+  "src": "decoy",
+  "bit": 1
+ },
+ "Send Bits": {
+  "type": "u8",
+  "off": 8,
+  "score": 0.7994428969359332,
+  "src": "decoy"
+ },
+ "Send Param Bits": {
+  "type": "u8",
+  "off": 9,
+  "score": 0.9916434540389972,
+  "src": "decoy"
+ },
+ "UpdateAnimRate": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "Saved": {
+  "type": "bit",
+  "off": 10,
+  "score": 0.9944289693593314,
+  "src": "decoy",
+  "bit": 0
+ },
+ "CSvSigned": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CSvBits": {
+  "type": "u8",
+  "off": 2,
+  "score": 0.9554317548746518,
+  "src": "decoy"
+ },
+ "CSvParam": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "fCallback": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "fMin": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "MinAccr": {
+  "type": "u8",
+  "off": 44,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Encode": {
+  "type": "u8",
+  "off": 48,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Add": {
+  "type": "MISS",
+  "score": 0.49303621169916434,
+  "best": [
+   "u8",
+   76
+  ]
+ },
+ "Multiply": {
+  "type": "MISS",
+  "score": 0.49303621169916434,
+  "best": [
+   "u16",
+   63
+  ]
+ },
+ "Divide": {
+  "type": "u16",
+  "off": 12,
+  "score": 0.9972144846796658,
+  "src": "decoy"
+ },
+ "ValShift": {
+  "type": "u8",
+  "off": 24,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "1.09-Save Bits": {
+  "type": "u8",
+  "off": 26,
+  "score": 0.9387186629526463,
+  "src": "decoy"
+ },
+ "1.09-Save Add": {
+  "type": "i32",
+  "off": 32,
+  "score": 0.9860724233983287,
+  "src": "decoy"
+ },
+ "Save Bits": {
+  "type": "u8",
+  "off": 25,
+  "score": 0.7214484679665738,
+  "src": "decoy-weak"
+ },
+ "Save Add": {
+  "type": "i32",
+  "off": 28,
+  "score": 0.958217270194986,
+  "src": "decoy"
+ },
+ "Save Param Bits": {
+  "type": "u8",
+  "off": 36,
+  "score": 0.9888579387186629,
+  "src": "decoy"
+ },
+ "keepzero": {
+  "type": "u8",
+  "off": 80,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "op": {
+  "type": "u8",
+  "off": 84,
+  "score": 0.9860724233983287,
+  "src": "decoy"
+ },
+ "op param": {
+  "type": "u8",
+  "off": 2,
+  "score": 0.8969359331476323,
+  "src": "decoy"
+ },
+ "op base": {
+  "type": "MISS",
+  "score": 0
+ },
+ "op stat1": {
+  "type": "ref-u16",
+  "off": 88,
+  "score": 1.0
+ },
+ "op stat2": {
+  "type": "ref-u16",
+  "off": 90,
+  "score": 1.0
+ },
+ "op stat3": {
+  "type": "ref-u16",
+  "off": 92,
+  "score": 1.0
+ },
+ "direct": {
+  "type": "bit",
+  "off": 4,
+  "score": 0.9972144846796658,
+  "src": "decoy",
+  "bit": 4
+ },
+ "maxstat": {
+  "type": "ref-u16",
+  "off": 49,
+  "score": 1.0
+ },
+ "itemspecific": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "damagerelated": {
+  "type": "bit",
+  "off": 4,
+  "score": 0.9916434540389972,
+  "src": "decoy",
+  "bit": 2
+ },
+ "itemevent1": {
+  "type": "ref-u8",
+  "off": 72,
+  "score": 1.0,
+  "canon": true
+ },
+ "itemeventfunc1": {
+  "type": "u8",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "itemevent2": {
+  "type": "ref-u16",
+  "off": 74,
+  "score": 1.0
+ },
+ "itemeventfunc2": {
+  "type": "u8",
+  "off": 78,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "descpriority": {
+  "type": "u8",
+  "off": 52,
+  "score": 0.958217270194986,
+  "src": "decoy"
+ },
+ "descfunc": {
+  "type": "u8",
+  "off": 54,
+  "score": 0.958217270194986,
+  "src": "decoy"
+ },
+ "descval": {
+  "type": "u8",
+  "off": 55,
+  "score": 0.9610027855153204,
+  "src": "decoy"
+ },
+ "descstrpos": {
+  "type": "ref-u16",
+  "off": 56,
+  "score": 0.975609756097561,
+  "src": "tblprobe"
+ },
+ "descstrneg": {
+  "type": "ref-u16",
+  "off": 58,
+  "score": 0.975609756097561,
+  "src": "tblprobe"
+ },
+ "descstr2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "dgrp": {
+  "type": "u8",
+  "off": 44,
+  "score": 0.9860724233983287,
+  "src": "decoy"
+ },
+ "dgrpfunc": {
+  "type": "u8",
+  "off": 44,
+  "score": 0.9860724233983287,
+  "src": "decoy"
+ },
+ "dgrpval": {
+  "type": "bit",
+  "off": 66,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "dgrpstrpos": {
+  "type": "ref-u16",
+  "off": 66,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dgrpstrneg": {
+  "type": "ref-u16",
+  "off": 66,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dgrpstr2": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "stuff": {
+  "type": "u8",
+  "off": 320,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "Code": {
+  "type": "code4",
+  "off": 0,
+  "score": 1.0
+ },
+ "Equiv1": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 1.0
+ },
+ "Equiv2": {
+  "type": "ref-u16",
+  "off": 5,
+  "score": 1.0
+ },
+ "Repair": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Body": {
+  "type": "u8",
+  "off": 9,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "BodyLoc1": {
+  "type": "ref-u16",
+  "off": 10,
+  "score": 1.0
+ },
+ "BodyLoc2": {
+  "type": "ref-u8",
+  "off": 11,
+  "score": 1.0,
+  "dedup": true
+ },
+ "Shoots": {
+  "type": "ref-u16",
+  "off": 12,
+  "score": 1.0
+ },
+ "Quiver": {
+  "type": "ref-u16",
+  "off": 13,
+  "score": 1.0
+ },
+ "Throwable": {
+  "type": "u8",
+  "off": 16,
+  "score": 0.9897959183673469,
+  "src": "decoy"
+ },
+ "Reload": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ReEquip": {
+  "type": "u8",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AutoStack": {
+  "type": "u8",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Magic": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Rare": {
+  "type": "u8",
+  "off": 21,
+  "score": 0.9387755102040817,
+  "src": "decoy"
+ },
+ "Normal": {
+  "type": "u8",
+  "off": 22,
+  "score": 0.9795918367346939,
+  "src": "decoy"
+ },
+ "Charm": {
+  "type": "u8",
+  "off": 23,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Gem": {
+  "type": "u8",
+  "off": 24,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Beltable": {
+  "type": "u8",
+  "off": 25,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MaxSock1": {
+  "type": "u8",
+  "off": 26,
+  "score": 0.9387755102040817,
+  "src": "decoy"
+ },
+ "MaxSock25": {
+  "type": "u8",
+  "off": 27,
+  "score": 0.9387755102040817,
+  "src": "decoy"
+ },
+ "MaxSock40": {
+  "type": "u8",
+  "off": 28,
+  "score": 0.9285714285714286,
+  "src": "decoy"
+ },
+ "TreasureClass": {
+  "type": "u8",
+  "off": 29,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Rarity": {
+  "type": "u8",
+  "off": 30,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "StaffMods": {
+  "type": "ref-u16",
+  "off": 43,
+  "score": 0.9081632653061225
+ },
+ "CostFormula": {
+  "type": "u8",
+  "off": 32,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Class": {
+  "type": "ref-u8",
+  "off": 33,
+  "score": 1.0
+ },
+ "VarInvGfx": {
+  "type": "u8",
+  "off": 35,
+  "score": 0.9795918367346939,
+  "src": "decoy"
+ },
+ "InvGfx1": {
+  "type": "str",
+  "off": 36,
+  "score": 1.0
+ },
+ "InvGfx2": {
+  "type": "str",
+  "off": 68,
+  "score": 1.0
+ },
+ "InvGfx3": {
+  "type": "str",
+  "off": 100,
+  "score": 1.0
+ },
+ "InvGfx4": {
+  "type": "str",
+  "off": 132,
+  "score": 0.9897959183673469
+ },
+ "InvGfx5": {
+  "type": "str",
+  "off": 164,
+  "score": 0.9897959183673469
+ },
+ "InvGfx6": {
+  "type": "str",
+  "off": 196,
+  "score": 0.9795918367346939
+ },
+ "StorePage": {
+  "type": "ref-u8",
+  "off": 34,
+  "score": 1.0
+ }
+}

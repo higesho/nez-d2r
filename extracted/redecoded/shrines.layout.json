@@ -1,0 +1,58 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ObjectsTbls.cpp",
+  "record_size": 184,
+  "record_count": 23,
+  "fields": {
+    "Code": {
+      "type": "u8",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "Arg0": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 0.8695652173913043
+    },
+    "Arg1": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 0.9565217391304348
+    },
+    "Duration in frames": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "reset time in minutes": {
+      "type": "u8",
+      "offset": 16,
+      "anchor_score": 0.9130434782608695
+    },
+    "rarity": {
+      "type": "u8",
+      "offset": 17,
+      "anchor_score": 1.0
+    },
+    "view name": {
+      "type": "ascii",
+      "offset": 18,
+      "length": 32
+    },
+    "niftyphrase": {
+      "type": "ascii",
+      "offset": 50,
+      "length": 128
+    },
+    "effectclass": {
+      "type": "u8",
+      "offset": 178,
+      "anchor_score": 1.0
+    },
+    "LevelMin": {
+      "type": "i32",
+      "offset": 180,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

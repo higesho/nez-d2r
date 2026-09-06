@@ -1,0 +1,104 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 76,
+  "record_count": 17,
+  "fields": {
+    "npc": {
+      "type": "ref-u32",
+      "offset": 0,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "buy mult": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 0.0
+    },
+    "sell mult": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 0.0
+    },
+    "rep mult": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 0.0
+    },
+    "questflag A": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "questbuymult A": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "questsellmult A": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 1.0
+    },
+    "questrepmult A": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 1.0
+    },
+    "questflag B": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "questbuymult B": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "questsellmult B": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 1.0
+    },
+    "questrepmult B": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "questflag C": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 0.0
+    },
+    "questbuymult C": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 0.0
+    },
+    "questsellmult C": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 0.0
+    },
+    "questrepmult C": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 0.0
+    },
+    "max buy": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 0.0
+    },
+    "max buy (N)": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 0.0
+    },
+    "max buy (H)": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

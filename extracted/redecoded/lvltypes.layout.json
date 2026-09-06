@@ -1,0 +1,178 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\LevelsTbls.cpp",
+  "record_size": 1928,
+  "record_count": 36,
+  "fields": {
+    "File 1": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 60
+    },
+    "File 2": {
+      "type": "ascii",
+      "offset": 60,
+      "length": 60
+    },
+    "File 3": {
+      "type": "ascii",
+      "offset": 120,
+      "length": 60
+    },
+    "File 4": {
+      "type": "ascii",
+      "offset": 180,
+      "length": 60
+    },
+    "File 5": {
+      "type": "ascii",
+      "offset": 240,
+      "length": 60
+    },
+    "File 6": {
+      "type": "ascii",
+      "offset": 300,
+      "length": 60
+    },
+    "File 7": {
+      "type": "ascii",
+      "offset": 360,
+      "length": 60
+    },
+    "File 8": {
+      "type": "ascii",
+      "offset": 420,
+      "length": 60
+    },
+    "File 9": {
+      "type": "ascii",
+      "offset": 480,
+      "length": 60
+    },
+    "File 10": {
+      "type": "ascii",
+      "offset": 540,
+      "length": 60
+    },
+    "File 11": {
+      "type": "ascii",
+      "offset": 600,
+      "length": 60
+    },
+    "File 12": {
+      "type": "ascii",
+      "offset": 660,
+      "length": 60
+    },
+    "File 13": {
+      "type": "ascii",
+      "offset": 720,
+      "length": 60
+    },
+    "File 14": {
+      "type": "ascii",
+      "offset": 780,
+      "length": 60
+    },
+    "File 15": {
+      "type": "ascii",
+      "offset": 840,
+      "length": 60
+    },
+    "File 16": {
+      "type": "ascii",
+      "offset": 900,
+      "length": 60
+    },
+    "File 17": {
+      "type": "ascii",
+      "offset": 960,
+      "length": 60
+    },
+    "File 18": {
+      "type": "ascii",
+      "offset": 1020,
+      "length": 60
+    },
+    "File 19": {
+      "type": "ascii",
+      "offset": 1080,
+      "length": 60
+    },
+    "File 20": {
+      "type": "ascii",
+      "offset": 1140,
+      "length": 60
+    },
+    "File 21": {
+      "type": "ascii",
+      "offset": 1200,
+      "length": 60
+    },
+    "File 22": {
+      "type": "ascii",
+      "offset": 1260,
+      "length": 60
+    },
+    "File 23": {
+      "type": "ascii",
+      "offset": 1320,
+      "length": 60
+    },
+    "File 24": {
+      "type": "ascii",
+      "offset": 1380,
+      "length": 60
+    },
+    "File 25": {
+      "type": "ascii",
+      "offset": 1440,
+      "length": 60
+    },
+    "File 26": {
+      "type": "ascii",
+      "offset": 1500,
+      "length": 60
+    },
+    "File 27": {
+      "type": "ascii",
+      "offset": 1560,
+      "length": 60
+    },
+    "File 28": {
+      "type": "ascii",
+      "offset": 1620,
+      "length": 60
+    },
+    "File 29": {
+      "type": "ascii",
+      "offset": 1680,
+      "length": 60
+    },
+    "File 30": {
+      "type": "ascii",
+      "offset": 1740,
+      "length": 60
+    },
+    "File 31": {
+      "type": "ascii",
+      "offset": 1800,
+      "length": 60
+    },
+    "File 32": {
+      "type": "ascii",
+      "offset": 1860,
+      "length": 60
+    },
+    "Act": {
+      "type": "u8",
+      "offset": 1920,
+      "anchor_score": 1.0
+    },
+    "Expansion": {
+      "type": "i32",
+      "offset": 1924,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,62 @@
+{
+ "Name": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 0.9493670886075949
+ },
+ "Level": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Rooms": {
+  "type": "MISS",
+  "score": 0.20253164556962025,
+  "best": [
+   "u8",
+   4
+  ]
+ },
+ "Rooms(N)": {
+  "type": "MISS",
+  "score": 0.22784810126582278,
+  "best": [
+   "u8",
+   4
+  ]
+ },
+ "Rooms(H)": {
+  "type": "MISS",
+  "score": 0.25316455696202533,
+  "best": [
+   "u8",
+   12
+  ]
+ },
+ "SizeX": {
+  "type": "u8",
+  "off": 16,
+  "score": 0.9493670886075949,
+  "src": "decoy"
+ },
+ "SizeY": {
+  "type": "u8",
+  "off": 20,
+  "score": 0.9620253164556962,
+  "src": "decoy"
+ },
+ "Merge": {
+  "type": "u16",
+  "off": 24,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Beta": {
+  "type": "bit",
+  "off": 4,
+  "score": 0.7215189873417721,
+  "src": "decoy-weak",
+  "bit": 0
+ }
+}

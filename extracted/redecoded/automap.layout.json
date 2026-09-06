@@ -1,0 +1,53 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\LevelsTbls.cpp",
+  "record_size": 44,
+  "record_count": 3309,
+  "fields": {
+    "LevelName": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 16
+    },
+    "TileName": {
+      "type": "ascii",
+      "offset": 16,
+      "length": 8
+    },
+    "Style": {
+      "type": "u8",
+      "offset": 24,
+      "anchor_score": 0.18259281801582472
+    },
+    "StartSequence": {
+      "type": "i8",
+      "offset": 25,
+      "anchor_score": 0.18746195982958003
+    },
+    "EndSequence": {
+      "type": "i8",
+      "offset": 26,
+      "anchor_score": 0.1786366402921485
+    },
+    "Cel1": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 0.11777236762020694
+    },
+    "Cel2": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.8630553864881315
+    },
+    "Cel3": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 0.9190505173463177
+    },
+    "Cel4": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 0.9856968959220938
+    }
+  },
+  "errors": []
+}

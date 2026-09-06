@@ -1,0 +1,17 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\TokenTbls.cpp",
+  "record_size": 52,
+  "record_count": 16,
+  "fields": {
+    "Name": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 32
+    },
+    "Token": {
+      "type": "raw4",
+      "offset": 32
+    }
+  },
+  "errors": []
+}

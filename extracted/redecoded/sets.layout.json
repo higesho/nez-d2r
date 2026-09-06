@@ -1,0 +1,359 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 296,
+  "record_count": 77,
+  "fields": {
+    "index": {
+      "type": "identity",
+      "offset": 0
+    },
+    "name": {
+      "type": "ref-u16",
+      "offset": 2,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "version": {
+      "type": "u16",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "PCode2a": {
+      "type": "ref-u32",
+      "offset": 16,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "PParam2a": {
+      "type": "item-param-i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "PMin2a": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 1.0
+    },
+    "PMax2a": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 1.0
+    },
+    "PCode2b": {
+      "type": "ref-u32",
+      "offset": 32,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "PParam2b": {
+      "type": "item-param-i32",
+      "offset": 36,
+      "anchor_score": 0.0
+    },
+    "PMin2b": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "PMax2b": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 1.0
+    },
+    "PCode3a": {
+      "type": "ref-u32",
+      "offset": 48,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "PParam3a": {
+      "type": "item-param-i32",
+      "offset": 52,
+      "anchor_score": 1.0
+    },
+    "PMin3a": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "PMax3a": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "PCode3b": {
+      "type": "ref-u32",
+      "offset": 64,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "PParam3b": {
+      "type": "item-param-i32",
+      "offset": 68,
+      "anchor_score": 0.0
+    },
+    "PMin3b": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "PMax3b": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "PCode4a": {
+      "type": "ref-u32",
+      "offset": 80,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "PParam4a": {
+      "type": "item-param-i32",
+      "offset": 84,
+      "anchor_score": 0.0
+    },
+    "PMin4a": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 1.0
+    },
+    "PMax4a": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 1.0
+    },
+    "PCode4b": {
+      "type": "ref-u32",
+      "offset": 96,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "PParam4b": {
+      "type": "item-param-i32",
+      "offset": 100,
+      "anchor_score": 0.0
+    },
+    "PMin4b": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 1.0
+    },
+    "PMax4b": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "PCode5a": {
+      "type": "ref-u32",
+      "offset": 112,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "PParam5a": {
+      "type": "item-param-i32",
+      "offset": 116,
+      "anchor_score": 0.0
+    },
+    "PMin5a": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 1.0
+    },
+    "PMax5a": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 1.0
+    },
+    "PCode5b": {
+      "type": "ref-u32",
+      "offset": 128,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "PParam5b": {
+      "type": "item-param-i32",
+      "offset": 132,
+      "anchor_score": 0.0
+    },
+    "PMin5b": {
+      "type": "i32",
+      "offset": 136,
+      "anchor_score": 0.0
+    },
+    "PMax5b": {
+      "type": "i32",
+      "offset": 140,
+      "anchor_score": 0.0
+    },
+    "FCode1": {
+      "type": "ref-u32",
+      "offset": 144,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam1": {
+      "type": "item-param-i32",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "FMin1": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 1.0
+    },
+    "FMax1": {
+      "type": "i32",
+      "offset": 156,
+      "anchor_score": 1.0
+    },
+    "FCode2": {
+      "type": "ref-u32",
+      "offset": 160,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam2": {
+      "type": "item-param-i32",
+      "offset": 164,
+      "anchor_score": 1.0
+    },
+    "FMin2": {
+      "type": "i32",
+      "offset": 168,
+      "anchor_score": 1.0
+    },
+    "FMax2": {
+      "type": "i32",
+      "offset": 172,
+      "anchor_score": 1.0
+    },
+    "FCode3": {
+      "type": "ref-u32",
+      "offset": 176,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam3": {
+      "type": "item-param-i32",
+      "offset": 180,
+      "anchor_score": 1.0
+    },
+    "FMin3": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 1.0
+    },
+    "FMax3": {
+      "type": "i32",
+      "offset": 188,
+      "anchor_score": 1.0
+    },
+    "FCode4": {
+      "type": "ref-u32",
+      "offset": 192,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam4": {
+      "type": "item-param-i32",
+      "offset": 196,
+      "anchor_score": 1.0
+    },
+    "FMin4": {
+      "type": "i32",
+      "offset": 200,
+      "anchor_score": 1.0
+    },
+    "FMax4": {
+      "type": "i32",
+      "offset": 204,
+      "anchor_score": 1.0
+    },
+    "FCode5": {
+      "type": "ref-u32",
+      "offset": 208,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam5": {
+      "type": "item-param-i32",
+      "offset": 212,
+      "anchor_score": 1.0
+    },
+    "FMin5": {
+      "type": "i32",
+      "offset": 216,
+      "anchor_score": 0.9375
+    },
+    "FMax5": {
+      "type": "i32",
+      "offset": 220,
+      "anchor_score": 0.9375
+    },
+    "FCode6": {
+      "type": "ref-u32",
+      "offset": 224,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam6": {
+      "type": "item-param-i32",
+      "offset": 228,
+      "anchor_score": 1.0
+    },
+    "FMin6": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 0.9090909090909091
+    },
+    "FMax6": {
+      "type": "i32",
+      "offset": 236,
+      "anchor_score": 0.9090909090909091
+    },
+    "FCode7": {
+      "type": "ref-u32",
+      "offset": 240,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam7": {
+      "type": "item-param-i32",
+      "offset": 244,
+      "anchor_score": 0.0
+    },
+    "FMin7": {
+      "type": "i32",
+      "offset": 248,
+      "anchor_score": 0.6666666666666666
+    },
+    "FMax7": {
+      "type": "i32",
+      "offset": 252,
+      "anchor_score": 0.6666666666666666
+    },
+    "FCode8": {
+      "type": "ref-u32",
+      "offset": 256,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "FParam8": {
+      "type": "item-param-i32",
+      "offset": 260,
+      "anchor_score": 0.0
+    },
+    "FMin8": {
+      "type": "i32",
+      "offset": 264,
+      "anchor_score": 0.0
+    },
+    "FMax8": {
+      "type": "i32",
+      "offset": 268,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

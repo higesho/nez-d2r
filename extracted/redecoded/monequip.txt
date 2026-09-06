@@ -1,0 +1,316 @@
+monster	oninit	level	item1	loc1	mod1	item2	loc2	mod2	item3	loc3	mod3	eol
+bloodraven	1	180	6sb	rarm	6	xth	tors	4	xvg	glov	6	0
+bloodraven	1	53	8sb	rarm	6	gth	tors	4	vgl	glov	6	0
+bloodraven	1	0	sbw	rarm	6							0
+flyingscimitar	1	165	7sm	rarm	6							0
+flyingscimitar	1	74	9sm	rarm	6							0
+flyingscimitar	1	0	scm	rarm	6							0
+nez_mon1016	1	180	6hb	rarm	6	xul	tors	4	xmg	glov	6	0
+nez_mon1016	1	55	8hb	rarm	6	ful	tors	4	mgl	glov	6	0
+nez_mon1016	1	0	hbw	rarm	6							0
+nez_mon1017	1	180	6sw	rarm	6	uth	tors	6	uvg	glov	6	0
+nez_mon1017	1	55	8sw	rarm	6	xth	tors	6	xvg	glov	6	0
+nez_mon1017	1	0	swb	rarm	6	gth	tors	6	vgl	glov	6	0
+andariel	1	150	amu	neck	6	spg	rarm	6				0
+andariel	1	80	amu	neck	4	spg	rarm	4				0
+andariel	1	0	amu	neck	4							0
+duriel	1	155	amu	neck	6	ulm	head	4				0
+duriel	1	80	amu	neck	4	xlm	head	4				0
+duriel	1	0	amu	neck	4							0
+mephisto	1	155	amu	neck	6	tet	rarm	6				0
+mephisto	1	80	amu	neck	6	tet	rarm	4				0
+mephisto	1	0	amu	neck	4	tet	rarm	4				0
+diablo	1	155	amu	neck	6	6ls	rarm	6	rb5	tors	4	0
+diablo	1	80	amu	neck	4	8ls	rarm	6	rb3	tors	4	0
+diablo	1	0	amu	neck	4	lst	rarm	4	rb1	tors	4	0
+baalcrab	1	180	amu	neck	6	6cs	rarm	6	rb6	tors	4	0
+baalcrab	1	90	amu	neck	4	8cs	rarm	6	rb4	tors	4	0
+baalcrab	1	0	amu	neck	4	cst	rarm	4	rb2	tors	4	0
+hellbovine	1	180	7h7	rarm	4							0
+hellbovine	1	100	9h9	rarm	4							0
+hellbovine	1	0	hal	rarm	4							0
+zealot1	1	120	7sr	rarm	3							0
+zealot1	1	50	9sr	rarm	2							0
+zealot1	1	0	spr	rarm	2							0
+zealot2	1	120	7sr	rarm	3							0
+zealot2	1	50	9sr	rarm	2							0
+zealot2	1	0	spr	rarm	2							0
+zealot3	1	120	7sr	rarm	3							0
+zealot3	1	50	9sr	rarm	2							0
+zealot3	1	0	spr	rarm	2							0
+vampire1	1	120	rin	lrin	4	fuk	rarm	4				0
+vampire1	1	50	rin	lrin	4	fuk	rarm	4				0
+vampire1	1	0	rin	lrin	4							0
+vampire2	1	120	rin	lrin	4	fuk	rarm	4				0
+vampire2	1	50	rin	lrin	4	fuk	rarm	4				0
+vampire2	1	0	rin	lrin	4	fuk	rarm	4				0
+vampire3	1	120	rin	lrin	6	fuk	rarm	4				
+vampire3	1	50	rin	lrin	4	fuk	rarm	4				
+vampire3	1	0	rin	lrin	4	fuk	rarm	4				
+vampire4	1	120	rin	lrin	6	fuk	rarm	6				
+vampire4	1	50	rin	lrin	4	fuk	rarm	4				
+vampire4	1	0	rin	lrin	4	fuk	rarm	4				
+vampire5	1	120	rin	lrin	4	fuk	rarm	4				
+vampire5	1	50	rin	lrin	4	fuk	rarm	4				
+vampire5	1	0	rin	lrin	4							
+fallen1	1	120	7cl	rarm	4							
+fallen1	1	50	9cl	rarm	2							
+fallen1	1	0	clb	rarm	1							
+fallen2	1	120	7cl	rarm	4							
+fallen2	1	50	9cl	rarm	2							
+fallen2	1	0	clb	rarm	1							
+fallen3	1	120	7cl	rarm	4							
+fallen3	1	50	9cl	rarm	2							
+fallen3	1	0	clb	rarm	1							
+fallen4	1	120	7cl	rarm	4							
+fallen4	1	50	9cl	rarm	2							
+fallen4	1	0	clb	rarm	1							
+fallen5	1	175	7cl	rarm	6							
+fallen5	1	60	9cl	rarm	4							
+fallen5	1	0	clb	rarm	2							
+fetish1	1	120	7ss	rarm	2							
+fetish1	1	50	9ss	rarm	2							
+fetish1	1	0	ssd	rarm	1							
+fetish2	1	120	7sb	rarm	3							
+fetish2	1	50	9sb	rarm	2							
+fetish2	1	0	sbr	rarm	1							
+fetish3	1	120	7sb	rarm	3							
+fetish3	1	50	9sb	rarm	2							
+fetish3	1	0	sbr	rarm	1							
+fetish4	1	120	7sb	rarm	4							
+fetish4	1	50	9sb	rarm	2							
+fetish4	1	0	sbr	rarm	1							
+fetish5	1	175	7sb	rarm	6							
+fetish5	1	60	9sb	rarm	4							
+fetish5	1	0	sbr	rarm	2							
+fetish6	1	180	7sb	rarm	6							
+fetish6	1	68	9sb	rarm	4							
+fetish6	1	0	sbr	rarm	4							
+fetish7	1	185	7sb	rarm	6							
+fetish7	1	75	9sb	rarm	6							
+fetish7	1	0	sbr	rarm	6							
+reanimatedhorde1	1	120	7gs	rarm	4							
+reanimatedhorde1	1	60	9gs	rarm	3							
+reanimatedhorde1	1	0	gis	rarm	3							
+reanimatedhorde2	1	120	7gs	rarm	4							
+reanimatedhorde2	1	60	9gs	rarm	3							
+reanimatedhorde2	1	0	gis	rarm	3							
+reanimatedhorde3	1	120	7gs	rarm	4							
+reanimatedhorde3	1	60	9gs	rarm	4							
+reanimatedhorde3	1	0	gis	rarm	3							
+reanimatedhorde4	1	120	7gs	rarm	6							
+reanimatedhorde4	1	60	9gs	rarm	4							
+reanimatedhorde4	1	0	gis	rarm	3							
+reanimatedhorde5	1	125	7gs	rarm	6							
+reanimatedhorde5	1	60	9gs	rarm	6							
+reanimatedhorde5	1	0	gis	rarm	4							
+bloodlord1	1	120	72a	rarm	4	7fl	larm	4				
+bloodlord1	1	60	92a	rarm	3	9fl	larm	3				
+bloodlord1	1	0	2ax	rarm	2	fla	larm	1				
+bloodlord2	1	120	72a	rarm	4	7fl	larm	4				
+bloodlord2	1	60	92a	rarm	3	9fl	larm	3				
+bloodlord2	1	0	2ax	rarm	2	fla	larm	1				
+bloodlord3	1	120	72a	rarm	4	7fl	larm	4				
+bloodlord3	1	60	92a	rarm	4	9fl	larm	4				
+bloodlord3	1	0	2ax	rarm	3	fla	larm	2				
+bloodlord4	1	120	72a	rarm	4	7fl	larm	4				
+bloodlord4	1	60	92a	rarm	4	9fl	larm	4				
+bloodlord4	1	0	2ax	rarm	3	fla	larm	2				
+bloodlord5	1	125	72a	rarm	6	7fl	larm	6				
+bloodlord5	1	60	92a	rarm	4	9fl	larm	4				
+bloodlord5	1	0	2ax	rarm	4	fla	larm	3				
+nez_mon767	1	150	7sb	rarm	4							
+nez_mon767	1	80	9sb	rarm	4							
+nez_mon767	1	0	sbr	rarm	4							
+nez_mon768	1	155	7sb	rarm	4							
+nez_mon768	1	100	9sb	rarm	4							
+nez_mon768	1	0	sbr	rarm	4							
+nez_mon769	1	220	7wd	rarm	4							
+nez_mon769	1	110	9wd	rarm	4							
+nez_mon769	1	0	wsd	rarm	4							
+nez_mon770	1	250	7wd	rarm	6							
+nez_mon770	1	120	9wd	rarm	6							
+nez_mon770	1	0	wsd	rarm	6							
+nez_mon857	1	310	7wd	rarm	6							
+nez_mon857	1	130	9wd	rarm	6							
+nez_mon857	1	0	wsd	rarm	6							
+griswold	1	184	uvg	glov	6							
+griswold	1	64	xvg	glov	6							
+griswold	1	0	vgl	glov	6							
+nez_mon764	1	120	7dg	rarm	3							
+nez_mon764	1	50	9dg	rarm	2							
+nez_mon764	1	0	dgr	rarm	1							
+nez_mon765	1	120	7dg	rarm	4							
+nez_mon765	1	50	9dg	rarm	3							
+nez_mon765	1	0	dgr	rarm	2							
+nez_mon766	1	125	7kr	rarm	6							
+nez_mon766	1	60	9kr	rarm	4							
+nez_mon766	1	0	kri	rarm	4							
+nez_mon914	1	120	7ba	rarm	4							
+nez_mon914	1	65	9ba	rarm	4							
+nez_mon914	1	0	bax	rarm	2							
+nez_mon915	1	120	7ba	rarm	6							
+nez_mon915	1	65	9ba	rarm	4							
+nez_mon915	1	0	bax	rarm	3							
+nez_mon918	1	120	7m7	rarm	3							
+nez_mon918	1	50	9m9	rarm	2							
+nez_mon918	1	0	mau	rarm	1							
+nez_mon919	1	120	7m7	rarm	4							
+nez_mon919	1	60	9m9	rarm	3							
+nez_mon919	1	0	mau	rarm	2							
+nez_mon920	1	125	7m7	rarm	6							
+nez_mon920	1	70	9m9	rarm	6							
+nez_mon920	1	0	mau	rarm	6							
+hephasto	1	184	uhm	head	6							
+hephasto	1	64	xhm	head	4							
+hephasto	1	0	ghm	head	3							
+radament	1	100	amu	neck	6	tet	rarm	6				
+radament	1	50	amu	neck	4	tet	rarm	4				
+radament	1	0	amu	neck	4							
+nez_mon969	1	100	7sb	rarm	6	amu	neck	6				
+nez_mon969	1	50	9sb	rarm	4	amu	neck	4				
+nez_mon969	1	0	sbr	rarm	4	amu	neck	4				
+nez_mon775	1	175	stf6	rarm	6	rb6	tors	6				
+nez_mon775	1	90	stf4	rarm	4	rb4	tors	4				
+nez_mon775	1	0	stf2	rarm	4	rb2	tors	3				
+summoner	1	175	stf5	rarm	6	rb5	tors	6				
+summoner	1	90	stf3	rarm	4	rb3	tors	4				
+summoner	1	0	stf1	rarm	4	rb1	tors	3				
+nez_mon721	1	300	tet	rarm	6	amu	neck	6	rin	rrin	6	
+nez_mon721	1	125	tet	rarm	6	amu	neck	6				
+nez_mon721	1	0	tet	rarm	6	amu	neck	4				
+succubus1	1	0	tet	rarm	4							
+succubus2	1	0	tet	rarm	4							
+succubus3	1	0	tet	rarm	4							
+succubus4	1	0	tet	rarm	4							
+succubus5	1	0	tet	rarm	4							
+succubuswitch1	1	0	tet	rarm	4							
+succubuswitch2	1	0	tet	rarm	4							
+succubuswitch3	1	0	tet	rarm	4							
+succubuswitch4	1	0	tet	rarm	4							
+succubuswitch5	1	0	tet	rarm	4							
+nez_mon827	1	0	tet	rarm	6							
+nez_mon947	1	0	rin	lrin	6	amu	neck	6	fuk	rarm	6	
+nez_mon948	1	0	rin	lrin	6	amu	neck	6	8cb	rarm	6	
+nez_mon949	1	0	rin	lrin	6	amu	neck	6	egb	rarm	6	
+nez_mon950	1	0	rin	lrin	6	amu	neck	6	spg	rarm	6	
+nez_mon951	1	0	rin	lrin	6	amu	neck	6	tet	rarm	6	
+nez_mon952	1	0	rin	lrin	6	amu	neck	6	xpk	rarm	6	
+nez_mon953	1	0	rin	lrin	6	amu	neck	6	rb4	tors	6	
+nez_mon954	1	0	rin	lrin	6	amu	neck	6				
+nez_mon955	1	0	rin	lrin	6	amu	neck	6	9bl	rarm	6	
+nez_mon956	1	0	rin	lrin	6	amu	neck	6	7wh	rarm	6	
+nez_mon957	1	0	rin	lrin	6	amu	neck	6	rin	rrin	6	
+nez_mon958	1	0	rin	lrin	6	amu	neck	6	rin	rrin	6	
+nez_mon959	1	0	rin	lrin	6	amu	neck	6	rin	rrin	6	
+nez_mon960	1	0	rin	lrin	6	amu	neck	6	rin	rrin	6	
+nez_mon961	1	0	rin	lrin	6	amu	neck	6	rin	rrin	6	
+nez_mon931	1	0	rin	lrin	6	rin	rrin	6	amu	neck	6	
+nez_mon932	1	0	rin	lrin	6	amu	neck	6	rin	rrin	6	
+nez_mon937	1	0	rin	lrin	6	rin	rrin	6				
+nez_mon906	1	0	rin	lrin	6	cb1	rarm	6				
+izual	1	185	rin	rrin	6	amu	neck	6	7fc	rarm	6	
+izual	1	95	rin	lrin	4	amu	neck	4	9fc	rarm	4	
+izual	1	0	rin	lrin	4	amu	neck	4	flc	rarm	4	
+nez_mon795	1	0	rin	lrin	6	amu	neck	4				
+nez_mon999		42	7p7	rarm	7							
+nez_mon999		39	7p7	rarm	6							
+nez_mon999		36	7st	rarm	6							
+nez_mon999		33	7br	rarm	6							
+nez_mon999		30	7br	rarm	4							
+nez_mon999		27	7tr	rarm	4							
+nez_mon999		24	7sr	rarm	4							
+nez_mon999		21	9p9	rarm	6							
+nez_mon999		19	9st	rarm	6							
+nez_mon999		17	9br	rarm	6							
+nez_mon999		13	9br	rarm	4							
+nez_mon999		10	9tr	rarm	4							
+nez_mon999		9	9sr	rarm	4							
+nez_mon999		8	pik	rarm	6							
+nez_mon999		7	brn	rarm	6							
+nez_mon999		6	brn	rarm	4							
+nez_mon999		4	tri	rarm	4							
+nez_mon999		0	spr	rarm	4							
+nez_mon981		17	amu	neck	6							
+nez_mon981		13	rin	lrin	6							
+nez_mon981		11	7ar	rarm	6	7xf	rarm	6	7qr	rarm	6	
+nez_mon981		11	7cs	larm	6	7tw	larm	6	7qr	larm	6	
+nez_mon981		11	ulg	glov	6	umg	glov	6	uhg	glov	6	
+nez_mon981		11	rin	rrin	6							
+nez_mon981		11		tors	6							
+nez_mon981		11		head	6							
+nez_mon981		9	rin	rrin	4							
+nez_mon981		6	7ar	rarm	4	7xf	rarm	4	7qr	rarm	4	
+nez_mon981		6	7cs	larm	4	7tw	larm	4	7qr	larm	4	
+nez_mon981		6	ulg	glov	4	umg	glov	4	uhg	glov	4	
+nez_mon981		6		tors	4							
+nez_mon981		6		head	4							
+nez_mon981		5	ulg	glov	3	umg	glov	3	uhg	glov	3	
+nez_mon981		0	7ar	rarm	3	7xf	rarm	3	7qr	rarm	3	
+nez_mon981		0	7cs	larm	3	7tw	larm	3	7qr	larm	3	
+nez_mon981		0		tors	3							
+nez_mon981		0		head	3							
+valkyrie		27	ci2	head	6							
+valkyrie		25	amu	neck	6							
+valkyrie		23	uhc	belt	6							
+valkyrie		21	uhb	feet	6							
+valkyrie		19	utg	glov	6							
+valkyrie		17	7p7	rarm	6							
+valkyrie		16	uar	tors	6							
+valkyrie		14	ci0	head	4							
+valkyrie		13	amu	neck	4							
+valkyrie		12	zhb	belt	4							
+valkyrie		11	xhb	feet	4							
+valkyrie		10	xhg	glov	4							
+valkyrie		8	9p9	rarm	6							
+valkyrie		7	xul	tors	6							
+valkyrie		5	hbl	belt	4							
+valkyrie		4	hbt	feet	4							
+valkyrie		2	hgl	glov	4							
+valkyrie		0	spr	rarm	6							
+valkyrie		0	ful	tors	6							
+shadowwarrior		0	ces	rarm	4							
+shadowwarrior		0	btl	larm	4							
+shadowwarrior		0		tors	4							
+shadowwarrior		0		head	4							
+shadowmaster		17	amu	neck	6							
+shadowmaster		13	rin	lrin	6							
+shadowmaster		11	7ar	rarm	6	7xf	rarm	6	7qr	rarm	6	
+shadowmaster		11	7cs	larm	6	7tw	larm	6	7qr	larm	6	
+shadowmaster		11	ulg	glov	6	umg	glov	6	uhg	glov	6	
+shadowmaster		11	rin	rrin	6							
+shadowmaster		11		tors	6							
+shadowmaster		11		head	6							
+shadowmaster		9	rin	rrin	4							
+shadowmaster		6	7ar	rarm	4	7xf	rarm	4	7qr	rarm	4	
+shadowmaster		6	7cs	larm	4	7tw	larm	4	7qr	larm	4	
+shadowmaster		6	ulg	glov	4	umg	glov	4	uhg	glov	4	
+shadowmaster		6		tors	4							
+shadowmaster		6		head	4							
+shadowmaster		5	ulg	glov	3	umg	glov	3	uhg	glov	3	
+shadowmaster		0	7ar	rarm	3	7xf	rarm	3	7qr	rarm	3	
+shadowmaster		0	7cs	larm	3	7tw	larm	3	7qr	larm	3	
+shadowmaster		0		tors	3							
+shadowmaster		0		head	3							
+nez_mon725		33	sf10	rrin	3							
+nez_mon725		29	sf09	rrin	3							
+nez_mon725		25	sf08	rrin	3							
+nez_mon725		22	sf07	rrin	3							
+nez_mon725		19	sf06	rrin	3							
+nez_mon725		15	sf05	rrin	3							
+nez_mon725		11	sf04	rrin	3							
+nez_mon725		8	sf03	rrin	3							
+nez_mon725		5	sf02	rrin	3							
+nez_mon725		0	sf01	rrin	3							
+bonewall		22	br09	rrin	3							
+bonewall		19	br08	rrin	3							
+bonewall		16	br07	rrin	3							
+bonewall		13	br06	rrin	3							
+bonewall		10	br05	rrin	3							
+bonewall		8	br04	rrin	3							
+bonewall		5	br03	rrin	3							
+bonewall		3	br02	rrin	3							
+bonewall		0	br01	rrin	3							
+nez_mon792	1	0	amu2	neck	7							
+nez_mon930	1	0	amu3	neck	7							
+		0										

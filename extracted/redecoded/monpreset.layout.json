@@ -1,0 +1,23 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 4,
+  "record_count": 305,
+  "fields": {
+    "Act": {
+      "type": "u8",
+      "offset": 0,
+      "anchor_score": 0.39737991266375544
+    },
+    "Place": {
+      "type": "monpreset-place-link",
+      "kind_offset": 1,
+      "id_offset": 2,
+      "targets": {
+        "0": "monplace",
+        "1": "monstats",
+        "2": "superuniques"
+      }
+    }
+  },
+  "errors": []
+}

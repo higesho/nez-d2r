@@ -1,0 +1,222 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 192,
+  "record_count": 121,
+  "fields": {
+    "name": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 32
+    },
+    "letter": {
+      "type": "ascii",
+      "offset": 32,
+      "length": 6
+    },
+    "transform": {
+      "type": "u8",
+      "offset": 47,
+      "anchor_score": 1.0
+    },
+    "code": {
+      "type": "ref-i32",
+      "offset": 40,
+      "target": "items"
+    },
+    "nummods": {
+      "type": "u8",
+      "offset": 46,
+      "anchor_score": 0.9852941176470589
+    },
+    "weaponMod1Code": {
+      "type": "ref-u32",
+      "offset": 48,
+      "target": "properties",
+      "anchor_score": 0.6470588235294118
+    },
+    "weaponMod1Param": {
+      "type": "item-param-i32",
+      "offset": 52,
+      "anchor_score": 0.7297297297297297
+    },
+    "weaponMod1Min": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 0.8823529411764706
+    },
+    "weaponMod1Max": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 0.6617647058823529
+    },
+    "weaponMod2Code": {
+      "type": "ref-u32",
+      "offset": 64,
+      "target": "properties",
+      "anchor_score": 0.6428571428571429
+    },
+    "weaponMod2Param": {
+      "type": "item-param-i32",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "weaponMod2Min": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 0.10714285714285714
+    },
+    "weaponMod2Max": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 0.10714285714285714
+    },
+    "weaponMod3Code": {
+      "type": "ref-u32",
+      "offset": 80,
+      "target": "properties",
+      "anchor_score": 0.2
+    },
+    "weaponMod3Param": {
+      "type": "item-param-i32",
+      "offset": 84,
+      "anchor_score": 0.8666666666666667
+    },
+    "weaponMod3Min": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 0.4666666666666667
+    },
+    "weaponMod3Max": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 0.4666666666666667
+    },
+    "helmMod1Code": {
+      "type": "ref-u32",
+      "offset": 96,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "helmMod1Param": {
+      "type": "item-param-i32",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "helmMod1Min": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 1.0
+    },
+    "helmMod1Max": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "helmMod2Code": {
+      "type": "ref-u32",
+      "offset": 112,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "helmMod2Param": {
+      "type": "item-param-i32",
+      "offset": 116,
+      "anchor_score": 0.9142857142857143
+    },
+    "helmMod2Min": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 0.5
+    },
+    "helmMod2Max": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 0.5
+    },
+    "helmMod3Code": {
+      "type": "ref-u32",
+      "offset": 128,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "helmMod3Param": {
+      "type": "item-param-i32",
+      "offset": 132,
+      "anchor_score": 0.8571428571428571
+    },
+    "helmMod3Min": {
+      "type": "i32",
+      "offset": 136,
+      "anchor_score": 0.8285714285714286
+    },
+    "helmMod3Max": {
+      "type": "i32",
+      "offset": 140,
+      "anchor_score": 0.8285714285714286
+    },
+    "shieldMod1Code": {
+      "type": "ref-u32",
+      "offset": 144,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "shieldMod1Param": {
+      "type": "item-param-i32",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "shieldMod1Min": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 1.0
+    },
+    "shieldMod1Max": {
+      "type": "i32",
+      "offset": 156,
+      "anchor_score": 1.0
+    },
+    "shieldMod2Code": {
+      "type": "ref-u32",
+      "offset": 160,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "shieldMod2Param": {
+      "type": "item-param-i32",
+      "offset": 164,
+      "anchor_score": 0.9142857142857143
+    },
+    "shieldMod2Min": {
+      "type": "i32",
+      "offset": 168,
+      "anchor_score": 0.4166666666666667
+    },
+    "shieldMod2Max": {
+      "type": "i32",
+      "offset": 172,
+      "anchor_score": 0.4166666666666667
+    },
+    "shieldMod3Code": {
+      "type": "ref-u32",
+      "offset": 176,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "shieldMod3Param": {
+      "type": "item-param-i32",
+      "offset": 180,
+      "anchor_score": 0.8857142857142857
+    },
+    "shieldMod3Min": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 0.6571428571428571
+    },
+    "shieldMod3Max": {
+      "type": "i32",
+      "offset": 188,
+      "anchor_score": 0.8235294117647058
+    }
+  },
+  "errors": []
+}

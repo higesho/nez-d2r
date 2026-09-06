@@ -1,0 +1,54 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 32,
+  "record_count": 3,
+  "fields": {
+    "Name": {
+      "type": "ref-u16",
+      "offset": 0,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "ScrollSpellCode": {
+      "type": "raw4",
+      "offset": 24
+    },
+    "BookSpellCode": {
+      "type": "raw4",
+      "offset": 28
+    },
+    "pSpell": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "SpellIcon": {
+      "type": "i8",
+      "offset": 2,
+      "anchor_score": 1.0
+    },
+    "ScrollSkill": {
+      "type": "ref-u32",
+      "offset": 8,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "BookSkill": {
+      "type": "ref-u32",
+      "offset": 12,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "BaseCost": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "CostPerCharge": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,14 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 2,
+  "record_count": 78,
+  "fields": {
+    "Name": {
+      "type": "ref-u16",
+      "offset": 0,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

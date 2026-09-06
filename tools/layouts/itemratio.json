@@ -1,0 +1,120 @@
+{
+ "Function": {
+  "type": "ref-u16",
+  "off": 66,
+  "score": 1.0
+ },
+ "Version": {
+  "type": "u8",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Uber": {
+  "type": "u8",
+  "off": 66,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Class Specific": {
+  "type": "u8",
+  "off": 67,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Unique": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "UniqueDivisor": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "UniqueMin": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "Rare": {
+  "type": "MISS",
+  "score": 0.16666666666666666,
+  "best": [
+   "u8",
+   20
+  ]
+ },
+ "RareDivisor": {
+  "type": "u8",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "RareMin": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "Set": {
+  "type": "MISS",
+  "score": 0.16666666666666666,
+  "best": [
+   "u8",
+   20
+  ]
+ },
+ "SetDivisor": {
+  "type": "u8",
+  "off": 28,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SetMin": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "Magic": {
+  "type": "u8",
+  "off": 36,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MagicDivisor": {
+  "type": "u8",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MagicMin": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "HiQuality": {
+  "type": "u8",
+  "off": 48,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HiQualityDivisor": {
+  "type": "u8",
+  "off": 52,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Normal": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NormalDivisor": {
+  "type": "u8",
+  "off": 60,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "class": {
+  "type": "MISS",
+  "score": 0
+ },
+ "invLeft": {
+  "type": "i32",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "invRight": {
+  "type": "i32",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "invTop": {
+  "type": "i32",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "invBottom": {
+  "type": "i32",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "gridX": {
+  "type": "i8",
+  "off": 16,
+  "score": 0.875,
+  "src": "decoy"
+ },
+ "gridY": {
+  "type": "MISS",
+  "score": 0.4375,
+  "best": [
+   "i8",
+   17
+  ]
+ },
+ "gridLeft": {
+  "type": "i32",
+  "off": 20,
+  "score": 0.84375,
+  "src": "decoy"
+ },
+ "gridRight": {
+  "type": "i32",
+  "off": 24,
+  "score": 0.84375,
+  "src": "decoy"
+ },
+ "gridTop": {
+  "type": "MISS",
+  "score": 0.46875,
+  "best": [
+   "i32",
+   28
+  ]
+ },
+ "gridBottom": {
+  "type": "MISS",
+  "score": 0.40625,
+  "best": [
+   "i32",
+   32
+  ]
+ },
+ "gridBoxWidth": {
+  "type": "u8",
+  "off": 37,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "gridBoxHeight": {
+  "type": "u8",
+  "off": 37,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rArmLeft": {
+  "type": "i32",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rArmRight": {
+  "type": "i32",
+  "off": 44,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rArmTop": {
+  "type": "i32",
+  "off": 48,
+  "score": 0.5625,
+  "src": "decoy-weak"
+ },
+ "rArmBottom": {
+  "type": "i32",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rArmWidth": {
+  "type": "i8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rArmHeight": {
+  "type": "i8",
+  "off": 57,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "torsoLeft": {
+  "type": "i32",
+  "off": 60,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "torsoRight": {
+  "type": "i32",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "torsoTop": {
+  "type": "i32",
+  "off": 68,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "torsoBottom": {
+  "type": "i32",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "torsoWidth": {
+  "type": "i8",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "torsoHeight": {
+  "type": "i8",
+  "off": 77,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lArmLeft": {
+  "type": "i32",
+  "off": 80,
+  "score": 0.5625,
+  "src": "decoy-weak"
+ },
+ "lArmRight": {
+  "type": "i32",
+  "off": 204,
+  "score": 0.9375,
+  "src": "decoy"
+ },
+ "lArmTop": {
+  "type": "i32",
+  "off": 48,
+  "score": 0.5625,
+  "src": "decoy-weak"
+ },
+ "lArmBottom": {
+  "type": "i32",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lArmWidth": {
+  "type": "i8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lArmHeight": {
+  "type": "i8",
+  "off": 57,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "headLeft": {
+  "type": "i32",
+  "off": 100,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "headRight": {
+  "type": "i32",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "headTop": {
+  "type": "i32",
+  "off": 108,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "headBottom": {
+  "type": "i32",
+  "off": 112,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "headWidth": {
+  "type": "i8",
+  "off": 116,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "headHeight": {
+  "type": "i8",
+  "off": 117,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "neckLeft": {
+  "type": "i32",
+  "off": 160,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "neckRight": {
+  "type": "i32",
+  "off": 164,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "neckTop": {
+  "type": "i32",
+  "off": 128,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "neckBottom": {
+  "type": "i32",
+  "off": 132,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "neckWidth": {
+  "type": "i8",
+  "off": 136,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "neckHeight": {
+  "type": "i8",
+  "off": 137,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rHandLeft": {
+  "type": "i32",
+  "off": 140,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rHandRight": {
+  "type": "i32",
+  "off": 144,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rHandTop": {
+  "type": "i32",
+  "off": 148,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rHandBottom": {
+  "type": "i32",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rHandWidth": {
+  "type": "i8",
+  "off": 136,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rHandHeight": {
+  "type": "i8",
+  "off": 137,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lHandLeft": {
+  "type": "i32",
+  "off": 160,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lHandRight": {
+  "type": "i32",
+  "off": 164,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lHandTop": {
+  "type": "i32",
+  "off": 148,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lHandBottom": {
+  "type": "i32",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lHandWidth": {
+  "type": "i8",
+  "off": 136,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lHandHeight": {
+  "type": "i8",
+  "off": 137,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "beltLeft": {
+  "type": "i32",
+  "off": 180,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "beltRight": {
+  "type": "i32",
+  "off": 184,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "beltTop": {
+  "type": "i32",
+  "off": 188,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "beltBottom": {
+  "type": "i32",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "beltWidth": {
+  "type": "i8",
+  "off": 196,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "beltHeight": {
+  "type": "i8",
+  "off": 197,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "feetLeft": {
+  "type": "i32",
+  "off": 200,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "feetRight": {
+  "type": "i32",
+  "off": 204,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "feetTop": {
+  "type": "i32",
+  "off": 120,
+  "score": 0.5625,
+  "src": "decoy-weak"
+ },
+ "feetBottom": {
+  "type": "i32",
+  "off": 120,
+  "score": 0.5625,
+  "src": "decoy-weak"
+ },
+ "feetWidth": {
+  "type": "i8",
+  "off": 216,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "feetHeight": {
+  "type": "i8",
+  "off": 196,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "glovesLeft": {
+  "type": "i32",
+  "off": 220,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "glovesRight": {
+  "type": "i32",
+  "off": 224,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "glovesTop": {
+  "type": "i32",
+  "off": 120,
+  "score": 0.5625,
+  "src": "decoy-weak"
+ },
+ "glovesBottom": {
+  "type": "i32",
+  "off": 120,
+  "score": 0.5625,
+  "src": "decoy-weak"
+ },
+ "glovesWidth": {
+  "type": "i8",
+  "off": 216,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "glovesHeight": {
+  "type": "i8",
+  "off": 237,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

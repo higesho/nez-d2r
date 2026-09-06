@@ -1,0 +1,977 @@
+{
+ "szFlavorText": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "compactsave": {
+  "type": "u8",
+  "off": 323,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "version": {
+  "type": "u8",
+  "off": 246,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "level": {
+  "type": "u8",
+  "off": 253,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "levelreq": {
+  "type": "u8",
+  "off": 319,
+  "score": -1,
+  "src": "pin"
+ },
+ "rarity": {
+  "type": "u8",
+  "off": 252,
+  "score": -1,
+  "src": "pin"
+ },
+ "spawnable": {
+  "type": "u8",
+  "off": 307,
+  "score": 0.9928057553956835,
+  "src": "decoy"
+ },
+ "speed": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "nodurability": {
+  "type": "u8",
+  "off": 275,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cost": {
+  "type": "u32",
+  "off": 224,
+  "score": -1,
+  "src": "pin"
+ },
+ "gamble cost": {
+  "type": "u16",
+  "off": 212,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "code": {
+  "type": "code4",
+  "off": 128,
+  "score": 1.0
+ },
+ "alternategfx": {
+  "type": "code4",
+  "off": 144,
+  "score": 1.0
+ },
+ "namestr": {
+  "type": "ref-u16",
+  "off": 244,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "component": {
+  "type": "u8",
+  "off": 277,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "invwidth": {
+  "type": "u8",
+  "off": 271,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "invheight": {
+  "type": "u8",
+  "off": 272,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "hasinv": {
+  "type": "u8",
+  "off": 311,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "gemsockets": {
+  "type": "u8",
+  "off": 311,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "gemapplytype": {
+  "type": "u8",
+  "off": 311,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "flippyfile": {
+  "type": "str",
+  "off": 0,
+  "score": 1.0
+ },
+ "invfile": {
+  "type": "str",
+  "off": 32,
+  "score": 1.0
+ },
+ "uniqueinvfile": {
+  "type": "str",
+  "off": 64,
+  "score": 1.0
+ },
+ "special": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Transmogrify": {
+  "type": "u8",
+  "off": 313,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "TMogType": {
+  "type": "code4",
+  "off": 200,
+  "score": 1.0
+ },
+ "TMogMin": {
+  "type": "u8",
+  "off": 314,
+  "score": 0.9784172661870504,
+  "src": "decoy"
+ },
+ "TMogMax": {
+  "type": "u8",
+  "off": 315,
+  "score": 0.9784172661870504,
+  "src": "decoy"
+ },
+ "useable": {
+  "type": "u8",
+  "off": 285,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "throwable": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "type": {
+  "type": "ref-u16",
+  "off": 286,
+  "score": 1.0
+ },
+ "type2": {
+  "type": "ref-u8",
+  "off": 288,
+  "score": 1.0,
+  "canon": true
+ },
+ "dropsound": {
+  "type": "ref-u8",
+  "off": 292,
+  "score": 1.0,
+  "canon": true
+ },
+ "dropsfxframe": {
+  "type": "u8",
+  "off": 296,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "usesound": {
+  "type": "ref-u16",
+  "off": 292,
+  "score": 1.0,
+  "dedup": true
+ },
+ "unique": {
+  "type": "u8",
+  "off": 297,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "transparent": {
+  "type": "u8",
+  "off": 300,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "transtbl": {
+  "type": "u8",
+  "off": 301,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "lightradius": {
+  "type": "u8",
+  "off": 303,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "belt": {
+  "type": "u8",
+  "off": 304,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "autobelt": {
+  "type": "u8",
+  "off": 305,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "stackable": {
+  "type": "u8",
+  "off": 306,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "minstack": {
+  "type": "u8",
+  "off": 228,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "maxstack": {
+  "type": "u16",
+  "off": 232,
+  "score": 0.9640287769784173,
+  "src": "decoy"
+ },
+ "spawnstack": {
+  "type": "u8",
+  "off": 236,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "quest": {
+  "type": "u8",
+  "off": 298,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "questdiffcheck": {
+  "type": "u8",
+  "off": 299,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "missiletype": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "spellicon": {
+  "type": "i32",
+  "off": 394,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "pSpell": {
+  "type": "u8",
+  "off": 148,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "state": {
+  "type": "ref-u8",
+  "off": 152,
+  "score": 1.0,
+  "canon": true
+ },
+ "cstate1": {
+  "type": "ref-u16",
+  "off": 154,
+  "score": 1.0
+ },
+ "cstate2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "len": {
+  "type": "u8",
+  "off": 7,
+  "score": 0.8992805755395683,
+  "src": "decoy"
+ },
+ "stat1": {
+  "type": "ref-u8",
+  "off": 158,
+  "score": 1.0,
+  "canon": true
+ },
+ "calc1": {
+  "type": "calc",
+  "off": 168,
+  "blobfile": "itemscode.bin"
+ },
+ "stat2": {
+  "type": "ref-u16",
+  "off": 154,
+  "score": 0.9856115107913669,
+  "dedup": true,
+  "canon": true
+ },
+ "calc2": {
+  "type": "calc",
+  "off": 164,
+  "blobfile": "itemscode.bin"
+ },
+ "stat3": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "calc3": {
+  "type": "calc",
+  "off": 172,
+  "blobfile": "itemscode.bin"
+ },
+ "spelldesc": {
+  "type": "u8",
+  "off": 180,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "spelldescstr": {
+  "type": "ref-u16",
+  "off": 182,
+  "score": 0.9166666666666666,
+  "src": "tblprobe"
+ },
+ "spelldesccalc": {
+  "type": "calc",
+  "off": 184,
+  "blobfile": "itemscode.bin"
+ },
+ "durwarning": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "qntwarning": {
+  "type": "u8",
+  "off": 310,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "gemoffset": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "BetterGem": {
+  "type": "code4",
+  "off": 188,
+  "score": 0.9496402877697842
+ },
+ "bitfield1": {
+  "type": "u8",
+  "off": 220,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CharsiMin": {
+  "type": "u8",
+  "off": 328,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CharsiMax": {
+  "type": "u8",
+  "off": 345,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CharsiMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CharsiMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CharsiMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "GheedMin": {
+  "type": "u8",
+  "off": 310,
+  "score": 0.9856115107913669,
+  "src": "decoy"
+ },
+ "GheedMax": {
+  "type": "u8",
+  "off": 328,
+  "score": 0.9856115107913669,
+  "src": "decoy"
+ },
+ "GheedMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 0.9928057553956835,
+  "src": "decoy"
+ },
+ "GheedMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 0.9928057553956835,
+  "src": "decoy"
+ },
+ "GheedMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AkaraMin": {
+  "type": "u8",
+  "off": 326,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AkaraMax": {
+  "type": "u8",
+  "off": 326,
+  "score": 0.9424460431654677,
+  "src": "decoy"
+ },
+ "AkaraMagicMin": {
+  "type": "u8",
+  "off": 360,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AkaraMagicMax": {
+  "type": "u8",
+  "off": 377,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AkaraMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FaraMin": {
+  "type": "u8",
+  "off": 329,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FaraMax": {
+  "type": "u8",
+  "off": 346,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FaraMagicMin": {
+  "type": "u8",
+  "off": 329,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FaraMagicMax": {
+  "type": "u8",
+  "off": 346,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FaraMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LysanderMin": {
+  "type": "u8",
+  "off": 330,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LysanderMax": {
+  "type": "u8",
+  "off": 330,
+  "score": 0.9712230215827338,
+  "src": "decoy"
+ },
+ "LysanderMagicMin": {
+  "type": "u8",
+  "off": 364,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LysanderMagicMax": {
+  "type": "u8",
+  "off": 381,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LysanderMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrognanMin": {
+  "type": "u8",
+  "off": 331,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrognanMax": {
+  "type": "u8",
+  "off": 348,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrognanMagicMin": {
+  "type": "u8",
+  "off": 365,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrognanMagicMax": {
+  "type": "u8",
+  "off": 382,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrognanMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HraltiMin": {
+  "type": "u8",
+  "off": 332,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HraltiMax": {
+  "type": "u8",
+  "off": 349,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HraltiMagicMin": {
+  "type": "u8",
+  "off": 332,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HraltiMagicMax": {
+  "type": "u8",
+  "off": 349,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HraltiMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AlkorMin": {
+  "type": "u8",
+  "off": 333,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AlkorMax": {
+  "type": "u8",
+  "off": 350,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AlkorMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AlkorMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AlkorMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "OrmusMin": {
+  "type": "u8",
+  "off": 334,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "OrmusMax": {
+  "type": "u8",
+  "off": 348,
+  "score": 0.9856115107913669,
+  "src": "decoy"
+ },
+ "OrmusMagicMin": {
+  "type": "u8",
+  "off": 365,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "OrmusMagicMax": {
+  "type": "u8",
+  "off": 382,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "OrmusMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ElzixMin": {
+  "type": "u8",
+  "off": 335,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ElzixMax": {
+  "type": "u8",
+  "off": 329,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ElzixMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ElzixMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ElzixMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AshearaMin": {
+  "type": "u8",
+  "off": 335,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AshearaMax": {
+  "type": "u8",
+  "off": 329,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AshearaMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AshearaMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AshearaMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CainMin": {
+  "type": "u8",
+  "off": 337,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CainMax": {
+  "type": "u8",
+  "off": 354,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CainMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CainMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CainMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HalbuMin": {
+  "type": "u8",
+  "off": 329,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HalbuMax": {
+  "type": "u8",
+  "off": 346,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HalbuMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HalbuMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HalbuMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MalahMin": {
+  "type": "u8",
+  "off": 339,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MalahMax": {
+  "type": "u8",
+  "off": 357,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MalahMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MalahMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MalahMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LarzukMin": {
+  "type": "u8",
+  "off": 329,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LarzukMax": {
+  "type": "u8",
+  "off": 346,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LarzukMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LarzukMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LarzukMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrehyaMin": {
+  "type": "u8",
+  "off": 329,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrehyaMax": {
+  "type": "u8",
+  "off": 346,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrehyaMagicMin": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrehyaMagicMax": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrehyaMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "JamellaMin": {
+  "type": "u8",
+  "off": 339,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "JamellaMax": {
+  "type": "u8",
+  "off": 357,
+  "score": 0.9928057553956835,
+  "src": "decoy"
+ },
+ "JamellaMagicMin": {
+  "type": "u8",
+  "off": 360,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "JamellaMagicMax": {
+  "type": "u8",
+  "off": 377,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "JamellaMagicLvl": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Source Art": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Game Art": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Transform": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "InvTrans": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SkipName": {
+  "type": "u8",
+  "off": 324,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NightmareUpgrade": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 0.9568345323741008
+ },
+ "HellUpgrade": {
+  "type": "ref-u16",
+  "off": 1,
+  "score": 0.9424460431654677,
+  "dedup": true
+ },
+ "mindam": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "maxdam": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PermStoreItem": {
+  "type": "u8",
+  "off": 304,
+  "score": 0.9424460431654677,
+  "src": "decoy"
+ },
+ "multibuy": {
+  "type": "u8",
+  "off": 304,
+  "score": 0.9712230215827338,
+  "src": "decoy"
+ },
+ "Nameable": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

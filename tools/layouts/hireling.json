@@ -1,0 +1,434 @@
+{
+ "Hireling": {
+  "type": "ref-u16",
+  "off": 7,
+  "score": 1.0
+ },
+ "SubType": {
+  "type": "ref-u16",
+  "off": 3,
+  "score": 0.8
+ },
+ "Version": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Id": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Class": {
+  "type": "u16",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Act": {
+  "type": "u8",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Difficulty": {
+  "type": "u8",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Level": {
+  "type": "u8",
+  "off": 28,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Seller": {
+  "type": "u16",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NameFirst": {
+  "type": "str",
+  "off": 211,
+  "score": 1.0
+ },
+ "NameLast": {
+  "type": "str",
+  "off": 243,
+  "score": 1.0
+ },
+ "Gold": {
+  "type": "MISS",
+  "score": 0.05,
+  "best": [
+   "u8",
+   20
+  ]
+ },
+ "Exp/Lvl": {
+  "type": "MISS",
+  "score": 0.05,
+  "best": [
+   "u8",
+   52
+  ]
+ },
+ "HP": {
+  "type": "u16",
+  "off": 36,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "HP/Lvl": {
+  "type": "u8",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Defense": {
+  "type": "u16",
+  "off": 44,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "Def/Lvl": {
+  "type": "u8",
+  "off": 48,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Str": {
+  "type": "u8",
+  "off": 52,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "Str/Lvl": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Dex": {
+  "type": "u8",
+  "off": 60,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "Dex/Lvl": {
+  "type": "u8",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AR": {
+  "type": "u16",
+  "off": 68,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "AR/Lvl": {
+  "type": "u8",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Share": {
+  "type": "MISS",
+  "score": 0.2916666666666667,
+  "best": [
+   "u8",
+   45
+  ]
+ },
+ "Dmg-Min": {
+  "type": "u8",
+  "off": 80,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "Dmg-Max": {
+  "type": "u8",
+  "off": 84,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "Dmg/Lvl": {
+  "type": "u8",
+  "off": 88,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Resist": {
+  "type": "u8",
+  "off": 92,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "Resist/Lvl": {
+  "type": "u8",
+  "off": 96,
+  "score": 0.7583333333333333,
+  "src": "decoy"
+ },
+ "WType1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "WType2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "HireDesc": {
+  "type": "ref-u16",
+  "off": 210,
+  "score": 1.0
+ },
+ "DefaultChance": {
+  "type": "u8",
+  "off": 100,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Skill1": {
+  "type": "ref-u16",
+  "off": 8,
+  "score": 0.8,
+  "dedup": true
+ },
+ "Mode1": {
+  "type": "u8",
+  "off": 192,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Chance1": {
+  "type": "u8",
+  "off": 144,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ChancePerLvl1": {
+  "type": "u8",
+  "off": 168,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Level1": {
+  "type": "u8",
+  "off": 198,
+  "score": 0.75,
+  "src": "decoy"
+ },
+ "LvlPerLvl1": {
+  "type": "u8",
+  "off": 204,
+  "score": 0.9,
+  "src": "decoy"
+ },
+ "Skill2": {
+  "type": "ref-u16",
+  "off": 210,
+  "score": 0.9
+ },
+ "Mode2": {
+  "type": "u8",
+  "off": 193,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Chance2": {
+  "type": "u16",
+  "off": 148,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ChancePerLvl2": {
+  "type": "u8",
+  "off": 172,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Level2": {
+  "type": "u8",
+  "off": 199,
+  "score": 0.825,
+  "src": "decoy"
+ },
+ "LvlPerLvl2": {
+  "type": "u8",
+  "off": 205,
+  "score": 0.8833333333333333,
+  "src": "decoy"
+ },
+ "Skill3": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Mode3": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9,
+  "src": "decoy"
+ },
+ "Chance3": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9,
+  "src": "decoy"
+ },
+ "ChancePerLvl3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Level3": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9,
+  "src": "decoy"
+ },
+ "LvlPerLvl3": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9,
+  "src": "decoy"
+ },
+ "Skill4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Mode4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Chance4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ChancePerLvl4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Level4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LvlPerLvl4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Skill5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Mode5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Chance5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ChancePerLvl5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Level5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LvlPerLvl5": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Skill6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Mode6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Chance6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ChancePerLvl6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Level6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LvlPerLvl6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Head": {
+  "type": "u8",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Torso": {
+  "type": "u8",
+  "off": 108,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Weapon": {
+  "type": "u8",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Shield": {
+  "type": "u8",
+  "off": 116,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

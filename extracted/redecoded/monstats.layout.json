@@ -1,0 +1,1325 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 424,
+  "record_count": 1404,
+  "fields": {
+    "Id": {
+      "type": "identity",
+      "offset": 0
+    },
+    "hcIdx": {
+      "type": "u16",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "BaseId": {
+      "type": "ref-u16",
+      "offset": 2,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "NextInClass": {
+      "type": "ref-u16",
+      "offset": 4,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "TransLvl": {
+      "type": "u8",
+      "offset": 77,
+      "anchor_score": 0.9886363636363636
+    },
+    "NameStr": {
+      "type": "ref-u16",
+      "offset": 6,
+      "target": "@tbl",
+      "anchor_score": 0.9756446991404012
+    },
+    "MonStatsEx": {
+      "type": "ref-u16",
+      "offset": 24,
+      "target": "monstats2",
+      "anchor_score": 1.0
+    },
+    "MonProp": {
+      "type": "ref-u16",
+      "offset": 26,
+      "target": "monprop",
+      "anchor_score": 1.0
+    },
+    "MonType": {
+      "type": "ref-u16",
+      "offset": 28,
+      "target": "montype",
+      "anchor_score": 1.0
+    },
+    "AI": {
+      "type": "ref-u16",
+      "offset": 30,
+      "target": "monai",
+      "anchor_score": 0.8977272727272727
+    },
+    "DescStr": {
+      "type": "ref-u16",
+      "offset": 8,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "Code": {
+      "type": "raw4",
+      "offset": 16
+    },
+    "enabled": {
+      "type": "bit",
+      "offset": 15,
+      "bit": 1
+    },
+    "rangedtype": {
+      "type": "bit",
+      "offset": 15,
+      "bit": 4
+    },
+    "placespawn": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 7
+    },
+    "spawn": {
+      "type": "ref-u16",
+      "offset": 32,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "spawnx": {
+      "type": "i8",
+      "offset": 34,
+      "anchor_score": 1.0
+    },
+    "spawny": {
+      "type": "i8",
+      "offset": 35,
+      "anchor_score": 1.0
+    },
+    "spawnmode": {
+      "type": "ref-u8",
+      "offset": 36,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "minion1": {
+      "type": "ref-u16",
+      "offset": 38,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "minion2": {
+      "type": "ref-u16",
+      "offset": 40,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "SetBoss": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 4
+    },
+    "BossXfer": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 5
+    },
+    "PartyMin": {
+      "type": "u8",
+      "offset": 44,
+      "anchor_score": 0.9733333333333334
+    },
+    "PartyMax": {
+      "type": "u8",
+      "offset": 45,
+      "anchor_score": 0.9066666666666666
+    },
+    "MinGrp": {
+      "type": "u8",
+      "offset": 47,
+      "anchor_score": 0.9685714285714285
+    },
+    "MaxGrp": {
+      "type": "u8",
+      "offset": 48,
+      "anchor_score": 0.9614285714285714
+    },
+    "sparsePopulate": {
+      "type": "u8",
+      "offset": 49,
+      "anchor_score": 1.0
+    },
+    "Velocity": {
+      "type": "u16",
+      "offset": 50,
+      "anchor_score": 0.14142857142857143
+    },
+    "Run": {
+      "type": "u16",
+      "offset": 52,
+      "anchor_score": 0.14142857142857143
+    },
+    "Rarity": {
+      "type": "u8",
+      "offset": 46,
+      "anchor_score": 0.21571428571428572
+    },
+    "Level": {
+      "type": "u16",
+      "offset": 170,
+      "anchor_score": 0.048736462093862815
+    },
+    "Level(N)": {
+      "type": "u16",
+      "offset": 172,
+      "anchor_score": 0.0
+    },
+    "Level(H)": {
+      "type": "u16",
+      "offset": 174,
+      "anchor_score": 0.0
+    },
+    "MonSound": {
+      "type": "ref-u16",
+      "offset": 20,
+      "target": "monsounds",
+      "anchor_score": 0.9872408293460925
+    },
+    "UMonSound": {
+      "type": "ref-u16",
+      "offset": 22,
+      "target": "monsounds",
+      "anchor_score": 0.9872408293460925
+    },
+    "threat": {
+      "type": "u8",
+      "offset": 78,
+      "anchor_score": 0.9964349376114082
+    },
+    "aidel": {
+      "type": "u8",
+      "offset": 79,
+      "anchor_score": 1.0
+    },
+    "aidel(N)": {
+      "type": "u8",
+      "offset": 80,
+      "anchor_score": 0.9970845481049563
+    },
+    "aidel(H)": {
+      "type": "u8",
+      "offset": 81,
+      "anchor_score": 0.9970845481049563
+    },
+    "aidist": {
+      "type": "u8",
+      "offset": 82,
+      "anchor_score": 0.0
+    },
+    "aidist(N)": {
+      "type": "u8",
+      "offset": 83,
+      "anchor_score": 1.0
+    },
+    "aidist(H)": {
+      "type": "u8",
+      "offset": 84,
+      "anchor_score": 1.0
+    },
+    "aip1": {
+      "type": "u16",
+      "offset": 86,
+      "anchor_score": 0.9853747714808044
+    },
+    "aip1(N)": {
+      "type": "u16",
+      "offset": 88,
+      "anchor_score": 0.979890310786106
+    },
+    "aip1(H)": {
+      "type": "u16",
+      "offset": 90,
+      "anchor_score": 0.9762340036563071
+    },
+    "aip2": {
+      "type": "u16",
+      "offset": 92,
+      "anchor_score": 0.9626168224299065
+    },
+    "aip2(N)": {
+      "type": "u16",
+      "offset": 94,
+      "anchor_score": 0.9514018691588785
+    },
+    "aip2(H)": {
+      "type": "u16",
+      "offset": 96,
+      "anchor_score": 0.9607476635514018
+    },
+    "aip3": {
+      "type": "u16",
+      "offset": 98,
+      "anchor_score": 0.9581673306772909
+    },
+    "aip3(N)": {
+      "type": "u16",
+      "offset": 100,
+      "anchor_score": 0.9581673306772909
+    },
+    "aip3(H)": {
+      "type": "u16",
+      "offset": 102,
+      "anchor_score": 0.9581673306772909
+    },
+    "aip4": {
+      "type": "u16",
+      "offset": 104,
+      "anchor_score": 0.972972972972973
+    },
+    "aip4(N)": {
+      "type": "u16",
+      "offset": 106,
+      "anchor_score": 0.963963963963964
+    },
+    "aip4(H)": {
+      "type": "u16",
+      "offset": 108,
+      "anchor_score": 0.963963963963964
+    },
+    "aip5": {
+      "type": "u16",
+      "offset": 110,
+      "anchor_score": 0.9750778816199377
+    },
+    "aip5(N)": {
+      "type": "u16",
+      "offset": 112,
+      "anchor_score": 0.9750778816199377
+    },
+    "aip5(H)": {
+      "type": "u16",
+      "offset": 114,
+      "anchor_score": 0.9750778816199377
+    },
+    "aip6": {
+      "type": "u16",
+      "offset": 116,
+      "anchor_score": 1.0
+    },
+    "aip6(N)": {
+      "type": "u16",
+      "offset": 118,
+      "anchor_score": 1.0
+    },
+    "aip6(H)": {
+      "type": "u16",
+      "offset": 120,
+      "anchor_score": 1.0
+    },
+    "aip7": {
+      "type": "u16",
+      "offset": 122,
+      "anchor_score": 1.0
+    },
+    "aip7(N)": {
+      "type": "u16",
+      "offset": 124,
+      "anchor_score": 1.0
+    },
+    "aip7(H)": {
+      "type": "u16",
+      "offset": 126,
+      "anchor_score": 1.0
+    },
+    "aip8": {
+      "type": "u16",
+      "offset": 128,
+      "anchor_score": 0.9552238805970149
+    },
+    "aip8(N)": {
+      "type": "u16",
+      "offset": 130,
+      "anchor_score": 0.8904109589041096
+    },
+    "aip8(H)": {
+      "type": "u16",
+      "offset": 132,
+      "anchor_score": 0.8904109589041096
+    },
+    "MissA1": {
+      "type": "ref-u16",
+      "offset": 58,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "MissA2": {
+      "type": "ref-u16",
+      "offset": 60,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "MissS1": {
+      "type": "ref-u16",
+      "offset": 62,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "MissS2": {
+      "type": "ref-u16",
+      "offset": 64,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "MissS3": {
+      "type": "ref-u16",
+      "offset": 66,
+      "target": "missiles",
+      "anchor_score": 0.0
+    },
+    "MissS4": {
+      "type": "ref-u16",
+      "offset": 68,
+      "target": "missiles",
+      "anchor_score": 0.0
+    },
+    "MissC": {
+      "type": "ref-u16",
+      "offset": 70,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "MissSQ": {
+      "type": "ref-u16",
+      "offset": 72,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "Align": {
+      "type": "u8",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "isSpawn": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 0
+    },
+    "isMelee": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 1
+    },
+    "npc": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 0
+    },
+    "interact": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 1
+    },
+    "inventory": {
+      "type": "bit",
+      "offset": 15,
+      "bit": 0
+    },
+    "inTown": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 2
+    },
+    "lUndead": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 3
+    },
+    "hUndead": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 4
+    },
+    "demon": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 5
+    },
+    "flying": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 6
+    },
+    "opendoors": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 3
+    },
+    "boss": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 6
+    },
+    "primeevil": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 7
+    },
+    "killable": {
+      "type": "bit",
+      "offset": 13,
+      "bit": 7
+    },
+    "switchai": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 0
+    },
+    "noAura": {
+      "type": "bit",
+      "offset": 15,
+      "bit": 3
+    },
+    "nomultishot": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 1
+    },
+    "neverCount": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 2
+    },
+    "petIgnore": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 3
+    },
+    "deathDmg": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 4
+    },
+    "genericSpawn": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 5
+    },
+    "zoo": {
+      "type": "bit",
+      "offset": 14,
+      "bit": 6
+    },
+    "SendSkills": {
+      "type": "u32",
+      "offset": 364,
+      "anchor_score": 1.0
+    },
+    "Skill1": {
+      "type": "ref-u16",
+      "offset": 368,
+      "target": "skills",
+      "anchor_score": 0.994413407821229
+    },
+    "Sk1mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 384,
+      "sequence_offset": 392
+    },
+    "Sk1lvl": {
+      "type": "u8",
+      "offset": 408,
+      "anchor_score": 0.9162011173184358
+    },
+    "Skill2": {
+      "type": "ref-u16",
+      "offset": 370,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Sk2mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 385,
+      "sequence_offset": 394
+    },
+    "Sk2lvl": {
+      "type": "u8",
+      "offset": 409,
+      "anchor_score": 0.9140625
+    },
+    "Skill3": {
+      "type": "ref-u16",
+      "offset": 372,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Sk3mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 386,
+      "sequence_offset": 396
+    },
+    "Sk3lvl": {
+      "type": "u8",
+      "offset": 410,
+      "anchor_score": 0.967032967032967
+    },
+    "Skill4": {
+      "type": "ref-u16",
+      "offset": 374,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Sk4mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 387,
+      "sequence_offset": 398
+    },
+    "Sk4lvl": {
+      "type": "u8",
+      "offset": 411,
+      "anchor_score": 0.9375
+    },
+    "Skill5": {
+      "type": "ref-u16",
+      "offset": 376,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Sk5mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 388,
+      "sequence_offset": 400
+    },
+    "Sk5lvl": {
+      "type": "u8",
+      "offset": 412,
+      "anchor_score": 0.7105263157894737
+    },
+    "Skill6": {
+      "type": "ref-u16",
+      "offset": 378,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Sk6mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 389,
+      "sequence_offset": 402
+    },
+    "Sk6lvl": {
+      "type": "u8",
+      "offset": 413,
+      "anchor_score": 1.0
+    },
+    "Skill7": {
+      "type": "ref-u16",
+      "offset": 380,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Sk7mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 390,
+      "sequence_offset": 404
+    },
+    "Sk7lvl": {
+      "type": "u8",
+      "offset": 414,
+      "anchor_score": 1.0
+    },
+    "Skill8": {
+      "type": "ref-u16",
+      "offset": 382,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Sk8mode": {
+      "type": "monstats-skill-mode",
+      "mode_offset": 391,
+      "sequence_offset": 406
+    },
+    "Sk8lvl": {
+      "type": "u8",
+      "offset": 415,
+      "anchor_score": 1.0
+    },
+    "Drain": {
+      "type": "u8",
+      "offset": 160,
+      "anchor_score": 0.9956331877729258
+    },
+    "Drain(N)": {
+      "type": "u8",
+      "offset": 161,
+      "anchor_score": 0.975929978118162
+    },
+    "Drain(H)": {
+      "type": "u8",
+      "offset": 162,
+      "anchor_score": 0.9780701754385965
+    },
+    "coldeffect": {
+      "type": "i8",
+      "offset": 360,
+      "anchor_score": 0.9032258064516129
+    },
+    "coldeffect(N)": {
+      "type": "i8",
+      "offset": 361,
+      "anchor_score": 0.9181818181818182
+    },
+    "coldeffect(H)": {
+      "type": "i8",
+      "offset": 362,
+      "anchor_score": 0.926873857404022
+    },
+    "ResDm": {
+      "type": "u16",
+      "offset": 324,
+      "anchor_score": 0.9811320754716981
+    },
+    "ResMa": {
+      "type": "u16",
+      "offset": 330,
+      "anchor_score": 0.9787234042553191
+    },
+    "ResFi": {
+      "type": "i16",
+      "offset": 336,
+      "anchor_score": 0.9642857142857143
+    },
+    "ResLi": {
+      "type": "u16",
+      "offset": 342,
+      "anchor_score": 0.967391304347826
+    },
+    "ResCo": {
+      "type": "u16",
+      "offset": 348,
+      "anchor_score": 0.975
+    },
+    "ResPo": {
+      "type": "i16",
+      "offset": 354,
+      "anchor_score": 0.9261363636363636
+    },
+    "ResDm(N)": {
+      "type": "u16",
+      "offset": 326,
+      "anchor_score": 0.9701492537313433
+    },
+    "ResMa(N)": {
+      "type": "u16",
+      "offset": 332,
+      "anchor_score": 0.9523809523809523
+    },
+    "ResFi(N)": {
+      "type": "i16",
+      "offset": 338,
+      "anchor_score": 0.8888888888888888
+    },
+    "ResLi(N)": {
+      "type": "u16",
+      "offset": 344,
+      "anchor_score": 0.9285714285714286
+    },
+    "ResCo(N)": {
+      "type": "u16",
+      "offset": 350,
+      "anchor_score": 0.8092105263157895
+    },
+    "ResPo(N)": {
+      "type": "i16",
+      "offset": 356,
+      "anchor_score": 0.8994974874371859
+    },
+    "ResDm(H)": {
+      "type": "u16",
+      "offset": 328,
+      "anchor_score": 0.9258426966292135
+    },
+    "ResMa(H)": {
+      "type": "u16",
+      "offset": 334,
+      "anchor_score": 0.8
+    },
+    "ResFi(H)": {
+      "type": "i16",
+      "offset": 340,
+      "anchor_score": 0.8628571428571429
+    },
+    "ResLi(H)": {
+      "type": "u16",
+      "offset": 346,
+      "anchor_score": 0.8235294117647058
+    },
+    "ResCo(H)": {
+      "type": "u16",
+      "offset": 352,
+      "anchor_score": 0.7613941018766756
+    },
+    "ResPo(H)": {
+      "type": "i16",
+      "offset": 358,
+      "anchor_score": 0.7777777777777778
+    },
+    "DamageRegen": {
+      "type": "i32",
+      "offset": 416,
+      "anchor_score": 1.0
+    },
+    "SkillDamage": {
+      "type": "ref-u16",
+      "offset": 168,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "noRatio": {
+      "type": "bit",
+      "offset": 12,
+      "bit": 2
+    },
+    "NoShldBlock": {
+      "type": "bit",
+      "offset": 15,
+      "bit": 2
+    },
+    "ToBlock": {
+      "type": "u8",
+      "offset": 163,
+      "anchor_score": 0.98
+    },
+    "ToBlock(N)": {
+      "type": "u8",
+      "offset": 164,
+      "anchor_score": 0.9801980198019802
+    },
+    "ToBlock(H)": {
+      "type": "u8",
+      "offset": 165,
+      "anchor_score": 0.9801980198019802
+    },
+    "Crit": {
+      "type": "u8",
+      "offset": 166,
+      "anchor_score": 0.9750479846449136
+    },
+    "minHP": {
+      "type": "u16",
+      "offset": 176,
+      "anchor_score": 0.9397163120567376
+    },
+    "maxHP": {
+      "type": "u16",
+      "offset": 182,
+      "anchor_score": 0.9345132743362832
+    },
+    "AC": {
+      "type": "u16",
+      "offset": 188,
+      "anchor_score": 0.9769911504424779
+    },
+    "Exp": {
+      "type": "u16",
+      "offset": 212,
+      "anchor_score": 0.0039447731755424065
+    },
+    "A1MinD": {
+      "type": "u16",
+      "offset": 218,
+      "anchor_score": 0.9459459459459459
+    },
+    "A1MaxD": {
+      "type": "u16",
+      "offset": 224,
+      "anchor_score": 0.9433106575963719
+    },
+    "A1TH": {
+      "type": "u16",
+      "offset": 194,
+      "anchor_score": 0.9591836734693877
+    },
+    "A2MinD": {
+      "type": "u16",
+      "offset": 230,
+      "anchor_score": 0.9074074074074074
+    },
+    "A2MaxD": {
+      "type": "u16",
+      "offset": 236,
+      "anchor_score": 0.9074074074074074
+    },
+    "A2TH": {
+      "type": "u16",
+      "offset": 200,
+      "anchor_score": 0.9506172839506173
+    },
+    "S1MinD": {
+      "type": "u16",
+      "offset": 242,
+      "anchor_score": 1.0
+    },
+    "S1MaxD": {
+      "type": "u16",
+      "offset": 248,
+      "anchor_score": 1.0
+    },
+    "S1TH": {
+      "type": "u16",
+      "offset": 206,
+      "anchor_score": 1.0
+    },
+    "MinHP(N)": {
+      "type": "u16",
+      "offset": 178,
+      "anchor_score": 0.9200710479573713
+    },
+    "MaxHP(N)": {
+      "type": "u16",
+      "offset": 184,
+      "anchor_score": 0.9378330373001776
+    },
+    "AC(N)": {
+      "type": "u16",
+      "offset": 190,
+      "anchor_score": 0.9769503546099291
+    },
+    "Exp(N)": {
+      "type": "u16",
+      "offset": 214,
+      "anchor_score": 0.0
+    },
+    "A1MinD(N)": {
+      "type": "u16",
+      "offset": 220,
+      "anchor_score": 0.9263392857142857
+    },
+    "A1MaxD(N)": {
+      "type": "u16",
+      "offset": 226,
+      "anchor_score": 0.9263392857142857
+    },
+    "A1TH(N)": {
+      "type": "u16",
+      "offset": 196,
+      "anchor_score": 0.9659863945578231
+    },
+    "A2MinD(N)": {
+      "type": "u16",
+      "offset": 232,
+      "anchor_score": 0.8974358974358975
+    },
+    "A2MaxD(N)": {
+      "type": "u16",
+      "offset": 238,
+      "anchor_score": 0.8653846153846154
+    },
+    "A2TH(N)": {
+      "type": "u16",
+      "offset": 202,
+      "anchor_score": 0.9551282051282052
+    },
+    "S1MinD(N)": {
+      "type": "u16",
+      "offset": 244,
+      "anchor_score": 1.0
+    },
+    "S1MaxD(N)": {
+      "type": "u16",
+      "offset": 250,
+      "anchor_score": 1.0
+    },
+    "S1TH(N)": {
+      "type": "u16",
+      "offset": 208,
+      "anchor_score": 1.0
+    },
+    "MinHP(H)": {
+      "type": "u16",
+      "offset": 180,
+      "anchor_score": 0.9131205673758865
+    },
+    "MaxHP(H)": {
+      "type": "u16",
+      "offset": 186,
+      "anchor_score": 0.9308510638297872
+    },
+    "AC(H)": {
+      "type": "u16",
+      "offset": 192,
+      "anchor_score": 0.9769911504424779
+    },
+    "Exp(H)": {
+      "type": "u16",
+      "offset": 216,
+      "anchor_score": 0.0
+    },
+    "A1MinD(H)": {
+      "type": "u16",
+      "offset": 222,
+      "anchor_score": 0.9263392857142857
+    },
+    "A1MaxD(H)": {
+      "type": "u16",
+      "offset": 228,
+      "anchor_score": 0.9263392857142857
+    },
+    "A1TH(H)": {
+      "type": "u16",
+      "offset": 198,
+      "anchor_score": 0.9659863945578231
+    },
+    "A2MinD(H)": {
+      "type": "u16",
+      "offset": 234,
+      "anchor_score": 0.8974358974358975
+    },
+    "A2MaxD(H)": {
+      "type": "u16",
+      "offset": 240,
+      "anchor_score": 0.8653846153846154
+    },
+    "A2TH(H)": {
+      "type": "u16",
+      "offset": 204,
+      "anchor_score": 0.9551282051282052
+    },
+    "S1MinD(H)": {
+      "type": "u16",
+      "offset": 246,
+      "anchor_score": 1.0
+    },
+    "S1MaxD(H)": {
+      "type": "u16",
+      "offset": 252,
+      "anchor_score": 1.0
+    },
+    "S1TH(H)": {
+      "type": "u16",
+      "offset": 210,
+      "anchor_score": 1.0
+    },
+    "El1Mode": {
+      "type": "ref-u8",
+      "offset": 254,
+      "target": "monmode",
+      "anchor_score": 0.22181818181818183
+    },
+    "El1Type": {
+      "type": "ref-u8",
+      "offset": 257,
+      "target": "elemtypes",
+      "anchor_score": 0.8072727272727273
+    },
+    "El1Pct": {
+      "type": "u8",
+      "offset": 260,
+      "anchor_score": 0.9253731343283582
+    },
+    "El1MinD": {
+      "type": "u16",
+      "offset": 270,
+      "anchor_score": 0.841025641025641
+    },
+    "El1MaxD": {
+      "type": "u16",
+      "offset": 288,
+      "anchor_score": 0.8461538461538461
+    },
+    "El1Dur": {
+      "type": "u16",
+      "offset": 306,
+      "anchor_score": 0.9111111111111111
+    },
+    "El1Pct(N)": {
+      "type": "u8",
+      "offset": 261,
+      "anchor_score": 0.7890909090909091
+    },
+    "El1MinD(N)": {
+      "type": "u16",
+      "offset": 272,
+      "anchor_score": 0.0037313432835820895
+    },
+    "El1MaxD(N)": {
+      "type": "u16",
+      "offset": 290,
+      "anchor_score": 0.0
+    },
+    "El1Dur(N)": {
+      "type": "u16",
+      "offset": 308,
+      "anchor_score": 0.9104477611940298
+    },
+    "El1Pct(H)": {
+      "type": "u8",
+      "offset": 262,
+      "anchor_score": 0.7927272727272727
+    },
+    "El1MinD(H)": {
+      "type": "u16",
+      "offset": 274,
+      "anchor_score": 0.0
+    },
+    "El1MaxD(H)": {
+      "type": "u16",
+      "offset": 292,
+      "anchor_score": 0.0
+    },
+    "El1Dur(H)": {
+      "type": "u16",
+      "offset": 310,
+      "anchor_score": 0.917910447761194
+    },
+    "El2Mode": {
+      "type": "ref-u8",
+      "offset": 255,
+      "target": "monmode",
+      "anchor_score": 1.0
+    },
+    "El2Type": {
+      "type": "ref-u8",
+      "offset": 258,
+      "target": "elemtypes",
+      "anchor_score": 1.0
+    },
+    "El2Pct": {
+      "type": "u8",
+      "offset": 263,
+      "anchor_score": 0.9565217391304348
+    },
+    "El2MinD": {
+      "type": "u16",
+      "offset": 276,
+      "anchor_score": 1.0
+    },
+    "El2MaxD": {
+      "type": "u16",
+      "offset": 294,
+      "anchor_score": 1.0
+    },
+    "El2Dur": {
+      "type": "u16",
+      "offset": 312,
+      "anchor_score": 1.0
+    },
+    "El2Pct(N)": {
+      "type": "u8",
+      "offset": 264,
+      "anchor_score": 1.0
+    },
+    "El2MinD(N)": {
+      "type": "u16",
+      "offset": 278,
+      "anchor_score": 0.0
+    },
+    "El2MaxD(N)": {
+      "type": "u16",
+      "offset": 296,
+      "anchor_score": 0.0
+    },
+    "El2Dur(N)": {
+      "type": "u16",
+      "offset": 314,
+      "anchor_score": 1.0
+    },
+    "El2Pct(H)": {
+      "type": "u8",
+      "offset": 265,
+      "anchor_score": 1.0
+    },
+    "El2MinD(H)": {
+      "type": "u16",
+      "offset": 280,
+      "anchor_score": 0.0
+    },
+    "El2MaxD(H)": {
+      "type": "u16",
+      "offset": 298,
+      "anchor_score": 0.0
+    },
+    "El2Dur(H)": {
+      "type": "u16",
+      "offset": 316,
+      "anchor_score": 1.0
+    },
+    "El3Mode": {
+      "type": "ref-u8",
+      "offset": 256,
+      "target": "monmode",
+      "anchor_score": 0.0
+    },
+    "El3Type": {
+      "type": "ref-u8",
+      "offset": 259,
+      "target": "elemtypes",
+      "anchor_score": 0.0
+    },
+    "El3Pct": {
+      "type": "u8",
+      "offset": 266,
+      "anchor_score": 0.0
+    },
+    "El3MinD": {
+      "type": "u16",
+      "offset": 282,
+      "anchor_score": 0.0
+    },
+    "El3MaxD": {
+      "type": "u16",
+      "offset": 300,
+      "anchor_score": 0.0
+    },
+    "El3Dur": {
+      "type": "u16",
+      "offset": 318,
+      "anchor_score": 0.0
+    },
+    "El3Pct(N)": {
+      "type": "u8",
+      "offset": 267,
+      "anchor_score": 0.0
+    },
+    "El3MinD(N)": {
+      "type": "u16",
+      "offset": 284,
+      "anchor_score": 0.0
+    },
+    "El3MaxD(N)": {
+      "type": "u16",
+      "offset": 302,
+      "anchor_score": 0.0
+    },
+    "El3Dur(N)": {
+      "type": "u16",
+      "offset": 320,
+      "anchor_score": 0.0
+    },
+    "El3Pct(H)": {
+      "type": "u8",
+      "offset": 268,
+      "anchor_score": 0.0
+    },
+    "El3MinD(H)": {
+      "type": "u16",
+      "offset": 286,
+      "anchor_score": 0.0
+    },
+    "El3MaxD(H)": {
+      "type": "u16",
+      "offset": 304,
+      "anchor_score": 0.0
+    },
+    "El3Dur(H)": {
+      "type": "u16",
+      "offset": 322,
+      "anchor_score": 0.0
+    },
+    "TreasureClass1": {
+      "type": "ref-u16",
+      "offset": 134,
+      "target": "treasureclassex",
+      "anchor_score": 0.9936034115138592
+    },
+    "TreasureClass2": {
+      "type": "ref-u16",
+      "offset": 136,
+      "target": "treasureclassex",
+      "anchor_score": 0.34541577825159914
+    },
+    "TreasureClass3": {
+      "type": "ref-u16",
+      "offset": 138,
+      "target": "treasureclassex",
+      "anchor_score": 0.34541577825159914
+    },
+    "TreasureClass4": {
+      "type": "ref-u16",
+      "offset": 140,
+      "target": "treasureclassex",
+      "anchor_score": 1.0
+    },
+    "TreasureClass1(N)": {
+      "type": "ref-u16",
+      "offset": 142,
+      "target": "treasureclassex",
+      "anchor_score": 0.9936034115138592
+    },
+    "TreasureClass2(N)": {
+      "type": "ref-u16",
+      "offset": 144,
+      "target": "treasureclassex",
+      "anchor_score": 0.3390191897654584
+    },
+    "TreasureClass3(N)": {
+      "type": "ref-u16",
+      "offset": 146,
+      "target": "treasureclassex",
+      "anchor_score": 0.3390191897654584
+    },
+    "TreasureClass4(N)": {
+      "type": "ref-u16",
+      "offset": 148,
+      "target": "treasureclassex",
+      "anchor_score": 1.0
+    },
+    "TreasureClass1(H)": {
+      "type": "ref-u16",
+      "offset": 150,
+      "target": "treasureclassex",
+      "anchor_score": 0.9936034115138592
+    },
+    "TreasureClass2(H)": {
+      "type": "ref-u16",
+      "offset": 152,
+      "target": "treasureclassex",
+      "anchor_score": 0.3347547974413646
+    },
+    "TreasureClass3(H)": {
+      "type": "ref-u16",
+      "offset": 154,
+      "target": "treasureclassex",
+      "anchor_score": 0.3347547974413646
+    },
+    "TreasureClass4(H)": {
+      "type": "ref-u16",
+      "offset": 156,
+      "target": "treasureclassex",
+      "anchor_score": 1.0
+    },
+    "TCQuestId": {
+      "type": "u8",
+      "offset": 158,
+      "anchor_score": 1.0
+    },
+    "TCQuestCP": {
+      "type": "u8",
+      "offset": 159,
+      "anchor_score": 0.8
+    },
+    "SplEndDeath": {
+      "type": "u8",
+      "offset": 420,
+      "anchor_score": 1.0
+    },
+    "SplGetModeChart": {
+      "type": "u8",
+      "offset": 421,
+      "anchor_score": 1.0
+    },
+    "SplEndGeneric": {
+      "type": "u8",
+      "offset": 422,
+      "anchor_score": 1.0
+    },
+    "SplClientEnd": {
+      "type": "u8",
+      "offset": 423,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,42 @@
+# ---------------------------------------------------------------
+# ホワイトリスト方式: 既定で全て無視し、公開するものだけ再包含する。
+# 作業ツリーは 36GB あるため、この既定拒否は意図的なもの。
+# 追加で公開したいものが出たら "!" 行を足すこと。
+# ---------------------------------------------------------------
+/*
+
+!/.gitignore
+!/.gitattributes
+!/README*.md
+!/LICENSE
+!/CURRENT_STATUS.md
+!/HANDOVER.md
+!/docs/
+!/tools/
+!/dist_docs/
+# --- ソース（移植の一次データ） ---
+!/extracted/
+/extracted/*
+!/extracted/redecoded/
+!/hd_overrides/
+
+# --- tools 配下の除外（第三者の著作物・生成物・派生データ） ---
+# CascView (Ladislav Zezula) — 再配布不可。各自 DL のこと
+/tools/cascview/
+/tools/cascview_en.zip
+# D2MOO (Phrozen Keep, MIT) — 18MB。submodule か各自 clone にする
+/tools/reference/
+# Nez のテキスト由来
+/tools/mod-strings.json
+/tools/__pycache__/
+**/__pycache__/
+*.pyc
+
+# --- 明示しておく（/* で既に無視されるが、意図を残す） ---
+# build/      29G  ビルド成果物
+# dist/       1.5G 配布 zip → Releases へ
+# d2r_data/   4.8G Blizzard HD アセット展開
+# extracted/  135M Nez MPQ 展開
+# vanilla/    66M  D2R 公式データ
+# Nez mod 1.10/    nez109.mpq 原本
+# ErrorLog/        ミニダンプ

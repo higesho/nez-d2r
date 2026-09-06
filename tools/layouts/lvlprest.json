@@ -1,0 +1,153 @@
+{
+ "Name": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "Def": {
+  "type": "u16",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LevelId": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Populate": {
+  "type": "bit",
+  "off": 76,
+  "score": 0.922,
+  "src": "decoy",
+  "bit": 5
+ },
+ "Logicals": {
+  "type": "u8",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Outdoors": {
+  "type": "u8",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Animate": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "KillEdge": {
+  "type": "u8",
+  "off": 24,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FillBlanks": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SizeX": {
+  "type": "u8",
+  "off": 40,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "SizeY": {
+  "type": "u8",
+  "off": 44,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "AutoMap": {
+  "type": "u8",
+  "off": 48,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Scan": {
+  "type": "u8",
+  "off": 52,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "Pops": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PopPad": {
+  "type": "i32",
+  "off": 60,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Files": {
+  "type": "u8",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File1": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File2": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File3": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File4": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File5": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File6": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Dt1Mask": {
+  "type": "u32",
+  "off": 428,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "Beta": {
+  "type": "bit",
+  "off": 82,
+  "score": 0.794,
+  "src": "decoy",
+  "bit": 5
+ },
+ "Expansion": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 12,
+  "record_count": 79,
+  "fields": {
+    "type": {
+      "type": "identity",
+      "offset": 0
+    },
+    "equiv1": {
+      "type": "ref-u16",
+      "offset": 2,
+      "target": "montype",
+      "anchor_score": 1.0
+    },
+    "equiv2": {
+      "type": "ref-u16",
+      "offset": 4,
+      "target": "montype",
+      "anchor_score": 1.0
+    },
+    "equiv3": {
+      "type": "ref-u16",
+      "offset": 6,
+      "target": "montype",
+      "anchor_score": 0.0
+    },
+    "strsing": {
+      "type": "ref-u16",
+      "offset": 8,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "strplur": {
+      "type": "ref-u16",
+      "offset": 10,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

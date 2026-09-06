@@ -1,0 +1,257 @@
+<title>Nezeramontias Resurrected</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=IBM+Plex+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --bg: #f4f3ef;
+    --surface: #fbfaf7;
+    --surface2: #edeae3;
+    --ink: #262219;
+    --ink-soft: #5c554a;
+    --line: #d8d3c8;
+    --accent: #9a6a1f;
+    --accent-ink: #7c5417;
+    --accent-soft: #f0e5d0;
+    --ok: #3d7a44;
+    --warn: #a05e14;
+    --bad: #a33b31;
+    --code-bg: #ece9e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16130e;
+      --surface: #1e1a13;
+      --surface2: #262117;
+      --ink: #e9e2d2;
+      --ink-soft: #a89e8a;
+      --line: #3a342a;
+      --accent: #d9a145;
+      --accent-ink: #e3b364;
+      --accent-soft: #322a1a;
+      --ok: #7cb883;
+      --warn: #d99a45;
+      --bad: #d97b6f;
+      --code-bg: #2a251b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16130e;
+    --surface: #1e1a13;
+    --surface2: #262117;
+    --ink: #e9e2d2;
+    --ink-soft: #a89e8a;
+    --line: #3a342a;
+    --accent: #d9a145;
+    --accent-ink: #e3b364;
+    --accent-soft: #322a1a;
+    --ok: #7cb883;
+    --warn: #d99a45;
+    --bad: #d97b6f;
+    --code-bg: #2a251b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "IBM Plex Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.85;
+    margin: 0;
+    font-size: 15.5px;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.25rem 5rem; }
+  header { margin-bottom: 3rem; }
+  .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .72rem;
+    letter-spacing: .14em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin: 0 0 .8rem;
+  }
+  h1 {
+    font-family: "Shippori Mincho", "Yu Mincho", serif;
+    font-weight: 700;
+    font-size: 2rem;
+    line-height: 1.35;
+    margin: 0 0 .8rem;
+    text-wrap: balance;
+  }
+  .lede { color: var(--ink-soft); margin: 0; max-width: 40rem; }
+  h2 {
+    font-family: "Shippori Mincho", "Yu Mincho", serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin: 3rem 0 1rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--line);
+    text-wrap: balance;
+  }
+  h3 { font-size: 1rem; font-weight: 700; margin: 1.6rem 0 .5rem; }
+  p { margin: .7rem 0; }
+  code, .path {
+    font-family: "IBM Plex Mono", Consolas, monospace;
+    font-size: .84em;
+    background: var(--code-bg);
+    padding: .1em .4em;
+    border-radius: 3px;
+  }
+  .status { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.6rem 0 0; }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .45em;
+    font-size: .8rem;
+    font-weight: 500;
+    padding: .3em .85em;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+  .chip::before {
+    content: "";
+    width: .55em; height: .55em;
+    border-radius: 50%;
+    background: var(--ok);
+  }
+  .chip.warn::before { background: var(--warn); }
+  .steps { counter-reset: step; list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: .7rem; }
+  .steps li {
+    counter-increment: step;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: .85rem 1rem .85rem 3.2rem;
+    position: relative;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 1rem; top: .95rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: .8rem;
+    font-weight: 500;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    width: 1.5em; height: 1.5em;
+    display: flex; align-items: center; justify-content: center;
+  }
+  table { border-collapse: collapse; width: 100%; font-size: .86rem; line-height: 1.6; }
+  .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; margin: 1rem 0; }
+  th {
+    text-align: left;
+    font-weight: 700;
+    font-size: .78rem;
+    letter-spacing: .04em;
+    background: var(--surface2);
+    padding: .55rem .9rem;
+    white-space: nowrap;
+  }
+  td { padding: .55rem .9rem; border-top: 1px solid var(--line); vertical-align: top; }
+  td:first-child { white-space: nowrap; font-family: "IBM Plex Mono", monospace; font-size: .8rem; }
+  .note {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+    padding: .8rem 1.1rem;
+    border-radius: 0 6px 6px 0;
+    margin: 1.2rem 0;
+  }
+  .note strong:first-child { color: var(--accent-ink); }
+  ul { padding-left: 1.3em; margin: .7rem 0; }
+  li { margin: .3rem 0; }
+  .lim li::marker { color: var(--warn); }
+  .num { font-variant-numeric: tabular-nums; }
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--line);
+    font-size: .8rem;
+    color: var(--ink-soft);
+  }
+  footer a { color: var(--accent-ink); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a { color: var(--accent-ink); }
+</style>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">Diablo II 1.10 mod → Diablo II: Resurrected</p>
+  <h1>Nezeramontias<br>D2R 移植レポート</h1>
+  <p class="lede">D2 1.10用大型MOD「Nez mod (Nezeramontias) 1.09」のD2R移植・第2版。MPQ内のtxtが囮(バニラのコピー)だったことが判明したため、<strong>コンパイル済みbinから本物のMODデータを逆コンパイルする方式で全面作り直し</strong>、HDモード対応も組み込んだ。</p>
+  <div class="status">
+    <span class="chip">bin逆コンパイル 完了</span>
+    <span class="chip">D2R変換・配置済み</span>
+    <span class="chip">HD対応(モンスター/アイテム)</span>
+    <span class="chip warn">ゲーム内テスト 未実施</span>
+  </div>
+</header>
+
+<h2>起動方法(変更なし)</h2>
+<ol class="steps">
+  <li><span class="path">C:\Project2\nez109\Launch-D2R-nez.bat</span> をダブルクリック(<code>D2R.exe -mod nez -txt</code>)。Battle.net経由なら「ゲーム設定 → その他のコマンドライン引数」に <code>-mod nez -txt</code>。</li>
+  <li>起動時のデータ検証エラーが出たら内容を控えて報告 — この規模の移植では初回に数件出るのが普通で、内容が分かれば個別修正できる。</li>
+  <li>HDモードでそのままプレイ可能(下記)。レガシー切替は G キー。セーブは <span class="path">保存したゲーム\...\mods\nez\</span> に隔離。</li>
+</ol>
+
+<h2>第2版で何が変わったか — 囮txt事件</h2>
+<p>初版はMPQ内のtxtソースを信じて移植したが、検証の結果それらは<strong>バニラ1.10のtxtをそのまま同梱した囮</strong>で、本物のMODデータはコンパイル済みbinにしか存在しないことが判明した(作者はソース非公開の方針だったことも当時のフォーラムで確認)。実際のNezは想像よりはるかに巨大だった:</p>
+<div class="tablewrap"><table>
+  <tr><th>データ</th><th>囮txt(=バニラ)</th><th>bin(本物のNez)</th></tr>
+  <tr><td>ユニークアイテム</td><td class="num">401</td><td class="num"><strong>3,459</strong></td></tr>
+  <tr><td>misc アイテム</td><td class="num">140</td><td class="num"><strong>2,152</strong></td></tr>
+  <tr><td>キューブレシピ</td><td class="num">148</td><td class="num"><strong>1,836</strong></td></tr>
+  <tr><td>モンスター</td><td class="num">705</td><td class="num"><strong>1,404</strong></td></tr>
+  <tr><td>スキル</td><td class="num">357</td><td class="num"><strong>897</strong></td></tr>
+  <tr><td>宝クラス(ドロップ表)</td><td class="num">846</td><td class="num"><strong>2,801</strong></td></tr>
+</table></div>
+
+<h3>bin逆コンパイラ(自作)</h3>
+<p>1.10のbin形式には公開仕様がないため、「囮のバニラtxt ⇔ MODのbin内に残るバニラ行」を照合材料(ロゼッタストーン)にして、<strong>各ファイルのレコードレイアウトを多数決で自動導出</strong>する逆コンパイラを開発した。</p>
+<ul>
+  <li>約60ファイルの列オフセット/型を自動特定(文字列インライン・参照インデックス・ビットフィールド対応)。参照列は「itemtypes行番号→コード」等の逆引きテーブルで復元</li>
+  <li>スキル計算式は<strong>バイトコード(RPN)を解読して数式に逆コンパイル</strong>。オペコード表(+ − × ÷ 比較・三項演算子・min/max/rand/skill関数・変数表)は既知式との照合で実証的に導出。例: <code>lvl&lt;12 ? ln12 : 13+(lvl-13)/6</code> のような逓減式まで完全復元</li>
+  <li>キューブレシピは専用デコーダで1,836件全件を展開(材料・品質条件・個数・接頭辞付き出力・op系レシピ)</li>
+  <li>levels.txt が levels.bin + leveldefs.bin に分割コンパイルされていることを突き止め統合</li>
+</ul>
+
+<h2>HDモード対応</h2>
+<div class="tablewrap"><table>
+  <tr><th>対象</th><th>方式</th><th>結果</th></tr>
+  <tr><td>モンスター</td><td>hd/character/monsters.json に「MODモンスター→同トークンのバニラモデル」を自動生成</td><td class="num">+696体をHD表示化(魂系はバニラの姿を借用)。残り35は透明ダミー等</td></tr>
+  <tr><td>アイテム(地面)</td><td>hd/items/items.json に新規コード1,670件を同系統バニラモデルへエイリアス</td><td>HDでドロップが見える</td></tr>
+  <tr><td>アイテム(画像)</td><td>MOD独自グラフィック(DC6)を .sprite に自動変換(フォーマット自力解読)</td><td class="num">459個の独自画像がHDインベントリに表示</td></tr>
+</table></div>
+<p>カスタムモンスターの「本来の姿」はレガシーモード(G切替)でのみ表示される。カスタムマップのタイルも同様(バニラタイル部分はHDでも描画)。</p>
+
+<h2>既知の制限・未検証事項</h2>
+<ul class="lim">
+  <li><strong>ゲーム内起動テスト未実施</strong>。初回起動のデータ検証エラーは想定内 — 報告があれば個別修正</li>
+  <li>経験値テーブル・monlvl(モンスター難易度スケーリング)・monpreset(マップ配置)は構造特殊のため暫定的にバニラ1.10値。NM/Hellの体力/経験値調整の一部が原典と異なる可能性</li>
+  <li>キャラの初期スキル/一部NPC売値上限/難易度ペナルティ/ドロップ品質比は照合不能(MODが全面変更)のため暫定値</li>
+  <li>計算式の比較演算子の一部(&gt;、==等)は出現例が少なく暫定割当(&lt;と三項演算子は実証済み)</li>
+  <li>MOD独自効果音は未対応(D2Rのサウンド形式が別物)</li>
+  <li>スキルアイコンのHD側シートは未変換(HDのスキルツリーで一部アイコンがバニラ絵/空白の可能性)。レガシーでは正常</li>
+</ul>
+
+<h2>成果物とツール</h2>
+<div class="tablewrap"><table>
+  <tr><th>パス</th><th>内容</th></tr>
+  <tr><td>D:\Diablo II Resurrected\mods\nez\</td><td>配置済みMOD本体(第2版で全面更新)</td></tr>
+  <tr><td>C:\Project2\nez109\extracted\decompiled\</td><td>逆コンパイル済みtxt 60ファイル(本物のNezデータ)</td></tr>
+  <tr><td>C:\Project2\nez109\tools\</td><td>MPQ展開・bin逆コンパイラ(bindec*.py)・calc式デコンパイラ(calcdec.py)・キューブ/monpresetデコーダ・DC6→sprite変換器・ビルド一式</td></tr>
+</table></div>
+<p>再ビルド: <code>python tools\bindec_all.py</code>(逆コンパイル)→ <code>python tools\cubedec.py</code> → <code>python tools\build.py</code> → build\nez を mods へコピー。</p>
+
+<h2>参考にした情報源</h2>
+<footer style="margin-top:0; padding-top:0; border-top:none;">
+  <p style="margin:.4rem 0">
+    D2R mod構造: <a href="https://www.goldkk.com/news/2129--how-to-mod-fast-in-diablo-2-resurrected---d2r-guide">How To Mod Fast In D2R</a> / <a href="https://d2mods.info/forum/viewtopic.php?t=67268">Phrozen Keep</a> ・
+    バニラデータ: <a href="https://github.com/pinkufairy/D2R-Excel">pinkufairy/D2R-Excel</a> / <a href="https://github.com/SeonEngineer/D2R">SeonEngineer/D2R</a> / <a href="https://github.com/blizzhackers/d2data">blizzhackers/d2data</a><br>
+    HD対応表: <a href="https://github.com/DarkMasterMan0/DMMoD">DMMoD</a> ・ HD実例: <a href="https://github.com/HighTechLowIQ/ModdingDiablo2Resurrected">ModdingDiablo2Resurrected</a> ・ sprite書式: <a href="https://github.com/eezstreet/D2RModding-SpriteEdit">D2RModding-SpriteEdit</a><br>
+    DC6/パレット: <a href="https://github.com/dschu012/dc6png">dc6png</a> ・ MPQ explode: <a href="https://github.com/ladislav-zezula/StormLib">StormLib (pklib)</a> ・ txt仕様: <a href="https://locbones.github.io/D2R_DataGuide/">D2R Data Guide</a>
+  </p>
+</footer>
+
+<footer>
+  Nezeramontias by fecesfaerie (Acromatic Aria) — D2R port build v2 · 2026-08-24 · 移植パイプライン: Python (MPQ reader / bin decompiler / calc bytecode decompiler / DC6→sprite)
+</footer>
+</div>

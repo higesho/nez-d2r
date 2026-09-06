@@ -1,0 +1,448 @@
+{
+ "id": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "group": {
+  "type": "u8",
+  "off": 30,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "remhit": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "nosend": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "transform": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "aura": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "curable": {
+  "type": "bit",
+  "off": 17,
+  "score": 0.9945652173913043,
+  "src": "decoy",
+  "bit": 4
+ },
+ "curse": {
+  "type": "bit",
+  "off": 17,
+  "score": 0.9402173913043478,
+  "src": "decoy",
+  "bit": 3
+ },
+ "active": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "immed": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9347826086956522,
+  "src": "decoy"
+ },
+ "restrict": {
+  "type": "u8",
+  "off": 47,
+  "score": 0.9945652173913043,
+  "src": "decoy"
+ },
+ "disguise": {
+  "type": "bit",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "blue": {
+  "type": "bit",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "attblue": {
+  "type": "bit",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "damblue": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "armblue": {
+  "type": "bit",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "rfblue": {
+  "type": "bit",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "rlblue": {
+  "type": "bit",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "rcblue": {
+  "type": "bit",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "stambarblue": {
+  "type": "bit",
+  "off": 19,
+  "score": 0.9945652173913043,
+  "src": "decoy",
+  "bit": 0
+ },
+ "rpblue": {
+  "type": "bit",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "attred": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "damred": {
+  "type": "bit",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "armred": {
+  "type": "bit",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "rfred": {
+  "type": "bit",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "rlred": {
+  "type": "bit",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "rcred": {
+  "type": "bit",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "rpred": {
+  "type": "bit",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "exp": {
+  "type": "bit",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "plrstaydeath": {
+  "type": "bit",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "monstaydeath": {
+  "type": "bit",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "bossstaydeath": {
+  "type": "bit",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "hide": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "shatter": {
+  "type": "bit",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "udead": {
+  "type": "bit",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "life": {
+  "type": "bit",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "green": {
+  "type": "bit",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "pgsv": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "nooverlays": {
+  "type": "bit",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "noclear": {
+  "type": "bit",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "bossinv": {
+  "type": "bit",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "meleeonly": {
+  "type": "u8",
+  "off": 47,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "notondead": {
+  "type": "bit",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "overlay1": {
+  "type": "ref-u16",
+  "off": 2,
+  "score": 1.0
+ },
+ "overlay2": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 1.0
+ },
+ "overlay3": {
+  "type": "ref-u16",
+  "off": 6,
+  "score": 1.0
+ },
+ "overlay4": {
+  "type": "ref-u16",
+  "off": 8,
+  "score": 1.0
+ },
+ "pgsvoverlay": {
+  "type": "ref-u16",
+  "off": 14,
+  "score": 1.0
+ },
+ "castoverlay": {
+  "type": "ref-u16",
+  "off": 10,
+  "score": 1.0
+ },
+ "removerlay": {
+  "type": "MISS",
+  "score": 0
+ },
+ "stat": {
+  "type": "MISS",
+  "score": 0
+ },
+ "setfunc": {
+  "type": "u8",
+  "off": 26,
+  "score": 0.9945652173913043,
+  "src": "decoy"
+ },
+ "remfunc": {
+  "type": "u8",
+  "off": 28,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "missile": {
+  "type": "ref-u16",
+  "off": 58,
+  "score": 1.0
+ },
+ "skill": {
+  "type": "ref-u16",
+  "off": 55,
+  "score": 1.0
+ },
+ "itemtype": {
+  "type": "ref-u16",
+  "off": 42,
+  "score": 1.0
+ },
+ "itemtrans": {
+  "type": "ref-u16",
+  "off": 43,
+  "score": 1.0,
+  "dedup": true
+ },
+ "colorpri": {
+  "type": "u8",
+  "off": 32,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "colorshift": {
+  "type": "u8",
+  "off": 33,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "light-r": {
+  "type": "u8",
+  "off": 34,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "light-g": {
+  "type": "u8",
+  "off": 35,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "light-b": {
+  "type": "u8",
+  "off": 36,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "onsound": {
+  "type": "ref-u8",
+  "off": 38,
+  "score": 1.0,
+  "canon": true
+ },
+ "offsound": {
+  "type": "MISS",
+  "score": 0
+ },
+ "gfxtype": {
+  "type": "u8",
+  "off": 45,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "gfxclass": {
+  "type": "u16",
+  "off": 46,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cltevent": {
+  "type": "MISS",
+  "score": 0
+ },
+ "clteventfunc": {
+  "type": "u8",
+  "off": 50,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cltactivefunc": {
+  "type": "u8",
+  "off": 52,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "srvactivefunc": {
+  "type": "u8",
+  "off": 54,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "eol": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

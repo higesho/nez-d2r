@@ -1,0 +1,367 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\DataTbls.cpp",
+  "record_size": 60,
+  "record_count": 255,
+  "fields": {
+    "state": {
+      "type": "identity",
+      "offset": 0
+    },
+    "group": {
+      "type": "u16",
+      "offset": 30,
+      "anchor_score": 1.0
+    },
+    "remhit": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 6
+    },
+    "nosend": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 0
+    },
+    "transform": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 3
+    },
+    "aura": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 1
+    },
+    "curable": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 4
+    },
+    "curse": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 3
+    },
+    "active": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 5
+    },
+    "restrict": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 1
+    },
+    "disguise": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 0
+    },
+    "blue": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 2
+    },
+    "attblue": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 1
+    },
+    "damblue": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 7
+    },
+    "armblue": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 3
+    },
+    "rfblue": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 4
+    },
+    "rlblue": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 6
+    },
+    "rcblue": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 5
+    },
+    "stambarblue": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 0
+    },
+    "rpblue": {
+      "type": "bit",
+      "offset": 18,
+      "bit": 7
+    },
+    "attred": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 2
+    },
+    "damred": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 0
+    },
+    "armred": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 1
+    },
+    "rfred": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 2
+    },
+    "rlred": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 4
+    },
+    "rcred": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 3
+    },
+    "rpred": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 5
+    },
+    "exp": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 6
+    },
+    "plrstaydeath": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 5
+    },
+    "monstaydeath": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 6
+    },
+    "bossstaydeath": {
+      "type": "bit",
+      "offset": 17,
+      "bit": 7
+    },
+    "hide": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 2
+    },
+    "shatter": {
+      "type": "bit",
+      "offset": 19,
+      "bit": 7
+    },
+    "udead": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 1
+    },
+    "life": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 0
+    },
+    "green": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 2
+    },
+    "pgsv": {
+      "type": "bit",
+      "offset": 16,
+      "bit": 4
+    },
+    "nooverlays": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 3
+    },
+    "noclear": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 4
+    },
+    "bossinv": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 5
+    },
+    "meleeonly": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 6
+    },
+    "notondead": {
+      "type": "bit",
+      "offset": 20,
+      "bit": 7
+    },
+    "overlay1": {
+      "type": "ref-u16",
+      "offset": 2,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "overlay2": {
+      "type": "ref-u16",
+      "offset": 4,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "overlay3": {
+      "type": "ref-u16",
+      "offset": 6,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "overlay4": {
+      "type": "ref-u16",
+      "offset": 8,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "pgsvoverlay": {
+      "type": "ref-u16",
+      "offset": 14,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "castoverlay": {
+      "type": "ref-u16",
+      "offset": 10,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "removerlay": {
+      "type": "ref-u16",
+      "offset": 12,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "stat": {
+      "type": "ref-u16",
+      "offset": 24,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "setfunc": {
+      "type": "u16",
+      "offset": 26,
+      "anchor_score": 1.0
+    },
+    "remfunc": {
+      "type": "u16",
+      "offset": 28,
+      "anchor_score": 1.0
+    },
+    "missile": {
+      "type": "ref-u16",
+      "offset": 58,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "skill": {
+      "type": "ref-u16",
+      "offset": 56,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "itemtype": {
+      "type": "ref-u16",
+      "offset": 42,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "itemtrans": {
+      "type": "ref-u8",
+      "offset": 44,
+      "target": "colors",
+      "anchor_score": 1.0
+    },
+    "colorpri": {
+      "type": "u8",
+      "offset": 32,
+      "anchor_score": 1.0
+    },
+    "colorshift": {
+      "type": "u8",
+      "offset": 33,
+      "anchor_score": 1.0
+    },
+    "light-r": {
+      "type": "u8",
+      "offset": 34,
+      "anchor_score": 1.0
+    },
+    "light-g": {
+      "type": "u8",
+      "offset": 35,
+      "anchor_score": 1.0
+    },
+    "light-b": {
+      "type": "u8",
+      "offset": 36,
+      "anchor_score": 1.0
+    },
+    "onsound": {
+      "type": "ref-u16",
+      "offset": 38,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "offsound": {
+      "type": "ref-u16",
+      "offset": 40,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "gfxtype": {
+      "type": "u8",
+      "offset": 45,
+      "anchor_score": 1.0
+    },
+    "gfxclass": {
+      "type": "u16",
+      "offset": 46,
+      "anchor_score": 1.0
+    },
+    "cltevent": {
+      "type": "ref-u16",
+      "offset": 48,
+      "target": "events",
+      "anchor_score": 1.0
+    },
+    "clteventfunc": {
+      "type": "u16",
+      "offset": 50,
+      "anchor_score": 1.0
+    },
+    "cltactivefunc": {
+      "type": "u16",
+      "offset": 52,
+      "anchor_score": 1.0
+    },
+    "srvactivefunc": {
+      "type": "u16",
+      "offset": 54,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

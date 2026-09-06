@@ -1,0 +1,144 @@
+{
+ "Name": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Type": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "File": {
+  "type": "str",
+  "off": 4,
+  "score": 1.0
+ },
+ "Expansion": {
+  "type": "u8",
+  "off": 344,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CheckAll": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "BordType": {
+  "type": "i32",
+  "off": 68,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "GridSize": {
+  "type": "u8",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Dt1Mask": {
+  "type": "u32",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Prob0": {
+  "type": "u8",
+  "off": 284,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Trials0": {
+  "type": "i32",
+  "off": 304,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Max0": {
+  "type": "u8",
+  "off": 324,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Prob1": {
+  "type": "u8",
+  "off": 288,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Trials1": {
+  "type": "i32",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Max1": {
+  "type": "u8",
+  "off": 328,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Prob2": {
+  "type": "u8",
+  "off": 292,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Trials2": {
+  "type": "i32",
+  "off": 312,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Max2": {
+  "type": "u8",
+  "off": 332,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Prob3": {
+  "type": "u8",
+  "off": 296,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Trials3": {
+  "type": "i32",
+  "off": 316,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Max3": {
+  "type": "u8",
+  "off": 336,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Prob4": {
+  "type": "u8",
+  "off": 300,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Trials4": {
+  "type": "i32",
+  "off": 320,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Max4": {
+  "type": "u8",
+  "off": 340,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Beta": {
+  "type": "bit",
+  "off": 0,
+  "score": 0.8235294117647058,
+  "src": "decoy",
+  "bit": 2
+ }
+}

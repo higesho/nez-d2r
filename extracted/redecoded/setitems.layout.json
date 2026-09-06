@@ -1,0 +1,491 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 440,
+  "record_count": 299,
+  "fields": {
+    "index": {
+      "type": "ascii",
+      "offset": 2,
+      "length": 32
+    },
+    "set": {
+      "type": "ref-u16",
+      "offset": 44,
+      "target": "sets",
+      "anchor_score": 1.0
+    },
+    "item": {
+      "type": "raw4",
+      "offset": 40
+    },
+    "rarity": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 0.937007874015748
+    },
+    "lvl": {
+      "type": "u16",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "lvl req": {
+      "type": "u16",
+      "offset": 50,
+      "anchor_score": 0.9606299212598425
+    },
+    "chrtransform": {
+      "type": "ref-u8",
+      "offset": 64,
+      "target": "colors",
+      "anchor_score": 1.0
+    },
+    "invtransform": {
+      "type": "ref-u8",
+      "offset": 65,
+      "target": "colors",
+      "anchor_score": 1.0
+    },
+    "invfile": {
+      "type": "ascii",
+      "offset": 98,
+      "length": 32
+    },
+    "flippyfile": {
+      "type": "ascii",
+      "offset": 66,
+      "length": 32
+    },
+    "dropsound": {
+      "type": "ref-u16",
+      "offset": 130,
+      "target": "sounds",
+      "anchor_score": 0.0
+    },
+    "dropsfxframe": {
+      "type": "u8",
+      "offset": 134,
+      "anchor_score": 0.0
+    },
+    "usesound": {
+      "type": "ref-u16",
+      "offset": 132,
+      "target": "sounds",
+      "anchor_score": 0.0
+    },
+    "cost mult": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 0.0
+    },
+    "cost add": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 0.0
+    },
+    "add func": {
+      "type": "u8",
+      "offset": 135,
+      "anchor_score": 1.0
+    },
+    "prop1": {
+      "type": "ref-u32",
+      "offset": 136,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par1": {
+      "type": "item-param-i32",
+      "offset": 140,
+      "anchor_score": 1.0
+    },
+    "min1": {
+      "type": "i32",
+      "offset": 144,
+      "anchor_score": 1.0
+    },
+    "max1": {
+      "type": "i32",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "prop2": {
+      "type": "ref-u32",
+      "offset": 152,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par2": {
+      "type": "item-param-i32",
+      "offset": 156,
+      "anchor_score": 1.0
+    },
+    "min2": {
+      "type": "i32",
+      "offset": 160,
+      "anchor_score": 1.0
+    },
+    "max2": {
+      "type": "i32",
+      "offset": 164,
+      "anchor_score": 1.0
+    },
+    "prop3": {
+      "type": "ref-u32",
+      "offset": 168,
+      "target": "properties",
+      "anchor_score": 0.9545454545454546
+    },
+    "par3": {
+      "type": "item-param-i32",
+      "offset": 172,
+      "anchor_score": 1.0
+    },
+    "min3": {
+      "type": "i32",
+      "offset": 176,
+      "anchor_score": 0.9841269841269841
+    },
+    "max3": {
+      "type": "i32",
+      "offset": 180,
+      "anchor_score": 0.9841269841269841
+    },
+    "prop4": {
+      "type": "ref-u32",
+      "offset": 184,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par4": {
+      "type": "item-param-i32",
+      "offset": 188,
+      "anchor_score": 1.0
+    },
+    "min4": {
+      "type": "i32",
+      "offset": 192,
+      "anchor_score": 1.0
+    },
+    "max4": {
+      "type": "i32",
+      "offset": 196,
+      "anchor_score": 1.0
+    },
+    "prop5": {
+      "type": "ref-u32",
+      "offset": 200,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par5": {
+      "type": "item-param-i32",
+      "offset": 204,
+      "anchor_score": 1.0
+    },
+    "min5": {
+      "type": "i32",
+      "offset": 208,
+      "anchor_score": 1.0
+    },
+    "max5": {
+      "type": "i32",
+      "offset": 212,
+      "anchor_score": 1.0
+    },
+    "prop6": {
+      "type": "ref-u32",
+      "offset": 216,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par6": {
+      "type": "item-param-i32",
+      "offset": 220,
+      "anchor_score": 0.0
+    },
+    "min6": {
+      "type": "i32",
+      "offset": 224,
+      "anchor_score": 1.0
+    },
+    "max6": {
+      "type": "i32",
+      "offset": 228,
+      "anchor_score": 1.0
+    },
+    "prop7": {
+      "type": "ref-u32",
+      "offset": 232,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par7": {
+      "type": "item-param-i32",
+      "offset": 236,
+      "anchor_score": 1.0
+    },
+    "min7": {
+      "type": "i32",
+      "offset": 240,
+      "anchor_score": 1.0
+    },
+    "max7": {
+      "type": "i32",
+      "offset": 244,
+      "anchor_score": 1.0
+    },
+    "prop8": {
+      "type": "ref-u32",
+      "offset": 248,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "par8": {
+      "type": "item-param-i32",
+      "offset": 252,
+      "anchor_score": 0.0
+    },
+    "min8": {
+      "type": "i32",
+      "offset": 256,
+      "anchor_score": 0.0
+    },
+    "max8": {
+      "type": "i32",
+      "offset": 260,
+      "anchor_score": 0.0
+    },
+    "prop9": {
+      "type": "ref-u32",
+      "offset": 264,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "par9": {
+      "type": "item-param-i32",
+      "offset": 268,
+      "anchor_score": 0.0
+    },
+    "min9": {
+      "type": "i32",
+      "offset": 272,
+      "anchor_score": 0.0
+    },
+    "max9": {
+      "type": "i32",
+      "offset": 276,
+      "anchor_score": 0.0
+    },
+    "aprop1a": {
+      "type": "ref-u32",
+      "offset": 280,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "apar1a": {
+      "type": "item-param-i32",
+      "offset": 284,
+      "anchor_score": 1.0
+    },
+    "amin1a": {
+      "type": "i32",
+      "offset": 288,
+      "anchor_score": 1.0
+    },
+    "amax1a": {
+      "type": "i32",
+      "offset": 292,
+      "anchor_score": 1.0
+    },
+    "aprop1b": {
+      "type": "ref-u32",
+      "offset": 296,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "apar1b": {
+      "type": "item-param-i32",
+      "offset": 300,
+      "anchor_score": 0.0
+    },
+    "amin1b": {
+      "type": "i32",
+      "offset": 304,
+      "anchor_score": 0.0
+    },
+    "amax1b": {
+      "type": "i32",
+      "offset": 308,
+      "anchor_score": 0.0
+    },
+    "aprop2a": {
+      "type": "ref-u32",
+      "offset": 312,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "apar2a": {
+      "type": "item-param-i32",
+      "offset": 316,
+      "anchor_score": 1.0
+    },
+    "amin2a": {
+      "type": "i32",
+      "offset": 320,
+      "anchor_score": 1.0
+    },
+    "amax2a": {
+      "type": "i32",
+      "offset": 324,
+      "anchor_score": 1.0
+    },
+    "aprop2b": {
+      "type": "ref-u32",
+      "offset": 328,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "apar2b": {
+      "type": "item-param-i32",
+      "offset": 332,
+      "anchor_score": 0.0
+    },
+    "amin2b": {
+      "type": "i32",
+      "offset": 336,
+      "anchor_score": 0.0
+    },
+    "amax2b": {
+      "type": "i32",
+      "offset": 340,
+      "anchor_score": 0.0
+    },
+    "aprop3a": {
+      "type": "ref-u32",
+      "offset": 344,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "apar3a": {
+      "type": "item-param-i32",
+      "offset": 348,
+      "anchor_score": 1.0
+    },
+    "amin3a": {
+      "type": "i32",
+      "offset": 352,
+      "anchor_score": 1.0
+    },
+    "amax3a": {
+      "type": "i32",
+      "offset": 356,
+      "anchor_score": 1.0
+    },
+    "aprop3b": {
+      "type": "ref-u32",
+      "offset": 360,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "apar3b": {
+      "type": "item-param-i32",
+      "offset": 364,
+      "anchor_score": 0.0
+    },
+    "amin3b": {
+      "type": "i32",
+      "offset": 368,
+      "anchor_score": 0.0
+    },
+    "amax3b": {
+      "type": "i32",
+      "offset": 372,
+      "anchor_score": 0.0
+    },
+    "aprop4a": {
+      "type": "ref-u32",
+      "offset": 376,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "apar4a": {
+      "type": "item-param-i32",
+      "offset": 380,
+      "anchor_score": 1.0
+    },
+    "amin4a": {
+      "type": "i32",
+      "offset": 384,
+      "anchor_score": 1.0
+    },
+    "amax4a": {
+      "type": "i32",
+      "offset": 388,
+      "anchor_score": 1.0
+    },
+    "aprop4b": {
+      "type": "ref-u32",
+      "offset": 392,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "apar4b": {
+      "type": "item-param-i32",
+      "offset": 396,
+      "anchor_score": 0.0
+    },
+    "amin4b": {
+      "type": "i32",
+      "offset": 400,
+      "anchor_score": 0.0
+    },
+    "amax4b": {
+      "type": "i32",
+      "offset": 404,
+      "anchor_score": 0.0
+    },
+    "aprop5a": {
+      "type": "ref-u32",
+      "offset": 408,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "apar5a": {
+      "type": "item-param-i32",
+      "offset": 412,
+      "anchor_score": 1.0
+    },
+    "amin5a": {
+      "type": "i32",
+      "offset": 416,
+      "anchor_score": 1.0
+    },
+    "amax5a": {
+      "type": "i32",
+      "offset": 420,
+      "anchor_score": 1.0
+    },
+    "aprop5b": {
+      "type": "ref-u32",
+      "offset": 424,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "apar5b": {
+      "type": "item-param-i32",
+      "offset": 428,
+      "anchor_score": 0.0
+    },
+    "amin5b": {
+      "type": "i32",
+      "offset": 432,
+      "anchor_score": 0.0
+    },
+    "amax5b": {
+      "type": "i32",
+      "offset": 436,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

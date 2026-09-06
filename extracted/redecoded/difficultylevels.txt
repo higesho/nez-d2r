@@ -1,0 +1,4 @@
+Name	ResistPenalty	DeathExpPenalty	UberCodeOddsNormal	UberCodeOddsGood	UltraCodeOddsNormal	UltraCodeOddsGood	MonsterSkillBonus	MonsterFreezeDivisor	MonsterColdDivisor	AiCurseDivisor	LifeStealDivisor	ManaStealDivisor	UniqueDamageBonus	ChampionDamageBonus	HireableBossDamagePercent	MonsterCEDamagePercent	StaticFieldMin	GambleRare	GambleSet	GambleUnique	GambleUber	GambleUltra
+Normal	-10	0	0	0	0	0	1	1	1	1	1	1	95	95	100	50	0	16000	7500	4000	15	4
+Nightmare	-125	0	10	20	0	0	8	2	2	2	2	2	175	140	100	35	33	20500	9500	6000	20	8
+Hell	-250	0	20	40	30	40	15	4	4	4	3	3	225	165	100	20	50	25000	12000	8000	25	12

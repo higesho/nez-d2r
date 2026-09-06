@@ -1,0 +1,123 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\LevelsTbls.cpp",
+  "record_size": 432,
+  "record_count": 1092,
+  "fields": {
+    "Def": {
+      "type": "i32",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "LevelId": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "Populate": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 0.9458715596330275
+    },
+    "Logicals": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "Outdoors": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "Animate": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "KillEdge": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 1.0
+    },
+    "FillBlanks": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 1.0
+    },
+    "SizeX": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 0.9990825688073395
+    },
+    "SizeY": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 0.9990825688073395
+    },
+    "AutoMap": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "Scan": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 0.9990825688073395
+    },
+    "Pops": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "PopPad": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "Files": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "File1": {
+      "type": "ascii",
+      "offset": 68,
+      "length": 60
+    },
+    "File2": {
+      "type": "ascii",
+      "offset": 128,
+      "length": 60
+    },
+    "File3": {
+      "type": "ascii",
+      "offset": 188,
+      "length": 60
+    },
+    "File4": {
+      "type": "ascii",
+      "offset": 248,
+      "length": 60
+    },
+    "File5": {
+      "type": "ascii",
+      "offset": 308,
+      "length": 60
+    },
+    "File6": {
+      "type": "ascii",
+      "offset": 368,
+      "length": 60
+    },
+    "Dt1Mask": {
+      "type": "i32",
+      "offset": 428,
+      "anchor_score": 0.9926605504587156
+    },
+    "Expansion": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

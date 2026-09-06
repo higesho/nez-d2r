@@ -1,0 +1,647 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 308,
+  "record_count": 723,
+  "fields": {
+    "Id": {
+      "type": "identity",
+      "offset": 0
+    },
+    "Height": {
+      "type": "u8",
+      "offset": 11,
+      "anchor_score": 1.0
+    },
+    "OverlayHeight": {
+      "type": "u8",
+      "offset": 12,
+      "anchor_score": 0.9983443708609272
+    },
+    "pixHeight": {
+      "type": "u8",
+      "offset": 13,
+      "anchor_score": 1.0
+    },
+    "SizeX": {
+      "type": "u8",
+      "offset": 8,
+      "anchor_score": 0.9933774834437086
+    },
+    "SizeY": {
+      "type": "u8",
+      "offset": 9,
+      "anchor_score": 0.9933774834437086
+    },
+    "spawnCol": {
+      "type": "u8",
+      "offset": 10,
+      "anchor_score": 1.0
+    },
+    "MeleeRng": {
+      "type": "u8",
+      "offset": 14,
+      "anchor_score": 1.0
+    },
+    "BaseW": {
+      "type": "raw4",
+      "offset": 16
+    },
+    "HitClass": {
+      "type": "u8",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "HDv": {
+      "type": "monstats2-component-list",
+      "count_offset": 21,
+      "choices_offset": 38,
+      "max_choices": 12
+    },
+    "TRv": {
+      "type": "monstats2-component-list",
+      "count_offset": 22,
+      "choices_offset": 50,
+      "max_choices": 12
+    },
+    "LGv": {
+      "type": "monstats2-component-list",
+      "count_offset": 23,
+      "choices_offset": 62,
+      "max_choices": 12
+    },
+    "Rav": {
+      "type": "monstats2-component-list",
+      "count_offset": 24,
+      "choices_offset": 74,
+      "max_choices": 12
+    },
+    "Lav": {
+      "type": "monstats2-component-list",
+      "count_offset": 25,
+      "choices_offset": 86,
+      "max_choices": 12
+    },
+    "RHv": {
+      "type": "monstats2-component-list",
+      "count_offset": 26,
+      "choices_offset": 98,
+      "max_choices": 12
+    },
+    "LHv": {
+      "type": "monstats2-component-list",
+      "count_offset": 27,
+      "choices_offset": 110,
+      "max_choices": 12
+    },
+    "SHv": {
+      "type": "monstats2-component-list",
+      "count_offset": 28,
+      "choices_offset": 122,
+      "max_choices": 12
+    },
+    "S1v": {
+      "type": "monstats2-component-list",
+      "count_offset": 29,
+      "choices_offset": 134,
+      "max_choices": 12
+    },
+    "S2v": {
+      "type": "monstats2-component-list",
+      "count_offset": 30,
+      "choices_offset": 146,
+      "max_choices": 12
+    },
+    "S3v": {
+      "type": "monstats2-component-list",
+      "count_offset": 31,
+      "choices_offset": 158,
+      "max_choices": 12
+    },
+    "S4v": {
+      "type": "monstats2-component-list",
+      "count_offset": 32,
+      "choices_offset": 170,
+      "max_choices": 12
+    },
+    "S5v": {
+      "type": "monstats2-component-list",
+      "count_offset": 33,
+      "choices_offset": 182,
+      "max_choices": 12
+    },
+    "S6v": {
+      "type": "monstats2-component-list",
+      "count_offset": 34,
+      "choices_offset": 194,
+      "max_choices": 12
+    },
+    "S7v": {
+      "type": "monstats2-component-list",
+      "count_offset": 35,
+      "choices_offset": 206,
+      "max_choices": 12
+    },
+    "S8v": {
+      "type": "monstats2-component-list",
+      "count_offset": 36,
+      "choices_offset": 218,
+      "max_choices": 12
+    },
+    "HD": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 0
+    },
+    "TR": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 1
+    },
+    "LG": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 2
+    },
+    "RA": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 3
+    },
+    "LA": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 4
+    },
+    "RH": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 5
+    },
+    "LH": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 6
+    },
+    "SH": {
+      "type": "bit",
+      "offset": 232,
+      "bit": 7
+    },
+    "S1": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 0
+    },
+    "S2": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 1
+    },
+    "S3": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 2
+    },
+    "S4": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 3
+    },
+    "S5": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 4
+    },
+    "S6": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 5
+    },
+    "S7": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 6
+    },
+    "S8": {
+      "type": "bit",
+      "offset": 233,
+      "bit": 7
+    },
+    "TotalPieces": {
+      "type": "u8",
+      "offset": 236,
+      "anchor_score": 1.0
+    },
+    "mDT": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 0
+    },
+    "mNU": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 1
+    },
+    "mWL": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 2
+    },
+    "mGH": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 3
+    },
+    "mA1": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 4
+    },
+    "mA2": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 5
+    },
+    "mBL": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 6
+    },
+    "mSC": {
+      "type": "bit",
+      "offset": 240,
+      "bit": 7
+    },
+    "mS1": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 0
+    },
+    "mS2": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 1
+    },
+    "mS3": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 2
+    },
+    "mS4": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 3
+    },
+    "mDD": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 4
+    },
+    "mKB": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 5
+    },
+    "mSQ": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 6
+    },
+    "mRN": {
+      "type": "bit",
+      "offset": 241,
+      "bit": 7
+    },
+    "dDT": {
+      "type": "u8",
+      "offset": 244,
+      "anchor_score": 1.0
+    },
+    "dNU": {
+      "type": "u8",
+      "offset": 245,
+      "anchor_score": 1.0
+    },
+    "dWL": {
+      "type": "u8",
+      "offset": 246,
+      "anchor_score": 1.0
+    },
+    "dGH": {
+      "type": "u8",
+      "offset": 247,
+      "anchor_score": 1.0
+    },
+    "dA1": {
+      "type": "u8",
+      "offset": 248,
+      "anchor_score": 1.0
+    },
+    "dA2": {
+      "type": "u8",
+      "offset": 249,
+      "anchor_score": 1.0
+    },
+    "dBL": {
+      "type": "u8",
+      "offset": 250,
+      "anchor_score": 1.0
+    },
+    "dSC": {
+      "type": "u8",
+      "offset": 251,
+      "anchor_score": 1.0
+    },
+    "dS1": {
+      "type": "u8",
+      "offset": 252,
+      "anchor_score": 1.0
+    },
+    "dS2": {
+      "type": "u8",
+      "offset": 253,
+      "anchor_score": 1.0
+    },
+    "dS3": {
+      "type": "u8",
+      "offset": 254,
+      "anchor_score": 1.0
+    },
+    "dS4": {
+      "type": "u8",
+      "offset": 255,
+      "anchor_score": 1.0
+    },
+    "dDD": {
+      "type": "u8",
+      "offset": 256,
+      "anchor_score": 1.0
+    },
+    "dKB": {
+      "type": "u8",
+      "offset": 257,
+      "anchor_score": 1.0
+    },
+    "dSQ": {
+      "type": "u8",
+      "offset": 258,
+      "anchor_score": 1.0
+    },
+    "dRN": {
+      "type": "u8",
+      "offset": 259,
+      "anchor_score": 1.0
+    },
+    "A1mv": {
+      "type": "bit",
+      "offset": 260,
+      "bit": 4
+    },
+    "A2mv": {
+      "type": "bit",
+      "offset": 260,
+      "bit": 5
+    },
+    "SCmv": {
+      "type": "bit",
+      "offset": 260,
+      "bit": 7
+    },
+    "S1mv": {
+      "type": "bit",
+      "offset": 261,
+      "bit": 0
+    },
+    "S2mv": {
+      "type": "bit",
+      "offset": 261,
+      "bit": 1
+    },
+    "S3mv": {
+      "type": "bit",
+      "offset": 261,
+      "bit": 2
+    },
+    "S4mv": {
+      "type": "bit",
+      "offset": 261,
+      "bit": 3
+    },
+    "noGfxHitTest": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 0
+    },
+    "htTop": {
+      "type": "i16",
+      "offset": 270,
+      "anchor_score": 1.0
+    },
+    "htLeft": {
+      "type": "i16",
+      "offset": 272,
+      "anchor_score": 1.0
+    },
+    "htWidth": {
+      "type": "u16",
+      "offset": 274,
+      "anchor_score": 1.0
+    },
+    "htHeight": {
+      "type": "u16",
+      "offset": 276,
+      "anchor_score": 1.0
+    },
+    "restore": {
+      "type": "u8",
+      "offset": 304,
+      "anchor_score": 1.0
+    },
+    "automapCel": {
+      "type": "i32",
+      "offset": 280,
+      "anchor_score": 1.0
+    },
+    "noMap": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 1
+    },
+    "noOvly": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 2
+    },
+    "isSel": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 3
+    },
+    "alSel": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 4
+    },
+    "noSel": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 5
+    },
+    "shiftSel": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 6
+    },
+    "corpseSel": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 7
+    },
+    "isAtt": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 1
+    },
+    "revive": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 0
+    },
+    "critter": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 5
+    },
+    "small": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 2
+    },
+    "large": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 3
+    },
+    "soft": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 4
+    },
+    "inert": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 1
+    },
+    "objCol": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 2
+    },
+    "deadCol": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 3
+    },
+    "unflatDead": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 4
+    },
+    "Shadow": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 6
+    },
+    "noUniqueShift": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 7
+    },
+    "compositeDeath": {
+      "type": "bit",
+      "offset": 6,
+      "bit": 0
+    },
+    "localBlood": {
+      "type": "u8",
+      "offset": 284,
+      "anchor_score": 1.0
+    },
+    "Bleed": {
+      "type": "u8",
+      "offset": 285,
+      "anchor_score": 1.0
+    },
+    "Light": {
+      "type": "u8",
+      "offset": 286,
+      "anchor_score": 1.0
+    },
+    "light-r": {
+      "type": "u8",
+      "offset": 287,
+      "anchor_score": 1.0
+    },
+    "light-g": {
+      "type": "u8",
+      "offset": 288,
+      "anchor_score": 1.0
+    },
+    "light-b": {
+      "type": "u8",
+      "offset": 289,
+      "anchor_score": 1.0
+    },
+    "Utrans": {
+      "type": "u8",
+      "offset": 290,
+      "anchor_score": 1.0
+    },
+    "Utrans(N)": {
+      "type": "u8",
+      "offset": 291,
+      "anchor_score": 1.0
+    },
+    "Utrans(H)": {
+      "type": "u8",
+      "offset": 292,
+      "anchor_score": 1.0
+    },
+    "Heart": {
+      "type": "raw4",
+      "offset": 296
+    },
+    "BodyPart": {
+      "type": "raw4",
+      "offset": 300
+    },
+    "InfernoLen": {
+      "type": "u8",
+      "offset": 264,
+      "anchor_score": 1.0
+    },
+    "InfernoAnim": {
+      "type": "u8",
+      "offset": 265,
+      "anchor_score": 1.0
+    },
+    "InfernoRollback": {
+      "type": "u8",
+      "offset": 266,
+      "anchor_score": 1.0
+    },
+    "ResurrectMode": {
+      "type": "ref-u8",
+      "offset": 267,
+      "target": "monmode",
+      "anchor_score": 0.9817880794701986
+    },
+    "ResurrectSkill": {
+      "type": "ref-u16",
+      "offset": 268,
+      "target": "skills",
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

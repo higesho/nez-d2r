@@ -1,0 +1,113 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 52,
+  "record_count": 85,
+  "fields": {
+    "Superunique": {
+      "type": "identity",
+      "offset": 0
+    },
+    "Name": {
+      "type": "ref-u16",
+      "offset": 2,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "Class": {
+      "type": "ref-u32",
+      "offset": 4,
+      "target": "monstats",
+      "anchor_score": 1.0
+    },
+    "hcIdx": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "MonSound": {
+      "type": "ref-u32",
+      "offset": 24,
+      "target": "monsounds",
+      "anchor_score": 1.0
+    },
+    "Mod1": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 0.9242424242424242
+    },
+    "Mod2": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 0.9242424242424242
+    },
+    "Mod3": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 0.9696969696969697
+    },
+    "MinGrp": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 0.8939393939393939
+    },
+    "MaxGrp": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.8939393939393939
+    },
+    "EClass": {
+      "type": "u8",
+      "offset": 37,
+      "anchor_score": 0.9848484848484849
+    },
+    "AutoPos": {
+      "type": "u8",
+      "offset": 36,
+      "anchor_score": 0.9848484848484849
+    },
+    "Stacks": {
+      "type": "u8",
+      "offset": 38,
+      "anchor_score": 1.0
+    },
+    "Replaceable": {
+      "type": "u8",
+      "offset": 39,
+      "anchor_score": 1.0
+    },
+    "Utrans": {
+      "type": "u8",
+      "offset": 40,
+      "anchor_score": 0.9393939393939394
+    },
+    "Utrans(N)": {
+      "type": "u8",
+      "offset": 41,
+      "anchor_score": 0.9393939393939394
+    },
+    "Utrans(H)": {
+      "type": "u8",
+      "offset": 42,
+      "anchor_score": 0.9393939393939394
+    },
+    "TC": {
+      "type": "ref-u16",
+      "offset": 44,
+      "target": "treasureclassex",
+      "anchor_score": 1.0
+    },
+    "TC(N)": {
+      "type": "ref-u16",
+      "offset": 46,
+      "target": "treasureclassex",
+      "anchor_score": 1.0
+    },
+    "TC(H)": {
+      "type": "ref-u16",
+      "offset": 48,
+      "target": "treasureclassex",
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

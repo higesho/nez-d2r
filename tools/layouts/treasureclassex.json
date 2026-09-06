@@ -1,0 +1,195 @@
+{
+ "Treasure Class": {
+  "type": "str",
+  "off": 0,
+  "score": 1.0
+ },
+ "group": {
+  "type": "u8",
+  "off": 36,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "level": {
+  "type": "MISS",
+  "score": 0.172,
+  "best": [
+   "u8",
+   38
+  ]
+ },
+ "Picks": {
+  "type": "u8",
+  "off": 32,
+  "score": 0.91,
+  "src": "decoy"
+ },
+ "Unique": {
+  "type": "u16",
+  "off": 42,
+  "score": 0.952,
+  "src": "decoy"
+ },
+ "Set": {
+  "type": "u16",
+  "off": 42,
+  "score": 0.952,
+  "src": "decoy"
+ },
+ "Rare": {
+  "type": "u16",
+  "off": 42,
+  "score": 0.952,
+  "src": "decoy"
+ },
+ "Magic": {
+  "type": "u16",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NoDrop": {
+  "type": "u8",
+  "off": 261,
+  "score": 0.802,
+  "src": "decoy"
+ },
+ "Item1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Prob1": {
+  "type": "MISS",
+  "score": 0.458,
+  "best": [
+   "u8",
+   696
+  ]
+ },
+ "Item2": {
+  "type": "str",
+  "off": 120,
+  "score": 0.9
+ },
+ "Prob2": {
+  "type": "MISS",
+  "score": 0.434,
+  "best": [
+   "u8",
+   700
+  ]
+ },
+ "Item3": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Prob3": {
+  "type": "MISS",
+  "score": 0.404,
+  "best": [
+   "u8",
+   704
+  ]
+ },
+ "Item4": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Prob4": {
+  "type": "MISS",
+  "score": 0.436,
+  "best": [
+   "u8",
+   712
+  ]
+ },
+ "Item5": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Prob5": {
+  "type": "u8",
+  "off": 729,
+  "score": 0.55,
+  "src": "decoy-weak"
+ },
+ "Item6": {
+  "type": "ref-u16",
+  "off": 508,
+  "score": 0.828
+ },
+ "Prob6": {
+  "type": "u8",
+  "off": 716,
+  "score": 0.684,
+  "src": "decoy-weak"
+ },
+ "Item7": {
+  "type": "ref-u32",
+  "off": 572,
+  "score": 0.872
+ },
+ "Prob7": {
+  "type": "u8",
+  "off": 729,
+  "score": 0.798,
+  "src": "decoy"
+ },
+ "Item8": {
+  "type": "str",
+  "off": 504,
+  "score": 0.93
+ },
+ "Prob8": {
+  "type": "u8",
+  "off": 724,
+  "score": 0.932,
+  "src": "decoy"
+ },
+ "Item9": {
+  "type": "str",
+  "off": 568,
+  "score": 0.986
+ },
+ "Prob9": {
+  "type": "u16",
+  "off": 728,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "Item10": {
+  "type": "u8",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Prob10": {
+  "type": "u8",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SumItems": {
+  "type": "u8",
+  "off": 579,
+  "score": 0.8,
+  "src": "decoy"
+ },
+ "TotalProb": {
+  "type": "u8",
+  "off": 18,
+  "score": 0.798,
+  "src": "decoy"
+ },
+ "DropChance": {
+  "type": "ref-u32",
+  "off": 580,
+  "score": 0.816
+ },
+ "Term": {
+  "type": "u8",
+  "off": 18,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

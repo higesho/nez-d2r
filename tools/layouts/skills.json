@@ -1,0 +1,1413 @@
+{
+ "Id": {
+  "type": "u16",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "charclass": {
+  "type": "ref-u16",
+  "off": 11,
+  "score": 1.0
+ },
+ "skilldesc": {
+  "type": "ref-u16",
+  "off": 404,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "srvstfunc": {
+  "type": "u8",
+  "off": 44,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "srvdofunc": {
+  "type": "u8",
+  "off": 46,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prgstack": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "srvprgfunc1": {
+  "type": "u8",
+  "off": 48,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "srvprgfunc2": {
+  "type": "u8",
+  "off": 50,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "srvprgfunc3": {
+  "type": "u8",
+  "off": 52,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "prgcalc1": {
+  "type": "calc",
+  "off": 56,
+  "blobfile": "skillscode.bin"
+ },
+ "prgcalc2": {
+  "type": "calc",
+  "off": 60,
+  "blobfile": "skillscode.bin"
+ },
+ "prgcalc3": {
+  "type": "calc",
+  "off": 64,
+  "blobfile": "skillscode.bin"
+ },
+ "prgdam": {
+  "type": "u8",
+  "off": 68,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "srvmissile": {
+  "type": "ref-u16",
+  "off": 70,
+  "score": 0.9791666666666666,
+  "src": "refvote"
+ },
+ "decquant": {
+  "type": "bit",
+  "off": 4,
+  "score": 0.9971988795518207,
+  "src": "decoy",
+  "bit": 0
+ },
+ "lob": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "srvmissilea": {
+  "type": "ref-u16",
+  "off": 72,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "srvmissileb": {
+  "type": "ref-u16",
+  "off": 74,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "srvmissilec": {
+  "type": "ref-u16",
+  "off": 76,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "srvoverlay": {
+  "type": "ref-u16",
+  "off": 78,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "aurafilter": {
+  "type": "u32",
+  "off": 80,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "aurastate": {
+  "type": "ref-u16",
+  "off": 128,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "auratargetstate": {
+  "type": "ref-u16",
+  "off": 130,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "auralencalc": {
+  "type": "calc",
+  "off": 96,
+  "blobfile": "skillscode.bin"
+ },
+ "aurarangecalc": {
+  "type": "calc",
+  "off": 100,
+  "blobfile": "skillscode.bin"
+ },
+ "aurastat1": {
+  "type": "ref-u16",
+  "off": 84,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "aurastatcalc1": {
+  "type": "calc",
+  "off": 104,
+  "blobfile": "skillscode.bin"
+ },
+ "aurastat2": {
+  "type": "ref-u16",
+  "off": 86,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "aurastatcalc2": {
+  "type": "calc",
+  "off": 108,
+  "blobfile": "skillscode.bin"
+ },
+ "aurastat3": {
+  "type": "ref-u16",
+  "off": 88,
+  "score": 0.9642857142857143,
+  "src": "refvote"
+ },
+ "aurastatcalc3": {
+  "type": "calc",
+  "off": 112,
+  "blobfile": "skillscode.bin"
+ },
+ "aurastat4": {
+  "type": "ref-u16",
+  "off": 90,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "aurastatcalc4": {
+  "type": "calc",
+  "off": 116,
+  "blobfile": "skillscode.bin"
+ },
+ "aurastat5": {
+  "type": "ref-u16",
+  "off": 9,
+  "score": 0.9943977591036415,
+  "dedup": true
+ },
+ "aurastatcalc5": {
+  "type": "calc",
+  "off": 120,
+  "blobfile": "skillscode.bin"
+ },
+ "aurastat6": {
+  "type": "ref-u16",
+  "off": 9,
+  "score": 0.9943977591036415,
+  "dedup": true
+ },
+ "aurastatcalc6": {
+  "type": "calc",
+  "off": 124,
+  "blobfile": "skillscode.bin"
+ },
+ "auraevent1": {
+  "type": "ref-u16",
+  "off": 132,
+  "score": 1.0
+ },
+ "auraeventfunc1": {
+  "type": "u8",
+  "off": 138,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "auraevent2": {
+  "type": "ref-u16",
+  "off": 134,
+  "score": 1.0
+ },
+ "auraeventfunc2": {
+  "type": "u8",
+  "off": 140,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "auraevent3": {
+  "type": "MISS",
+  "score": 0
+ },
+ "auraeventfunc3": {
+  "type": "u8",
+  "off": 142,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "auratgtevent": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "auratgteventfunc": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "passivestate": {
+  "type": "ref-u16",
+  "off": 148,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "passiveitype": {
+  "type": "ref-u16",
+  "off": 150,
+  "score": 1.0
+ },
+ "passivestat1": {
+  "type": "ref-u16",
+  "off": 151,
+  "score": 1.0
+ },
+ "passivecalc1": {
+  "type": "calc",
+  "off": 164,
+  "blobfile": "skillscode.bin"
+ },
+ "passivestat2": {
+  "type": "ref-u16",
+  "off": 154,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "passivecalc2": {
+  "type": "calc",
+  "off": 168,
+  "blobfile": "skillscode.bin"
+ },
+ "passivestat3": {
+  "type": "ref-u16",
+  "off": 156,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "passivecalc3": {
+  "type": "calc",
+  "off": 172,
+  "blobfile": "skillscode.bin"
+ },
+ "passivestat4": {
+  "type": "ref-u16",
+  "off": 158,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "passivecalc4": {
+  "type": "calc",
+  "off": 176,
+  "blobfile": "skillscode.bin"
+ },
+ "passivestat5": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "passivecalc5": {
+  "type": "calc",
+  "off": 180,
+  "blobfile": "skillscode.bin"
+ },
+ "passiveevent": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "passiveeventfunc": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "summon": {
+  "type": "ref-u16",
+  "off": 188,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "pettype": {
+  "type": "ref-u8",
+  "off": 190,
+  "score": 0.988795518207283
+ },
+ "petmax": {
+  "type": "u8",
+  "off": 409,
+  "score": 0.9401709401709402,
+  "src": "decoy"
+ },
+ "summode": {
+  "type": "ref-u8",
+  "off": 191,
+  "score": 1.0
+ },
+ "sumskill1": {
+  "type": "ref-u16",
+  "off": 199,
+  "score": 0.9747899159663865
+ },
+ "sumsk1calc": {
+  "type": "calc",
+  "off": 208,
+  "blobfile": "skillscode.bin"
+ },
+ "sumskill2": {
+  "type": "ref-u16",
+  "off": 212,
+  "score": 0.9915966386554622,
+  "dedup": true
+ },
+ "sumsk2calc": {
+  "type": "calc",
+  "off": 192,
+  "blobfile": "skillscode.bin"
+ },
+ "sumskill3": {
+  "type": "ref-u16",
+  "off": 200,
+  "score": 1.0
+ },
+ "sumsk3calc": {
+  "type": "calc",
+  "off": 212,
+  "blobfile": "skillscode.bin"
+ },
+ "sumskill4": {
+  "type": "ref-u16",
+  "off": 202,
+  "score": 1.0
+ },
+ "sumsk4calc": {
+  "type": "calc",
+  "off": 216,
+  "blobfile": "skillscode.bin"
+ },
+ "sumskill5": {
+  "type": "MISS",
+  "score": 0
+ },
+ "sumsk5calc": {
+  "type": "calc",
+  "off": 220,
+  "blobfile": "skillscode.bin"
+ },
+ "sumumod": {
+  "type": "u8",
+  "off": 228,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "sumoverlay": {
+  "type": "ref-u16",
+  "off": 229,
+  "score": 1.0
+ },
+ "stsuccessonly": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "stsound": {
+  "type": "ref-u16",
+  "off": 252,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "stsoundclass": {
+  "type": "ref-u16",
+  "off": 254,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "stsounddelay": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "weaponsnd": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "dosound": {
+  "type": "ref-u16",
+  "off": 256,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "dosound a": {
+  "type": "ref-u16",
+  "off": 258,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "dosound b": {
+  "type": "ref-u16",
+  "off": 260,
+  "score": 1.0
+ },
+ "tgtoverlay": {
+  "type": "ref-u16",
+  "off": 264,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "tgtsound": {
+  "type": "ref-u16",
+  "off": 266,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "prgoverlay": {
+  "type": "ref-u16",
+  "off": 268,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "prgsound": {
+  "type": "ref-u16",
+  "off": 270,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "castoverlay": {
+  "type": "ref-u16",
+  "off": 262,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "cltoverlaya": {
+  "type": "ref-u16",
+  "off": 272,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "cltoverlayb": {
+  "type": "ref-u16",
+  "off": 274,
+  "score": 1.0
+ },
+ "cltstfunc": {
+  "type": "u8",
+  "off": 242,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cltdofunc": {
+  "type": "u8",
+  "off": 244,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cltprgfunc1": {
+  "type": "u8",
+  "off": 246,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cltprgfunc2": {
+  "type": "u8",
+  "off": 248,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cltprgfunc3": {
+  "type": "u8",
+  "off": 250,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cltmissile": {
+  "type": "ref-u16",
+  "off": 232,
+  "score": 0.9943977591036415
+ },
+ "cltmissilea": {
+  "type": "ref-u16",
+  "off": 234,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "cltmissileb": {
+  "type": "ref-u16",
+  "off": 236,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "cltmissilec": {
+  "type": "ref-u16",
+  "off": 238,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "cltmissiled": {
+  "type": "MISS",
+  "score": 0
+ },
+ "cltcalc1": {
+  "type": "calc",
+  "off": 276,
+  "blobfile": "skillscode.bin"
+ },
+ "cltcalc2": {
+  "type": "calc",
+  "off": 280,
+  "blobfile": "skillscode.bin"
+ },
+ "cltcalc3": {
+  "type": "calc",
+  "off": 284,
+  "blobfile": "skillscode.bin"
+ },
+ "warp": {
+  "type": "bit",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "immediate": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "enhanceable": {
+  "type": "bit",
+  "off": 6,
+  "score": 0.9971988795518207,
+  "src": "decoy",
+  "bit": 1
+ },
+ "attackrank": {
+  "type": "u8",
+  "off": 398,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "noammo": {
+  "type": "bit",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "range": {
+  "type": "ref-u8",
+  "off": 20,
+  "score": 1.0
+ },
+ "weapsel": {
+  "type": "u8",
+  "off": 360,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "itypea1": {
+  "type": "ref-u16",
+  "off": 24,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itypea2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "itypea3": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "etypea1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "etypea2": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "itypeb1": {
+  "type": "ref-u16",
+  "off": 24,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itypeb2": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "itypeb3": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "etypeb1": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "etypeb2": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "anim": {
+  "type": "MISS",
+  "score": 0
+ },
+ "seqtrans": {
+  "type": "MISS",
+  "score": 0
+ },
+ "monanim": {
+  "type": "MISS",
+  "score": 0
+ },
+ "seqnum": {
+  "type": "u8",
+  "off": 19,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "seqinput": {
+  "type": "u8",
+  "off": 22,
+  "score": 0.9971988795518207,
+  "src": "decoy"
+ },
+ "durability": {
+  "type": "bit",
+  "off": 6,
+  "score": 0.9971988795518207,
+  "src": "decoy",
+  "bit": 2
+ },
+ "UseAttackRate": {
+  "type": "bit",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "LineOfSight": {
+  "type": "u8",
+  "off": 399,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "TargetableOnly": {
+  "type": "bit",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "SearchEnemyXY": {
+  "type": "bit",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "SearchEnemyNear": {
+  "type": "bit",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "SearchOpenXY": {
+  "type": "bit",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "SelectProc": {
+  "type": "u8",
+  "off": 21,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "TargetCorpse": {
+  "type": "bit",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "TargetPet": {
+  "type": "bit",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "TargetAlly": {
+  "type": "bit",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "TargetItem": {
+  "type": "bit",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "AttackNoMana": {
+  "type": "bit",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "TgtPlaceCheck": {
+  "type": "bit",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "ItemEffect": {
+  "type": "u8",
+  "off": 362,
+  "score": 0.9747899159663865,
+  "src": "decoy"
+ },
+ "ItemCltEffect": {
+  "type": "u8",
+  "off": 364,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ItemTgtDo": {
+  "type": "u8",
+  "off": 395,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ItemTarget": {
+  "type": "u8",
+  "off": 288,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ItemCheckStart": {
+  "type": "bit",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "ItemCltCheckStart": {
+  "type": "bit",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "ItemCastSound": {
+  "type": "ref-u16",
+  "off": 289,
+  "score": 1.0
+ },
+ "ItemCastOverlay": {
+  "type": "ref-u16",
+  "off": 292,
+  "score": 1.0
+ },
+ "skpoints": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "reqlevel": {
+  "type": "u8",
+  "off": 372,
+  "score": 0.5126050420168067,
+  "src": "decoy-weak"
+ },
+ "maxlvl": {
+  "type": "MISS",
+  "score": 0.42857142857142855,
+  "best": [
+   "u8",
+   394
+  ]
+ },
+ "reqstr": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "reqdex": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "reqint": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "reqvit": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "reqskill1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "reqskill2": {
+  "type": "ref-u8",
+  "off": 563,
+  "score": 0.9299719887955182
+ },
+ "reqskill3": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "restrict": {
+  "type": "u8",
+  "off": 552,
+  "score": 0.9775910364145658,
+  "src": "decoy"
+ },
+ "State1": {
+  "type": "ref-u16",
+  "off": 553,
+  "score": 1.0
+ },
+ "State2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "State3": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "delay": {
+  "type": "u8",
+  "off": 2,
+  "score": 0.9355742296918768,
+  "src": "decoy"
+ },
+ "leftskill": {
+  "type": "bit",
+  "off": 7,
+  "score": 0.9915966386554622,
+  "src": "decoy",
+  "bit": 6
+ },
+ "repeat": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "checkfunc": {
+  "type": "u8",
+  "off": 2,
+  "score": 0.9495798319327731,
+  "src": "decoy"
+ },
+ "nocostinstate": {
+  "type": "u8",
+  "off": 2,
+  "score": 0.9943977591036415,
+  "src": "decoy"
+ },
+ "usemanaondo": {
+  "type": "bit",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "startmana": {
+  "type": "u8",
+  "off": 388,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "minmana": {
+  "type": "u8",
+  "off": 390,
+  "score": 0.969187675070028,
+  "src": "decoy"
+ },
+ "manashift": {
+  "type": "u8",
+  "off": 392,
+  "score": 0.834733893557423,
+  "src": "decoy"
+ },
+ "mana": {
+  "type": "u8",
+  "off": 394,
+  "score": 0.7871148459383753,
+  "src": "decoy"
+ },
+ "lvlmana": {
+  "type": "i8",
+  "off": 397,
+  "score": 0.8207282913165266,
+  "src": "d2r"
+ },
+ "interrupt": {
+  "type": "bit",
+  "off": 7,
+  "score": 0.9971988795518207,
+  "src": "decoy",
+  "bit": 7
+ },
+ "InTown": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "aura": {
+  "type": "bit",
+  "off": 4,
+  "score": 0.9971988795518207,
+  "src": "decoy",
+  "bit": 5
+ },
+ "periodic": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "perdelay": {
+  "type": "u8",
+  "off": 2,
+  "score": 0.9436619718309859,
+  "src": "decoy"
+ },
+ "finishing": {
+  "type": "bit",
+  "off": 5,
+  "score": 0.9915966386554622,
+  "src": "decoy",
+  "bit": 1
+ },
+ "passive": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "progressive": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "general": {
+  "type": "bit",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "scroll": {
+  "type": "bit",
+  "off": 8,
+  "score": 0.9971988795518207,
+  "src": "decoy",
+  "bit": 4
+ },
+ "calc1": {
+  "type": "calc",
+  "off": 312,
+  "blobfile": "skillscode.bin"
+ },
+ "calc2": {
+  "type": "calc",
+  "off": 316,
+  "blobfile": "skillscode.bin"
+ },
+ "calc3": {
+  "type": "calc",
+  "off": 320,
+  "blobfile": "skillscode.bin"
+ },
+ "calc4": {
+  "type": "calc",
+  "off": 324,
+  "blobfile": "skillscode.bin"
+ },
+ "Param1": {
+  "type": "i32",
+  "off": 328,
+  "score": 0.8823529411764706,
+  "src": "decoy"
+ },
+ "Param2": {
+  "type": "i32",
+  "off": 332,
+  "score": 0.8907563025210085,
+  "src": "decoy"
+ },
+ "Param3": {
+  "type": "i32",
+  "off": 336,
+  "score": 0.9327731092436975,
+  "src": "decoy"
+ },
+ "Param4": {
+  "type": "i32",
+  "off": 340,
+  "score": 0.9243697478991597,
+  "src": "decoy"
+ },
+ "Param5": {
+  "type": "i32",
+  "off": 344,
+  "score": 0.9523809523809523,
+  "src": "decoy"
+ },
+ "Param6": {
+  "type": "i32",
+  "off": 348,
+  "score": 0.927170868347339,
+  "src": "decoy"
+ },
+ "Param7": {
+  "type": "i32",
+  "off": 352,
+  "score": 0.9215686274509803,
+  "src": "decoy"
+ },
+ "Param8": {
+  "type": "u8",
+  "off": 356,
+  "score": 0.927170868347339,
+  "src": "decoy"
+ },
+ "InGame": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "ToHit": {
+  "type": "u16",
+  "off": 408,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LevToHit": {
+  "type": "u8",
+  "off": 412,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ToHitCalc": {
+  "type": "calc",
+  "off": 224,
+  "blobfile": "skillscode.bin"
+ },
+ "ResultFlags": {
+  "type": "u16",
+  "off": 302,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HitFlags": {
+  "type": "u8",
+  "off": 304,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HitClass": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Kick": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "HitShift": {
+  "type": "u8",
+  "off": 420,
+  "score": 0.9775910364145658,
+  "src": "decoy"
+ },
+ "SrcDam": {
+  "type": "u8",
+  "off": 421,
+  "score": 0.9831932773109243,
+  "src": "decoy"
+ },
+ "MinDam": {
+  "type": "u8",
+  "off": 424,
+  "score": 0.9775910364145658,
+  "src": "decoy"
+ },
+ "MinLevDam1": {
+  "type": "u8",
+  "off": 432,
+  "score": 0.9719887955182073,
+  "src": "decoy"
+ },
+ "MinLevDam2": {
+  "type": "u8",
+  "off": 436,
+  "score": 0.9551820728291317,
+  "src": "decoy"
+ },
+ "MinLevDam3": {
+  "type": "u8",
+  "off": 440,
+  "score": 0.9439775910364145,
+  "src": "decoy"
+ },
+ "MinLevDam4": {
+  "type": "u8",
+  "off": 444,
+  "score": 0.938375350140056,
+  "src": "decoy"
+ },
+ "MinLevDam5": {
+  "type": "u8",
+  "off": 448,
+  "score": 0.938375350140056,
+  "src": "decoy"
+ },
+ "MaxDam": {
+  "type": "u8",
+  "off": 428,
+  "score": 0.9775910364145658,
+  "src": "decoy"
+ },
+ "MaxLevDam1": {
+  "type": "u8",
+  "off": 452,
+  "score": 0.9719887955182073,
+  "src": "decoy"
+ },
+ "MaxLevDam2": {
+  "type": "u8",
+  "off": 456,
+  "score": 0.9523809523809523,
+  "src": "decoy"
+ },
+ "MaxLevDam3": {
+  "type": "u8",
+  "off": 460,
+  "score": 0.9439775910364145,
+  "src": "decoy"
+ },
+ "MaxLevDam4": {
+  "type": "u8",
+  "off": 448,
+  "score": 0.9411764705882353,
+  "src": "decoy"
+ },
+ "MaxLevDam5": {
+  "type": "u8",
+  "off": 468,
+  "score": 0.938375350140056,
+  "src": "decoy"
+ },
+ "DmgSymPerCalc": {
+  "type": "calc",
+  "off": 296,
+  "blobfile": "skillscode.bin"
+ },
+ "EType": {
+  "type": "MISS",
+  "score": 0
+ },
+ "EMin": {
+  "type": "u8",
+  "off": 480,
+  "score": 0.8991596638655462,
+  "src": "decoy"
+ },
+ "EMinLev1": {
+  "type": "u8",
+  "off": 488,
+  "score": 0.9047619047619048,
+  "src": "decoy"
+ },
+ "EMinLev2": {
+  "type": "u8",
+  "off": 492,
+  "score": 0.865546218487395,
+  "src": "decoy"
+ },
+ "EMinLev3": {
+  "type": "u8",
+  "off": 496,
+  "score": 0.8263305322128851,
+  "src": "decoy"
+ },
+ "EMinLev4": {
+  "type": "u8",
+  "off": 500,
+  "score": 0.8067226890756303,
+  "src": "decoy"
+ },
+ "EMinLev5": {
+  "type": "u8",
+  "off": 504,
+  "score": 0.7983193277310925,
+  "src": "decoy"
+ },
+ "EMax": {
+  "type": "u8",
+  "off": 484,
+  "score": 0.9327731092436975,
+  "src": "decoy"
+ },
+ "EMaxLev1": {
+  "type": "u8",
+  "off": 508,
+  "score": 0.927170868347339,
+  "src": "decoy"
+ },
+ "EMaxLev2": {
+  "type": "u8",
+  "off": 512,
+  "score": 0.865546218487395,
+  "src": "decoy"
+ },
+ "EMaxLev3": {
+  "type": "u8",
+  "off": 516,
+  "score": 0.8291316526610645,
+  "src": "decoy"
+ },
+ "EMaxLev4": {
+  "type": "u8",
+  "off": 520,
+  "score": 0.8123249299719888,
+  "src": "decoy"
+ },
+ "EMaxLev5": {
+  "type": "u8",
+  "off": 524,
+  "score": 0.8095238095238095,
+  "src": "decoy"
+ },
+ "EDmgSymPerCalc": {
+  "type": "calc",
+  "off": 368,
+  "blobfile": "skillscode.bin"
+ },
+ "ELen": {
+  "type": "u8",
+  "off": 532,
+  "score": 0.969187675070028,
+  "src": "decoy"
+ },
+ "ELevLen1": {
+  "type": "u8",
+  "off": 536,
+  "score": 0.9607843137254902,
+  "src": "decoy"
+ },
+ "ELevLen2": {
+  "type": "u8",
+  "off": 536,
+  "score": 0.9551820728291317,
+  "src": "decoy"
+ },
+ "ELevLen3": {
+  "type": "u8",
+  "off": 544,
+  "score": 0.9551820728291317,
+  "src": "decoy"
+ },
+ "ELenSymPerCalc": {
+  "type": "calc",
+  "off": 400,
+  "blobfile": "skillscode.bin"
+ },
+ "aitype": {
+  "type": "u8",
+  "off": 560,
+  "score": 0.9943977591036415,
+  "src": "decoy"
+ },
+ "aibonus": {
+  "type": "i16",
+  "off": 562,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cost mult": {
+  "type": "MISS",
+  "score": 0.45938375350140054,
+  "best": [
+   "u16",
+   389
+  ]
+ },
+ "cost add": {
+  "type": "MISS",
+  "score": 0.4117647058823529,
+  "best": [
+   "u8",
+   2
+  ]
+ }
+}

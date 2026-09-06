@@ -1,0 +1,153 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 736,
+  "record_count": 2801,
+  "fields": {
+    "Treasure Class": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 32
+    },
+    "group": {
+      "type": "u16",
+      "offset": 36,
+      "anchor_score": 0.0
+    },
+    "level": {
+      "type": "u16",
+      "offset": 38,
+      "anchor_score": 0.008547008547008548
+    },
+    "Picks": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.566193853427896
+    },
+    "Unique": {
+      "type": "u16",
+      "offset": 46,
+      "anchor_score": 0.038461538461538464
+    },
+    "Set": {
+      "type": "u16",
+      "offset": 44,
+      "anchor_score": 0.03896103896103896
+    },
+    "Rare": {
+      "type": "u16",
+      "offset": 42,
+      "anchor_score": 0.0
+    },
+    "Magic": {
+      "type": "u16",
+      "offset": 40,
+      "anchor_score": 0.19480519480519481
+    },
+    "NoDrop": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 0.2090032154340836
+    },
+    "Item1": {
+      "type": "ascii",
+      "offset": 56,
+      "length": 64
+    },
+    "Prob1": {
+      "type": "i32",
+      "offset": 696,
+      "anchor_score": 0.016548463356973995
+    },
+    "Item2": {
+      "type": "ascii",
+      "offset": 120,
+      "length": 64
+    },
+    "Prob2": {
+      "type": "i32",
+      "offset": 700,
+      "anchor_score": 0.08674698795180723
+    },
+    "Item3": {
+      "type": "ascii",
+      "offset": 184,
+      "length": 64
+    },
+    "Prob3": {
+      "type": "i32",
+      "offset": 704,
+      "anchor_score": 0.051923076923076926
+    },
+    "Item4": {
+      "type": "ascii",
+      "offset": 248,
+      "length": 64
+    },
+    "Prob4": {
+      "type": "i32",
+      "offset": 708,
+      "anchor_score": 0.07972665148063782
+    },
+    "Item5": {
+      "type": "ascii",
+      "offset": 312,
+      "length": 64
+    },
+    "Prob5": {
+      "type": "i32",
+      "offset": 712,
+      "anchor_score": 0.024793388429752067
+    },
+    "Item6": {
+      "type": "ascii",
+      "offset": 376,
+      "length": 64
+    },
+    "Prob6": {
+      "type": "i32",
+      "offset": 716,
+      "anchor_score": 0.01951219512195122
+    },
+    "Item7": {
+      "type": "ascii",
+      "offset": 440,
+      "length": 64
+    },
+    "Prob7": {
+      "type": "i32",
+      "offset": 720,
+      "anchor_score": 0.1810344827586207
+    },
+    "Item8": {
+      "type": "ascii",
+      "offset": 504,
+      "length": 64
+    },
+    "Prob8": {
+      "type": "i32",
+      "offset": 724,
+      "anchor_score": 0.12727272727272726
+    },
+    "Item9": {
+      "type": "ascii",
+      "offset": 568,
+      "length": 64
+    },
+    "Prob9": {
+      "type": "i32",
+      "offset": 728,
+      "anchor_score": 0.0
+    },
+    "Item10": {
+      "type": "ascii",
+      "offset": 632,
+      "length": 64
+    },
+    "Prob10": {
+      "type": "i32",
+      "offset": 732,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

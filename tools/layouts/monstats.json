@@ -1,0 +1,1520 @@
+{
+ "hcIdx": {
+  "type": "u16",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "BaseId": {
+  "type": "ref-u16",
+  "off": 2,
+  "score": 1.0
+ },
+ "NextInClass": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 1.0
+ },
+ "TransLvl": {
+  "type": "u8",
+  "off": 77,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NameStr": {
+  "type": "ref-u16",
+  "off": 6,
+  "score": 0.9696092619392185,
+  "src": "tblprobe"
+ },
+ "MonStatsEx": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "MonProp": {
+  "type": "ref-u16",
+  "off": 72,
+  "score": 0.98
+ },
+ "MonType": {
+  "type": "ref-u16",
+  "off": 28,
+  "score": 0.984,
+  "src": "refvote"
+ },
+ "AI": {
+  "type": "ref-u16",
+  "off": 29,
+  "score": 0.978
+ },
+ "DescStr": {
+  "type": "ref-u16",
+  "off": 8,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "Code": {
+  "type": "ref-u16",
+  "off": 16,
+  "score": 0.944
+ },
+ "enabled": {
+  "type": "bit",
+  "off": 15,
+  "score": 0.982,
+  "src": "decoy",
+  "bit": 1
+ },
+ "rangedtype": {
+  "type": "bit",
+  "off": 15,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "placespawn": {
+  "type": "bit",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "spawn": {
+  "type": "ref-u16",
+  "off": 31,
+  "score": 0.99
+ },
+ "spawnx": {
+  "type": "i8",
+  "off": 34,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "spawny": {
+  "type": "i8",
+  "off": 35,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "spawnmode": {
+  "type": "ref-u16",
+  "off": 36,
+  "score": 1.0
+ },
+ "minion1": {
+  "type": "ref-u16",
+  "off": 73,
+  "score": 0.892,
+  "dedup": true
+ },
+ "minion2": {
+  "type": "ref-u16",
+  "off": 10,
+  "score": 0.988
+ },
+ "SetBoss": {
+  "type": "bit",
+  "off": 12,
+  "score": 0.996,
+  "src": "decoy",
+  "bit": 4
+ },
+ "BossXfer": {
+  "type": "bit",
+  "off": 12,
+  "score": 0.996,
+  "src": "decoy",
+  "bit": 5
+ },
+ "PartyMin": {
+  "type": "u8",
+  "off": 44,
+  "score": 0.976,
+  "src": "decoy"
+ },
+ "PartyMax": {
+  "type": "u8",
+  "off": 45,
+  "score": 0.976,
+  "src": "decoy"
+ },
+ "MinGrp": {
+  "type": "u8",
+  "off": 47,
+  "score": 0.976,
+  "src": "decoy"
+ },
+ "MaxGrp": {
+  "type": "u8",
+  "off": 48,
+  "score": 0.968,
+  "src": "decoy"
+ },
+ "sparsePopulate": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Velocity": {
+  "type": "MISS",
+  "score": 0.24,
+  "best": [
+   "u8",
+   166
+  ]
+ },
+ "Run": {
+  "type": "MISS",
+  "score": 0.218,
+  "best": [
+   "u8",
+   166
+  ]
+ },
+ "Rarity": {
+  "type": "MISS",
+  "score": 0.422,
+  "best": [
+   "u8",
+   408
+  ]
+ },
+ "Level": {
+  "type": "MISS",
+  "score": 0.466,
+  "best": [
+   "u8",
+   164
+  ]
+ },
+ "Level(N)": {
+  "type": "MISS",
+  "score": 0.282,
+  "best": [
+   "u8",
+   276
+  ]
+ },
+ "Level(H)": {
+  "type": "MISS",
+  "score": 0.3,
+  "best": [
+   "u8",
+   172
+  ]
+ },
+ "MonSound": {
+  "type": "ref-u16",
+  "off": 20,
+  "score": 0.996,
+  "src": "refvote"
+ },
+ "UMonSound": {
+  "type": "ref-u16",
+  "off": 22,
+  "score": 0.996,
+  "src": "refvote"
+ },
+ "threat": {
+  "type": "u8",
+  "off": 78,
+  "score": 0.984,
+  "src": "decoy"
+ },
+ "aidel": {
+  "type": "u8",
+  "off": 79,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "aidel(N)": {
+  "type": "u8",
+  "off": 80,
+  "score": 0.996,
+  "src": "decoy"
+ },
+ "aidel(H)": {
+  "type": "u8",
+  "off": 81,
+  "score": 0.996,
+  "src": "decoy"
+ },
+ "aidist": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "aidist(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "aidist(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "aip1": {
+  "type": "u8",
+  "off": 86,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "aip1(N)": {
+  "type": "u8",
+  "off": 88,
+  "score": 0.98,
+  "src": "decoy"
+ },
+ "aip1(H)": {
+  "type": "u8",
+  "off": 90,
+  "score": 0.976,
+  "src": "decoy"
+ },
+ "aip2": {
+  "type": "u8",
+  "off": 92,
+  "score": 0.972,
+  "src": "decoy"
+ },
+ "aip2(N)": {
+  "type": "u8",
+  "off": 94,
+  "score": 0.96,
+  "src": "decoy"
+ },
+ "aip2(H)": {
+  "type": "u8",
+  "off": 96,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "aip3": {
+  "type": "u16",
+  "off": 98,
+  "score": 0.964,
+  "src": "decoy"
+ },
+ "aip3(N)": {
+  "type": "u16",
+  "off": 100,
+  "score": 0.964,
+  "src": "decoy"
+ },
+ "aip3(H)": {
+  "type": "u8",
+  "off": 102,
+  "score": 0.956,
+  "src": "decoy"
+ },
+ "aip4": {
+  "type": "u8",
+  "off": 104,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "aip4(N)": {
+  "type": "u8",
+  "off": 106,
+  "score": 0.966,
+  "src": "decoy"
+ },
+ "aip4(H)": {
+  "type": "u8",
+  "off": 108,
+  "score": 0.966,
+  "src": "decoy"
+ },
+ "aip5": {
+  "type": "u8",
+  "off": 110,
+  "score": 0.982,
+  "src": "decoy"
+ },
+ "aip5(N)": {
+  "type": "u8",
+  "off": 112,
+  "score": 0.982,
+  "src": "decoy"
+ },
+ "aip5(H)": {
+  "type": "u8",
+  "off": 114,
+  "score": 0.982,
+  "src": "decoy"
+ },
+ "aip6": {
+  "type": "u8",
+  "off": 116,
+  "score": 0.996,
+  "src": "decoy"
+ },
+ "aip6(N)": {
+  "type": "u8",
+  "off": 118,
+  "score": 0.98,
+  "src": "decoy"
+ },
+ "aip6(H)": {
+  "type": "u8",
+  "off": 120,
+  "score": 0.98,
+  "src": "decoy"
+ },
+ "aip7": {
+  "type": "u8",
+  "off": 122,
+  "score": 0.99,
+  "src": "decoy"
+ },
+ "aip7(N)": {
+  "type": "u8",
+  "off": 124,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "aip7(H)": {
+  "type": "u8",
+  "off": 126,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "aip8": {
+  "type": "u16",
+  "off": 128,
+  "score": 0.994,
+  "src": "decoy"
+ },
+ "aip8(N)": {
+  "type": "u8",
+  "off": 128,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "aip8(H)": {
+  "type": "u8",
+  "off": 132,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "MissA1": {
+  "type": "ref-u16",
+  "off": 58,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "MissA2": {
+  "type": "ref-u16",
+  "off": 60,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "MissS1": {
+  "type": "ref-u16",
+  "off": 62,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "MissS2": {
+  "type": "ref-u16",
+  "off": 65,
+  "score": 0.998,
+  "dedup": true
+ },
+ "MissS3": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MissS4": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MissC": {
+  "type": "ref-u16",
+  "off": 70,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "MissSQ": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Align": {
+  "type": "u8",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "isSpawn": {
+  "type": "bit",
+  "off": 12,
+  "score": 0.926,
+  "src": "decoy",
+  "bit": 0
+ },
+ "isMelee": {
+  "type": "bit",
+  "off": 12,
+  "score": 0.998,
+  "src": "decoy",
+  "bit": 1
+ },
+ "npc": {
+  "type": "bit",
+  "off": 13,
+  "score": 0.996,
+  "src": "decoy",
+  "bit": 0
+ },
+ "interact": {
+  "type": "bit",
+  "off": 13,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "inventory": {
+  "type": "bit",
+  "off": 13,
+  "score": 0.956,
+  "src": "decoy",
+  "bit": 1
+ },
+ "inTown": {
+  "type": "bit",
+  "off": 13,
+  "score": 0.998,
+  "src": "decoy",
+  "bit": 2
+ },
+ "lUndead": {
+  "type": "bit",
+  "off": 13,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "hUndead": {
+  "type": "bit",
+  "off": 13,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "demon": {
+  "type": "bit",
+  "off": 13,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "flying": {
+  "type": "bit",
+  "off": 13,
+  "score": 0.998,
+  "src": "decoy",
+  "bit": 6
+ },
+ "opendoors": {
+  "type": "bit",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "boss": {
+  "type": "bit",
+  "off": 12,
+  "score": 0.998,
+  "src": "decoy",
+  "bit": 6
+ },
+ "primeevil": {
+  "type": "bit",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "killable": {
+  "type": "bit",
+  "off": 13,
+  "score": 0.992,
+  "src": "decoy",
+  "bit": 7
+ },
+ "switchai": {
+  "type": "bit",
+  "off": 14,
+  "score": 0.992,
+  "src": "decoy",
+  "bit": 0
+ },
+ "noAura": {
+  "type": "bit",
+  "off": 15,
+  "score": 0.998,
+  "src": "decoy",
+  "bit": 3
+ },
+ "nomultishot": {
+  "type": "bit",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "neverCount": {
+  "type": "bit",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "petIgnore": {
+  "type": "bit",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "deathDmg": {
+  "type": "bit",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "genericSpawn": {
+  "type": "bit",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "zoo": {
+  "type": "bit",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "SendSkills": {
+  "type": "u8",
+  "off": 364,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Skill1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Sk1mode": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Sk1lvl": {
+  "type": "u8",
+  "off": 408,
+  "score": 0.94,
+  "src": "decoy"
+ },
+ "Skill2": {
+  "type": "ref-u32",
+  "off": 394,
+  "score": 0.884
+ },
+ "Sk2mode": {
+  "type": "ref-u16",
+  "off": 395,
+  "score": 0.868,
+  "dedup": true
+ },
+ "Sk2lvl": {
+  "type": "u8",
+  "off": 409,
+  "score": 0.96,
+  "src": "decoy"
+ },
+ "Skill3": {
+  "type": "ref-u16",
+  "off": 396,
+  "score": 0.93
+ },
+ "Sk3mode": {
+  "type": "ref-u8",
+  "off": 397,
+  "score": 0.902,
+  "dedup": true
+ },
+ "Sk3lvl": {
+  "type": "u8",
+  "off": 410,
+  "score": 0.984,
+  "src": "decoy"
+ },
+ "Skill4": {
+  "type": "ref-u8",
+  "off": 295,
+  "score": 0.926
+ },
+ "Sk4mode": {
+  "type": "ref-u8",
+  "off": 297,
+  "score": 0.926,
+  "dedup": true
+ },
+ "Sk4lvl": {
+  "type": "u8",
+  "off": 411,
+  "score": 0.99,
+  "src": "decoy"
+ },
+ "Skill5": {
+  "type": "ref-u16",
+  "off": 380,
+  "score": 0.964
+ },
+ "Sk5mode": {
+  "type": "ref-u8",
+  "off": 390,
+  "score": 0.964,
+  "dedup": true
+ },
+ "Sk5lvl": {
+  "type": "u8",
+  "off": 412,
+  "score": 0.976,
+  "src": "decoy"
+ },
+ "Skill6": {
+  "type": "ref-u8",
+  "off": 390,
+  "score": 0.996,
+  "dedup": true
+ },
+ "Sk6mode": {
+  "type": "ref-u8",
+  "off": 390,
+  "score": 0.996,
+  "dedup": true
+ },
+ "Sk6lvl": {
+  "type": "u8",
+  "off": 413,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "Skill7": {
+  "type": "ref-u8",
+  "off": 390,
+  "score": 1.0,
+  "dedup": true
+ },
+ "Sk7mode": {
+  "type": "ref-u8",
+  "off": 390,
+  "score": 1.0,
+  "dedup": true
+ },
+ "Sk7lvl": {
+  "type": "u8",
+  "off": 414,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Skill8": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Sk8mode": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Sk8lvl": {
+  "type": "u8",
+  "off": 415,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Drain": {
+  "type": "u8",
+  "off": 160,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "Drain(N)": {
+  "type": "u8",
+  "off": 161,
+  "score": 0.968,
+  "src": "decoy"
+ },
+ "Drain(H)": {
+  "type": "u8",
+  "off": 162,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "coldeffect": {
+  "type": "i8",
+  "off": 360,
+  "score": 0.888,
+  "src": "decoy"
+ },
+ "coldeffect(N)": {
+  "type": "i8",
+  "off": 361,
+  "score": 0.906,
+  "src": "decoy"
+ },
+ "coldeffect(H)": {
+  "type": "i8",
+  "off": 362,
+  "score": 0.916,
+  "src": "decoy"
+ },
+ "ResDm": {
+  "type": "u8",
+  "off": 324,
+  "score": 0.954,
+  "src": "decoy"
+ },
+ "ResMa": {
+  "type": "u8",
+  "off": 330,
+  "score": 0.96,
+  "src": "decoy"
+ },
+ "ResFi": {
+  "type": "i16",
+  "off": 336,
+  "score": 0.948,
+  "src": "decoy"
+ },
+ "ResLi": {
+  "type": "u8",
+  "off": 342,
+  "score": 0.938,
+  "src": "decoy"
+ },
+ "ResCo": {
+  "type": "u8",
+  "off": 348,
+  "score": 0.924,
+  "src": "decoy"
+ },
+ "ResPo": {
+  "type": "i16",
+  "off": 354,
+  "score": 0.922,
+  "src": "decoy"
+ },
+ "ResDm(N)": {
+  "type": "u8",
+  "off": 326,
+  "score": 0.934,
+  "src": "decoy"
+ },
+ "ResMa(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.936,
+  "src": "decoy"
+ },
+ "ResFi(N)": {
+  "type": "i16",
+  "off": 338,
+  "score": 0.876,
+  "src": "decoy"
+ },
+ "ResLi(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.892,
+  "src": "decoy"
+ },
+ "ResCo(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.858,
+  "src": "decoy"
+ },
+ "ResPo(N)": {
+  "type": "i16",
+  "off": 356,
+  "score": 0.85,
+  "src": "decoy"
+ },
+ "ResDm(H)": {
+  "type": "u8",
+  "off": 328,
+  "score": 0.93,
+  "src": "decoy"
+ },
+ "ResMa(H)": {
+  "type": "u8",
+  "off": 330,
+  "score": 0.876,
+  "src": "decoy"
+ },
+ "ResFi(H)": {
+  "type": "i16",
+  "off": 340,
+  "score": 0.894,
+  "src": "decoy"
+ },
+ "ResLi(H)": {
+  "type": "u8",
+  "off": 346,
+  "score": 0.878,
+  "src": "decoy"
+ },
+ "ResCo(H)": {
+  "type": "u16",
+  "off": 352,
+  "score": 0.794,
+  "src": "decoy"
+ },
+ "ResPo(H)": {
+  "type": "i16",
+  "off": 358,
+  "score": 0.852,
+  "src": "decoy"
+ },
+ "DamageRegen": {
+  "type": "u8",
+  "off": 416,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SkillDamage": {
+  "type": "ref-u16",
+  "off": 167,
+  "score": 1.0
+ },
+ "noRatio": {
+  "type": "bit",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "NoShldBlock": {
+  "type": "bit",
+  "off": 15,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "ToBlock": {
+  "type": "u8",
+  "off": 163,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "ToBlock(N)": {
+  "type": "u8",
+  "off": 164,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "ToBlock(H)": {
+  "type": "u8",
+  "off": 165,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "Crit": {
+  "type": "u8",
+  "off": 166,
+  "score": 0.966,
+  "src": "decoy"
+ },
+ "minHP": {
+  "type": "u16",
+  "off": 176,
+  "score": 0.938,
+  "src": "decoy"
+ },
+ "maxHP": {
+  "type": "u16",
+  "off": 182,
+  "score": 0.942,
+  "src": "decoy"
+ },
+ "AC": {
+  "type": "u8",
+  "off": 188,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "Exp": {
+  "type": "MISS",
+  "score": 0.322,
+  "best": [
+   "u8",
+   264
+  ]
+ },
+ "A1MinD": {
+  "type": "u16",
+  "off": 218,
+  "score": 0.96,
+  "src": "decoy"
+ },
+ "A1MaxD": {
+  "type": "u16",
+  "off": 224,
+  "score": 0.958,
+  "src": "decoy"
+ },
+ "A1TH": {
+  "type": "u16",
+  "off": 194,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "A2MinD": {
+  "type": "u8",
+  "off": 230,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "A2MaxD": {
+  "type": "u16",
+  "off": 236,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "A2TH": {
+  "type": "u8",
+  "off": 200,
+  "score": 0.984,
+  "src": "decoy"
+ },
+ "S1MinD": {
+  "type": "u8",
+  "off": 242,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "S1MaxD": {
+  "type": "u8",
+  "off": 248,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "S1TH": {
+  "type": "u8",
+  "off": 206,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MinHP(N)": {
+  "type": "u16",
+  "off": 178,
+  "score": 0.922,
+  "src": "decoy"
+ },
+ "MaxHP(N)": {
+  "type": "u16",
+  "off": 184,
+  "score": 0.942,
+  "src": "decoy"
+ },
+ "AC(N)": {
+  "type": "u8",
+  "off": 190,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "Exp(N)": {
+  "type": "MISS",
+  "score": 0.326,
+  "best": [
+   "u8",
+   280
+  ]
+ },
+ "A1MinD(N)": {
+  "type": "u8",
+  "off": 220,
+  "score": 0.936,
+  "src": "decoy"
+ },
+ "A1MaxD(N)": {
+  "type": "u8",
+  "off": 226,
+  "score": 0.936,
+  "src": "decoy"
+ },
+ "A1TH(N)": {
+  "type": "u16",
+  "off": 196,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "A2MinD(N)": {
+  "type": "u8",
+  "off": 232,
+  "score": 0.968,
+  "src": "decoy"
+ },
+ "A2MaxD(N)": {
+  "type": "u8",
+  "off": 238,
+  "score": 0.958,
+  "src": "decoy"
+ },
+ "A2TH(N)": {
+  "type": "u16",
+  "off": 202,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "S1MinD(N)": {
+  "type": "u8",
+  "off": 244,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "S1MaxD(N)": {
+  "type": "u8",
+  "off": 250,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "S1TH(N)": {
+  "type": "u8",
+  "off": 208,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MinHP(H)": {
+  "type": "u16",
+  "off": 180,
+  "score": 0.914,
+  "src": "decoy"
+ },
+ "MaxHP(H)": {
+  "type": "u16",
+  "off": 186,
+  "score": 0.934,
+  "src": "decoy"
+ },
+ "AC(H)": {
+  "type": "u16",
+  "off": 192,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "Exp(H)": {
+  "type": "MISS",
+  "score": 0.326,
+  "best": [
+   "u8",
+   280
+  ]
+ },
+ "A1MinD(H)": {
+  "type": "u8",
+  "off": 222,
+  "score": 0.936,
+  "src": "decoy"
+ },
+ "A1MaxD(H)": {
+  "type": "u8",
+  "off": 228,
+  "score": 0.936,
+  "src": "decoy"
+ },
+ "A1TH(H)": {
+  "type": "u16",
+  "off": 198,
+  "score": 0.97,
+  "src": "decoy"
+ },
+ "A2MinD(H)": {
+  "type": "u8",
+  "off": 232,
+  "score": 0.968,
+  "src": "decoy"
+ },
+ "A2MaxD(H)": {
+  "type": "u8",
+  "off": 240,
+  "score": 0.958,
+  "src": "decoy"
+ },
+ "A2TH(H)": {
+  "type": "u16",
+  "off": 204,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "S1MinD(H)": {
+  "type": "u8",
+  "off": 244,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "S1MaxD(H)": {
+  "type": "u8",
+  "off": 250,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "S1TH(H)": {
+  "type": "u8",
+  "off": 208,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El1Mode": {
+  "type": "MISS",
+  "score": 0
+ },
+ "El1Type": {
+  "type": "MISS",
+  "score": 0
+ },
+ "El1Pct": {
+  "type": "u8",
+  "off": 248,
+  "score": 0.77,
+  "src": "decoy"
+ },
+ "El1MinD": {
+  "type": "u8",
+  "off": 248,
+  "score": 0.776,
+  "src": "decoy"
+ },
+ "El1MaxD": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.768,
+  "src": "decoy"
+ },
+ "El1Dur": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.896,
+  "src": "decoy"
+ },
+ "El1Pct(N)": {
+  "type": "u8",
+  "off": 260,
+  "score": 0.722,
+  "src": "decoy-weak"
+ },
+ "El1MinD(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.674,
+  "src": "decoy-weak"
+ },
+ "El1MaxD(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.674,
+  "src": "decoy-weak"
+ },
+ "El1Dur(N)": {
+  "type": "u16",
+  "off": 308,
+  "score": 0.884,
+  "src": "decoy"
+ },
+ "El1Pct(H)": {
+  "type": "u8",
+  "off": 262,
+  "score": 0.702,
+  "src": "decoy-weak"
+ },
+ "El1MinD(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.674,
+  "src": "decoy-weak"
+ },
+ "El1MaxD(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.674,
+  "src": "decoy-weak"
+ },
+ "El1Dur(H)": {
+  "type": "u16",
+  "off": 310,
+  "score": 0.878,
+  "src": "decoy"
+ },
+ "El2Mode": {
+  "type": "ref-u16",
+  "off": 69,
+  "score": 0.982
+ },
+ "El2Type": {
+  "type": "ref-u16",
+  "off": 18,
+  "score": 0.974,
+  "dedup": true
+ },
+ "El2Pct": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.988,
+  "src": "decoy"
+ },
+ "El2MinD": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.992,
+  "src": "decoy"
+ },
+ "El2MaxD": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.992,
+  "src": "decoy"
+ },
+ "El2Dur": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El2Pct(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "El2MinD(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "El2MaxD(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "El2Dur(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.994,
+  "src": "decoy"
+ },
+ "El2Pct(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "El2MinD(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "El2MaxD(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "El2Dur(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 0.994,
+  "src": "decoy"
+ },
+ "El3Mode": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3Type": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3Pct": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3MinD": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3MaxD": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3Dur": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3Pct(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3MinD(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3MaxD(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3Dur(N)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3Pct(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3MinD(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3MaxD(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "El3Dur(H)": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "TreasureClass1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass3": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass4": {
+  "type": "ref-u16",
+  "off": 140,
+  "score": 1.0
+ },
+ "TreasureClass1(N)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass2(N)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass3(N)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass4(N)": {
+  "type": "ref-u16",
+  "off": 148,
+  "score": 1.0,
+  "dedup": true
+ },
+ "TreasureClass1(H)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass2(H)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass3(H)": {
+  "type": "MISS",
+  "score": 0
+ },
+ "TreasureClass4(H)": {
+  "type": "ref-u16",
+  "off": 148,
+  "score": 1.0,
+  "dedup": true
+ },
+ "TCQuestId": {
+  "type": "u8",
+  "off": 158,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "TCQuestCP": {
+  "type": "u8",
+  "off": 159,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "SplEndDeath": {
+  "type": "u8",
+  "off": 420,
+  "score": 0.99,
+  "src": "decoy"
+ },
+ "SplGetModeChart": {
+  "type": "u8",
+  "off": 421,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SplEndGeneric": {
+  "type": "u8",
+  "off": 422,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SplClientEnd": {
+  "type": "u8",
+  "off": 423,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

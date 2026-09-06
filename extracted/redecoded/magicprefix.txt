@@ -1,0 +1,955 @@
+Name	version	spawnable	rare	level	maxlevel	levelreq	classspecific	class	classlevelreq	frequency	group	mod1code	mod1param	mod1min	mod1max	mod2code	mod2param	mod2min	mod2max	mod3code	mod3param	mod3min	mod3max	transform	transformcolor	itype1	itype2	itype3	itype4	itype5	itype6	itype7	etype1	etype2	etype3	etype4	etype5	divide	multiply	add
+	0									0																												0	0	0
+Sturdy	0	1	1	5		3				1	101	ac%		20	30											armo												0	0	0
+Strong	0	1	1	20		15				1	101	ac%		31	40											armo												0	0	0
+Glorious	0	1	1	45		30				1	101	ac%		41	50											armo												0	0	0
+Blessed	0	1	1	88		70				1	101	ac%		51	65											armo												0	0	0
+Saintly	0	1	1	99		95				1	101	ac%		66	80									1	dgld	armo												0	0	0
+Holy	0	1	1	115		105				1	101	ac%		81	100									1	dgld	armo												0	0	0
+Devious	0	1	1	7		5				1	103	red-mag		1	1									1	dblu	shld	nez_type147											0	0	0
+Fortified	0	1	1	14		10				1	103	red-mag		2	2									1	dblu	shld	nez_type147											0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Jagged	0	1	1	5		3				1	106	dmg%		10	20											weap												0	0	0
+Deadly	0	1	1	20		15				1	106	dmg%		21	30											weap												0	0	0
+Vicious	0	1	1	45		30				1	106	dmg%		31	40											weap												0	0	0
+Brutal	0	1	1	88		70				1	106	dmg%		41	50											weap												0	0	0
+Massive	0	1	1	99		95				1	106	dmg%		51	65									1	dgld	weap												0	0	0
+Savage	0	1	1	115		105				1	106	dmg%		66	80									1	dgld	weap							staf	wand				0	0	0
+Merciless	0	1	1	150		112				1	106	dmg%		81	100									1	dgld	weap							staf	wand				0	0	0
+Vulpine	0	1	1	43		38				1	107	dmg-to-mana		10	10									1	cblu	shld	amul	nez_type147										0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Tireless	0	1	1	14		10				1	109	regen-stam		50	50											boot												0	0	0
+Rugged	0	1	1	14		10				1	110	stam		5	10											boot	glov	belt	ring	amul								0	0	0
+Bronze	0	1	1	1		1				1	111	att		10	20											weap	ring	glov	amul	nez_type147								0	0	0
+Iron	0	1	1	15		12				1	111	att		21	40											weap	ring	nez_type147										0	0	0
+Steel	0	1	1	40		25				1	111	att		41	60											weap	ring	nez_type147										0	0	0
+Silver	0	1	1	80		50				1	111	att		61	80											weap	ring	nez_type147										0	0	0
+	0									0																												0	0	0
+Gold	0	1	1	90		60				1	111	att		81	100									1	lgld	weap	nez_type147											0	0	0
+Platinum	0	1	1	105		80				1	111	att		101	120									1	lgld	weap	ring	nez_type147										0	0	0
+Meteoric	0	1	1	135		105				1	111	att		121	150									1	lgld	weap	ring	nez_type147					staf	wand				0	0	0
+Sharp	0	1	1	5		3				1	112	att		10	20	dmg%		10	20							weap												0	0	0
+Fine	0	1	1	40		20				1	112	att		21	40	dmg%		21	30							weap												0	0	0
+Warrior's	0	1	1	60		45				1	112	att		41	60	dmg%		31	40							weap												0	0	0
+Soldier's	0	1	1	95		70				1	112	att		61	80	dmg%		41	50							weap												0	0	0
+Knight's	0	1	1	115		85				1	112	att		81	100	dmg%		51	65					1	dgld	weap												0	0	0
+Lord's	0	1	1	140		100				1	112	att		101	120	dmg%		66	80					1	dgld	weap							staf	wand				0	0	0
+King's	0	1	1	170		125				1	112	att		121	150	dmg%		81	100					1	dgld	weap							staf	wand				0	0	0
+Howling	0	1	1	99		99				1	113	howl		128	128									1	oran	weap							miss					0	0	0
+Fortuitous	0	1	1	5		3				1	114	mag%		10	15											ring	amul	nez_type147										0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Glimmering	0	1	1	1		1				4	116	light		1	1											armo	wand	staf	ring	amul	nez_type147	nez_type169						0	0	0
+Glowing	0	1	1	6		4				3	116	light		2	2									1	lyel	armo	wand	staf	ring	amul	nez_type147	nez_type169						0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Lizard's	0	1	1	3		2				8	118	mana		1	5											armo	ring	amul	rod	nez_type147			boot	glov				0	0	0
+	0									0																												0	0	0
+Snake's	0	1	1	6		4				6	118	mana		5	10											shld	rod	belt	ring	amul	nez_type147							0	0	0
+Serpent's	0	1	1	14		10				6	118	mana		11	20											shld	rod	belt	ring	amul	nez_type147							0	0	0
+Serpent's	0	1	1	37		27				6	118	mana		11	20											tors	helm	boot	glov	mele	nez_type147		h2h	rod				0	0	0
+Drake's	0	1	1	20		15				4	118	mana		21	30									1	cblu	rod	ring	amul	belt	nez_type147								0	0	0
+Dragon's	0	1	1	24		18				4	118	mana		31	40									1	cblu	rod	ring	amul	nez_type147									0	0	0
+Dragon's	0	1	1	52		39				4	118	mana		31	40									1	cblu	tors	helm	boot	glov	nez_type147								0	0	0
+Wyrm's	0	1	1	30		22				2	118	mana		41	60									1	cblu	rod	ring	amul	nez_type147									0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Prismatic	0	1	1	27		20				1	120	res-all		15	25									1	lpur	amul	nez_type147											0	0	0
+Prismatic	0	1	1	62		46				1	120	res-all		15	15									1	lpur	ring	nez_type147											0	0	0
+Azure	0	1	1	5		3				5	121	res-cold		5	10											armo	rod	miss	ring	amul	nez_type120	nez_type147						0	0	0
+Lapis	0	1	1	12		9				4	121	res-cold		11	20											armo	ring	amul	rod	nez_type120	nez_type147							0	0	0
+Lapis	0	1	1	35		26				4	121	res-cold		11	20											weap	glov	nez_type120	nez_type147	nez_type169			rod					0	0	0
+Cobalt	0	1	1	18		13				2	121	res-cold		21	30											armo	ring	amul	rod	nez_type120	nez_type147		glov					0	0	0
+Cobalt	0	1	1	55		41				2	121	res-cold		21	30											weap	glov	nez_type120	nez_type147				rod					0	0	0
+	0									0																												0	0	0
+Sapphire	0	1	1	25		18				1	121	res-cold		31	50									1	lblu	rod	boot	ring	amul	miss	nez_type120	nez_type147	scep					0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Crimson	0	1	1	5		3				5	122	res-fire		5	10											armo	rod	miss	ring	amul	nez_type117	nez_type117						0	0	0
+Burgundy	0	1	1	12		9				4	122	res-fire		11	20											armo	rod	ring	amul	amul	nez_type117	nez_type147						0	0	0
+Burgundy	0	1	1	35		26				4	122	res-fire		11	20											weap	nez_type117	nez_type147	nez_type169				rod					0	0	0
+Garnet	0	1	1	18		13				2	122	res-fire		21	30											armo	rod	ring	amul	nez_type117	nez_type147		glov					0	0	0
+Garnet	0	1	1	55		41				2	122	res-fire		21	30											weap	glov	nez_type117	nez_type147				rod					0	0	0
+	0									0																												0	0	0
+Ruby	0	1	1	25		18				1	122	res-fire		31	50									1	lred	wand	staf	boot	ring	amul	nez_type117	nez_type147						0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Ocher	0	1	1	5		3				5	123	res-ltng		5	10											armo	rod	ring	amul	miss	nez_type118	nez_type147						0	0	0
+Tangerine	0	1	1	12		9				4	123	res-ltng		11	20											armo	ring	amul	rod	nez_type118	nez_type147							0	0	0
+Tangerine	0	1	1	35		26				4	123	res-ltng		11	20											weap	nez_type118	nez_type147	nez_type169				rod					0	0	0
+Coral	0	1	1	18		13				2	123	res-ltng		21	30											armo	ring	amul	rod	nez_type118	nez_type147		glov					0	0	0
+Coral	0	1	1	55		41				2	123	res-ltng		21	30											weap	glov	nez_type118	nez_type147				rod					0	0	0
+	0									0																												0	0	0
+Amber	0	1	1	25		18				1	123	res-ltng		31	50									1	lyel	armo	ring	amul	staf	wand	nez_type118	nez_type147	shld	glov				0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Beryl	0	1	1	5		3				5	124	res-pois		5	10											armo	ring	amul	scep	staf	miss	nez_type119						0	0	0
+Jade	0	1	1	12		9				4	124	res-pois		11	20											armo	ring	amul	scep	staf	nez_type119	nez_type147						0	0	0
+Jade	0	1	1	35		26				4	124	res-pois		11	20											weap	ring	nez_type119	nez_type147	nez_type169			staf	scep				0	0	0
+Viridian	0	1	1	18		13				2	124	res-pois		21	30											tors	helm	shld	scep	staf	ring	amul						0	0	0
+Viridian	0	1	1	55		41				2	124	res-pois		21	30											weap	boot	glov	belt	nez_type119	nez_type147		staf	scep				0	0	0
+	0									0																												0	0	0
+Emerald	0	1	1	25		18				1	124	res-pois		31	50									1	lgrn	scep	ring	amul	nez_type119	nez_type147								0	0	0
+	0									0																												0	0	0
+Fletcher's	0	1	1	30		22				1	125	ama		1	1											miss	amul											0	0	0
+Archer's	0	1	1	40		30				1	125	ama		2	2									1	cgrn	miss												0	0	0
+Archer's	0	1	1	90		67				1	125	ama		2	2									1	cgrn	amul												0	0	0
+Monk's	0	1	1	30		22				1	126	pal		1	1											scep	amul											0	0	0
+Priest's	0	1	1	40		30				1	126	pal		2	2									1	cgrn	scep												0	0	0
+Priest's	0	1	1	90		67				1	126	pal		2	2									1	cgrn	amul												0	0	0
+Summoner's	0	1	1	30		22				1	127	nec		1	1											wand	amul											0	0	0
+Necromancer's	0	1	1	40		30				1	127	nec		2	2									1	cgrn	wand												0	0	0
+Necromancer's	0	1	1	90		67				1	127	nec		2	2									1	cgrn	amul												0	0	0
+Angel's	0	1	1	30		22				1	128	sor		1	1											staf	amul											0	0	0
+Arch-Angel's	0	1	1	40		30				1	128	sor		2	2									1	cgrn	staf												0	0	0
+Arch-Angel's	0	1	1	90		67				1	128	sor		2	2									1	cgrn	amul												0	0	0
+Slayer's	0	1	1	30		22				1	129	bar		1	1											mele	amul						rod	h2h				0	0	0
+Berserker's	0	1	1	40		30				1	129	bar		2	2									1	cgrn	mele							rod	h2h				0	0	0
+Berserker's	0	1	1	90		67				1	129	bar		2	2									1	cgrn	amul												0	0	0
+	0									0																												0	0	0
+	0									0																												0	0	0
+Triumphant	0	1	1	3		2				1	132	mana-kill		1	1											mele	ring	nez_type147										0	0	0
+Stout	100	1	1	1		1				4	101	ac		3	5											lcha												0	0	0
+Stout	100	1	1	7		5				4	101	ac		6	9											lcha												0	0	0
+Stout	100	1	1	12		9				4	101	ac		10	12											lcha												0	0	0
+Burly	100	1	1	17		12				4	101	ac		13	15											lcha												0	0	0
+Burly	100	1	1	22		16				4	101	ac		16	22											lcha												0	0	0
+Burly	100	1	1	27		20				4	101	ac		23	30											lcha												0	0	0
+Stalwart	100	1	1	32		24				4	101	ac		33	40											lcha												0	0	0
+Stalwart	100	1	1	37		29				4	101	ac		44	50											lcha												0	0	0
+Stalwart	100	1	1	42		34				4	101	ac		60	100											lcha												0	0	0
+Stout	100	1	1	1		1				4	101	ac		2	3											mcha												0	0	0
+Stout	100	1	1	14		10				4	101	ac		4	6											mcha												0	0	0
+Stout	100	1	1	20		15				4	101	ac		8	12											mcha												0	0	0
+Burly	100	1	1	26		19				4	101	ac		13	18											mcha												0	0	0
+Burly	100	1	1	32		24				4	101	ac		20	30											mcha												0	0	0
+Stalwart	100	1	1	38		30				4	101	ac		30	40											mcha												0	0	0
+Stalwart	100	1	1	45		37				4	101	ac		45	60											mcha												0	0	0
+Stout	100	1	1	1		1				4	101	ac		1	1											scha												0	0	0
+Stout	100	1	1	21		15				4	101	ac		4	8											scha												0	0	0
+Burly	100	1	1	36		28				4	101	ac		15	20											scha												0	0	0
+Stalwart	100	1	1	48		40				4	101	ac		20	30											scha												0	0	0
+Blanched	100	1	1	1		1				4	101	ac		5	8									1	whit	jewl												0	0	0
+Eburin	100	1	1	16		12				4	101	ac		9	20									1	whit	jewl												0	0	0
+Bone	100	1	1	32		24				4	101	ac		21	40									1	whit	jewl												0	0	0
+Ivory	100	1	1	64		56				4	101	ac		41	64									1	whit	jewl												0	0	0
+Sturdy	1	1	1	1		1				9	101	ac%		10	20											armo												0	0	0
+Sturdy	1	1	1	4		3				9	101	ac%		21	30											armo												0	0	0
+Strong	1	1	1	9		6				8	101	ac%		31	40											armo												0	0	0
+Glorious	1	1	1	19		14				8	101	ac%		41	50											armo												0	0	0
+Blessed	1	1	1	25		18				7	101	ac%		51	65											armo												0	0	0
+Saintly	1	1	1	31		23				7	101	ac%		66	80									1	dgld	armo												0	0	0
+Holy	1	1	1	36		27				6	101	ac%		81	100									1	dgld	armo												0	0	0
+Godly	100	1	1	45		38				3	101	ac%		101	200									1	dgld	armo												0	0	0
+Devious	1	1	1	7		5				5	102	red-mag		1	1											shld	circ	orb	wand	staf	nez_type147	nez_type169						0	0	0
+Blank	1	1	1	14		10				4	102	red-mag		2	2											shld	circ	orb	wand	staf	nez_type147	nez_type169						0	0	0
+Null	100	1	1	21		16				4	102	red-mag		3	5									1	dblu	shld	circ	nez_type147	nez_type169									0	0	0
+Antimagic	100	1	1	28		21				4	102	red-mag		6	10									1	dblu	shld	circ	nez_type147	nez_type169									0	0	0
+Red	100	1	1	4		3				4	103	dmg-min		1	2									1	dred	lcha	nez_type147											0	0	0
+Red	100	1	1	16		12				4	103	dmg-min		3	3									1	dred	lcha	nez_type147											0	0	0
+Sanguinary	100	1	1	28		21				4	103	dmg-min		4	4									1	dred	lcha	nez_type147											0	0	0
+Sanguinary	100	1	1	40		32				4	103	dmg-min		5	6									1	dred	lcha	nez_type147											0	0	0
+Bloody	100	1	1	52		46				4	103	dmg-min		7	8									1	dred	lcha	nez_type147											0	0	0
+Red	100	1	1	11		8				4	103	dmg-min		1	2									1	dred	mcha	nez_type147											0	0	0
+Sanguinary	100	1	1	33		25				4	103	dmg-min		3	3									1	dred	mcha	nez_type147											0	0	0
+Bloody	100	1	1	55		47				4	103	dmg-min		4	4									1	dred	mcha	nez_type147											0	0	0
+Red	100	1	1	24		16				4	103	dmg-min		1	1									1	dred	scha	nez_type147											0	0	0
+Sanguinary	100	1	1	41		33				4	103	dmg-min		2	2									1	dred	scha	nez_type147											0	0	0
+Bloody	100	1	1	58		50				4	103	dmg-min		3	3									1	dred	scha	nez_type147											0	0	0
+Scarlet	100	1	1	8		6				4	103	dmg-min		1	4									1	dred	jewl	nez_type147											0	0	0
+Crimson	100	1	1	38		30				4	103	dmg-min		5	8									1	dred	jewl	nez_type147											0	0	0
+Jagged	100	1	1	3		2				4	104	dmg-max		1	2									1	blac	lcha	nez_type147											0	0	0
+Jagged	100	1	1	10		7				4	104	dmg-max		3	4									1	blac	lcha	nez_type147											0	0	0
+Jagged	100	1	1	17		12				4	104	dmg-max		5	6									1	blac	lcha	nez_type147											0	0	0
+Forked	100	1	1	25		18				4	104	dmg-max		7	8									1	blac	lcha	nez_type147											0	0	0
+Forked	100	1	1	32		24				4	104	dmg-max		9	10									1	blac	lcha	nez_type147											0	0	0
+Serrated	100	1	1	39		31				4	104	dmg-max		11	12									1	blac	lcha	nez_type147											0	0	0
+Serrated	100	1	1	47		39				4	104	dmg-max		13	14									1	blac	lcha	nez_type147											0	0	0
+Jagged	100	1	1	10		7				4	104	dmg-max		1	1									1	blac	mcha	nez_type147											0	0	0
+Jagged	100	1	1	20		15				4	104	dmg-max		2	2									1	blac	mcha	nez_type147											0	0	0
+Forked	100	1	1	30		22				4	104	dmg-max		3	3									1	blac	mcha	nez_type147											0	0	0
+Forked	100	1	1	40		32				4	104	dmg-max		4	5									1	blac	mcha	nez_type147											0	0	0
+Serrated	100	1	1	50		42				4	104	dmg-max		6	7									1	blac	mcha	nez_type147											0	0	0
+Jagged	100	1	1	23		17				4	104	dmg-max		1	1									1	blac	scha	nez_type147											0	0	0
+Forked	100	1	1	38		30				4	104	dmg-max		2	2									1	blac	scha	nez_type147											0	0	0
+Serrated	100	1	1	53		45				4	104	dmg-max		3	3									1	blac	scha	nez_type147											0	0	0
+Carbuncle	100	1	1	12		9				4	104	dmg-max		1	5									1	dred	jewl	nez_type147											0	0	0
+Carmine	100	1	1	35		27				4	104	dmg-max		6	9									1	dred	jewl	nez_type147											0	0	0
+Vermillion	100	1	1	58		50				4	104	dmg-max		11	15									1	dred	jewl	nez_type147											0	0	0
+Jagged	1	1	1	1		1				9	105	dmg%		10	20											weap	circ						staf	wand	orb			0	0	0
+Deadly	1	1	1	5		3				9	105	dmg%		21	30											weap	circ						staf	wand	orb			0	0	0
+Vicious	1	1	1	8		6				8	105	dmg%		31	40											weap							staf	wand	orb			0	0	0
+Brutal	1	1	1	14		10				8	105	dmg%		41	50											weap							staf	wand	orb			0	0	0
+Massive	1	1	1	20		15				7	105	dmg%		51	65									1	dgld	weap							staf	wand	orb			0	0	0
+Savage	1	1	1	26		19				7	105	dmg%		66	80									1	dgld	weap							staf	wand	orb			0	0	0
+Merciless	1	1	1	32		24				6	105	dmg%		81	100									1	dgld	weap							staf	wand	orb			0	0	0
+Ferocious	100	1	1	41		33				6	105	dmg%		101	200									1	blac	weap							staf	wand	orb			0	0	0
+Cruel	100	1	1	51		43				5	105	dmg%		201	300									1	blac	weap							staf	wand	orb			0	0	0
+Cinnabar	100	1	1	1		1				4	105	dmg%		5	10									1	dred	jewl												0	0	0
+Rusty	100	1	1	13		9				4	105	dmg%		11	20									1	dred	jewl												0	0	0
+Realgar	100	1	1	45		37				4	105	dmg%		21	30									1	dred	jewl												0	0	0
+Ruby	100	1	1	66		58				4	105	dmg%		31	40									1	dred	jewl												0	0	0
+Vulpine	1	1	1	9		6				3	107	dmg-to-mana		7	12									1	cblu	shld	amul	orb	staf									0	0	0
+Dun	100	1	1	7		5				3	107	dmg-to-mana		7	12											jewl												0	0	0
+Tireless	1	1	1	6		4				4	108	regen-stam		25	25											boot												0	0	0
+Tireless	100	1	1	14		10				4	108	regen-stam		50	50											boot												0	0	0
+Brown	100	1	1	39		31				4	108	regen-stam		10	15											jewl												0	0	0
+Rugged	100	1	1	1		1				4	109	stam		12	24											lcha												0	0	0
+Rugged	100	1	1	7		5				4	109	stam		25	36											lcha												0	0	0
+Rugged	100	1	1	21		15				4	109	stam		37	50											lcha												0	0	0
+Rugged	100	1	1	1						4	109	stam		8	16											mcha												0	0	0
+Rugged	100	1	1	7		5				4	109	stam		17	25											mcha												0	0	0
+Rugged	100	1	1	21		15				4	109	stam		26	32											mcha												0	0	0
+Rugged	100	1	1	1						4	109	stam		4	8											scha												0	0	0
+Rugged	100	1	1	21		15				4	109	stam		9	16											scha												0	0	0
+Rugged	1	1	1	1		1				4	109	stam		5	10											boot	glov	belt	ring	amul	circ							0	0	0
+Rugged	1	1	1	8		6				4	109	stam		11	20											boot	belt											0	0	0
+Rugged	1	1	1	8		6				4	109	stam		11	20											ring	amul	circ										0	0	0
+Vigorous	100	1	1	16		12				4	109	stam		21	30											boot	belt											0	0	0
+Chestnut	100	1	1	1		1				4	109	stam		10	15											jewl												0	0	0
+Maroon	100	1	1	17		12				4	109	stam		16	25											jewl												0	0	0
+Bronze	100	1	1	1		1				4	110	att		6	12											lcha	nez_type147											0	0	0
+Bronze	100	1	1	7		5				4	110	att		13	27											lcha	nez_type147											0	0	0
+Bronze	100	1	1	13		9				4	110	att		28	42											lcha	nez_type147											0	0	0
+Iron	100	1	1	19		14				4	110	att		43	57											lcha	nez_type147											0	0	0
+Iron	100	1	1	25		18				4	110	att		58	72											lcha	nez_type147											0	0	0
+Iron	100	1	1	31		23				4	110	att		73	87											lcha	nez_type147											0	0	0
+Steel	100	1	1	37		29				4	110	att		88	102											lcha	nez_type147											0	0	0
+Steel	100	1	1	43		35				4	110	att		103	117											lcha	nez_type147											0	0	0
+Steel	100	1	1	49		41				4	110	att		118	132											lcha	nez_type147											0	0	0
+Bronze	100	1	1	1		1				4	110	att		4	8											mcha	nez_type147											0	0	0
+Bronze	100	1	1	7		5				4	110	att		6	12											mcha	nez_type147											0	0	0
+Bronze	100	1	1	16		12				4	110	att		13	25											mcha	nez_type147											0	0	0
+Iron	100	1	1	25		18				4	110	att		26	38											mcha	nez_type147											0	0	0
+Iron	100	1	1	34		26				4	110	att		39	51											mcha	nez_type147											0	0	0
+Steel	100	1	1	43		36				4	110	att		52	64											mcha	nez_type147											0	0	0
+Steel	100	1	1	52		44				4	110	att		65	77											mcha	nez_type147											0	0	0
+Bronze	100	1	1	1		1				4	110	att		2	4											scha	nez_type147											0	0	0
+Bronze	100	1	1	21		15				4	110	att		6	12											scha	nez_type147											0	0	0
+Iron	100	1	1	39		31				4	110	att		13	24											scha	nez_type147											0	0	0
+Steel	100	1	1	57		49				4	110	att		25	36											scha	nez_type147											0	0	0
+Bronze	1	1	1	1		1				8	110	att		10	20											weap	ring	glov	amul	circ	misl		staf	wand	orb			0	0	0
+Iron	1	1	1	4		3				8	110	att		21	40											weap	ring	circ	misl				staf	wand	orb			0	0	0
+Steel	1	1	1	8		6				7	110	att		41	60											weap	ring	circ	misl				staf	wand	orb			0	0	0
+Silver	1	1	1	12		9				7	110	att		61	80											weap	ring	circ	misl				staf	wand	orb			0	0	0
+Gold	1	1	1	17		12				6	110	att		81	100									1	lgld	weap	ring	circ					staf	wand	orb			0	0	0
+Platinum	1	1	1	22		16				6	110	att		101	120									1	lgld	weap	ring	circ					staf	wand	orb			0	0	0
+Meteoric	1	1	1	27		20				5	110	att		121	150									1	lgld	weap							staf	wand	orb			0	0	0
+Strange	100	1	1	32		24				5	110	att		151	300									1	lgld	weap							staf	wand	orb			0	0	0
+Weird	100	1	1	37		27				4	110	att		301	450									1	lgld	weap							staf	wand	orb			0	0	0
+Nickel	100	1	1	1		1				4	110	att		10	20											jewl												0	0	0
+Tin	100	1	1	8		6				4	110	att		21	40											jewl												0	0	0
+Silver	100	1	1	25		18				4	110	att		41	60											jewl												0	0	0
+Argent	100	1	1	44		36				4	110	att		61	100											jewl												0	0	0
+Fine	100	1	1	15		11				4	111	att		10	20	dmg-max		1	3							lcha	nez_type147											0	0	0
+Fine	100	1	1	22		16				4	111	att		21	48	dmg-max		4	6							lcha	nez_type147											0	0	0
+Sharp	100	1	1	29		21				4	111	att		49	76	dmg-max		7	10							lcha	nez_type147											0	0	0
+Fine	100	1	1	19		14				4	111	att		10	20	dmg-max		1	3							mcha	nez_type147											0	0	0
+Sharp	100	1	1	28		21				4	111	att		21	48	dmg-max		4	6							mcha	nez_type147											0	0	0
+Fine	100	1	1	28		21				4	111	att		10	20	dmg-max		1	3							scha	nez_type147											0	0	0
+Sharp	1	1	1	5		3				9	111	att		10	20	dmg%		10	20							weap							staf	wand	orb			0	0	0
+Fine	1	1	1	12		9				9	111	att		21	40	dmg%		21	30							weap							staf	wand	orb			0	0	0
+Warrior's	1	1	1	19		13				8	111	att		41	60	dmg%		31	40							weap							staf	wand	orb			0	0	0
+Soldier's	1	1	1	27		19				8	111	att		61	80	dmg%		41	50							weap							staf	wand	orb			0	0	0
+Knight's	1	1	1	38		30				7	111	att		81	100	dmg%		51	65					1	dgld	weap							staf	wand	orb			0	0	0
+Lord's	1	1	1	47		39				6	111	att		101	120	dmg%		66	80					1	dgld	weap							staf	wand	orb			0	0	0
+King's	1	1	1	56		48				5	111	att		121	150	dmg%		81	100					1	dgld	weap							staf	wand	orb			0	0	0
+Master's	100	1	1	56		48				5	111	att		151	250	dmg%		101	150					1	dgld	weap							staf	wand	orb			0	0	0
+Grandmaster's	100	1	1	69		61				4	111	att		251	300	dmg%		151	200					1	dgld	weap							staf	wand	orb			0	0	0
+Glimmering	1	1	1	1		1				1	112	light		1	1											armo	wand	staf	ring	amul	orb	nez_type118						0	0	0
+Glowing	1	1	1	6		4				1	112	light		2	2									1	lyel	armo	wand	staf	ring	amul	orb	nez_type118						0	0	0
+Bright	100	1	1	1		1				1	112	light		1	1	att		10	10							jewl	nez_type147											0	0	0
+Screaming	100	1	1	10		7				3	113	howl		32	32									1	oran	weap							miss	swor	axe	pole	spea	0	0	0
+Howling	1	1	1	16		12				3	113	howl		64	64									1	oran	weap							miss	swor	axe	pole	spea	0	0	0
+Wailing	100	1	1	20		13				3	113	howl		128	128									1	oran	weap							miss	swor	axe	pole	spea	0	0	0
+Screaming	100	1	1	10		7				4	113	howl		16	16									1	oran	miss												0	0	0
+Howling	100	1	1	16		12				4	113	howl		24	24									1	oran	miss												0	0	0
+Wailing	100	1	1	24		18				4	113	howl		32	32									1	oran	miss												0	0	0
+Lucky	100	1	1	21						4	114	mag%		1	4											lcha												0	0	0
+Lucky	100	1	1	38						4	114	mag%		5	7											lcha												0	0	0
+Lucky	100	1	1	55						4	114	mag%		8	12											lcha												0	0	0
+Lucky	100	1	1	34						4	114	mag%		1	1											mcha												0	0	0
+Lucky	100	1	1	53						4	114	mag%		2	3											mcha												0	0	0
+Lucky	100	1	1	51						4	114	mag%		4	6											mcha												0	0	0
+Felicitous	100	1	1	5		3				4	114	mag%		5	10											ring	amul	circ										0	0	0
+Fortuitous	1	1	1	12		8				4	114	mag%		11	15											ring	amul	circ										0	0	0
+Emerald	100	1	1	16		12				4	114	mag%		3	7											jewl												0	0	0
+Lizard's	100	1	1	1		1				4	115	mana		3	7											lcha	nez_type147											0	0	0
+Lizard's	100	1	1	7		5				4	115	mana		8	13											lcha	nez_type147											0	0	0
+Lizard's	100	1	1	13		9				4	115	mana		14	20											lcha	nez_type147											0	0	0
+Snake's	100	1	1	19		14				4	115	mana		21	26											lcha	nez_type147											0	0	0
+Snake's	100	1	1	25		18				4	115	mana		27	33											lcha	nez_type147											0	0	0
+Snake's	100	1	1	31		23				4	115	mana		34	39											lcha	nez_type147											0	0	0
+Serpent's	100	1	1	37		29				4	115	mana		40	46											lcha	nez_type147											0	0	0
+Serpent's	100	1	1	43		35				4	115	mana		47	52											lcha	nez_type147											0	0	0
+Serpent's	100	1	1	49		41				4	115	mana		53	59											lcha	nez_type147											0	0	0
+Lizard's	100	1	1	1		1				4	115	mana		2	4											mcha												0	0	0
+Lizard's	100	1	1	9		6				4	115	mana		5	7											mcha												0	0	0
+Lizard's	100	1	1	17		12				4	115	mana		8	12											mcha												0	0	0
+Snake's	100	1	1	25		18				4	115	mana		13	18											mcha												0	0	0
+Snake's	100	1	1	33		25				4	115	mana		19	23											mcha												0	0	0
+Serpent's	100	1	1	41		33				4	115	mana		24	29											mcha												0	0	0
+Serpent's	100	1	1	49		41				4	115	mana		30	34											mcha												0	0	0
+Lizard's	100	1	1	16		12				4	115	mana		1	2											scha												0	0	0
+Lizard's	100	1	1	16		12				4	115	mana		3	7											scha												0	0	0
+Snake's	100	1	1	32		24				4	115	mana		8	12											scha												0	0	0
+Serpent's	100	1	1	48		40				4	115	mana		13	17											scha												0	0	0
+Lizard's	1	1	1	3		2				4	115	mana		3	5											armo	ring	amul	rod	orb			boot	glov				0	0	0
+Snake's	1	1	1	6		4				4	115	mana		5	10											shld	rod	belt	ring	amul	circ							0	0	0
+Serpent's	1	1	1	14		10				3	115	mana		11	20											shld	rod	belt	ring	amul	circ							0	0	0
+Serpent's	1	1	1	37		27				2	115	mana		11	20											tors	boot	glov	weap	orb			rod					0	0	0
+Drake's	1	1	1	20		15				2	115	mana		21	30									1	cblu	rod	ring	amul	orb	circ								0	0	0
+Dragon's	1	1	1	24		18				2	115	mana		31	40									1	cblu	rod	ring	amul	orb	circ								0	0	0
+Dragon's	1	1	1	52		39				2	115	mana		31	40									1	cblu	tors	boot	glov										0	0	0
+Wyrm's	1	1	1	30		22				2	115	mana		41	60									1	cblu	rod	ring	amul	orb	circ								0	0	0
+Great Wyrm's	100	1	1	37		29				2	115	mana		61	90									1	cblu	rod	ring	amul	orb	circ								0	0	0
+Bahamut's	100	1	1	45		37				2	115	mana		91	120									1	cblu	rod	ring	amul	orb	circ								0	0	0
+Zircon	100	1	1	3		2				2	115	mana		5	10									1	cblu	jewl												0	0	0
+Jacinth	100	1	1	17		12				2	115	mana		11	15									1	cblu	jewl												0	0	0
+Turquoise	100	1	1	29		21				2	115	mana		16	20									1	cblu	jewl												0	0	0
+Shimmering	100	1	1	8	13	6				1	116	res-all		3	6									1	lpur	lcha	nez_type147	nez_type169										0	1280	500
+Shimmering	100	1	1	14	34	10				1	116	res-all		8	12									1	lpur	lcha	nez_type147	nez_type169										0	1280	1500
+Shimmering	100	1	1	35		27				1	116	res-all		13	15									1	lpur	lcha	nez_type147	nez_type169										0	1280	5000
+Shimmering	100	1	1	17	33	12				1	116	res-all		3	5									1	lpur	mcha	nez_type147	nez_type169										0	1280	1500
+Shimmering	100	1	1	34		26				1	116	res-all		6	8									1	lpur	mcha	nez_type147	nez_type169										0	1280	5000
+Shimmering	100	1	1	33		25				1	116	res-all		3	5									1	lpur	scha	nez_type147	nez_type169										0	1280	10000
+Shimmering	100	1	1	6		4				5	116	res-all		3	7									1	lpur	shld	nez_type147	nez_type169										0	1280	500
+Rainbow	100	1	1	18		13				5	116	res-all		8	11									1	lpur	shld	nez_type147											0	1280	2000
+Scintillating	100	1	1	28		21				5	116	res-all		12	15									1	lpur	shld	nez_type147											0	1280	4000
+Prismatic	1	1	1	39		31				4	116	res-all		16	20									1	lpur	shld	nez_type147											0	1280	8000
+Chromatic	100	1	1	50		42				4	116	res-all		21	30									1	lpur	shld	nez_type147											0	1280	16000
+Shimmering	100	1	1	8		6				5	116	res-all		3	7									1	lpur	amul	circ											0	1280	3000
+Rainbow	100	1	1	21		15				5	116	res-all		8	11									1	lpur	amul	circ											0	1280	6000
+Scintillating	100	1	1	34		25				5	116	res-all		12	15									1	lpur	amul	circ											0	1280	12000
+Prismatic	1	1	1	42		31				4	116	res-all		16	20									1	lpur	amul	circ											0	1280	24000
+Chromatic	100	1	1	55		41				3	116	res-all		21	30									1	lpur	amul	circ											0	1280	32000
+Shimmering	100	1	1	45		37				3	116	res-all		3	7									1	lpur	ring	nez_type147											0	1280	4000
+Rainbow	100	1	1	56		48				2	116	res-all		8	11									1	lpur	ring	nez_type147											0	1280	8000
+Scintillating	100	1	1	67		59				2	116	res-all		12	15									1	lpur	ring	nez_type147											0	1280	16000
+Shimmering	100	1	1	16		12				1	116	res-all		5	10									1	lpur	jewl	nez_type147											0	1280	3000
+Scintillating	100	1	1	34		26				1	116	res-all		11	15									1	lpur	jewl	nez_type147											0	1280	8000
+Azure	100	1	1	1		1				2	117	res-cold		7	15											lcha	nez_type120	nez_type147	nez_type169									0	0	0
+Lapis	100	1	1	10		7				2	117	res-cold		16	20											lcha	nez_type120	nez_type147	nez_type169									0	0	0
+Cobalt	100	1	1	20		15				2	117	res-cold		21	25									1	lblu	lcha	nez_type120	nez_type147	nez_type169									0	0	0
+Sapphire	100	1	1	30		22				2	117	res-cold		26	30									1	lblu	lcha	nez_type120	nez_type147	nez_type169									0	0	0
+Azure	100	1	1	1		1				2	117	res-cold		4	7											mcha	nez_type120	nez_type147	nez_type169									0	0	0
+Lapis	100	1	1	16		12				2	117	res-cold		8	10											mcha	nez_type120	nez_type147	nez_type169									0	0	0
+Cobalt	100	1	1	25		18				2	117	res-cold		11	12									1	lblu	mcha	nez_type120	nez_type147	nez_type169									0	0	0
+Sapphire	100	1	1	35		27				2	117	res-cold		13	15									1	lblu	mcha	nez_type120	nez_type147	nez_type169									0	0	0
+Azure	100	1	1	1		1				2	117	res-cold		3	5											scha	nez_type120	nez_type147	nez_type169									0	0	0
+Lapis	100	1	1	14		10				2	117	res-cold		6	7											scha	nez_type120	nez_type147	nez_type169									0	0	0
+Cobalt	100	1	1	27		20				2	117	res-cold		8	9									1	lblu	scha	nez_type120	nez_type147	nez_type169									0	0	0
+Sapphire	100	1	1	40		32				2	117	res-cold		10	11									1	lblu	scha	nez_type120	nez_type147	nez_type169									0	0	0
+Azure	1	1	1	5		3				2	117	res-cold		5	10											armo	weap	ring	amul	orb	circ	nez_type120	nez_type147					0	0	0
+Lapis	1	1	1	12		9				4	117	res-cold		11	20											armo	ring	amul	orb	circ	nez_type120	nez_type147						0	0	0
+Lapis	1	1	1	35		26				2	117	res-cold		11	20											weap	nez_type120	nez_type147					orb					0	0	0
+Cobalt	1	1	1	18		13				3	117	res-cold		21	30											armo	ring	amul	orb	circ	nez_type120	nez_type147						0	0	0
+Cobalt	1	1	1	55		41				2	117	res-cold		21	30											weap	nez_type120	nez_type147					orb					0	0	0
+Sapphire	1	1	1	25		18				3	117	res-cold		31	40									1	lblu	rod	boot	amul	orb	circ	nez_type120	nez_type147						0	0	0
+Lapis Lazuli	100	1	1	2		1				4	117	res-cold		5	15									1	lblu	jewl	nez_type120	nez_type147										0	0	0
+Sapphire	100	1	1	19		14				4	117	res-cold		16	30									1	lblu	jewl	nez_type120	nez_type147										0	0	0
+Crimson	100	1	1	1		1				2	118	res-fire		7	15											lcha	nez_type117	nez_type147	nez_type169									0	0	0
+Russet	100	1	1	10		7				2	118	res-fire		16	20											lcha	nez_type117	nez_type147	nez_type169									0	0	0
+Garnet	100	1	1	20		15				2	118	res-fire		21	25									1	lred	lcha	nez_type117	nez_type147	nez_type169									0	0	0
+Ruby	100	1	1	30		22				2	118	res-fire		26	30									1	lred	lcha	nez_type117	nez_type147	nez_type169									0	0	0
+Crimson	100	1	1	1		1				2	118	res-fire		4	7											mcha	nez_type117	nez_type147	nez_type169									0	0	0
+Russet	100	1	1	16		12				2	118	res-fire		8	10											mcha	nez_type117	nez_type147	nez_type169									0	0	0
+Garnet	100	1	1	25		18				2	118	res-fire		11	12									1	lred	mcha	nez_type117	nez_type147										0	0	0
+Ruby	100	1	1	35		27				2	118	res-fire		13	15									1	lred	mcha	nez_type117	nez_type147										0	0	0
+Crimson	100	1	1	1		1				2	118	res-fire		3	5											scha	nez_type117	nez_type147										0	0	0
+Russet	100	1	1	14		10				2	118	res-fire		6	7									1	lred	scha	nez_type117	nez_type147										0	0	0
+Garnet	100	1	1	27		20				2	118	res-fire		8	9									1	lred	scha	nez_type117	nez_type147										0	0	0
+Ruby	100	1	1	40		32				2	118	res-fire		10	11											scha	nez_type117	nez_type147										0	0	0
+Russet	1	1	1	12		9				4	118	res-fire		11	20											armo	ring	amul	orb	circ	nez_type117	nez_type147						0	0	0
+Russet	1	1	1	35		26				1	118	res-fire		11	20											weap	nez_type117	nez_type147					orb					0	0	0
+Garnet	1	1	1	18		13				3	118	res-fire		21	30											armo	ring	amul	orb	circ	nez_type117	nez_type147						0	0	0
+Garnet	1	1	1	55		41				1	118	res-fire		21	30											weap	nez_type117	nez_type147					orb					0	0	0
+Ruby	1	1	1	25		18				3	118	res-fire		31	40									1	lred	rod	boot	amul	orb	circ	nez_type117	nez_type147						0	0	0
+Garnet	100	1	1	2		1				4	117	res-fire		5	15									1	lred	jewl	nez_type117	nez_type147										0	0	0
+Ruby	100	1	1	18		13				4	117	res-fire		16	30									1	lred	jewl	nez_type117	nez_type147										0	0	0
+Tangerine	100	1	1	1		1				2	119	res-ltng		7	15											lcha	nez_type118	nez_type147	nez_type169									0	0	0
+Ocher	100	1	1	10		7				2	119	res-ltng		16	20											lcha	nez_type118	nez_type147	nez_type169									0	0	0
+Coral	100	1	1	20		15				2	119	res-ltng		21	25									1	lyel	lcha	nez_type118	nez_type147	nez_type169									0	0	0
+Amber	100	1	1	30		22				2	119	res-ltng		26	30									1	lyel	lcha	nez_type118	nez_type147	nez_type169									0	0	0
+Tangerine	100	1	1	1		1				2	119	res-ltng		4	7											mcha	nez_type118	nez_type147	nez_type169									0	0	0
+Ocher	100	1	1	16		12				2	119	res-ltng		8	10											mcha	nez_type118	nez_type147	nez_type169									0	0	0
+Coral	100	1	1	25		18				2	119	res-ltng		11	12									1	lyel	mcha	nez_type118	nez_type147										0	0	0
+Amber	100	1	1	35		27				2	119	res-ltng		13	15									1	lyel	mcha	nez_type118	nez_type147										0	0	0
+Tangerine	100	1	1	1		1				2	119	res-ltng		3	5											scha	nez_type118	nez_type147										0	0	0
+Ocher	100	1	1	14		10				2	119	res-ltng		6	7											scha	nez_type118	nez_type147										0	0	0
+Coral	100	1	1	27		20				2	119	res-ltng		8	9									1	lyel	scha	nez_type118	nez_type147										0	0	0
+Amber	100	1	1	40		32				2	119	res-ltng		10	11									1	lyel	scha	nez_type118	nez_type147										0	0	0
+Tangerine	1	1	1	5		3				4	119	res-ltng		5	10											armo	weap	ring	amul	orb	circ	nez_type118						0	0	0
+Ocher	1	1	1	12		9				4	119	res-ltng		11	20											armo	ring	amul	orb	circ	nez_type118	nez_type147						0	0	0
+Ocher	1	1	1	35		26				1	119	res-ltng		11	20											weap	nez_type118	nez_type147					orb					0	0	0
+Coral	1	1	1	18		13				3	119	res-ltng		21	30											armo	ring	amul	orb	circ	nez_type118	nez_type147						0	0	0
+Coral	1	1	1	55		41				1	119	res-ltng		21	30											weap	nez_type118	nez_type147					orb					0	0	0
+Amber	1	1	1	25		18				3	119	res-ltng		31	40									1	lyel	rod	boot	amul	orb	circ	nez_type118	nez_type147						0	0	0
+Camphor	100	1	1	2		1				4	117	res-ltng		5	15									1	lyel	jewl	nez_type118	nez_type147										0	0	0
+Ambergris	100	1	1	19		14				4	117	res-ltng		16	30									1	lyel	jewl	nez_type118	nez_type147										0	0	0
+Beryl	100	1	1	1		1				2	120	res-pois		7	15											lcha	nez_type119	nez_type147	nez_type169									0	0	0
+Viridian	100	1	1	10		7				2	120	res-pois		16	20											lcha	nez_type119	nez_type147	nez_type169									0	0	0
+Jade	100	1	1	20		15				2	120	res-pois		21	25									1	cgrn	lcha	nez_type119	nez_type147	nez_type169									0	0	0
+Emerald	100	1	1	30		22				2	120	res-pois		26	30									1	cgrn	lcha	nez_type119	nez_type147	nez_type169									0	0	0
+Beryl	100	1	1	1		1				2	120	res-pois		4	7											mcha	nez_type119	nez_type147	nez_type169									0	0	0
+Viridian	100	1	1	16		12				2	120	res-pois		8	10											mcha	nez_type119	nez_type147	nez_type169									0	0	0
+Jade	100	1	1	25		18				2	120	res-pois		11	12									1	cgrn	mcha	nez_type119	nez_type147										0	0	0
+Emerald	100	1	1	35		27				2	120	res-pois		13	15									1	cgrn	mcha	nez_type119	nez_type147										0	0	0
+Beryl	100	1	1	1		1				2	120	res-pois		3	5											scha	nez_type119	nez_type147										0	0	0
+Viridian	100	1	1	14		10				2	120	res-pois		6	7											scha	nez_type119	nez_type147										0	0	0
+Jade	100	1	1	27		20				2	120	res-pois		8	9									1	cgrn	scha	nez_type119	nez_type147										0	0	0
+Emerald	100	1	1	40		32				2	120	res-pois		10	11									1	cgrn	scha	nez_type119	nez_type147										0	0	0
+Beryl	1	1	1	5		3				4	120	res-pois		5	10											armo	weap	ring	amul	orb	circ	nez_type119						0	0	0
+Viridian	1	1	1	12		9				4	120	res-pois		11	20											armo	ring	amul	orb	circ	nez_type119	nez_type147						0	0	0
+Viridian	1	1	1	35		26				1	120	res-pois		11	20											weap	nez_type119	nez_type147					orb					0	0	0
+Jade	1	1	1	18		13				3	120	res-pois		21	30											armo	ring	amul	orb	circ	nez_type119	nez_type147						0	0	0
+Jade	1	1	1	55		41				1	120	res-pois		21	30											weap	nez_type119	nez_type147					orb					0	0	0
+Emerald	1	1	1	25		18				3	120	res-pois		31	40									1	cgrn	rod	boot	amul	orb	circ	nez_type119	nez_type147						0	0	0
+Beryl	100	1	1	2		1				4	117	res-pois		5	15									1	cgrn	jewl	nez_type119	nez_type147										0	0	0
+Jade	100	1	1	19		14				4	117	res-pois		16	30									1	cgrn	jewl	nez_type119	nez_type147										0	0	0
+Triumphant	1	1	1	3		2				4	121	mana-kill		1	1											weap	ring	circ	misl	nez_type147								0	0	0
+Victorious	100	1	1	17		12				4	121	mana-kill		2	5											weap	circ											0	0	0
+Aureolin	100	1	1	22		16				4	121	mana-kill		1	3											jewl												0	0	0
+Mechanist's	100	1	1	10		7				3	122	sock		1	2											weap	shld	helm	tors	circ			thro					0	0	0
+Artificer's	100	1	1	33		25				2	122	sock	3													weap	shld	helm	tors				thro					0	0	0
+Jeweler's	100	1	1	55		47				1	122	sock	4													weap	shld	helm	tors				thro					0	0	0
+Assamic	100	1	1	3		1				2	123	att-demon		25	50	dmg-demon		10	25							weap	circ	misl	nez_type166				wand	orb				0	0	0
+Arcadian	100	1	1	15		11				2	123	att-demon		51	100	dmg-demon		26	50							weap	circ	misl	nez_type166				wand	orb				0	0	0
+Unearthly	100	1	1	25		18				1	123	att-demon		101	150	dmg-demon		51	100							weap	misl	nez_type166					wand	orb				0	0	0
+Astral	100	1	1	35		26				1	123	att-demon		151	200	dmg-demon		101	150							weap	misl	nez_type166					wand	orb				0	0	0
+Elysian	100	1	1	45		33				1	123	att-demon		201	300	dmg-demon		151	200					1	dgld	weap	misl	nez_type166					wand	orb				0	0	0
+Celestial	100	1	1	55		41				1	123	att-demon		301	400	dmg-demon		201	300					1	dgld	weap	misl	nez_type166					wand	orb				0	0	0
+Diamond	100	1	1	26		19				1	123	att-demon		25	50	dmg-demon		25	40							jewl	nez_type166											0	0	0
+Fletcher's	100	1	1	50		42	ama			1	125	skilltab		1	1											lcha												0	0	0
+Acrobat's	100	1	1	50		42	ama			1	125	skilltab	1	1	1											lcha												0	0	0
+Harpoonist's	100	1	1	50		42	ama			1	125	skilltab	2	1	1											lcha												0	0	0
+Fletcher's	100	1	1	20		15	ama			1	125	skilltab		1	1											miss	glov											0	0	0
+Bowyer's	100	1	1	40		30	ama			1	125	skilltab		2	2									1	lgld	miss	glov											0	0	0
+Archer's	100	1	1	60		45	ama			1	125	skilltab		3	3									1	lgld	miss	glov											0	0	0
+Acrobat's	100	1	1	20		15	ama			1	125	skilltab	1	1	1											glov	amul	circ										0	0	0
+Gymnast's	100	1	1	40		30	ama			1	125	skilltab	1	2	2									1	lgld	glov	amul	circ										0	0	0
+Athlete's	100	1	1	60		45	ama			1	125	skilltab	1	3	3									1	lgld	glov	amul	circ										0	0	0
+Harpoonist's	100	1	1	20		15	ama			1	125	skilltab	2	1	1											spea	glov											0	0	0
+Spearmaiden's	100	1	1	40		30	ama			1	125	skilltab	2	2	2									1	lgld	spea	glov											0	0	0
+Lancer's	100	1	1	60		45	ama			1	125	skilltab	2	3	3									1	lgld	spea	glov											0	0	0
+Burning	100	1	1	50		42	sor			1	125	skilltab	3	1	1											lcha												0	0	0
+Sparking	100	1	1	50		42	sor			1	125	skilltab	4	1	1											lcha												0	0	0
+Chilling	100	1	1	50		42	sor			1	125	skilltab	5	1	1											lcha												0	0	0
+Burning	100	1	1	20		15	sor			1	125	skilltab	3	1	1											staf	orb	amul	circ									0	0	0
+Blazing	100	1	1	40		30	sor			1	125	skilltab	3	2	2									1	lgld	staf	orb	amul	circ									0	0	0
+Volcanic	100	1	1	60		45	sor			1	125	skilltab	3	3	3									1	lgld	staf	orb	amul	circ									0	0	0
+Sparking	100	1	1	20		15	sor			1	125	skilltab	4	1	1											staf	orb	amul	circ									0	0	0
+Charged	100	1	1	40		30	sor			1	125	skilltab	4	2	2									1	lgld	staf	orb	amul	circ									0	0	0
+Powered	100	1	1	60		45	sor			1	125	skilltab	4	3	3									1	lgld	staf	orb	amul	circ									0	0	0
+Chilling	100	1	1	20		15	sor			1	125	skilltab	5	1	1											staf	orb	amul	circ									0	0	0
+Freezing	100	1	1	40		30	sor			1	125	skilltab	5	2	2									1	lgld	staf	orb	amul	circ									0	0	0
+Glacial	100	1	1	60		45	sor			1	125	skilltab	5	3	3									1	lgld	staf	orb	amul	circ									0	0	0
+Hexing	100	1	1	50		42	nec			1	125	skilltab	6	1	1											lcha												0	0	0
+Fungal	100	1	1	50		42	nec			1	125	skilltab	7	1	1											lcha												0	0	0
+Graverobber's	100	1	1	50		42	nec			1	125	skilltab	8	1	1											lcha												0	0	0
+Hexing	100	1	1	20		15	nec			1	125	skilltab	6	1	1											wand	head	amul	circ									0	0	0
+Blighting	100	1	1	40		30	nec			1	125	skilltab	6	2	2									1	lgld	wand	head	amul	circ									0	0	0
+Accursed	100	1	1	60		45	nec			1	125	skilltab	6	3	3									1	lgld	wand	head	amul	circ									0	0	0
+Fungal	100	1	1	20		15	nec			1	125	skilltab	7	1	1											wand	head	amul	knif	circ			tkni					0	0	0
+Noxious	100	1	1	40		30	nec			1	125	skilltab	7	2	2									1	lgld	wand	head	amul	knif	circ			tkni					0	0	0
+Venomous	100	1	1	60		45	nec			1	125	skilltab	7	3	3									1	lgld	wand	head	amul	knif	circ			tkni					0	0	0
+Graverobber's	100	1	1	20		15	nec			1	125	skilltab	8	1	1											wand	head	amul	circ									0	0	0
+Vodoun	100	1	1	40		30	nec			1	125	skilltab	8	2	2									1	lgld	wand	head	amul	circ									0	0	0
+Golemlord's	100	1	1	60		45	nec			1	125	skilltab	8	3	3									1	lgld	wand	head	amul	circ									0	0	0
+Lion Branded	100	1	1	50		42	pal			1	125	skilltab	9	1	1											lcha												0	0	0
+Captain's	100	1	1	50		42	pal			1	125	skilltab	10	1	1											lcha												0	0	0
+Preserver's	100	1	1	50		42	pal			1	125	skilltab	11	1	1											lcha												0	0	0
+Lion Branded	100	1	1	20		15	pal			1	125	skilltab	9	1	1											scep	swor	mace	shld	ashd	amul	circ						0	0	0
+Hawk Branded	100	1	1	40		30	pal			1	125	skilltab	9	2	2									1	lgld	scep	swor	mace	shld	ashd	amul	circ						0	0	0
+Rose Branded	100	1	1	60		45	pal			1	125	skilltab	9	3	3									1	lgld	scep	swor	mace	shld	ashd	amul	circ						0	0	0
+Captain's	100	1	1	20		15	pal			1	125	skilltab	10	1	1											scep	swor	mace	shld	ashd	amul	circ						0	0	0
+Commander's	100	1	1	40		30	pal			1	125	skilltab	10	2	2									1	lgld	scep	swor	mace	shld	ashd	amul	circ						0	0	0
+Marshal's	100	1	1	60		45	pal			1	125	skilltab	10	3	3									1	lgld	scep	swor	mace	shld	ashd	amul	circ						0	0	0
+Preserver's	100	1	1	20		15	pal			1	125	skilltab	11	1	1											shld	ashd	amul	circ									0	0	0
+Warder's	100	1	1	40		30	pal			1	125	skilltab	11	2	2									1	lgld	shld	ashd	amul	circ									0	0	0
+Guardian's	100	1	1	60		45	pal			1	125	skilltab	11	3	3									1	lgld	shld	ashd	amul	circ									0	0	0
+Expert's	100	1	1	50		42	bar			1	125	skilltab	12	1	1											lcha												0	0	0
+Fanatic	100	1	1	50		42	bar			1	125	skilltab	13	1	1											lcha												0	0	0
+Sounding	100	1	1	50		42	bar			1	125	skilltab	14	1	1											lcha												0	0	0
+Expert's	100	1	1	20		15	bar			1	125	skilltab	12	1	1											phlm	weap	helm					miss	rod				0	0	0
+Veteran's	100	1	1	40		30	bar			1	125	skilltab	12	2	2									1	lgld	phlm	weap	helm					miss	rod				0	0	0
+Master's	100	1	1	60		45	bar			1	125	skilltab	12	3	3									1	lgld	phlm	weap	helm					miss	rod				0	0	0
+Fanatic	100	1	1	20		15	bar			1	125	skilltab	13	1	1											phlm	weap	amul					miss	rod				0	0	0
+Raging	100	1	1	40		30	bar			1	125	skilltab	13	2	2									1	lgld	phlm	weap	amul					miss	rod				0	0	0
+Furious	100	1	1	60		45	bar			1	125	skilltab	13	3	3									1	lgld	phlm	weap	amul					miss	rod				0	0	0
+Sounding	100	1	1	20		15	bar			1	125	skilltab	14	1	1											phlm	weap	amul					miss	rod				0	0	0
+Resonant	100	1	1	40		30	bar			1	125	skilltab	14	2	2									1	lgld	phlm	weap	amul					miss	rod				0	0	0
+Echoing	100	1	1	60		45	bar			1	125	skilltab	14	3	3									1	lgld	phlm	weap	amul					miss	rod				0	0	0
+Trainer's	100	1	1	50		42	dru			1	125	skilltab	15	1	1											lcha												0	0	0
+Spiritual	100	1	1	50		42	dru			1	125	skilltab	16	1	1											lcha												0	0	0
+Nature's	100	1	1	50		42	dru			1	125	skilltab	17	1	1											lcha												0	0	0
+Trainer's	100	1	1	20		15	dru			1	125	skilltab	15	1	1											club	pelt	amul	circ									0	0	0
+Caretaker's	100	1	1	40		30	dru			1	125	skilltab	15	2	2									1	lgld	club	pelt	amul	circ									0	0	0
+Keeper's	100	1	1	60		45	dru			1	125	skilltab	15	3	3									1	lgld	club	pelt	amul	circ									0	0	0
+Spiritual	100	1	1	20		15	dru			1	125	skilltab	16	1	1											club	pelt	amul	circ									0	0	0
+Feral	100	1	1	40		30	dru			1	125	skilltab	16	2	2									1	lgld	club	pelt	amul	circ									0	0	0
+Communal	100	1	1	60		45	dru			1	125	skilltab	16	3	3									1	lgld	club	pelt	amul	circ									0	0	0
+Nature's	100	1	1	20		15	dru			1	125	skilltab	17	1	1											club	pelt	amul	circ									0	0	0
+Terra's	100	1	1	40		30	dru			1	125	skilltab	17	2	2									1	lgld	club	pelt	amul	circ									0	0	0
+Gaea's	100	1	1	60		45	dru			1	125	skilltab	17	3	3									1	lgld	club	pelt	amul	circ									0	0	0
+Entrapping	100	1	1	50		42	ass			1	125	skilltab	18	1	1											lcha												0	0	0
+Mentalist's	100	1	1	50		42	ass			1	125	skilltab	19	1	1											lcha												0	0	0
+Shogukusha's	100	1	1	50		42	ass			1	125	skilltab	20	1	1											lcha												0	0	0
+Entrapping	100	1	1	20		15	ass			1	125	skilltab	18	1	1											h2h	amul	circ										0	0	0
+Trickster's	100	1	1	40		30	ass			1	125	skilltab	18	2	2									1	lgld	h2h	amul	circ										0	0	0
+Cunning	100	1	1	60		45	ass			1	125	skilltab	18	3	3									1	lgld	h2h	amul	circ										0	0	0
+Mentalist's	100	1	1	20		15	ass			1	125	skilltab	19	1	1											h2h	amul	helm	circ									0	0	0
+Psychic	100	1	1	40		30	ass			1	125	skilltab	19	2	2									1	lgld	h2h	amul	helm	circ									0	0	0
+Shadow	100	1	1	60		45	ass			1	125	skilltab	19	3	3									1	lgld	h2h	amul	helm	circ									0	0	0
+Shogukusha's	100	1	1	20		15	ass			1	125	skilltab	20	1	1											h2h	amul	glov	circ									0	0	0
+Sensei's	100	1	1	40		30	ass			1	125	skilltab	20	2	2									1	lgld	h2h	amul	glov	circ									0	0	0
+Kenshi's	100	1	1	60		45	ass			1	125	skilltab	20	3	3									1	lgld	h2h	amul	glov	circ									0	0	0
+Miocene	100			1		1				1	101	ac/lvl	6											1	whit	tors												0	0	0
+Miocene	100		1	1		1				1	101	ac/lvl	1											1	whit	glov	boot	belt	shld									0	0	0
+Oligocene	100		1	10		7				1	101	ac/lvl	9											1	whit	tors												0	0	0
+Oligocene	100		1	10		7				1	101	ac/lvl	2											1	whit	glov	boot	belt	shld									0	0	0
+Eocene	100		1	20		15				1	101	ac/lvl	18											1	whit	tors												0	0	0
+Eocene	100		1	20		15				1	101	ac/lvl	3											1	whit	glov	boot	belt	shld									0	0	0
+Paleocene	100	1	1	30		22				4	101	ac/lvl	24											1	whit	tors												0	0	0
+Paleocene	100	1	1	30		22				3	101	ac/lvl	4											1	whit	glov	boot	belt	shld									0	0	0
+Knave's	100			1		1				1	111	dmg/lvl	1			att/lvl	10							1	whit	weap							staf	wand	orb			0	0	0
+Jack's	100		1	10		7				1	111	dmg/lvl	2			att/lvl	15							1	whit	weap							staf	wand	orb			0	0	0
+Jester's	100		1	20		15				1	111	dmg/lvl	3			att/lvl	22							1	whit	weap							staf	wand	orb			0	0	0
+Joker's	100		1	35		26				1	111	dmg/lvl	4			att/lvl	33							1	whit	weap							staf	wand	orb			0	0	0
+Trump	100	1	1	50		37				7	111	dmg/lvl	4			att/lvl	33							1	whit	weap							staf	wand	orb			0	0	0
+Loud	100			1		1				1	105	dmg/lvl	2											1	whit	weap							staf	wand	orb			0	0	0
+Calling	100		1	10		7				1	105	dmg/lvl	3											1	whit	weap							staf	wand	orb			0	0	0
+Yelling	100		1	20		15				1	105	dmg/lvl	4											1	whit	weap							staf	wand	orb			0	0	0
+Shouting	100		1	35		26				1	105	dmg/lvl	5											1	whit	weap							staf	wand	orb			0	0	0
+Gritty	100	1	1	50		37				7	105	dmg/lvl	6											1	whit	weap							staf	wand	orb			0	0	0
+Paradox	100	1	1	25		18				1	101	ac%/lvl	12											1	whit	tors												0	0	0
+Paradox	100	1	1	25		18				1	105	dmg%/lvl	12											1	whit	weap							staf	wand	orb			0	0	0
+Robineye	100			1		1				1	111	att/lvl	4											1	whit	weap							staf	wand	orb			0	0	0
+Sparroweye	100			10		7				1	111	att/lvl	6											1	whit	weap							staf	wand	orb			0	0	0
+Falconeye	100			20		15				1	111	att/lvl	8											1	whit	weap							staf	wand	orb			0	0	0
+Hawkeye	100	1	1	35		26				7	111	att/lvl	12											1	whit	weap							staf	wand	orb			0	0	0
+Eagleeye	100			50		37				1	111	att/lvl	16											1	whit	weap							staf	wand	orb			0	0	0
+Visionary	100	1	1	25		18				1	111	att%/lvl	2											1	whit	helm	miss											0	0	0
+Mnemonic	100	1	1	25		18				1	115	mana/lvl	6											1	cblu	helm												0	0	0
+Snowflake	100	1	1	25		18				3	137	cold-len		25	25	cold-min		6	9	cold-max		19	30	1	whit	weap	circ	misl	nez_type120	nez_type147								0	0	0
+Shivering	100	1	1	35		26				2	137	cold-len		50	50	cold-min		10	15	cold-max		31	45	1	whit	weap	misl	nez_type120	nez_type147									0	0	0
+Boreal	100	1	1	50		40				1	137	cold-len		75	75	cold-min		16	23	cold-max		46	90	1	whit	weap	misl	nez_type120	nez_type147									0	0	0
+Hibernal	100	1	1	70		60				1	137	cold-len		100	100	cold-min		24	45	cold-max		91	140	1	whit	weap	misl	nez_type120	nez_type147									0	0	0
+Ember	100	1	1	25		18				3	138	fire-min		16	25	fire-max		31	60					1	whit	weap	circ	misl	nez_type117	nez_type147								0	0	0
+Smoldering	100	1	1	35		26				2	138	fire-min		26	50	fire-max		61	90					1	whit	weap	misl	nez_type117	nez_type147									0	0	0
+Smoking	100	1	1	47		37				1	138	fire-min		51	80	fire-max		91	130					1	whit	weap	misl	nez_type117	nez_type147									0	0	0
+Flaming	100	1	1	61		51				1	138	fire-min		81	120	fire-max		131	180					1	whit	weap	misl	nez_type117	nez_type147									0	0	0
+Scorching	100	1	1	77		67				1	138	fire-min		121	170	fire-max		181	240					1	whit	weap	misl	nez_type117	nez_type147									0	0	0
+Static	100	1	1	25		18				3	139	ltng-min		1	1	ltng-max		49	120					1	whit	weap	circ	misl	nez_type118	nez_type147								0	0	0
+Glowing	100	1	1	34		25				2	139	ltng-min		1	1	ltng-max		121	180					1	whit	weap	misl	nez_type118	nez_type147									0	0	0
+Buzzing	100	1	1	46		36				1	139	ltng-min		1	1	ltng-max		181	260					1	whit	weap	misl	nez_type118	nez_type147									0	0	0
+Arcing	100	1	1	60		50				1	139	ltng-min		1	1	ltng-max		261	360					1	whit	weap	misl	nez_type118	nez_type147									0	0	0
+Shocking	100	1	1	76		66				1	139	ltng-min		1	1	ltng-max		361	480					1	whit	weap	misl	nez_type118	nez_type147									0	0	0
+Septic	100	1	1	1		1				3	140	dmg-pois	50	31	31									1	whit	weap	circ	misl	nez_type119	nez_type147								0	0	0
+Envenomed	100	1	1	10		7				2	140	dmg-pois	75	41	41									1	whit	weap	misl	nez_type119	nez_type147									0	0	0
+Corosive	100	1	1	20		15				1	140	dmg-pois	100	205	205									1	whit	weap	misl	nez_type119	nez_type147									0	0	0
+Toxic	100	1	1	35		26				1	140	dmg-pois	125	308	308									1	whit	weap	misl	nez_type119	nez_type147									0	0	0
+Pestilent	100	1	1	50		37				1	140	dmg-pois	150	470	470									1	whit	weap	misl	nez_type119	nez_type147									0	0	0
+Maiden's	1	1	1	36		27	ama			4	125	ama		1	1											amul	circ											0	0	0
+Valkyrie's	1	1	1	90		67	ama			2	125	ama		2	2									1	cgrn	amul	circ											0	0	0
+Maiden's	1	1	1	30		22	ama			4	125	ama		1	1											miss	spea											0	0	0
+Valkyrie's	1	1	1	50		42	ama			2	125	ama		2	2									1	cgrn	miss	spea											0	0	0
+Monk's	1	1	1	36		27	pal			4	125	pal		1	1											amul	circ											0	0	0
+Priest's	1	1	1	90		67	pal			2	125	pal		2	2									1	cgrn	amul	circ											0	0	0
+Monk's	1	1	1	30		22	pal			4	125	pal		1	1											scep	ashd											0	0	0
+Priest's	1	1	1	50		42	pal			2	125	pal		2	2									1	cgrn	scep	ashd											0	0	0
+Monk's	1	1	1	35		27	pal			4	125	pal		1	1											swor	mace	hamm	shld									0	0	0
+Priest's	1	1	1	65		58	pal			2	125	pal		2	2									1	cgrn	swor	mace	hamm	shld									0	0	0
+Summoner's	1	1	1	36		27	nec			4	125	nec		1	1											amul	circ	nez_type115										0	0	0
+Necromancer's	1	1	1	90		67	nec			2	125	nec		2	2									1	cgrn	amul	circ	nez_type115										0	0	0
+Summoner's	1	1	1	30		22	nec			4	125	nec		1	1											wand	knif	head	nez_type115									0	0	0
+Necromancer's	1	1	1	50		42	nec			2	125	nec		2	2									1	cgrn	wand	knif	head	nez_type115									0	0	0
+Angel's	1	1	1	36		27	sor			4	125	sor		1	1											amul	circ											0	0	0
+Arch-Angel's	1	1	1	90		67	sor			2	125	sor		2	2									1	cgrn	amul	circ											0	0	0
+Angel's	1	1	1	30		22	sor			4	125	sor		1	1											staf	orb											0	0	0
+Arch-Angel's	1	1	1	50		42	sor			2	125	sor		2	2									1	cgrn	staf	orb											0	0	0
+Slayer's	1	1	1	36		27	bar			4	125	bar		1	1											amul	circ											0	0	0
+Berserker's	1	1	1	90		67	bar			2	125	bar		2	2									1	cgrn	amul	circ											0	0	0
+Slayer's	1	1	1	30		22	bar			4	125	bar		1	1											tkni	axe	spea	club	swor	hamm	mace	jave	knif				0	0	0
+Berserker's	1	1	1	50		42	bar			1	125	bar		2	2									1	cgrn	tkni	axe	spea	club	swor	hamm	mace	jave	knif				0	0	0
+Slayer's	100	1	1	30		22	bar			4	125	bar		1	1											phlm												0	0	0
+Berserker's	100	1	1	50		42	bar			2	125	bar		2	2									1	cgrn	phlm												0	0	0
+Shaman's	100	1	1	36		27	dru			4	125	dru		1	1											amul	circ											0	0	0
+Hierophant's	100	1	1	90		67	dru			2	125	dru		2	2									1	cgrn	amul	circ											0	0	0
+Shaman's	100	1	1	30		22	dru			4	125	dru		1	1											club	pelt											0	0	0
+Hierophant's	100	1	1	50		42	dru			2	125	dru		2	2									1	cgrn	club	pelt											0	0	0
+Magekiller's	100	1	1	36		27	ass			4	125	ass		1	1											amul	circ											0	0	0
+Witch-hunter's	100	1	1	90		67	ass			2	125	ass		2	2									1	cgrn	amul	circ											0	0	0
+Magekiller's	100	1	1	30		22	ass			4	125	ass		1	1											h2h												0	0	0
+Witch-hunter's	100	1	1	50		42	ass			2	125	ass		2	2									1	cgrn	h2h												0	0	0
+Compact	100	1	1	1		1				6	141	stack		20	40											thro	tpot											0	0	0
+Thin	100	1	1	17		12				5	141	stack		41	80											thro	tpot											0	0	0
+Dense	100	1	1	38		30				4	141	stack		81	120											thro	tpot											0	0	0
+Consecrated	100	1	1	1		1				4	142	att-undead		25	75	dmg-undead		25	75							weap							wand	orb				0	0	0
+Pure	100	1	1	15		11				3	142	att-undead		76	175	dmg-undead		76	125							weap							wand	orb				0	0	0
+Sacred	100	1	1	25		18				2	142	att-undead		175	250	dmg-undead		126	200							weap							wand	orb				0	0	0
+Hallowed	100	1	1	35		27				1	142	att-undead		251	325	dmg-undead		201	275							weap							wand	orb				0	0	0
+Divine	100	1	1	45		37				1	142	att-undead		326	450	dmg-undead		276	350							weap							wand	orb				0	0	0
+Pearl	100	1	1	18		13				1	142	att-undead		25	50	dmg-undead		25	50							jewl												0	0	0
+Crimson	1	1	1	5		3				4	118	res-fire		5	10											armo	ring	amul	orb	circ	weap							0	0	0
+Red	100	1	1	15		11				4	103	dmg-min		1	1									1	dred	lcha												0	0	0
+Sanguinary	100	1	1	45		37				4	103	dmg-min		2	2									1	dred	lcha												0	0	0
+Bloody	100	1	1	75		67				4	103	dmg-min		3	3									1	dred	lcha												0	0	0
+Red	100	1	1	30		22				4	103	dmg-min		1	1									1	dred	mcha												0	0	0
+Sanguinary	100	1	1	60		52				4	103	dmg-min		2	2									1	dred	mcha												0	0	0
+Red	100	1	1	90		82				4	103	dmg-min		1	1									1	dred	scha												0	0	0
+Jagged	100	1	1	7		5				4	104	dmg-max		1	1									1	blac	lcha												0	0	0
+Forked	100	1	1	37		29				4	104	dmg-max		2	2									1	blac	lcha												0	0	0
+Serrated	100	1	1	67		59				4	104	dmg-max		3	3									1	blac	lcha												0	0	0
+Jagged	100	1	1	22		16				4	104	dmg-max		1	1									1	blac	mcha												0	0	0
+Forked	100	1	1	52		44				4	104	dmg-max		2	2									1	blac	mcha												0	0	0
+Jagged	100	1	1	81		73				4	104	dmg-max		1	1									1	blac	scha												0	0	0
+Snowflake	100	1	1	9		6				2	137	cold-len		25	25	cold-min		1	1	cold-max		2	3			lcha	nez_type120	nez_type147										0	0	0
+Shivering	100	1	1	15		11				1	137	cold-len		25	25	cold-min		2	4	cold-max		4	8			lcha	nez_type120	nez_type147										0	0	0
+Boreal	100	1	1	30		22				1	137	cold-len		25	25	cold-min		5	7	cold-max		9	15	1	lblu	lcha	nez_type120	nez_type147										0	0	0
+Hibernal	100	1	1	45		38				1	137	cold-len		25	25	cold-min		8	13	cold-max		16	25	1	lblu	lcha	nez_type120	nez_type147										0	0	0
+Snowflake	100	1	1	18		13				2	137	cold-len		25	25	cold-min		2	3	cold-max		3	5			mcha	nez_type120	nez_type147										0	0	0
+Shivering	100	1	1	29		21				1	137	cold-len		25	25	cold-min		4	5	cold-max		6	10			mcha	nez_type120	nez_type147										0	0	0
+Boreal	100	1	1	49		41				1	137	cold-len		25	25	cold-min		6	10	cold-max		11	20	1	lblu	mcha	nez_type120	nez_type147										0	0	0
+Hibernal	100	1	1	69		61				1	137	cold-len		25	25	cold-min		11	15	cold-max		21	30	1	lblu	mcha	nez_type120	nez_type147										0	0	0
+Snowflake	100	1	1	27		20				2	137	cold-len		25	25	cold-min		1	2	cold-max		2	4			scha	nez_type120	nez_type147										0	0	0
+Shivering	100	1	1	42		34				1	137	cold-len		25	25	cold-min		3	4	cold-max		5	8			scha	nez_type120	nez_type147										0	0	0
+Boreal	100	1	1	66		58				1	137	cold-len		25	25	cold-min		5	7	cold-max		9	14	1	lblu	scha	nez_type120	nez_type147										0	0	0
+Hibernal	100	1	1	91		83				1	137	cold-len		25	25	cold-min		8	10	cold-max		15	20	1	lblu	scha	nez_type120	nez_type147										0	0	0
+Ember	100	1	1	5		3				2	138	fire-min		1	1	fire-max		2	3							lcha	nez_type117	nez_type147										0	0	0
+Smoldering	100	1	1	15		11				1	138	fire-min		2	3	fire-max		4	7							lcha	nez_type117	nez_type147										0	0	0
+Smoking	100	1	1	28		21				1	138	fire-min		4	7	fire-max		8	19					1	lred	lcha	nez_type117	nez_type147										0	0	0
+Flaming	100	1	1	43		35				1	138	fire-min		8	18	fire-max		20	36					1	lred	lcha	nez_type117	nez_type147										0	0	0
+Ember	100	1	1	13		9				2	138	fire-min		1	1	fire-max		2	3							mcha	nez_type117	nez_type147										0	0	0
+Smoldering	100	1	1	27		20				1	138	fire-min		2	3	fire-max		4	12							mcha	nez_type117	nez_type147										0	0	0
+Smoking	100	1	1	47		39				1	138	fire-min		4	9	fire-max		13	27					1	lred	mcha	nez_type117	nez_type147										0	0	0
+Flaming	100	1	1	67		59				1	138	fire-min		10	27	fire-max		28	43					1	lred	mcha	nez_type117	nez_type147										0	0	0
+Ember	100	1	1	21		15				2	138	fire-min		1	1	fire-max		2	3							scha	nez_type117	nez_type147										0	0	0
+Smoldering	100	1	1	40		32				1	138	fire-min		2	3	fire-max		4	10							scha	nez_type117	nez_type147										0	0	0
+Smoking	100	1	1	64		56				1	138	fire-min		4	9	fire-max		11	19					1	lred	scha	nez_type117	nez_type147										0	0	0
+Flaming	100	1	1	89		81				1	138	fire-min		10	19	fire-max		20	29					1	lred	scha	nez_type117	nez_type147										0	0	0
+Static	100	1	1	7		5				2	139	ltng-min		1	1	ltng-max		4	5							lcha	nez_type118	nez_type147										0	0	0
+Glowing	100	1	1	14		10				1	139	ltng-min		1	1	ltng-max		6	17							lcha	nez_type118	nez_type147										0	0	0
+Arcing	100	1	1	29		21				1	139	ltng-min		1	1	ltng-max		18	44					1	whit	lcha	nez_type118	nez_type147										0	0	0
+Shocking	100	1	1	44		36				1	139	ltng-min		1	1	ltng-max		45	79					1	whit	lcha	nez_type118	nez_type147										0	0	0
+Static	100	1	1	14		10				2	139	ltng-min		1	1	ltng-max		5	9							mcha	nez_type118	nez_type147										0	0	0
+Glowing	100	1	1	28		20				1	139	ltng-min		1	1	ltng-max		10	26							mcha	nez_type118	nez_type147										0	0	0
+Arcing	100	1	1	48		40				1	139	ltng-min		1	1	ltng-max		27	58					1	whit	mcha	nez_type118	nez_type147										0	0	0
+Shocking	100	1	1	68		60				1	139	ltng-min		1	1	ltng-max		59	90					1	whit	mcha	nez_type118	nez_type147										0	0	0
+Static	100	1	1	23		17				2	139	ltng-min		1	1	ltng-max		6	11							scha	nez_type118	nez_type147										0	0	0
+Glowing	100	1	1	41		33				1	139	ltng-min		1	1	ltng-max		12	24							scha	nez_type118	nez_type147										0	0	0
+Arcing	100	1	1	65		57				1	139	ltng-min		1	1	ltng-max		25	43					1	whit	scha	nez_type118	nez_type147										0	0	0
+Shocking	100	1	1	90		92				1	139	ltng-min		1	1	ltng-max		44	71					1	whit	scha	nez_type118	nez_type147										0	0	0
+Septic	100	1	1	1		1				2	140	dmg-pois	75	18	18											lcha	nez_type119	nez_type147										0	0	0
+Envenomed	100	1	1	12		9				1	140	dmg-pois	100	39	39											lcha	nez_type119	nez_type147										0	0	0
+Toxic	100	1	1	27		20				1	140	dmg-pois	125	103	103									1	dgrn	lcha	nez_type119	nez_type147										0	0	0
+Pestilent	100	1	1	42		34				1	140	dmg-pois	150	171	171									1	dgrn	lcha	nez_type119	nez_type147										0	0	0
+Septic	100	1	1	9		6				2	140	dmg-pois	75	35	35											mcha	nez_type119	nez_type147										0	0	0
+Envenomed	100	1	1	26		19				1	140	dmg-pois	100	77	77											mcha	nez_type119	nez_type147										0	0	0
+Toxic	100	1	1	46		38				1	140	dmg-pois	125	185	185									1	dgrn	mcha	nez_type119	nez_type147										0	0	0
+Pestilent	100	1	1	66		58				1	140	dmg-pois	150	299	299									1	dgrn	mcha	nez_type119	nez_type147										0	0	0
+Septic	100	1	1	18		13				2	140	dmg-pois	75	52	52											scha	nez_type119	nez_type147										0	0	0
+Envenomed	100	1	1	39		31				1	140	dmg-pois	100	128	128											scha	nez_type119	nez_type147										0	0	0
+Toxic	100	1	1	63		55				1	140	dmg-pois	125	205	205									1	dgrn	scha	nez_type119	nez_type147										0	0	0
+Pestilent	100	1	1	88		80				1	140	dmg-pois	150	299	299									1	dgrn	scha	nez_type119	nez_type147										0	0	0
+Tireless	1	1	1	1	5	1				4	108	regen-stam		10	10											boot												0	0	0
+Lizard's	1	1	1	1	2	1				4	115	mana		1	2											armo	ring	amul	rod	orb			boot	glov				0	0	0
+Azure	1	1	1	1	4	1				3	117	res-cold		5	5											armo	ring	amul	orb	circ	nez_type120							0	0	0
+Crimson	1	1	1	1	4	1				3	118	res-fire		5	5											armo	ring	amul	orb	circ	nez_type117							0	0	0
+Tangerine	1	1	1	1	4	1				3	119	res-ltng		5	5											armo	ring	amul	orb	circ	nez_type118							0	0	0
+Beryl	1	1	1	1	4	1				3	120	res-pois		5	5											armo	ring	amul	orb	circ	nez_type119							0	0	0
+Godly	100	1	1	50		43				1	101	ac%		101	200									1	dgld	armo												0	0	0
+Cruel	100	1	1	56		48				1	105	dmg%		201	300									1	blac	weap							staf	wand	orb			0	0	0
+Cobalt	0	1	1	5		5				2	121	res-cold		3	5											nez_type120												0	0	0
+Garnet	0	1	1	5		5				2	122	res-fire		3	5											nez_type117												0	0	0
+Coral	0	1	1	5		5				2	123	res-ltng		3	5											nez_type118												0	0	0
+Viridian	0	1	1	5		5				2	124	res-pois		3	5											nez_type119												0	0	0
+Viridian	0	1	1	5		5				2	124	res-mag		3	5											nez_type115												0	0	0
+Unbounded	100	1	1	60		45				2	116	res-all		38	41											amul	ring	armo										0	0	0
+Rising	100	1	1	80		65				2	116	res-all		45	60											amul	ring	armo										0	0	0
+Eternal	100	1	1	105		85				2	116	res-all		75	100											amul	ring	armo										0	0	0
+Syberian	100	1	1	70		50				2	121	res-cold		60	75										lblu	amul	ring	armo	jewl									0	0	0
+Syberian	100	1	1	50		40				2	121	res-cold		60	75										lblu	nez_type120	nez_type166											0	0	0
+Cyrogenic	100	1	1	80		60				2	121	res-cold		95	125										lblu	amul	ring	armo	jewl									0	0	0
+Cyrogenic	100	1	1	65		50				2	121	res-cold		95	125										lblu	nez_type120	nez_type166											0	0	0
+Retardant	100	1	1	70		50				2	122	res-fire		60	75										lred	amul	ring	armo	jewl									0	0	0
+Retardant	100	1	1	50		40				2	122	res-fire		60	75										lred	nez_type117	nez_type166											0	0	0
+Airless	100	1	1	80		60				2	122	res-fire		95	125										lred	amul	ring	armo	jewl									0	0	0
+Airless	100	1	1	65		50				2	122	res-fire		95	125										lred	nez_type117	nez_type166											0	0	0
+Stormed	100	1	1	70		50				2	123	res-ltng		60	75										lyel	amul	ring	armo	jewl									0	0	0
+Stormed	100	1	1	50		40				2	123	res-ltng		60	75										lyel	nez_type118	nez_type166											0	0	0
+Olympian	100	1	1	80		60				2	123	res-ltng		95	125										lyel	amul	ring	armo	jewl									0	0	0
+Olympian	100	1	1	65		50				2	123	res-ltng		95	125										lyel	nez_type118	nez_type166											0	0	0
+Masking	100	1	1	70		50				2	124	res-pois		60	75										cgrn	amul	ring	armo	jewl									0	0	0
+Masking	100	1	1	50		40				2	124	res-pois		60	75										cgrn	nez_type119	nez_type166											0	0	0
+Mushroom	100	1	1	80		60				2	124	res-pois		95	125										cgrn	amul	ring	armo	jewl									0	0	0
+Mushroom	100	1	1	65		50				2	124	res-pois		95	125										cgrn	nez_type119	nez_type166											0	0	0
+Frost Skill Granting	100	1	1	2		1				2	143	nez_prop267	3	377	378											nez_type120												0	0	0
+Frost Skill Granting	100	1	1	8		2				2	143	nez_prop267	3	377	378	nez_prop267	3	377	378							nez_type120												0	0	0
+Frost Skill Granting	100	1	1	12		8				2	143	nez_prop267	3	377	378	nez_prop267	3	377	382							nez_type120												0	0	0
+Frost Skill Granting	100	1	1	16		12				2	143	nez_prop267	3	377	378	nez_prop267	3	377	382	nez_prop267	3	377	383			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	30		16				2	143	nez_prop267	3	377	382	nez_prop267	3	377	383	nez_prop267	3	377	386			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	40		30				2	143	nez_prop267	3	377	383	nez_prop267	3	377	386	nez_prop267	3	377	388			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	55		40				2	143	nez_prop267	3	377	386	nez_prop267	3	377	388	nez_prop267	3	377	390			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	65		55				2	143	nez_prop267	4	377	386	nez_prop267	4	377	388	nez_prop267	4	377	390			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	75		65				2	143	nez_prop267	5	377	386	nez_prop267	5	377	388	nez_prop267	5	377	390			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	85		75				2	143	nez_prop267	6	377	386	nez_prop267	6	377	388	nez_prop267	6	377	390			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	95		85				2	143	nez_prop267	7	377	386	nez_prop267	7	377	388	nez_prop267	7	377	390			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	105		95				2	143	nez_prop267	8	377	386	nez_prop267	8	377	388	nez_prop267	8	377	390			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	115		105				2	143	nez_prop267	9	377	386	nez_prop267	9	377	388	nez_prop267	9	377	390			nez_type120												0	0	0
+Frost Skill Granting	100	1	1	125		115				2	143	nez_prop267	10	377	386	nez_prop267	10	377	388	nez_prop267	10	377	390			nez_type120												0	0	0
+Flame Skill Granting	100	1	1	2		1				2	144	nez_prop267	3	393	394											nez_type117												0	0	0
+Flame Skill Granting	100	1	1	8		2				2	144	nez_prop267	3	393	394	nez_prop267	3	393	394							nez_type117												0	0	0
+Flame Skill Granting	100	1	1	12		8				2	144	nez_prop267	3	393	394	nez_prop267	3	393	395							nez_type117												0	0	0
+Flame Skill Granting	100	1	1	16		12				2	144	nez_prop267	3	393	394	nez_prop267	3	393	395	nez_prop267	3	393	399			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	30		16				2	144	nez_prop267	3	393	395	nez_prop267	3	393	399	nez_prop267	3	393	401			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	40		30				2	144	nez_prop267	3	393	399	nez_prop267	3	393	401	nez_prop267	3	393	404			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	55		40				2	144	nez_prop267	3	393	401	nez_prop267	3	393	404	nez_prop267	3	393	406			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	65		55				2	144	nez_prop267	4	393	401	nez_prop267	4	393	404	nez_prop267	4	393	406			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	75		65				2	144	nez_prop267	5	393	401	nez_prop267	5	393	404	nez_prop267	5	393	406			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	85		75				2	144	nez_prop267	6	393	401	nez_prop267	6	393	404	nez_prop267	6	393	406			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	95		85				2	144	nez_prop267	7	393	401	nez_prop267	7	393	404	nez_prop267	7	393	406			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	105		95				2	144	nez_prop267	8	393	401	nez_prop267	8	393	404	nez_prop267	8	393	406			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	115		105				2	144	nez_prop267	9	393	401	nez_prop267	9	393	404	nez_prop267	9	393	406			nez_type117												0	0	0
+Flame Skill Granting	100	1	1	125		115				2	144	nez_prop267	10	393	401	nez_prop267	10	393	404	nez_prop267	10	393	406			nez_type117												0	0	0
+Poison Skill Granting	100	1	1	8		2				2	145	nez_prop267	3	407	408											nez_type119												0	0	0
+Poison Skill Granting	100	1	1	12		8				2	145	nez_prop267	3	407	408	nez_prop267	3	407	410							nez_type119												0	0	0
+Poison Skill Granting	100	1	1	30		16				2	145	nez_prop267	3	407	408	nez_prop267	3	407	410	nez_prop267	3	407	411			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	50		40				2	145	nez_prop267	3	407	410	nez_prop267	3	407	411	nez_prop267	3	407	413			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	65		55				2	145	nez_prop267	4	407	410	nez_prop267	4	407	411	nez_prop267	4	407	413			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	75		65				2	145	nez_prop267	5	407	410	nez_prop267	5	407	411	nez_prop267	5	407	413			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	85		75				2	145	nez_prop267	6	407	410	nez_prop267	6	407	411	nez_prop267	6	407	413			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	95		85				2	145	nez_prop267	7	407	410	nez_prop267	7	407	411	nez_prop267	7	407	413			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	105		95				2	145	nez_prop267	8	407	410	nez_prop267	8	407	411	nez_prop267	8	407	413			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	115		105				2	145	nez_prop267	9	407	410	nez_prop267	9	407	411	nez_prop267	9	407	413			nez_type119												0	0	0
+Poison Skill Granting	100	1	1	125		115				2	145	nez_prop267	10	407	410	nez_prop267	10	407	411	nez_prop267	10	407	413			nez_type119												0	0	0
+Bolt Skill Granting	100	1	1	2		1				2	146	nez_prop267	3	414	414											nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	8		2				2	146	nez_prop267	3	414	414	nez_prop267	3	414	414							nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	12		8				2	146	nez_prop267	3	414	414	nez_prop267	3	414	416							nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	16		12				2	146	nez_prop267	3	414	414	nez_prop267	3	414	416	nez_prop267	3	414	420			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	30		16				2	146	nez_prop267	3	414	416	nez_prop267	3	414	420	nez_prop267	3	414	421			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	40		30				2	146	nez_prop267	3	414	420	nez_prop267	3	414	421	nez_prop267	3	414	423			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	55		40				2	146	nez_prop267	3	414	421	nez_prop267	3	414	423	nez_prop267	3	414	426			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	65		55				2	146	nez_prop267	4	414	421	nez_prop267	4	414	423	nez_prop267	4	414	426			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	75		65				2	146	nez_prop267	5	414	421	nez_prop267	5	414	423	nez_prop267	5	414	426			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	85		75				2	146	nez_prop267	6	414	421	nez_prop267	6	414	423	nez_prop267	6	414	426			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	95		85				2	146	nez_prop267	7	414	421	nez_prop267	7	414	423	nez_prop267	7	414	426			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	105		95				2	146	nez_prop267	8	414	421	nez_prop267	8	414	423	nez_prop267	8	414	426			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	115		105				2	146	nez_prop267	9	414	421	nez_prop267	9	414	423	nez_prop267	9	414	426			nez_type118												0	0	0
+Bolt Skill Granting	100	1	1	125		115				2	146	nez_prop267	10	414	421	nez_prop267	10	414	423	nez_prop267	10	414	426			nez_type118												0	0	0
+Bone Skill Granting	100	1	1	2		1				2	147	nez_prop267	3	428	429											nez_type115												0	0	0
+Bone Skill Granting	100	1	1	8		2				2	147	nez_prop267	3	428	429	nez_prop267	3	428	429							nez_type115												0	0	0
+Bone Skill Granting	100	1	1	12		8				2	147	nez_prop267	3	428	429	nez_prop267	3	428	430							nez_type115												0	0	0
+Bone Skill Granting	100	1	1	16		12				2	147	nez_prop267	3	428	429	nez_prop267	3	428	430	nez_prop267	3	428	431			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	30		16				2	147	nez_prop267	3	428	430	nez_prop267	3	428	431	nez_prop267	3	428	432			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	40		30				2	147	nez_prop267	3	428	431	nez_prop267	3	428	432	nez_prop267	3	428	433			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	55		40				2	147	nez_prop267	3	428	432	nez_prop267	3	428	433	nez_prop267	3	428	434			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	65		55				2	147	nez_prop267	4	428	432	nez_prop267	4	428	433	nez_prop267	4	428	434			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	75		65				2	147	nez_prop267	5	428	432	nez_prop267	5	428	433	nez_prop267	5	428	434			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	85		75				2	147	nez_prop267	6	428	432	nez_prop267	6	428	433	nez_prop267	6	428	434			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	95		85				2	147	nez_prop267	7	428	432	nez_prop267	7	428	433	nez_prop267	7	428	434			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	105		95				2	147	nez_prop267	8	428	432	nez_prop267	8	428	433	nez_prop267	8	428	434			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	115		105				2	147	nez_prop267	9	428	432	nez_prop267	9	428	433	nez_prop267	9	428	434			nez_type115												0	0	0
+Bone Skill Granting	100	1	1	125		115				2	147	nez_prop267	10	428	432	nez_prop267	10	428	433	nez_prop267	10	428	434			nez_type115												0	0	0
+Devious	1	1	1	4		2				1	103	red-mag		1	1											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Fortified	1	1	1	12		7				1	103	red-mag		2	2											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Triumphant	1	1	1	3		2				1	132	mana-kill		1	1											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Vulpine	1	1	1	11		6				1	107	dmg-to-mana		13	17											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Dun	100	1	1	7		5				1	107	dmg-to-mana		7	12											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Zircon	100	1	1	3		2				2	115	mana		5	10											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Jacinth	100	1	1	15		9				2	115	mana		11	15											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Turquoise	100	1	1	18		12				2	115	mana		16	20											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Lizard's	100	1	1	21		15				2	115	mana		20	28											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Snake's	100	1	1	24		18				2	115	mana		30	35											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Drake's	1	1	1	27		21				2	115	mana		36	41											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Serpent's	100	1	1	30		24				2	115	mana		42	50											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Wyrm's	1	1	1	33		25				2	115	mana		52	64											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Dragon's	1	1	1	36		28				2	115	mana		65	79											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Great Wyrm's	100	1	1	39		31				2	115	mana		83	100											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Bahamut's	100	1	1	42		34				2	115	mana		102	135											nez_type115	nez_type120	nez_type117	nez_type119	nez_type118	nez_type166							0	0	0
+Haggling	100	1	1	18		10				1	148	cheap		1	1											glov	ring	helm	amul	circ								0	0	0
+Persuasive	100	1	1	38		25				1	148	cheap		2	2											glov	ring	helm	amul	circ								0	0	0
+Smart Shopper	100	1	1	65		50				1	148	cheap		3	3											glov	ring	helm	amul	circ								0	0	0
+Merchant Friend	100	1	1	95		75				1	148	cheap		4	4											glov	ring	helm	amul	circ								0	0	0
+Sturdy	0	1	1	3		2				5	101	ac%		20	30											nez_type166												0	0	0
+Strong	0	1	1	10		7				5	101	ac%		31	40											nez_type166												0	0	0
+Glorious	0	1	1	23		15				5	101	ac%		41	50											nez_type166												0	0	0
+Blessed	0	1	1	44		35				5	101	ac%		51	65											nez_type166												0	0	0
+Saintly	0	1	1	50		48				5	101	ac%		66	80										dgld	nez_type166												0	0	0
+Holy	0	1	1	108		53				5	101	ac%		81	100										dgld	nez_type166												0	0	0
+Devious	0	1	1	4		3				2	103	red-mag		3	3										dblu	nez_type166												0	0	0
+Fortified	0	1	1	7		5				2	103	red-mag		6	6										dblu	nez_type166												0	0	0
+Jagged	0	1	1	3		2				3	106	dmg%		10	20											nez_type166												0	0	0
+Deadly	0	1	1	10		8				3	106	dmg%		21	30											nez_type166												0	0	0
+Vicious	0	1	1	23		15				3	106	dmg%		31	40											nez_type166												0	0	0
+Brutal	0	1	1	44		35				3	106	dmg%		41	50											nez_type166												0	0	0
+Massive	0	1	1	50		48				2	106	dmg%		51	65										dgld	nez_type166												0	0	0
+Savage	0	1	1	58		53				2	106	dmg%		66	80										dgld	nez_type166												0	0	0
+Merciless	0	1	1	75		56				1	106	dmg%		81	100										dgld	nez_type166												0	0	0
+Bronze	0	1	1	1		1				1	111	att		10	20											nez_type166												0	0	0
+Iron	0	1	1	8		6				1	111	att		21	40											nez_type166												0	0	0
+Steel	0	1	1	20		13				1	111	att		41	60											nez_type166												0	0	0
+Silver	0	1	1	40		25				1	111	att		61	80											nez_type166												0	0	0
+Gold	0	1	1	45		30				1	111	att		81	100										lgld	nez_type166												0	0	0
+Platinum	0	1	1	53		40				1	111	att		101	120										lgld	nez_type166												0	0	0
+Meteoric	0	1	1	73		53				1	111	att		121	150										lgld	nez_type166												0	0	0
+Sharp	0	1	1	3		2				1	112	att		10	20	dmg%		10	20							nez_type166												0	0	0
+Fine	0	1	1	20		10				1	112	att		21	40	dmg%		21	30							nez_type166												0	0	0
+Warrior's	0	1	1	30		23				1	112	att		41	60	dmg%		31	40							nez_type166												0	0	0
+Soldier's	0	1	1	48		35				1	112	att		61	80	dmg%		41	50							nez_type166												0	0	0
+Knight's	0	1	1	58		48				1	112	att		81	100	dmg%		51	65						dgld	nez_type166												0	0	0
+Lord's	0	1	1	70		50				1	112	att		101	120	dmg%		66	80						dgld	nez_type166												0	0	0
+King's	0	1	1	85		63				1	112	att		121	150	dmg%		81	100						dgld	nez_type166												0	0	0
+Howling	0	1	1	75		75				1	113	howl		128	128										oran	nez_type166												0	0	0
+Rainbow	100	1	1	18		13				2	116	res-all		13	13										lpur	nez_type166												0	0	0
+Scintillating	100	1	1	28		21				2	116	res-all		18	18										lpur	nez_type166												0	0	0
+Shimmering	100	1	1	35		27				2	116	res-all		22	22										lpur	nez_type166												0	0	0
+Prismatic	1	1	1	39		31				2	116	res-all		28	28										lpur	nez_type166												0	0	0
+Chromatic	100	1	1	50		42				2	116	res-all		40	40										lpur	nez_type166												0	0	0
+Azure	100	1	1	1		1				4	117	res-cold		20	20											nez_type166	nez_type120											0	0	0
+Lapis	100	1	1	8		4				4	117	res-cold		25	25											nez_type166	nez_type120											0	0	0
+Cobalt	100	1	1	15		8				4	117	res-cold		30	30										lblu	nez_type166	nez_type120											0	0	0
+Sapphire	100	1	1	20		17				4	117	res-cold		35	35										lblu	nez_type166	nez_type120											0	0	0
+Lapis Lazuli	100	1	1	2		1				4	117	res-cold		22	22										lblu	nez_type166	nez_type120											0	0	0
+Crimson	100	1	1	1		1				4	118	res-fire		20	20											nez_type166	nez_type117											0	0	0
+Russet	100	1	1	8		4				4	118	res-fire		25	25											nez_type166	nez_type117											0	0	0
+Garnet	100	1	1	15		8				4	118	res-fire		30	30										lred	nez_type166	nez_type117											0	0	0
+Ruby	100	1	1	20		17				4	118	res-fire		35	35										lred	nez_type166	nez_type117											0	0	0
+Tangerine	100	1	1	1		1				2	119	res-ltng		20	20											nez_type166	nez_type118											0	0	0
+Ocher	100	1	1	8		4				2	119	res-ltng		25	25											nez_type166	nez_type118											0	0	0
+Coral	100	1	1	15		8				2	119	res-ltng		30	30										lyel	nez_type166	nez_type118											0	0	0
+Amber	100	1	1	20		17				2	119	res-ltng		35	35										lyel	nez_type166	nez_type118											0	0	0
+Beryl	100	1	1	1		1				2	120	res-pois		20	20											nez_type166	nez_type119											0	0	0
+Viridian	100	1	1	8		4				2	120	res-pois		25	25											nez_type166	nez_type119											0	0	0
+Jade	100	1	1	15		8				2	120	res-pois		30	30										cgrn	nez_type166	nez_type119											0	0	0
+Emerald	100	1	1	20		17				2	120	res-pois		35	35										cgrn	nez_type166	nez_type119											0	0	0
+Snowflake	100	1	1	26		18				3	137	cold-len		25	25	cold-min		9	9	cold-max		30	30		whit	nez_type166	nez_type120											0	0	0
+Shivering	100	1	1	36		26				2	137	cold-len		50	50	cold-min		15	15	cold-max		45	45		whit	nez_type166	nez_type120											0	0	0
+Boreal	100	1	1	50		40				1	137	cold-len		75	75	cold-min		23	23	cold-max		90	90		whit	nez_type166	nez_type120											0	0	0
+Hibernal	100	1	1	70		60				1	137	cold-len		100	100	cold-min		45	45	cold-max		140	140		whit	nez_type166	nez_type120											0	0	0
+Ember	100	1	1	26		18				3	138	fire-min		25	25	fire-max		60	60						whit	nez_type166	nez_type117											0	0	0
+Smoldering	100	1	1	36		26				2	138	fire-min		50	50	fire-max		90	90						whit	nez_type166	nez_type117											0	0	0
+Smoking	100	1	1	48		32				2	138	fire-min		80	80	fire-max		130	130						whit	nez_type166	nez_type117											0	0	0
+Flaming	100	1	1	62		52				1	138	fire-min		120	120	fire-max		180	180						whit	nez_type166	nez_type117											0	0	0
+Scorching	100	1	1	76		68				1	138	fire-min		170	170	fire-max		240	240						whit	nez_type166	nez_type117											0	0	0
+Static	100	1	1	26		18				3	139	ltng-min		1	1	ltng-max		120	120						whit	nez_type166	nez_type118											0	0	0
+Glowing	100	1	1	35		26				2	139	ltng-min		1	1	ltng-max		180	180						whit	nez_type166	nez_type118											0	0	0
+Buzzing	100	1	1	46		36				2	139	ltng-min		1	1	ltng-max		260	260						whit	nez_type166	nez_type118											0	0	0
+Arcing	100	1	1	60		50				1	139	ltng-min		1	1	ltng-max		360	360						whit	nez_type166	nez_type118											0	0	0
+Shocking	100	1	1	76		66				1	139	ltng-min		1	1	ltng-max		480	480						whit	nez_type166	nez_type118											0	0	0
+Septic	100	1	1	2		2				3	140	dmg-pois	75	40	40										whit	nez_type166	nez_type119											0	0	0
+Envenomed	100	1	1	10		8				3	140	dmg-pois	100	60	60										whit	nez_type166	nez_type119											0	0	0
+Corosive	100	1	1	20		16				3	140	dmg-pois	125	235	235										whit	nez_type166	nez_type119											0	0	0
+Toxic	100	1	1	36		26				3	140	dmg-pois	150	340	340										whit	nez_type166	nez_type119											0	0	0
+Pestilent	100	1	1	50		38				2	140	dmg-pois	200	525	525										whit	nez_type166	nez_type119											0	0	0
+Fire Bolt Swinging	100	1	1	35		20				1	149	att-skill	36	100	1											nez_type166	nez_type117											0	0	0
+Fire Bolt Swinging	100	1	1	45		30				1	149	att-skill	36	100	2											nez_type166	nez_type117											0	0	0
+Fire Bolt Swinging	100	1	1	55		40				1	149	att-skill	36	100	3											nez_type166	nez_type117											0	0	0
+Fire Bolt Swinging	100	1	1	70		50				1	149	att-skill	36	100	4											nez_type166	nez_type117											0	0	0
+Fire Bolt Swinging	100	1	1	85		60				1	149	att-skill	36	100	6											nez_type166	nez_type117											0	0	0
+Charged Bolt Swinging	100	1	1	35		20				1	149	att-skill	38	100	1											nez_type166	nez_type118											0	0	0
+Charged Bolt Swinging	100	1	1	45		30				1	149	att-skill	38	100	2											nez_type166	nez_type118											0	0	0
+Charged Bolt Swinging	100	1	1	55		40				1	149	att-skill	38	100	3											nez_type166	nez_type118											0	0	0
+Charged Bolt Swinging	100	1	1	70		50				1	149	att-skill	38	100	4											nez_type166	nez_type118											0	0	0
+Charged Bolt Swinging	100	1	1	85		60				1	149	att-skill	38	100	6											nez_type166	nez_type118											0	0	0
+Ice Bolt Swinging	100	1	1	35		20				1	149	att-skill	39	100	1											nez_type166	nez_type120											0	0	0
+Ice Bolt Swinging	100	1	1	45		30				1	149	att-skill	39	100	2											nez_type166	nez_type120											0	0	0
+Ice Bolt Swinging	100	1	1	55		40				1	149	att-skill	39	100	3											nez_type166	nez_type120											0	0	0
+Ice Bolt Swinging	100	1	1	70		50				1	149	att-skill	39	100	4											nez_type166	nez_type120											0	0	0
+Ice Bolt Swinging	100	1	1	85		60				1	149	att-skill	39	100	6											nez_type166	nez_type120											0	0	0
+Teeth Swinging	100	1	1	35		20				1	149	att-skill	67	100	1											nez_type166	nez_type115											0	0	0
+Teeth Swinging	100	1	1	45		30				1	149	att-skill	67	100	2											nez_type166	nez_type115											0	0	0
+Teeth Swinging	100	1	1	55		40				1	149	att-skill	67	100	3											nez_type166	nez_type115											0	0	0
+Teeth Swinging	100	1	1	70		50				1	149	att-skill	67	100	4											nez_type166	nez_type115											0	0	0
+Teeth Swinging	100	1	1	85		60				1	149	att-skill	67	100	6											nez_type166	nez_type115											0	0	0
+Apprentice's	100	1	1	13		9				3	150	dmg-mag		25	60										whit	nez_type166	nez_type115											0	0	0
+Magician's	100	1	1	18		13				3	150	dmg-mag		50	90										whit	nez_type166	nez_type115											0	0	0
+Wizard's	100	1	1	24		16				3	150	dmg-mag		80	130										whit	nez_type166	nez_type115											0	0	0
+Grand Wizard's	100	1	1	31		26				3	150	dmg-mag		120	180										whit	nez_type166	nez_type115											0	0	0
+Nihlathak's	100	1	1	38		34				3	150	dmg-mag		170	240										whit	nez_type166	nez_type115											0	0	0
+Studied	100	1	1	10		4				1	151	addxp		3	5											ring	helm											0	0	0
+Student's	100	1	1	20		8				1	151	addxp		6	8											ring	helm											0	0	0
+Teacher's	100	1	1	30		16				1	151	addxp		9	14											ring	helm											0	0	0
+Scholar's	100	1	1	40		26				1	151	addxp		15	21											ring	helm											0	0	0
+Researcher's	100	1	1	55		33				1	151	addxp		22	30											ring	helm											0	0	0
+Professor's	100	1	1	70		46				1	151	addxp		31	38											ring	helm											0	0	0
+Doctorate	100	1	1	85		60				1	151	addxp		39	50											ring	helm											0	0	0
+Apprentice's	100	1	1	13		9				3	152	nez_prop271		5	10											orb	staf	wand	nez_type113	nez_type116	nez_type122	head						0	0	0
+Magician's	100	1	1	20		16				3	152	nez_prop271		11	16											orb	staf	wand	nez_type113	nez_type116	nez_type122	head						0	0	0
+Wizard's	100	1	1	36		28				2	152	nez_prop271		17	22											orb	staf	wand	nez_type113	nez_type116	nez_type122	head						0	0	0
+Summoner's	100	1	1	50		40				2	152	nez_prop271		23	33											orb	staf	wand	nez_type113	nez_type116	nez_type122	head						0	0	0
+Nihlathak's	100	1	1	75		55				1	152	nez_prop271		34	45											orb	staf	wand	nez_type113	nez_type116	nez_type122	head						0	0	0
+Apprentice's	100	1	1	13		9				3	152	nez_prop271		7	13											nez_type115	nez_type120	nez_type118	nez_type117	nez_type119	circ							0	0	0
+Magician's	100	1	1	20		16				3	152	nez_prop271		14	20											nez_type115	nez_type120	nez_type118	nez_type117	nez_type119	circ							0	0	0
+Wizard's	100	1	1	36		28				2	152	nez_prop271		21	27											nez_type115	nez_type120	nez_type118	nez_type117	nez_type119	circ							0	0	0
+Grand Wizard's	100	1	1	50		40				2	152	nez_prop271		28	40											nez_type115	nez_type120	nez_type118	nez_type117	nez_type119	circ							0	0	0
+Nihlathak's	100	1	1	75		55				1	152	nez_prop271		41	53											nez_type115	nez_type120	nez_type118	nez_type117	nez_type119	circ							0	0	0
+Lion Branded	100	1	1	20		15	pal			1	125	skilltab	9	1	1											nez_type161												0	0	0
+Hawk Branded	100	1	1	40		30	pal			1	125	skilltab	9	2	2										lgld	nez_type161												0	0	0
+Rose Branded	100	1	1	60		45	pal			1	125	skilltab	9	3	3										lgld	nez_type161												0	0	0
+Captain's	100	1	1	20		15	pal			1	125	skilltab	10	1	1											nez_type161												0	0	0
+Commander's	100	1	1	40		30	pal			1	125	skilltab	10	2	2										lgld	nez_type161												0	0	0
+Marshal's	100	1	1	60		45	pal			1	125	skilltab	10	3	3										lgld	nez_type161												0	0	0
+Preserver's	100	1	1	20		15	pal			1	125	skilltab	11	1	1											nez_type161												0	0	0
+Warder's	100	1	1	40		30	pal			1	125	skilltab	11	2	2										lgld	nez_type161												0	0	0
+Guardian's	100	1	1	60		45	pal			1	125	skilltab	11	3	3										lgld	nez_type161												0	0	0
+Spirit Branded	100	1	1	80		60	pal			1	125	skilltab	9	4	4										lgld	nez_type161												0	0	0
+General's	100	1	1	80		60	pal			1	125	skilltab	10	4	4										lgld	nez_type161												0	0	0
+Sentinal's	100	1	1	80		60	pal			1	125	skilltab	11	4	4										lgld	nez_type161												0	0	0
+Trainer's	100	1	1	20		15	dru			1	125	skilltab	15	1	1											nez_type162												0	0	0
+Caretaker's	100	1	1	40		30	dru			1	125	skilltab	15	2	2										lgld	nez_type162												0	0	0
+Keeper's	100	1	1	60		45	dru			1	125	skilltab	15	3	3										lgld	nez_type162												0	0	0
+Spiritual	100	1	1	20		15	dru			1	125	skilltab	16	1	1											nez_type162												0	0	0
+Feral	100	1	1	40		30	dru			1	125	skilltab	16	2	2										lgld	nez_type162												0	0	0
+Communal	100	1	1	60		45	dru			1	125	skilltab	16	3	3										lgld	nez_type162												0	0	0
+Nature's	100	1	1	20		15	dru			1	125	skilltab	17	1	1											nez_type162												0	0	0
+Terra's	100	1	1	40		30	dru			1	125	skilltab	17	2	2										lgld	nez_type162												0	0	0
+Gaea's	100	1	1	60		45	dru			1	125	skilltab	17	3	3										lgld	nez_type162												0	0	0
+Holder's	100	1	1	80		60	dru			1	125	skilltab	15	4	4										lgld	nez_type162												0	0	0
+Exotic	100	1	1	80		60	dru			1	125	skilltab	16	4	4										lgld	nez_type162												0	0	0
+Mother's	100	1	1	80		60	dru			1	125	skilltab	17	4	4										lgld	nez_type162												0	0	0
+Fire Master's	100	1	1	1		1				4	153	extra-fire		5	10												staf	nez_type117	nez_type169									0	0	0
+Fire Master's	100	1	1	15		5				3	153	extra-fire		11	15												staf	nez_type117	nez_type169									0	0	0
+Fire Master's	100	1	1	25		12				3	153	extra-fire		16	20												staf	nez_type117	nez_type169									0	0	0
+Fire Master's	100	1	1	40		20				2	153	extra-fire		21	25												staf	nez_type117	nez_type169									0	0	0
+Fire Master's	100	1	1	55		30				2	153	extra-fire		26	30												staf	nez_type117	nez_type169									0	0	0
+Fire Master's	100	1	1	70		45				1	153	extra-fire		31	45												staf	nez_type117	nez_type169									0	0	0
+Fire Master's	100	1	1	85		60				1	153	extra-fire		46	55												staf	nez_type117	nez_type169									0	0	0
+Lightning Master's	100	1	1	1		1				4	154	extra-ltng		5	10												staf	nez_type118										0	0	0
+Lightning Master's	100	1	1	15		5				3	154	extra-ltng		11	15												staf	nez_type118										0	0	0
+Lightning Master's	100	1	1	25		12				3	154	extra-ltng		16	20												staf	nez_type118										0	0	0
+Lightning Master's	100	1	1	40		20				2	154	extra-ltng		21	25												staf	nez_type118										0	0	0
+Lightning Master's	100	1	1	55		30				2	154	extra-ltng		26	30												staf	nez_type118										0	0	0
+Lightning Master's	100	1	1	70		45				1	154	extra-ltng		31	45												staf	nez_type118										0	0	0
+Lightning Master's	100	1	1	85		60				1	154	extra-ltng		46	55												staf	nez_type118										0	0	0
+Cold Master's	100	1	1	1		1				4	155	extra-cold		5	10												staf	nez_type120										0	0	0
+Cold Master's	100	1	1	15		5				3	155	extra-cold		11	15												staf	nez_type120										0	0	0
+Cold Master's	100	1	1	25		12				3	155	extra-cold		16	20												staf	nez_type120										0	0	0
+Cold Master's	100	1	1	40		20				2	155	extra-cold		21	25												staf	nez_type120										0	0	0
+Cold Master's	100	1	1	55		30				2	155	extra-cold		26	30												staf	nez_type120										0	0	0
+Cold Master's	100	1	1	70		45				1	155	extra-cold		31	45												staf	nez_type120										0	0	0
+Cold Master's	100	1	1	85		60				1	155	extra-cold		46	55												staf	nez_type120										0	0	0
+Poison Master's	100	1	1	1		1				4	156	extra-pois		5	10												wand	nez_type119	nez_type113									0	0	0
+Poison Master's	100	1	1	15		5				3	156	extra-pois		11	15												wand	nez_type119	nez_type113									0	0	0
+Poison Master's	100	1	1	25		12				3	156	extra-pois		16	20												wand	nez_type119	nez_type113									0	0	0
+Poison Master's	100	1	1	40		20				2	156	extra-pois		21	25												wand	nez_type119	nez_type113									0	0	0
+Poison Master's	100	1	1	55		30				2	156	extra-pois		26	30												wand	nez_type119	nez_type113									0	0	0
+Poison Master's	100	1	1	70		45				1	156	extra-pois		31	45												wand	nez_type119	nez_type113									0	0	0
+Poison Master's	100	1	1	85		60				1	156	extra-pois		46	55												wand	nez_type119	nez_type113									0	0	0
+Elemenatl Mixer's	100	1	1	10		6				3	157	nez_prop394		5	10	nez_prop395		1	2	nez_prop396		250	500				belt	ring	amul									0	0	0
+Alchemist's	100	1	1	25		15				3	157	nez_prop394		11	15	nez_prop395		3	5	nez_prop396		500	750				belt	ring	amul									0	0	0
+Lysander's	100	1	1	38		30				3	157	nez_prop394		16	20	nez_prop395		6	7	nez_prop396		750	1000				belt	ring	amul									0	0	0
+Elzik's	100	1	1	55		44				3	157	nez_prop394		21	25	nez_prop395		8	10	nez_prop396		1000	1250				belt	ring	amul									0	0	0
+Achromatic	100	1	1	65		50				1	116	nez_prop270		12	30												nez_type166	ring	amul	circ	nez_type169							0	0	0
+Flinger's	100	1	1	1		1				2	158	nez_prop276		1	10												jewl	glov										0	0	0
+Thrower's	100	1	1	25		15				2	158	nez_prop276		11	20												jewl	glov										0	0	0
+Slinger's	100	1	1	45		38				2	158	nez_prop276		21	30												jewl	glov										0	0	0
+Hurler's	100	1	1	65		50				2	158	nez_prop276		31	50												jewl	glov										0	0	0

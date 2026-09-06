@@ -1,0 +1,231 @@
+{
+ "Name": {
+  "type": "str",
+  "off": 0,
+  "score": 1.0
+ },
+ "version": {
+  "type": "u8",
+  "off": 34,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "spawnable": {
+  "type": "u8",
+  "off": 84,
+  "score": 0.904,
+  "src": "decoy"
+ },
+ "rare": {
+  "type": "u8",
+  "off": 84,
+  "score": 0.882,
+  "src": "decoy"
+ },
+ "level": {
+  "type": "u8",
+  "off": 88,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "maxlevel": {
+  "type": "u8",
+  "off": 96,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "levelreq": {
+  "type": "u8",
+  "off": 101,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "classspecific": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "class": {
+  "type": "ref-u16",
+  "off": 102,
+  "score": 1.0
+ },
+ "classlevelreq": {
+  "type": "u8",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "frequency": {
+  "type": "u8",
+  "off": 130,
+  "score": 0.774,
+  "src": "decoy"
+ },
+ "group": {
+  "type": "u8",
+  "off": 92,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod1code": {
+  "type": "ref-u16",
+  "off": 36,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "mod1param": {
+  "type": "u8",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod1min": {
+  "type": "i32",
+  "off": 44,
+  "score": 0.994,
+  "src": "decoy"
+ },
+ "mod1max": {
+  "type": "i32",
+  "off": 48,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod2code": {
+  "type": "ref-u16",
+  "off": 52,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "mod2param": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod2min": {
+  "type": "u8",
+  "off": 60,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod2max": {
+  "type": "u8",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod3code": {
+  "type": "ref-u16",
+  "off": 68,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "mod3param": {
+  "type": "u8",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod3min": {
+  "type": "u8",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mod3max": {
+  "type": "u8",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "transform": {
+  "type": "bit",
+  "off": 64,
+  "score": 0.776,
+  "src": "decoy",
+  "bit": 5
+ },
+ "transformcolor": {
+  "type": "ref-u16",
+  "off": 85,
+  "score": 1.0
+ },
+ "itype1": {
+  "type": "ref-u16",
+  "off": 106,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itype2": {
+  "type": "ref-u16",
+  "off": 108,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itype3": {
+  "type": "ref-u16",
+  "off": 110,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itype4": {
+  "type": "ref-u16",
+  "off": 112,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itype5": {
+  "type": "ref-u16",
+  "off": 114,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itype6": {
+  "type": "ref-u16",
+  "off": 116,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "itype7": {
+  "type": "MISS",
+  "score": 0
+ },
+ "etype1": {
+  "type": "ref-u16",
+  "off": 119,
+  "score": 0.992
+ },
+ "etype2": {
+  "type": "ref-u16",
+  "off": 122,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "etype3": {
+  "type": "ref-u16",
+  "off": 124,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "divide": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "multiply": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "add": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

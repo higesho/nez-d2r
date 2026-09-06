@@ -1,0 +1,793 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ObjectsTbls.cpp",
+  "record_size": 448,
+  "record_count": 573,
+  "fields": {
+    "Name": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 64
+    },
+    "Token": {
+      "type": "ascii",
+      "offset": 192,
+      "length": 3
+    },
+    "SpawnMax": {
+      "type": "u8",
+      "offset": 195,
+      "anchor_score": 1.0
+    },
+    "Selectable0": {
+      "type": "u8",
+      "offset": 196,
+      "anchor_score": 1.0
+    },
+    "Selectable1": {
+      "type": "u8",
+      "offset": 197,
+      "anchor_score": 1.0
+    },
+    "Selectable2": {
+      "type": "u8",
+      "offset": 198,
+      "anchor_score": 1.0
+    },
+    "Selectable3": {
+      "type": "u8",
+      "offset": 199,
+      "anchor_score": 1.0
+    },
+    "Selectable4": {
+      "type": "u8",
+      "offset": 200,
+      "anchor_score": 1.0
+    },
+    "Selectable5": {
+      "type": "u8",
+      "offset": 201,
+      "anchor_score": 1.0
+    },
+    "Selectable6": {
+      "type": "u8",
+      "offset": 202,
+      "anchor_score": 1.0
+    },
+    "Selectable7": {
+      "type": "u8",
+      "offset": 203,
+      "anchor_score": 1.0
+    },
+    "TrapProb": {
+      "type": "u8",
+      "offset": 204,
+      "anchor_score": 1.0
+    },
+    "SizeX": {
+      "type": "i32",
+      "offset": 208,
+      "anchor_score": 1.0
+    },
+    "SizeY": {
+      "type": "i32",
+      "offset": 212,
+      "anchor_score": 1.0
+    },
+    "nTgtFX": {
+      "type": "u8",
+      "offset": 408,
+      "anchor_score": 1.0
+    },
+    "nTgtFY": {
+      "type": "u8",
+      "offset": 409,
+      "anchor_score": 1.0
+    },
+    "nTgtBX": {
+      "type": "u8",
+      "offset": 410,
+      "anchor_score": 1.0
+    },
+    "nTgtBY": {
+      "type": "u8",
+      "offset": 411,
+      "anchor_score": 1.0
+    },
+    "FrameCnt0": {
+      "type": "i32",
+      "offset": 216,
+      "anchor_score": 1.0
+    },
+    "FrameCnt1": {
+      "type": "i32",
+      "offset": 220,
+      "anchor_score": 1.0
+    },
+    "FrameCnt2": {
+      "type": "i32",
+      "offset": 224,
+      "anchor_score": 1.0
+    },
+    "FrameCnt3": {
+      "type": "i32",
+      "offset": 228,
+      "anchor_score": 1.0
+    },
+    "FrameCnt4": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 1.0
+    },
+    "FrameCnt5": {
+      "type": "i32",
+      "offset": 236,
+      "anchor_score": 1.0
+    },
+    "FrameCnt6": {
+      "type": "i32",
+      "offset": 240,
+      "anchor_score": 1.0
+    },
+    "FrameCnt7": {
+      "type": "i32",
+      "offset": 244,
+      "anchor_score": 1.0
+    },
+    "FrameDelta0": {
+      "type": "u16",
+      "offset": 248,
+      "anchor_score": 1.0
+    },
+    "FrameDelta1": {
+      "type": "u16",
+      "offset": 250,
+      "anchor_score": 1.0
+    },
+    "FrameDelta2": {
+      "type": "u16",
+      "offset": 252,
+      "anchor_score": 1.0
+    },
+    "FrameDelta3": {
+      "type": "u16",
+      "offset": 254,
+      "anchor_score": 1.0
+    },
+    "FrameDelta4": {
+      "type": "u16",
+      "offset": 256,
+      "anchor_score": 1.0
+    },
+    "FrameDelta5": {
+      "type": "u16",
+      "offset": 258,
+      "anchor_score": 1.0
+    },
+    "FrameDelta6": {
+      "type": "u16",
+      "offset": 260,
+      "anchor_score": 1.0
+    },
+    "FrameDelta7": {
+      "type": "u16",
+      "offset": 262,
+      "anchor_score": 1.0
+    },
+    "CycleAnim0": {
+      "type": "u8",
+      "offset": 264,
+      "anchor_score": 1.0
+    },
+    "CycleAnim1": {
+      "type": "u8",
+      "offset": 265,
+      "anchor_score": 1.0
+    },
+    "CycleAnim2": {
+      "type": "u8",
+      "offset": 266,
+      "anchor_score": 1.0
+    },
+    "CycleAnim3": {
+      "type": "u8",
+      "offset": 267,
+      "anchor_score": 1.0
+    },
+    "CycleAnim4": {
+      "type": "u8",
+      "offset": 268,
+      "anchor_score": 1.0
+    },
+    "CycleAnim5": {
+      "type": "u8",
+      "offset": 269,
+      "anchor_score": 1.0
+    },
+    "CycleAnim6": {
+      "type": "u8",
+      "offset": 270,
+      "anchor_score": 1.0
+    },
+    "CycleAnim7": {
+      "type": "u8",
+      "offset": 271,
+      "anchor_score": 1.0
+    },
+    "Lit0": {
+      "type": "u8",
+      "offset": 272,
+      "anchor_score": 1.0
+    },
+    "Lit1": {
+      "type": "u8",
+      "offset": 273,
+      "anchor_score": 1.0
+    },
+    "Lit2": {
+      "type": "u8",
+      "offset": 274,
+      "anchor_score": 1.0
+    },
+    "Lit3": {
+      "type": "u8",
+      "offset": 275,
+      "anchor_score": 1.0
+    },
+    "Lit4": {
+      "type": "u8",
+      "offset": 276,
+      "anchor_score": 1.0
+    },
+    "Lit5": {
+      "type": "u8",
+      "offset": 277,
+      "anchor_score": 1.0
+    },
+    "Lit6": {
+      "type": "u8",
+      "offset": 278,
+      "anchor_score": 1.0
+    },
+    "Lit7": {
+      "type": "u8",
+      "offset": 279,
+      "anchor_score": 1.0
+    },
+    "BlocksLight0": {
+      "type": "u8",
+      "offset": 280,
+      "anchor_score": 1.0
+    },
+    "BlocksLight1": {
+      "type": "u8",
+      "offset": 281,
+      "anchor_score": 1.0
+    },
+    "BlocksLight2": {
+      "type": "u8",
+      "offset": 282,
+      "anchor_score": 1.0
+    },
+    "BlocksLight3": {
+      "type": "u8",
+      "offset": 283,
+      "anchor_score": 1.0
+    },
+    "BlocksLight4": {
+      "type": "u8",
+      "offset": 284,
+      "anchor_score": 1.0
+    },
+    "BlocksLight5": {
+      "type": "u8",
+      "offset": 285,
+      "anchor_score": 1.0
+    },
+    "BlocksLight6": {
+      "type": "u8",
+      "offset": 286,
+      "anchor_score": 1.0
+    },
+    "BlocksLight7": {
+      "type": "u8",
+      "offset": 287,
+      "anchor_score": 1.0
+    },
+    "HasCollision0": {
+      "type": "u8",
+      "offset": 288,
+      "anchor_score": 1.0
+    },
+    "HasCollision1": {
+      "type": "u8",
+      "offset": 289,
+      "anchor_score": 1.0
+    },
+    "HasCollision2": {
+      "type": "u8",
+      "offset": 290,
+      "anchor_score": 1.0
+    },
+    "HasCollision3": {
+      "type": "u8",
+      "offset": 291,
+      "anchor_score": 1.0
+    },
+    "HasCollision4": {
+      "type": "u8",
+      "offset": 292,
+      "anchor_score": 1.0
+    },
+    "HasCollision5": {
+      "type": "u8",
+      "offset": 293,
+      "anchor_score": 1.0
+    },
+    "HasCollision6": {
+      "type": "u8",
+      "offset": 294,
+      "anchor_score": 1.0
+    },
+    "HasCollision7": {
+      "type": "u8",
+      "offset": 295,
+      "anchor_score": 1.0
+    },
+    "IsAttackable0": {
+      "type": "u8",
+      "offset": 296,
+      "anchor_score": 1.0
+    },
+    "Start0": {
+      "type": "u8",
+      "offset": 297,
+      "anchor_score": 1.0
+    },
+    "Start1": {
+      "type": "u8",
+      "offset": 298,
+      "anchor_score": 1.0
+    },
+    "Start2": {
+      "type": "u8",
+      "offset": 299,
+      "anchor_score": 1.0
+    },
+    "Start3": {
+      "type": "u8",
+      "offset": 300,
+      "anchor_score": 1.0
+    },
+    "Start4": {
+      "type": "u8",
+      "offset": 301,
+      "anchor_score": 1.0
+    },
+    "Start5": {
+      "type": "u8",
+      "offset": 302,
+      "anchor_score": 1.0
+    },
+    "Start6": {
+      "type": "u8",
+      "offset": 303,
+      "anchor_score": 1.0
+    },
+    "Start7": {
+      "type": "u8",
+      "offset": 304,
+      "anchor_score": 1.0
+    },
+    "EnvEffect": {
+      "type": "u8",
+      "offset": 313,
+      "anchor_score": 1.0
+    },
+    "IsDoor": {
+      "type": "u8",
+      "offset": 314,
+      "anchor_score": 1.0
+    },
+    "BlocksVis": {
+      "type": "u8",
+      "offset": 315,
+      "anchor_score": 1.0
+    },
+    "Orientation": {
+      "type": "u8",
+      "offset": 316,
+      "anchor_score": 1.0
+    },
+    "Trans": {
+      "type": "u8",
+      "offset": 318,
+      "anchor_score": 1.0
+    },
+    "OrderFlag0": {
+      "type": "u8",
+      "offset": 305,
+      "anchor_score": 1.0
+    },
+    "OrderFlag1": {
+      "type": "u8",
+      "offset": 306,
+      "anchor_score": 1.0
+    },
+    "OrderFlag2": {
+      "type": "u8",
+      "offset": 307,
+      "anchor_score": 1.0
+    },
+    "OrderFlag3": {
+      "type": "u8",
+      "offset": 308,
+      "anchor_score": 1.0
+    },
+    "OrderFlag4": {
+      "type": "u8",
+      "offset": 309,
+      "anchor_score": 1.0
+    },
+    "OrderFlag5": {
+      "type": "u8",
+      "offset": 310,
+      "anchor_score": 1.0
+    },
+    "OrderFlag6": {
+      "type": "u8",
+      "offset": 311,
+      "anchor_score": 1.0
+    },
+    "OrderFlag7": {
+      "type": "u8",
+      "offset": 312,
+      "anchor_score": 1.0
+    },
+    "PreOperate": {
+      "type": "u8",
+      "offset": 317,
+      "anchor_score": 1.0
+    },
+    "Mode0": {
+      "type": "u8",
+      "offset": 319,
+      "anchor_score": 1.0
+    },
+    "Mode1": {
+      "type": "u8",
+      "offset": 320,
+      "anchor_score": 1.0
+    },
+    "Mode2": {
+      "type": "u8",
+      "offset": 321,
+      "anchor_score": 1.0
+    },
+    "Mode3": {
+      "type": "u8",
+      "offset": 322,
+      "anchor_score": 1.0
+    },
+    "Mode4": {
+      "type": "u8",
+      "offset": 323,
+      "anchor_score": 1.0
+    },
+    "Mode5": {
+      "type": "u8",
+      "offset": 324,
+      "anchor_score": 1.0
+    },
+    "Mode6": {
+      "type": "u8",
+      "offset": 325,
+      "anchor_score": 1.0
+    },
+    "Mode7": {
+      "type": "u8",
+      "offset": 326,
+      "anchor_score": 1.0
+    },
+    "Yoffset": {
+      "type": "i32",
+      "offset": 332,
+      "anchor_score": 1.0
+    },
+    "Xoffset": {
+      "type": "i32",
+      "offset": 328,
+      "anchor_score": 1.0
+    },
+    "Draw": {
+      "type": "u8",
+      "offset": 336,
+      "anchor_score": 1.0
+    },
+    "Red": {
+      "type": "u8",
+      "offset": 356,
+      "anchor_score": 1.0
+    },
+    "Green": {
+      "type": "u8",
+      "offset": 357,
+      "anchor_score": 1.0
+    },
+    "Blue": {
+      "type": "u8",
+      "offset": 358,
+      "anchor_score": 1.0
+    },
+    "HD": {
+      "type": "u8",
+      "offset": 337,
+      "anchor_score": 1.0
+    },
+    "TR": {
+      "type": "u8",
+      "offset": 338,
+      "anchor_score": 1.0
+    },
+    "LG": {
+      "type": "u8",
+      "offset": 339,
+      "anchor_score": 1.0
+    },
+    "RA": {
+      "type": "u8",
+      "offset": 340,
+      "anchor_score": 1.0
+    },
+    "LA": {
+      "type": "u8",
+      "offset": 341,
+      "anchor_score": 1.0
+    },
+    "RH": {
+      "type": "u8",
+      "offset": 342,
+      "anchor_score": 1.0
+    },
+    "LH": {
+      "type": "u8",
+      "offset": 343,
+      "anchor_score": 1.0
+    },
+    "SH": {
+      "type": "u8",
+      "offset": 344,
+      "anchor_score": 1.0
+    },
+    "S1": {
+      "type": "u8",
+      "offset": 345,
+      "anchor_score": 1.0
+    },
+    "S2": {
+      "type": "u8",
+      "offset": 346,
+      "anchor_score": 1.0
+    },
+    "S3": {
+      "type": "u8",
+      "offset": 347,
+      "anchor_score": 1.0
+    },
+    "S4": {
+      "type": "u8",
+      "offset": 348,
+      "anchor_score": 1.0
+    },
+    "S5": {
+      "type": "u8",
+      "offset": 349,
+      "anchor_score": 1.0
+    },
+    "S6": {
+      "type": "u8",
+      "offset": 350,
+      "anchor_score": 1.0
+    },
+    "S7": {
+      "type": "u8",
+      "offset": 351,
+      "anchor_score": 1.0
+    },
+    "S8": {
+      "type": "u8",
+      "offset": 352,
+      "anchor_score": 1.0
+    },
+    "TotalPieces": {
+      "type": "u8",
+      "offset": 353,
+      "anchor_score": 1.0
+    },
+    "SubClass": {
+      "type": "u8",
+      "offset": 359,
+      "anchor_score": 1.0
+    },
+    "Xspace": {
+      "type": "i8",
+      "offset": 354,
+      "anchor_score": 1.0
+    },
+    "Yspace": {
+      "type": "u8",
+      "offset": 355,
+      "anchor_score": 1.0
+    },
+    "NameOffset": {
+      "type": "i32",
+      "offset": 360,
+      "anchor_score": 1.0
+    },
+    "MonsterOK": {
+      "type": "u8",
+      "offset": 365,
+      "anchor_score": 1.0
+    },
+    "OperateRange": {
+      "type": "u8",
+      "offset": 366,
+      "anchor_score": 1.0
+    },
+    "ShrineFunction": {
+      "type": "u8",
+      "offset": 367,
+      "anchor_score": 1.0
+    },
+    "Restore": {
+      "type": "u8",
+      "offset": 371,
+      "anchor_score": 1.0
+    },
+    "Parm0": {
+      "type": "i32",
+      "offset": 376,
+      "anchor_score": 1.0
+    },
+    "Parm1": {
+      "type": "i32",
+      "offset": 380,
+      "anchor_score": 1.0
+    },
+    "Parm2": {
+      "type": "i32",
+      "offset": 384,
+      "anchor_score": 1.0
+    },
+    "Parm3": {
+      "type": "i32",
+      "offset": 388,
+      "anchor_score": 1.0
+    },
+    "Parm4": {
+      "type": "i32",
+      "offset": 392,
+      "anchor_score": 1.0
+    },
+    "Parm5": {
+      "type": "i32",
+      "offset": 396,
+      "anchor_score": 1.0
+    },
+    "Parm6": {
+      "type": "i32",
+      "offset": 400,
+      "anchor_score": 1.0
+    },
+    "Parm7": {
+      "type": "i32",
+      "offset": 404,
+      "anchor_score": 1.0
+    },
+    "Act": {
+      "type": "u8",
+      "offset": 368,
+      "anchor_score": 1.0
+    },
+    "Lockable": {
+      "type": "u8",
+      "offset": 369,
+      "anchor_score": 1.0
+    },
+    "Gore": {
+      "type": "u8",
+      "offset": 370,
+      "anchor_score": 1.0
+    },
+    "Sync": {
+      "type": "u8",
+      "offset": 373,
+      "anchor_score": 1.0
+    },
+    "Damage": {
+      "type": "u8",
+      "offset": 412,
+      "anchor_score": 1.0
+    },
+    "Beta": {
+      "type": "u8",
+      "offset": 432,
+      "anchor_score": 1.0
+    },
+    "Overlay": {
+      "type": "u8",
+      "offset": 437,
+      "anchor_score": 1.0
+    },
+    "CollisionSubst": {
+      "type": "u8",
+      "offset": 413,
+      "anchor_score": 1.0
+    },
+    "Left": {
+      "type": "i32",
+      "offset": 416,
+      "anchor_score": 1.0
+    },
+    "Top": {
+      "type": "i32",
+      "offset": 420,
+      "anchor_score": 1.0
+    },
+    "Width": {
+      "type": "i32",
+      "offset": 424,
+      "anchor_score": 1.0
+    },
+    "Height": {
+      "type": "i32",
+      "offset": 428,
+      "anchor_score": 1.0
+    },
+    "OperateFn": {
+      "type": "u8",
+      "offset": 435,
+      "anchor_score": 1.0
+    },
+    "PopulateFn": {
+      "type": "u8",
+      "offset": 434,
+      "anchor_score": 1.0
+    },
+    "InitFn": {
+      "type": "u8",
+      "offset": 433,
+      "anchor_score": 1.0
+    },
+    "ClientFn": {
+      "type": "u8",
+      "offset": 436,
+      "anchor_score": 1.0
+    },
+    "RestoreVirgins": {
+      "type": "u8",
+      "offset": 372,
+      "anchor_score": 1.0
+    },
+    "BlockMissile": {
+      "type": "u8",
+      "offset": 438,
+      "anchor_score": 1.0
+    },
+    "DrawUnder": {
+      "type": "u8",
+      "offset": 439,
+      "anchor_score": 1.0
+    },
+    "OpenWarp": {
+      "type": "u8",
+      "offset": 440,
+      "anchor_score": 1.0
+    },
+    "AutoMap": {
+      "type": "i32",
+      "offset": 444,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

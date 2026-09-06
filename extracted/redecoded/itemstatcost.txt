@@ -1,0 +1,512 @@
+Stat	ID	Send Other	Signed	Send Bits	Send Param Bits	UpdateAnimRate	Saved	CSvSigned	CSvBits	CSvParam	fCallback	fMin	MinAccr	Encode	Add	Multiply	Divide	ValShift	1.09-Save Bits	1.09-Save Add	Save Bits	Save Add	Save Param Bits	keepzero	op	op param	op base	op stat1	op stat2	op stat3	direct	maxstat	itemspecific	damagerelated	itemevent1	itemeventfunc1	itemevent2	itemeventfunc2	descpriority	descfunc	descval	descstrpos	descstrneg	descstr2	dgrp	dgrpfunc	dgrpval	dgrpstrpos	dgrpstrneg	dgrpstr2	stuff	*eol
+strength	0	1		13			1		13			1	1		31	14	1024		7	32	10	32																	67	1	1	ModStr1a	ModStr1a	dummy	1	1	1	Moditem2allattrib	Moditem2allattrib	dummy	6	0
+energy	1			13			1		13			1	1		25	14	1024		7	32	10	32			8			maxmana											61	1	1	ModStr1d	ModStr1d	dummy	1	1	1	Moditem2allattrib	Moditem2allattrib	dummy		0
+dexterity	2	1		13			1		13			1	1		31	14	1024		7	32	10	32																	65	1	1	ModStr1b	ModStr1b	dummy	1	1	1	Moditem2allattrib	Moditem2allattrib	dummy		0
+vitality	3			13			1		13			1	1		25	14	1024		7	32	10	32			9			maxhp	maxstamina										63	1	1	ModStr1c	ModStr1c	dummy	1	1	1	Moditem2allattrib	Moditem2allattrib	dummy		0
+statpts	4			9			1		11								1024		5	0	5	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+newskills	5			9			1		8								1024		3	0	3	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+hitpoints	6			32			1		21								1024	8		0		0									1	maxhp										ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+maxhp	7			32			1		21		1	1	1		14	5	1024	8	8	32	10	32																	59	1	1	ModStr1u	ModStr1u	dummy				dummy	dummy	dummy		0
+mana	8			32			1		21								1024	8		0		0		1							1	maxmana										ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+maxmana	9			32			1		21		1	1			20	5	1024	8	8	32	10	32																	55	1	1	ModStr1e	ModStr1e	dummy				dummy	dummy	dummy		0
+stamina	10			32			1		21								1024	8		0		0		1							1	maxstamina										ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+maxstamina	11			32			1		21		1	1			19	5	1024	8	8	32	10	32																	51	1	1	ModStr5d	ModStr5d	dummy				dummy	dummy	dummy		0
+level	12			11			1		11								1024		7	32	11	32																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+experience	13			32			1		32								1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+gold	14			32			1		25								1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+goldbank	15			32			1		25								1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_armor_percent	16		1	12											12	5	1024		9	0	9	0			1			armorclass											74	4	1	Modstr2v	Modstr2v	dummy				dummy	dummy	dummy		0
+item_maxdamage_percent	17		1	12											11	5	1024		9	0	9	0			1			maxdamage	secondary_maxdamage	item_throw_maxdamage				1					129	3		ModStr2j	ModStr2j	dummy				dummy	dummy	dummy		0
+item_mindamage_percent	18		1	12											11	5	1024		9	0	9	0			1			mindamage	secondary_mindamage	item_throw_mindamage				1					130	3		ModStr2k	ModStr2k	dummy				dummy	dummy	dummy		0
+tohit	19		1	16											4	2	1024		10	0	10	0												1					115	1	1	ModStr1h	ModStr1h	dummy				dummy	dummy	dummy		0
+toblock	20		1	10											22	51	1024		6	0	6	0																	134	2	1	ModStr3g	ModStr3g	dummy				dummy	dummy	dummy		0
+mindamage	21		1	16											30	50	1024		6	0	8	0												1					127	1	1	ModStr1g	ModStr1g	dummy				dummy	dummy	dummy		0
+maxdamage	22		1	16											24	25	1024		7	0	9	0												1					126	1	1	ModStr1f	ModStr1f	dummy				dummy	dummy	dummy		0
+secondary_mindamage	23		1	16											19	32	1024		6	0	8	0												1					124	1	1	ModStr1g	ModStr1g	dummy				dummy	dummy	dummy		0
+secondary_maxdamage	24		1	16											22	32	1024		7	0	9	0												1					123	1	1	ModStr1f	ModStr1f	dummy				dummy	dummy	dummy		0
+damagepercent	25		1	12											11	10	1024		8	0	9	0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+manarecovery	26																1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+manarecoverybonus	27		1	16													1024		8	0	8	0																	52	2	2	ModStr4g	ModStr4g	dummy				dummy	dummy	dummy		0
+staminarecoverybonus	28		1	16													1024		8	0	8	0																	48	2	2	ModStr3v	ModStr3v	dummy				dummy	dummy	dummy		0
+lastexp	29			32													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+nextexp	30			32													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+armorclass	31		1	16											4	2	1024		10	10	11	10																	71	1	1	ModStr1i	ModStr1i	dummy				dummy	dummy	dummy		0
+armorclass_vs_missile	32		1	16											3	1	1024		8	0	10	0																	69	1	1	ModStr6a	ModStr6a	dummy				dummy	dummy	dummy		0
+armorclass_vs_hth	33		1	16											3	2	1024		8	0	10	0																	70	1	1	ModStr6b	ModStr6b	dummy				dummy	dummy	dummy		0
+normal_damage_reduction	34		1	16											47	50	1024		6	0	16	0																	22	3	2	ModStr2u	ModStr2u	dummy				dummy	dummy	dummy		0
+magic_damage_reduction	35		1	16											99	85	1024		6	0	16	0																	21	3	2	ModStr2t	ModStr2t	dummy				dummy	dummy	dummy		0
+damageresist	36		1	9											38	17	1024		8	0	8	0																	22	2	2	ModStr2u	ModStr2u	dummy				dummy	dummy	dummy		0
+magicresist	37		1	10			1		8						41	17	1024		8	0	8	50																	41	4	2	ModStr1m	ModStr1m	dummy				dummy	dummy	dummy		0
+maxmagicresist	38		1	9			1		8						273	102	1024		5	0	5	0																	46	4	1	ModStr5x	ModStr5x	dummy				dummy	dummy	dummy		0
+fireresist	39		1	10			1		8						11	5	1024		8	0	8	50																	36	4	2	ModStr1j	ModStr1j	dummy	2	19		strModAllResistances	strModAllResistances	dummy		0
+maxfireresist	40		1	9			1		8						146	64	1024		5	0	5	0																	42	4	1	ModStr5u	ModStr5u	dummy	3	1	2	AllMaxResistances	AllMaxResistances	dummy		0
+lightresist	41		1	10			1		8						11	5	1024		8	0	8	50																	38	4	2	ModStr1l	ModStr1l	dummy	2	19		strModAllResistances	strModAllResistances	dummy		0
+maxlightresist	42		1	9			1		8						146	64	1024		5	0	5	0																	43	4	1	ModStr5w	ModStr5w	dummy	3	1	2	AllMaxResistances	AllMaxResistances	dummy		0
+coldresist	43		1	10			1		8						11	5	1024		8	0	8	50																	40	4	2	ModStr1k	ModStr1k	dummy	2	19		strModAllResistances	strModAllResistances	dummy		0
+maxcoldresist	44		1	9			1		8						146	64	1024		5	0	5	0																	44	4	1	ModStr5v	ModStr5v	dummy	3	1	2	AllMaxResistances	AllMaxResistances	dummy		0
+poisonresist	45		1	10			1		8						11	5	1024		8	0	8	50																	34	4	2	ModStr1n	ModStr1n	dummy	2	19		strModAllResistances	strModAllResistances	dummy		0
+maxpoisonresist	46		1	9			1		8						132	64	1024		5	0	5	0																	45	4	1	ModStr5y	ModStr5y	dummy	3	1	2	AllMaxResistances	AllMaxResistances	dummy		0
+damageaura	47		1	16													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+firemindam	48		1	16											3	2	1024		8	0	10	0												1					102	1	1	ModStr1p	ModStr1p	dummy				dummy	dummy	dummy		0
+firemaxdam	49		1	16											5	2	1024		8	0	11	0												1					101	1	1	ModStr1o	ModStr1o	dummy				dummy	dummy	dummy		0
+lightmindam	50		1	16											3	2	1024		6	0	10	0												1					99	1	1	ModStr1r	ModStr1r	dummy				dummy	dummy	dummy		0
+lightmaxdam	51		1	16											4	2	1024		9	0	11	0												1					98	1	1	ModStr1q	ModStr1q	dummy				dummy	dummy	dummy		0
+magicmindam	52		1	16											49	5	1024		6	0	10	0												1					104	1	1	strModMagicDamage	strModMagicDamage	dummy				dummy	dummy	dummy		0
+magicmaxdam	53		1	16											46	5	1024		7	0	11	0												1					103	1	1	strModMagicDamage	strModMagicDamage	dummy				dummy	dummy	dummy		0
+coldmindam	54		1	16											113	128	1024		6	0	10	0												1					96	1	1	ModStr1t	ModStr1t	dummy				dummy	dummy	dummy		0
+coldmaxdam	55		1	16											32	85	1024		8	0	11	0												1					95	1	1	ModStr1s	ModStr1s	dummy				dummy	dummy	dummy		0
+coldlength	56		1	16											19	1	1024		8	0	10	0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+poisonmindam	57		1	19											3	7	1024		9	0	13	0												1					92	1	1	ModStr4i	ModStr4i	dummy				dummy	dummy	dummy		0
+poisonmaxdam	58		1	19											3	8	1024		9	0	13	0												1					91	1	1	ModStr4h	ModStr4h	dummy				dummy	dummy	dummy		0
+poisonlength	59		1	16												1	1024		8	0	16	0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+lifedrainmindam	60		1	16											261	85	1024		8	0	8	50												1					88	2	1	ModStr2z	ModStr2z	dummy				dummy	dummy	dummy		0
+lifedrainmaxdam	61		1	16													1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+manadrainmindam	62		1	16											295	85	1024		8	0	8	50												1					89	2	1	ModStr2y	ModStr2y	dummy				dummy	dummy	dummy		0
+manadrainmaxdam	63		1	16													1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+stamdrainmindam	64		1	16													1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+stamdrainmaxdam	65		1	16													1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+stunlength	66			16													1024		12	30	12	30												1					80	3		StatsStunAttack	StatsStunAttack	dummy				dummy	dummy	dummy		0
+velocitypercent	67	1	1	10		1											1024		7	30	9	90																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+attackrate	68	1	1	10		1											1024		7	30	9	30												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+other_animrate	69	1	1	10		1											1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+quantity	70		1	16													1024			0		0											1	1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+value	71		1	9													1024		8	100	8	100											1									ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+durability	72		1	9													1024		8	0	9	0									1	maxdurability	1									ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+maxdurability	73		1	9											2	1	1024		8	0	9	0											1									ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+hpregen	74		1	16											113	102	1024		6	30	16	3000																	56	1	2	ModStr2l	ModStr2w	dummy				dummy	dummy	dummy		0
+item_maxdurability_percent	75		1	7											29	2	1024		7	20	7	20			1			maxdurability											3	2	2	ModStr2i	ModStr2i	dummy				dummy	dummy	dummy		0
+item_maxhp_percent	76		1	16											8023	51	1024		6	10	8	10			11			maxhp											58	2	2	ModStr2g	ModStr2g	dummy				dummy	dummy	dummy		0
+item_maxmana_percent	77		1	16											10000	51	1024		6	10	8	10			11			maxmana											54	2	2	ModStr2h	ModStr2h	dummy				dummy	dummy	dummy		0
+item_attackertakesdamage	78		1	16							1				28	32	1024		7	0	16	0													damagedinmelee	6			13	3	2	ModStr1v	ModStr1v	dummy				dummy	dummy	dummy		0
+item_goldbonus	79		1	15											47	8	1024		9	100	13	0																	10	2	1	ModStr1w	ModStr1w	dummy				dummy	dummy	dummy		0
+item_magicbonus	80		1	15											144	26	1024		8	100	13	0																	8	2	1	ModStr1x	ModStr1x	dummy				dummy	dummy	dummy		0
+item_knockback	81		1	8							1				26		1024		7	0	7	0												1	domeleedamage	7	domissiledamage	7	76	3		ModStr1y	ModStr1y	dummy				dummy	dummy	dummy		0
+item_timeduration	82		1	10													1024		9	20	9	20																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_addclassskills	83		1	6	3						1				12381	390	1024		3	0	5	0	3																150	13	1	ModStr3a	ModStr3a	dummy				dummy	dummy	dummy		0
+unsentparam1	84																1024		3	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_addexperience	85		1	12											9004	130	1024		3	0	12	50																	11	4	1	Moditem2ExpG	Moditem2ExpG	dummy				dummy	dummy	dummy		0
+item_healafterkill	86		1	7							1				8	25	1024		3	0	7	0													kill	28			16	1	1	ModitemHPaK	ModitemHPaK	dummy				dummy	dummy	dummy		0
+item_reducedprices	87			8											4739	51	1024		3	0	7	0																	8	2	2	ModitemRedVendP	ModitemRedVendP	dummy				dummy	dummy	dummy		0
+item_doubleherbduration	88		1	2													1024		1	0	1	0																	8	2	2	ModitemRedVendP	ModitemRedVendP	dummy				dummy	dummy	dummy		0
+item_lightradius	89		1	6							1				4	13	1024		5	12	5	12																	6	1	1	ModStr3f	ModStr3f	dummy				dummy	dummy	dummy		0
+item_lightcolor	90		1	24							1				39		1024		5	0	24	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_req_percent	91		1	12											6	-34	1024		12	100	12	100																		4	2	ModStr3h	ModStr3h	dummy				dummy	dummy	dummy		0
+item_levelreq	92		1														1024		8	50	12	50																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_fasterattackrate	93	1	1	9											260	39	1024		7	20	9	20												1					145	4	1	ModStr4m	ModStr4m	dummy				dummy	dummy	dummy		0
+item_levelreqpct	94																1024		7	20	7	64			1			item_levelreq														ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+lastblockframe	95																1024		6	20		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_fastermovevelocity	96	1	1	9											1021	39	1024		7	20	9	100																	148	4	1	ModStr4s	ModStr4s	dummy				dummy	dummy	dummy		0
+item_nonclassskill	97		1	15	10						1			1	45	82	1024		7	20	7	0	10																81	28		ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+state	98	1		1	9						1				104	16	1024		6	20	1	0	9																			ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_fastergethitrate	99	1	1	9											266	18	1024		7	20	8	20																	139	4	1	ModStr4p	ModStr4p	dummy				dummy	dummy	dummy		0
+monster_playercount	100																1024		7	20		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_poison_override_length	101			8													1024		6	20		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_fasterblockrate	102	1	1	9											371	18	1024		7	20	8	20																	136	4	1	ModStr4y	ModStr4y	dummy				dummy	dummy	dummy		0
+skill_bypass_undead	103			1													1024		7	20		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_bypass_demons	104			1													1024		6	20		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_fastercastrate	105	1	1	10											969	39	1024		7	20	9	50																	142	4	1	ModStr4v	ModStr4v	dummy				dummy	dummy	dummy		0
+skill_bypass_beasts	106			1													1024		7	20		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_singleskill	107		1	15	10						1			1	45	64	1024		14	0	7	0	10																81	27		ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_restinpeace	108			1							1				497		1024		14	0	1	0												1	kill	29			81	3		ModitemSMRIP	ModitemSMRIP	dummy				dummy	dummy	dummy		0
+curse_resistance	109		1	9											40	8	1024		14	0	9	100																	41	4	2	StatsCurseResistance	StatsCurseResistance	dummy				dummy	dummy	dummy		0
+item_poisonlengthresist	110		1	9											7	2	1024		8	20	8	20																	18	2	2	ModStr3r	ModStr3r	dummy				dummy	dummy	dummy		0
+item_normaldamage	111		1	14											24	25	1024		7	20	9	20												1					122	1	2	ModStr5b	ModStr5b	dummy				dummy	dummy	dummy		0
+item_howl	112		1	8							1				14	2	1024		7	-1	7	-1												1	domeleedamage	8	domissiledamage	8	79	5	2	ModStr3u	ModStr3u	dummy				dummy	dummy	dummy		0
+item_stupidity	113		1	8							1				83	256	1024		7	0	7	0												1	domeleedamage	9	domissiledamage	9	80	12	2	ModStr6d	ModStr6d	dummy				dummy	dummy	dummy		0
+item_damagetomana	114		1	7							1				11	5	1024		7	0	7	0													damagedinmelee	13	damagedbymissile	13	11	2	1	ModStr3w	ModStr3w	dummy				dummy	dummy	dummy		0
+item_ignoretargetac	115		1	2											272	256	1024		1	0	1	0												1					119	3		ModStr3y	ModStr3y	dummy				dummy	dummy	dummy		0
+item_fractionaltargetac	116		1	8											17	5	1024		7	0	7	0												1					118	20	1	ModStr5o	ModStr5o	dummy				dummy	dummy	dummy		0
+item_preventheal	117		1	8											12	12	1024		7	0	7	0												1					81	3		ModStr4a	ModStr4a	dummy				dummy	dummy	dummy		0
+item_halffreezeduration	118		1	2											1274	247	1024		1	0	1	0																	19	3		ModStr4b	ModStr4b	dummy				dummy	dummy	dummy		0
+item_tohit_percent	119		1	12											245	10	1024		12	20	12	20												1					117	2	1	ModStr4c	ModStr4c	dummy				dummy	dummy	dummy		0
+item_damagetargetac	120		1	8											6	-20	1024		7	128	7	128												1					75	1	1	ModStr4d	ModStr4d	dummy				dummy	dummy	dummy		0
+item_demondamage_percent	121		1	13											5	3	1024		12	20	12	20												1					112	4	1	ModStr4e	ModStr4e	dummy				dummy	dummy	dummy		0
+item_undeaddamage_percent	122		1	13											3	3	1024		12	20	12	20												1					108	4	1	ModStr4f	ModStr4f	dummy				dummy	dummy	dummy		0
+item_demon_tohit	123		1	14											4	2	1024		13	128	13	128												1					110	1	1	ModStr4j	ModStr4j	dummy				dummy	dummy	dummy		0
+item_undead_tohit	124		1	14											3	2	1024		13	128	13	128												1					106	1	1	ModStr4k	ModStr4k	dummy				dummy	dummy	dummy		0
+item_throwable	125		1	2											20	256	1024		1	0	1	0																	5	3		ModStr5a	ModStr5a	dummy				dummy	dummy	dummy		0
+item_elemskill	126		1	7	3						1				19	256	1024		4	0	6	0	3																			ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_allskills	127		1	9							1				3781	1024	1024		3	0	5	0																	158	1	1	ModStr3k	ModStr3k	dummy				dummy	dummy	dummy		0
+item_attackertakeslightdamage	128		1	16							1				1	26	1024		5	0	16	0													damagedinmelee	10			14	3	2	ModStr3j	ModStr3j	dummy				dummy	dummy	dummy		0
+ironmaiden_level	129		1	10													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+lifetap_level	130		1	10													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+thorns_percent	131			12													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+bonearmor	132		1	32													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+bonearmormax	133		1	32													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_freeze	134		1	5							1				166	3	1024		5	0	5	0												1	domeleedamage	14	domissiledamage	14	78	12	2	ModStr3l	ModStr3l	dummy				dummy	dummy	dummy		0
+item_openwounds	135		1	10							1				6	2	1024		7	0	9	0												1	domeleedamage	15	domissiledamage	15	83	2	1	ModStr3m	ModStr3m	dummy				dummy	dummy	dummy		0
+item_crushingblow	136		1	10							1				24	10	1024		7	0	9	0												1	domeleedamage	16	domissiledamage	16	87	2	1	ModStr5c	ModStr5c	dummy				dummy	dummy	dummy		0
+item_kickdamage	137		1	11											19	13	1024		7	0	9	0																	121	1	1	ModStr5e	ModStr5e	dummy				dummy	dummy	dummy		0
+item_manaafterkill	138		1	7							1				4	26	1024		7	0	7	0													kill	17			16	1	1	ModStr5f	ModStr5f	dummy				dummy	dummy	dummy		0
+item_healafterdemonkill	139		1	7							1				4	26	1024		7	0	7	0													kill	18			15	1	1	ModStr6c	ModStr6c	dummy				dummy	dummy	dummy		0
+item_extrablood	140		1	7											4	2	1024		7	0	7	0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_deadlystrike	141		1	8											8	6	1024		7	0	8	0												1					85	2	1	ModStr5q	ModStr5q	dummy				dummy	dummy	dummy		0
+item_absorbfire_percent	142		1	8											1372	26	1024		7	0	8	0																	23	2	2	ModStr5g	ModStr5g	dummy				dummy	dummy	dummy		0
+item_absorbfire	143		1	17											435	51	1024		7	0	16	0																	27	1	1	ModStr5h	ModStr5h	dummy				dummy	dummy	dummy		0
+item_absorblight_percent	144		1	8											1372	26	1024		7	0	8	0																	24	2	2	ModStr5i	ModStr5i	dummy				dummy	dummy	dummy		0
+item_absorblight	145		1	17											435	51	1024		7	0	16	0																	29	1	1	ModStr5j	ModStr5j	dummy				dummy	dummy	dummy		0
+item_absorbmagic_percent	146		1	8											1372	26	1024		7	0	8	0																	26	2	2	ModStr5k	ModStr5k	dummy				dummy	dummy	dummy		0
+item_absorbmagic	147		1	17											435	51	1024		7	0	16	0																	33	1	1	ModStr5l	ModStr5l	dummy				dummy	dummy	dummy		0
+item_absorbcold_percent	148		1	8											1372	26	1024		7	0	8	0																	25	2	2	ModStr5m	ModStr5m	dummy				dummy	dummy	dummy		0
+item_absorbcold	149		1	17											435	51	1024		7	0	16	0																	31	1	1	ModStr5n	ModStr5n	dummy				dummy	dummy	dummy		0
+item_slow	150		1	7							1				25	10	1024		7	0	7	0												1	domeleedamage	19	domissiledamage	19	77	2	2	ModStr5r	ModStr5r	dummy				dummy	dummy	dummy		0
+item_aura	151		1								1						1024		7	0	8	0	10																159	16		ModitemAura	ModitemAura	dummy				dummy	dummy	dummy		0
+item_indesctructible	152		1	1													1024		7	0	1	0																	160	3		ModStre9s	ModStre9s	dummy				dummy	dummy	dummy		0
+item_cannotbefrozen	153		1	2											3753	512	1024		1	0	1	0																	20	3		ModStr5z	ModStr5z	dummy				dummy	dummy	dummy		0
+item_staminadrainpct	154		1	8											26	5	1024		8	50	8	90												1					49	2	1	ModStr6e	ModStr6e	dummy				dummy	dummy	dummy		0
+item_reanimate	155			7	10						1						1024		7	0	7	0	10											1	kill	31			17	23	1	Moditemreanimas	Moditemreanimas	dummy				dummy	dummy	dummy		0
+item_pierce	156		1	7											481	512	1024		7	0	7	0												1					132	3		ModStr6g	ModStr6g	dummy				dummy	dummy	dummy		0
+item_magicarrow	157		1	7											128	256	1024		7	0	7	0																	131	3		ModStr6h	ModStr6h	dummy				dummy	dummy	dummy		0
+item_explosivearrow	158		1	7											123	384	1024		7	0	7	0																	133	3		ModStr6i	ModStr6i	dummy				dummy	dummy	dummy		0
+item_throw_mindamage	159		1	10											19	32	1024		6	0	9	0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_throw_maxdamage	160		1	11											22	32	1024		7	0	10	0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_handofathena	161		1	12													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_staminapercent	162		1	13											50	50	1024			0		0			1			maxstamina											54	2	2	StatsStamPercent	StatsStamPercent	dummy				dummy	dummy	dummy		0
+skill_passive_staminapercent	163		1	12													1024			0		0			1			maxstamina														ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_concentration	164		1	12											128	510	1024		7	0	7	0																	41	4	2	StatsConcentrate	StatsConcentrate	dummy				dummy	dummy	dummy		0
+skill_enchant	165		1	13													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_pierce	166		1	12													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_conviction	167		1	12													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_chillingarmor	168		1	12													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_frenzy	169		1	12													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_decrepify	170		1	12													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+skill_armor_percent	171		1	16													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+alignment	172	1	1	3											25	25	1024		2	0	2	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+target0	173			32													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+target1	174			32													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+goldlost	175			24													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+conversion_level	176			8													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+conversion_maxhp	177			16													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unit_dooverlay	178			16													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+attack_vs_montype	179			12	10										5	4	1024		3	0	12	0	10											1					108	22	1	ModitemAttratvsM	ModitemAttratvsM	dummy				dummy	dummy	dummy		0
+damage_vs_montype	180			12	10										7	4	1024		3	0	12	0	10											1					106	22	1	Moditemdamvsm	Moditemdamvsm	dummy				dummy	dummy	dummy		0
+fade	181	1		9															14	0	9	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+armor_override_percent	182	1	1	9															14	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused183	183																		14	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused184	184																		14	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused185	185																		14	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused186	186			32			1		32								1024		14	0		0									1											ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused187	187																		14	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_addskill_tab	188		1	3	6						1				2760	192	1024		10	0	3	0	16																151	14		StrSklTabItem1	StrSklTabItem1	dummy				dummy	dummy	dummy		0
+unused189	189																1024		10	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused190	190																1024		10	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused191	191																1024		10	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused192	192																1024		10	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused193	193																1024		10	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_numsockets	194		1	4											10	42	1024		4	0	4	0											1									ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_skillonattack	195		1	7	16						1			2	48	64	1024		21	0	7	0	16											1	domeleeattack	20	domissileattack	20	160	15		ItemExpansiveChancX	ItemExpansiveChancX	dummy				dummy	dummy	dummy		0
+item_skillonkill	196		1	7	16						1			2	21	5	1024		21	0	7	0	16											1	kill	20			160	15		ModitemskonKill	ModitemskonKill	dummy				dummy	dummy	dummy		0
+item_skillondeath	197		1	7	16						1			2	3	2	1024		21	0	7	0	16												killed	30			160	15		Moditemskondeath	Moditemskondeath	dummy				dummy	dummy	dummy		0
+item_skillonhit	198		1	7	16						1			2	48	64	1024		21	0	7	0	16											1	domeleedamage	20	domissiledamage	20	160	15		ItemExpansiveChanc1	ItemExpansiveChanc1	dummy				dummy	dummy	dummy		0
+item_skillonlevelup	199		1	7	16						1			2	2	2	1024		21	0	7	0	16												levelup	30			160	15		ModitemskonLevel	ModitemskonLevel	dummy				dummy	dummy	dummy		0
+unused200	200																1024		21	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_skillongethit	201		1	7	16						1			2	48	64	1024		21	0	7	0	16												damagedinmelee	21	damagedbymissile	21	160	15		ItemExpansiveChanc2	ItemExpansiveChanc2	dummy				dummy	dummy	dummy		0
+unused202	202																1024		21	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused203	203																1024		21	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_charged_skill	204		1	30							1			3	25	16	1024		30	0	16	0	16																1	24		ModStre10d	ModStre10d	dummy				dummy	dummy	dummy		0
+unused204	205		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused205	206		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused206	207		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused207	208		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused208	209		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused209	210		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused210	211		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused211	212		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+unused212	213		1	30										3	100	64	1024		30	0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_armor_perlevel	214		1	6											11	10	1024		6	0	6	0			4	4	level	armorclass											72	6	1	ModStr1i	ModStr1i	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_armorpercent_perlevel	215		1	6											22	25	1024		6	0	6	0			5	4	level	armorclass											73	8	1	Modstr2v	Modstr2v	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_hp_perlevel	216		1	6											23	16	1024	8	6	0	6	0			2	4	level	maxhp											57	6	1	ModStr1u	ModStr1u	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_mana_perlevel	217		1	6											22	32	1024	8	6	0	6	0			2	4	level	maxmana											53	6	1	ModStr1e	ModStr1e	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_maxdamage_perlevel	218		1	6											14	51	1024		6	0	6	0			4	4	level	maxdamage	secondary_maxdamage	item_throw_maxdamage				1					125	6	1	ModStr1f	ModStr1f	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_maxdamage_percent_perlevel	219		1	6											22	25	1024		6	0	6	0			5	4	level	maxdamage	secondary_maxdamage	item_throw_maxdamage				1					128	8	1	ModStr2j	ModStr2j	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_strength_perlevel	220		1	6											33	32	1024		6	0	6	0			2	4	level	strength											66	6	1	ModStr1a	ModStr1a	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_dexterity_perlevel	221		1	6											33	32	1024		6	0	6	0			2	4	level	dexterity											64	6	1	ModStr1b	ModStr1b	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_energy_perlevel	222		1	6											26	32	1024		6	0	6	0			2	4	level	energy											60	6	1	ModStr1d	ModStr1d	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_vitality_perlevel	223		1	6											26	32	1024		6	0	6	0			2	4	level	vitality											62	6	1	ModStr1c	ModStr1c	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_tohit_perlevel	224		1	6											13	5	1024		6	0	6	0			2	2	level	tohit						1					114	6	1	ModStr1h	ModStr1h	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_tohitpercent_perlevel	225		1	6											2	64	1024		6	0	6	0			2	3	level	item_tohit_percent						1					116	7	1	ModStr4c	ModStr4c	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_cold_damagemax_perlevel	226		1	6											264	85	1024		6	0	6	0			2	4	level	coldmaxdam						1					94	6	1	ModStr1s	ModStr1s	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_fire_damagemax_perlevel	227		1	6											12	32	1024		6	0	6	0			2	4	level	firemaxdam						1					100	6	1	ModStr1o	ModStr1o	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_ltng_damagemax_perlevel	228		1	6											12	32	1024		6	0	6	0			2	4	level	lightmaxdam						1					97	6	1	ModStr1q	ModStr1q	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_pois_damagemax_perlevel	229		1	6											12	32	1024		6	0	6	0			2	4	level	poisonmaxdam						1					90	6	1	ModStr4h	ModStr4h	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_resist_cold_perlevel	230		1	6											25	32	1024		6	0	6	0			2	4	level	coldresist											39	7	2	ModStr1k	ModStr1k	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_resist_fire_perlevel	231		1	6											25	32	1024		6	0	6	0			2	4	level	fireresist											35	7	2	ModStr1j	ModStr1j	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_resist_ltng_perlevel	232		1	6											25	32	1024		6	0	6	0			2	4	level	lightresist											37	7	2	ModStr1l	ModStr1l	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_resist_pois_perlevel	233		1	6											25	32	1024		6	0	6	0			2	4	level	poisonresist											33	7	2	ModStr1n	ModStr1n	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_absorb_cold_perlevel	234		1	6											52	85	1024		6	0	6	0			2	4	level	item_absorbcold											32	6	1	ModStre9p	ModStre9p	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_absorb_fire_perlevel	235		1	6											52	85	1024		6	0	6	0			2	4	level	item_absorbfire											28	6	1	ModStre9o	ModStre9o	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_absorb_ltng_perlevel	236		1	6											52	85	1024		6	0	6	0			2	4	level	item_absorblight											30	6	1	ModStre9q	ModStre9q	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_absorb_pois_perlevel	237		1	6											52	85	1024		6	0	6	0			2	4	level	item_absorbmagic														ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_thorns_perlevel	238		1	6											14	64	1024		6	0	5	0			2	4	level	item_attackertakesdamage											12	9	2	ModStr1v	ModStr1v	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_find_gold_perlevel	239		1	6											10	64	1024		6	0	6	0			2	4	level	item_goldbonus											9	7	1	ModStr1w	ModStr1w	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_find_magic_perlevel	240		1	6											204	256	1024		6	0	6	0			2	4	level	item_magicbonus											7	7	1	ModStr1x	ModStr1x	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_regenstamina_perlevel	241		1	6											20	64	1024		6	0	6	0			2	4	level	staminarecoverybonus											47	8	2	ModStr3v	ModStr3v	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_stamina_perlevel	242		1	6											26	16	1024		6	0	6	0			2	4	level	maxstamina											50	6	1	ModStr5d	ModStr5d	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_damage_demon_perlevel	243		1	6											14	2	1024		6	0	6	0			2	4	level	item_demondamage_percent						1					111	8	1	ModStr4e	ModStr4e	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_damage_undead_perlevel	244		1	6											23	2	1024		6	0	6	0			2	4	level	item_undeaddamage_percent						1					107	8	1	ModStr4f	ModStr4f	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_tohit_demon_perlevel	245		1	6											14	2	1024		6	0	6	0			2	2	level	item_demon_tohit						1					109	6	1	ModStr4j	ModStr4j	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_tohit_undead_perlevel	246		1	6											3	2	1024		6	0	6	0			2	2	level	item_undead_tohit						1					105	6	1	ModStr4k	ModStr4k	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_crushingblow_perlevel	247		1	6											53	256	1024		6	0	6	0			2	4	level	item_crushingblow						1					86	7	1	ModStr5c	ModStr5c	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_openwounds_perlevel	248		1	6											45	32	1024		6	0	6	0			2	4	level	item_openwounds						1					82	7	1	ModStr3m	ModStr3m	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_kick_damage_perlevel	249		1	6											26	32	1024		6	0	6	0			2	4	level	item_kickdamage						1					120	6	1	ModStr5e	ModStr5e	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_deadlystrike_perlevel	250		1	6											30	128	1024		6	0	6	0			2	4	level	item_deadlystrike						1					84	7	1	ModStr5q	ModStr5q	increaseswithplaylevelX				dummy	dummy	dummy		0
+item_find_gems_perlevel	251		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_replenish_durability	252		1	5											26	64	1024		5	0	6	0																	1	11		ModStre9t	ModStre9t	dummy				dummy	dummy	dummy		0
+item_replenish_quantity	253		1	8											26	64	1024		5	0	8	0																	2	3		ModStre9v	ModStre9v	dummy				dummy	dummy	dummy		0
+item_extra_stack	254		1												25	2	1024		8	0	8	0																	4	3		ModStre9i	ModStre9i	dummy				dummy	dummy	dummy		0
+item_find_item	255		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_slash_damage	256		1	10											25	25	1024		8	0	8	0												1					50	1	1	StatsSlashDamage	StatsSlashDamage	dummy				dummy	dummy	dummy		0
+item_slash_damage_percent	257		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_crush_damage	258		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_crush_damage_percent	259		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_thrust_damage	260		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_thrust_damage_percent	261		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_absorb_slash	262		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_absorb_crush	263		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_absorb_thrust	264		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_absorb_slash_percent	265		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_absorb_crush_percent	266		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_absorb_thrust_percent	267		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_armor_bytime	268		1	22										4			1024		22	0	22	0			6			armorclass											180	17	1	ModStr1i	ModStr1i	dummy				dummy	dummy	dummy		0
+item_armorpercent_bytime	269		1	22										4			1024		22	0	22	0			7			armorclass											180	18	1	Modstr2v	Modstr2v	dummy				dummy	dummy	dummy		0
+item_hp_bytime	270		1	22										4			1024		22	0	22	0			6			maxhp											180	17	1	ModStr1u	ModStr1u	dummy				dummy	dummy	dummy		0
+item_mana_bytime	271		1	22										4			1024		22	0	22	0			6			maxmana											180	17	1	ModStr1e	ModStr1e	dummy				dummy	dummy	dummy		0
+item_maxdamage_bytime	272		1	22										4			1024		22	0	22	0			6			maxdamage	secondary_maxdamage	item_throw_maxdamage				1					180	17	1	ModStr1f	ModStr1f	dummy				dummy	dummy	dummy		0
+item_maxdamage_percent_bytime	273		1	22										4			1024		22	0	22	0			7			maxdamage	secondary_mindamage	item_throw_mindamage				1					180	18	1	ModStr2j	ModStr2j	dummy				dummy	dummy	dummy		0
+item_strength_bytime	274		1	22										4			1024		22	0	22	0			6			strength											180	17	1	ModStr1a	ModStr1a	dummy				dummy	dummy	dummy		0
+item_dexterity_bytime	275		1	22										4			1024		22	0	22	0			6			dexterity											180	17	1	ModStr1b	ModStr1b	dummy				dummy	dummy	dummy		0
+item_energy_bytime	276		1	22										4			1024		22	0	22	0			6			energy											180	17	1	ModStr1d	ModStr1d	dummy				dummy	dummy	dummy		0
+item_vitality_bytime	277		1	22										4			1024		22	0	22	0			6			vitality											180	17	1	ModStr1c	ModStr1c	dummy				dummy	dummy	dummy		0
+item_tohit_bytime	278		1	22										4			1024		22	0	22	0			6			tohit						1					180	17	1	ModStr1h	ModStr1h	dummy				dummy	dummy	dummy		0
+item_tohitpercent_bytime	279		1	22										4			1024		22	0	22	0			6			item_tohit_percent						1					180	18	1	ModStr4c	ModStr4c	dummy				dummy	dummy	dummy		0
+item_cold_damagemax_bytime	280		1	22										4			1024		22	0	22	0			6			coldmaxdam						1					180	17	1	ModStr1s	ModStr1s	dummy				dummy	dummy	dummy		0
+item_fire_damagemax_bytime	281		1	22										4			1024		22	0	22	0			6			firemaxdam						1					180	17	1	ModStr1o	ModStr1o	dummy				dummy	dummy	dummy		0
+item_ltng_damagemax_bytime	282		1	22										4			1024		22	0	22	0			6			lightmaxdam						1					180	17	1	ModStr1q	ModStr1q	dummy				dummy	dummy	dummy		0
+item_pois_damagemax_bytime	283		1	22										4			1024		22	0	22	0			6			poisonmaxdam						1					180	17	1	ModStr4h	ModStr4h	dummy				dummy	dummy	dummy		0
+item_resist_cold_bytime	284		1	22										4			1024		22	0	22	0			6			coldresist											180	18	2	ModStr1k	ModStr1k	dummy				dummy	dummy	dummy		0
+item_resist_fire_bytime	285		1	22										4			1024		22	0	22	0			6			fireresist											180	18	2	ModStr1j	ModStr1j	dummy				dummy	dummy	dummy		0
+item_resist_ltng_bytime	286		1	22										4			1024		22	0	22	0			6			lightresist											180	18	2	ModStr1l	ModStr1l	dummy				dummy	dummy	dummy		0
+item_resist_pois_bytime	287		1	22										4			1024		22	0	22	0			6			poisonresist											180	18	2	ModStr1n	ModStr1n	dummy				dummy	dummy	dummy		0
+item_absorb_cold_bytime	288		1	22										4			1024		22	0	22	0			6			item_absorbcold											180	18	1	ModStre9p	ModStre9p	dummy				dummy	dummy	dummy		0
+item_absorb_fire_bytime	289		1	22										4			1024		22	0	22	0			6			item_absorbfire											180	18	1	ModStre9o	ModStre9o	dummy				dummy	dummy	dummy		0
+item_absorb_ltng_bytime	290		1	22										4			1024		22	0	22	0			6			item_absorblight											180	18	1	ModStre9q	ModStre9q	dummy				dummy	dummy	dummy		0
+item_absorb_pois_bytime	291		1	22										4			1024		22	0	22	0			6			item_absorbmagic														ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_find_gold_bytime	292		1	22										4			1024		22	0	22	0			6			item_goldbonus											180	18	2	ModStr1w	ModStr1w	dummy				dummy	dummy	dummy		0
+item_find_magic_bytime	293		1	22										4			1024		22	0	22	0			6			item_magicbonus											180	18	1	ModStr1x	ModStr1x	dummy				dummy	dummy	dummy		0
+item_regenstamina_bytime	294		1	22										4			1024		22	0	22	0			6			staminarecoverybonus											180	18	2	ModStr3v	ModStr3v	dummy				dummy	dummy	dummy		0
+item_stamina_bytime	295		1	22										4			1024		22	0	22	0			6			maxstamina											180	17	1	ModStr5d	ModStr5d	dummy				dummy	dummy	dummy		0
+item_damage_demon_bytime	296		1	22										4			1024		22	0	22	0			6			item_demondamage_percent						1					180	18	1	ModStr4e	ModStr4e	dummy				dummy	dummy	dummy		0
+item_damage_undead_bytime	297		1	22										4			1024		22	0	22	0			6			item_undeaddamage_percent						1					180	18	1	ModStr4f	ModStr4f	dummy				dummy	dummy	dummy		0
+item_tohit_demon_bytime	298		1	22										4			1024		22	0	22	0			6			item_demon_tohit						1					180	17	1	ModStr4j	ModStr4j	dummy				dummy	dummy	dummy		0
+item_tohit_undead_bytime	299		1	22										4			1024		22	0	22	0			6			item_undead_tohit						1					180	17	1	ModStr4k	ModStr4k	dummy				dummy	dummy	dummy		0
+item_crushingblow_bytime	300		1	22										4			1024		22	0	22	0			6			item_crushingblow						1					180	18	1	ModStr5c	ModStr5c	dummy				dummy	dummy	dummy		0
+item_openwounds_bytime	301		1	22										4			1024		22	0	22	0			6			item_openwounds						1					180	18	1	ModStr3m	ModStr3m	dummy				dummy	dummy	dummy		0
+item_kick_damage_bytime	302		1	22										4			1024		22	0	22	0			6			item_kickdamage						1					180	17	1	ModStr5e	ModStr5e	dummy				dummy	dummy	dummy		0
+item_deadlystrike_bytime	303		1	22										4			1024		22	0	22	0			6			item_deadlystrike						1					180	18	1	ModStr5q	ModStr5q	dummy				dummy	dummy	dummy		0
+item_find_gems_bytime	304		1											4			1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_pierce_cold	305		1	9											358	128	1024			0	8	50																	88	20	1	Moditemenrescoldsk	Moditemenrescoldsk	dummy				dummy	dummy	dummy		0
+item_pierce_fire	306		1	9											310	124	1024			0	8	50																	88	20	1	Moditemenresfiresk	Moditemenresfiresk	dummy				dummy	dummy	dummy		0
+item_pierce_ltng	307		1	9											297	120	1024			0	8	50																	88	20	1	Moditemenresltngsk	Moditemenresltngsk	dummy				dummy	dummy	dummy		0
+item_pierce_pois	308		1	9											330	126	1024			0	8	50																	88	20	1	Moditemenrespoissk	Moditemenrespoissk	dummy				dummy	dummy	dummy		0
+item_damage_vs_monster	309		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_damage_percent_vs_monster	310		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_tohit_vs_monster	311		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_tohit_percent_vs_monster	312		1														1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_ac_vs_monster	313		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_ac_percent_vs_monster	314		1														1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+firelength	315		1	16											1	1	1024		9	0	9	0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+burningmin	316		1	16											2	2	1024		9	0	10	0												1					92	1	1	StatsMinBurn	StatsMinBurn	dummy				dummy	dummy	dummy		0
+burningmax	317		1	16											5	5	1024		9	0	10	0												1					91	1	1	StatsMaxBurn	StatsMaxBurn	dummy				dummy	dummy	dummy		0
+progressive_damage	318		1	4													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+progressive_steal	319		1	4													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+progressive_other	320		1	4													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+progressive_fire	321		1	4													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+progressive_cold	322		1	4													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+progressive_lightning	323		1	4													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+item_extra_charges	324		1	6													1024		6	0	6	0											1	1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+progressive_tohit	325		1	16													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+poison_count	326		1	5													1024			0		0												1								ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+damage_framerate	327		1	8													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+pierce_idx	328		1	6													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_fire_mastery	329		1	13											279	104	1024		8	0	12	50																	88	4	1	ModitemdamFiresk	ModitemdamFiresk	dummy	5	4	1	StatExtraelem	StatExtraelem	dummy		0
+passive_ltng_mastery	330		1	13											264	102	1024		8	0	12	50																	88	4	1	ModitemdamLtngsk	ModitemdamLtngsk	dummy	5	4	1	StatExtraelem	StatExtraelem	dummy		0
+passive_cold_mastery	331		1	13											324	95	1024		8	0	12	50																	88	4	1	ModitemdamColdsk	ModitemdamColdsk	dummy	5	4	1	StatExtraelem	StatExtraelem	dummy		0
+passive_pois_mastery	332		1	13											244	98	1024		8	0	12	50																	88	4	1	ModitemdamPoissk	ModitemdamPoissk	dummy				dummy	dummy	dummy		0
+passive_fire_pierce	333		1	9												644	1024		8	0	9	0																	88	20	1	Moditemenresfiresk	Moditemenresfiresk	dummy				dummy	dummy	dummy		0
+passive_ltng_pierce	334		1	9												623	1024		8	0	9	0																	88	20	1	Moditemenresltngsk	Moditemenresltngsk	dummy				dummy	dummy	dummy		0
+passive_cold_pierce	335		1	9												496	1024		8	0	9	0																	88	20	1	Moditemenrescoldsk	Moditemenrescoldsk	dummy				dummy	dummy	dummy		0
+passive_pois_pierce	336		1	9												586	1024		8	0	9	0																	88	20	1	Moditemenrespoissk	Moditemenrespoissk	dummy				dummy	dummy	dummy		0
+passive_critical_strike	337		1	9													1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_dodge	338		1	9													1024		7	0	7	0																	41	4	2	StatDodge	StatDodge	dummy				dummy	dummy	dummy		0
+passive_avoid	339		1	9													1024		7	0	7	0																	41	4	2	StatAvoidMissiles	StatAvoidMissiles	dummy				dummy	dummy	dummy		0
+passive_evade	340		1	9													1024		7	0	7	0																	41	4	2	StatEvadeMove	StatEvadeMove	dummy				dummy	dummy	dummy		0
+passive_warmth	341		1	9													1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_mastery_melee_th	342		1	12	8												1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_mastery_melee_dmg	343		1	12	8												1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_mastery_melee_crit	344		1	11	8												1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_mastery_throw_th	345		1	10	8												1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_mastery_throw_dmg	346		1	12	8												1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_mastery_throw_crit	347		1	9	8												1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_weaponblock	348		1	9	8												1024		8	0	8	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_summon_resist	349		1	10													1024		8	0	8	0																	36	4	2	StatSummonResist	StatSummonResist	dummy				dummy	dummy	dummy		0
+modifierlist_skill	350			9													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+modifierlist_level	351			8													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+last_sent_hp_pct	352		1	8													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+source_unit_type	353			5													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+source_unit_id	354			32													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+shortparam1	355			16													1024			0		0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+questitemdifficulty	356																1024			0	2	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		0
+passive_mag_mastery	357		1	13											303	108	1024		8	0	12	50																	88	4	1	StatsMagicPowerBonus	StatsMagicPowerBonus	dummy				dummy	dummy	dummy		0
+passive_mag_pierce	358		1	9												703	1024		8	0	9	0																	88	20	1	StatPierceMagic	StatPierceMagic	dummy				dummy	dummy	dummy		0
+nez_stat359			1	13			1		12						19	1	1024		12	0	12	100																	41	4	2	StatsMagicAffinity	StatsMagicAffinity	dummy				dummy	dummy	dummy		
+nez_stat360			1	5											19	1	1024		5	0	5	5																	41	4	2	StatsDayTime	StatsNightTime	dummy				dummy	dummy	dummy		
+nez_stat361			1	22										4			1024		22	0	22	5			6			nez_stat360											180	17	1	StatsDayTime	StatsNightTime	dummy				dummy	dummy	dummy		
+nez_stat362				12											19	1	1024		12	0	12	0																	41	4	2	StatsPotionThrow	StatsPotionThrow	dummy				dummy	dummy	dummy		
+nez_stat363			1	22										4			1024		22	0	22	0			6			item_reducedprices											180	18	1	ModitemRedVendP	ModitemRedVendP	dummy				dummy	dummy	dummy		
+nez_stat364			1	6											22	25	1024		6	0	6	0			5	6	hitpoints	maxdamage	secondary_maxdamage	item_throw_maxdamage				1					128	8	1	ModStr2j	ModStr2j	increaseswithplayhpX				dummy	dummy	dummy		
+nez_stat365			1	16											10000	51	1024		6	10	8	10			11			strength											54	2	2	StatsStrPercent	StatsStrPercent	dummy	4	2	2	Moditem2allattrib	Moditem2allattrib	dummy		
+nez_stat366			1	16											10000	51	1024		6	10	8	10			11			energy											54	2	2	StatsEnrPercent	StatsEnrPercent	dummy	4	2	2	Moditem2allattrib	Moditem2allattrib	dummy		
+nez_stat367			1	16											10000	51	1024		6	10	8	10			11			dexterity											54	2	2	StatsDexPercent	StatsDexPercent	dummy	4	2	2	Moditem2allattrib	Moditem2allattrib	dummy		
+nez_stat368			1	16											10000	51	1024		6	10	8	10			11			vitality											54	2	2	StatsVitPercent	StatsVitPercent	dummy	4	2	2	Moditem2allattrib	Moditem2allattrib	dummy		
+nez_stat369			1	22										4			1024		22	0	22	0			6			item_attackertakeslightdamage						1					180	18	1	ModStr3j	ModStr3j	dummy				dummy	dummy	dummy		
+nez_stat370			1	22										4			1024		22	0	22	0			7			maxhp											180	18	1	ModStr1u	ModStr1u	dummy				dummy	dummy	dummy		
+nez_stat371			1	6	3						1				19	256	1024		4	0	5	0	3																157	1	1	ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		
+nez_stat372			1	6	3						1				19	256	1024		4	0	5	0	3																157	1	1	StatsLtngSkills	StatsLtngSkills	dummy				dummy	dummy	dummy		
+nez_stat373			1	6	3						1				19	256	1024		4	0	5	0	3																157	1	1	StatsMagSkills	StatsMagSkills	dummy				dummy	dummy	dummy		
+nez_stat374			1	6	3						1				19	256	1024		4	0	5	0	3																157	1	1	StatsColdSkills	StatsColdSkills	dummy				dummy	dummy	dummy		
+nez_stat375			1	6	3						1				19	256	1024		4	0	5	0	3																157	1	1	StatsPoisSkills	StatsPoisSkills	dummy				dummy	dummy	dummy		
+nez_stat376			1	22										4			1024		22	0	22	0			6			lifedrainmindam						1					180	18	1	ModStr2z	ModStr2z	dummy				dummy	dummy	dummy		
+nez_stat377			1	22										4			1024		22	0	22	0			6			manadrainmindam						1					180	18	1	ModStr2y	ModStr2y	dummy				dummy	dummy	dummy		
+nez_stat378			1	22										4			1024		22	0	22	0			6			nez_stat359											180	18	1	StatsMagicAffinity	StatsMagicAffinity	dummy				dummy	dummy	dummy		
+nez_stat379				12													1024			0	12	0																	63	1	1	StatsPlayerKills	StatsPlayerKills	dummy				dummy	dummy	dummy		
+nez_stat380			1	6											22	25	1024		6	0	6	0			5	4	dexterity	item_deadlystrike						1					128	8	1	ModStr5q	ModStr5q	increaseswithplaydexX				dummy	dummy	dummy		
+nez_stat381			1	22										4			1024		22	0	22	0			6			item_fastermovevelocity											180	18	1	ModStr4s	ModStr4s	dummy				dummy	dummy	dummy		
+nez_stat382			1	11											22	25	1024		11	0	11	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		
+nez_stat383			1	5											32	32	1024		4	0	4	0																	22	3	2	SkillPtReduce	SkillPtReduce	dummy				dummy	dummy	dummy		
+nez_stat384			1	5											32	32	1024		4	0	4	0																	20	1	1	StatExtraAssTraps	StatExtraAssTraps	dummy				dummy	dummy	dummy		
+nez_stat385			1	22										4			1024		22	0	22	0			6			hpregen											180	18	1	ModStr2l	ModStr2w	dummy				dummy	dummy	dummy		
+nez_stat386				10											19	256	1024		10	0	10	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		
+nez_stat387			1	22										4			1024		22	0	22	0			6			magicmaxdam						1					180	17	1	StatMaxMagicDamage	StatMaxMagicDamage	dummy				dummy	dummy	dummy		
+nez_stat388			1	13											15	15	1024		9	50	9	50																	85	2	1	StatExtraSummonLife	StatExtraSummonLife	dummy				dummy	dummy	dummy		
+nez_stat389				20													1024		20	0	20	0																	180	3	1	StatSoulCount	StatSoulCount	dummy				dummy	dummy	dummy		
+nez_stat390			1	6											33	32	1024		6	0	6	0			2	7	nez_stat389	item_addexperience											66	7	1	Moditem2ExpG	Moditem2ExpG	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat391			1	6											33	32	1024		6	0	6	0			2	8	nez_stat389	item_reducedprices											66	7	1	ModitemRedVendP	ModitemRedVendP	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat392			1	6											33	32	1024		6	0	6	0			2	11	nez_stat389	nez_stat383											66	6	1	SkillPtReduce2	SkillPtReduce2	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat393			1	6											33	32	1024		6	0	6	0			2	7	nez_stat389	strength											66	6	1	ModStr1a	ModStr1a	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat394			1	6											33	32	1024		6	0	6	0			2	7	nez_stat389	energy											66	6	1	ModStr1d	ModStr1d	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat395			1	6											33	32	1024		6	0	6	0			2	7	nez_stat389	dexterity											66	6	1	ModStr1b	ModStr1b	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat396			1	6											33	32	1024		6	0	6	0			2	7	nez_stat389	vitality											66	6	1	ModStr1c	ModStr1c	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat397			1	6											33	32	1024		6	0	6	0			2	9	nez_stat389	normal_damage_reduction											66	6	1	StatDamReduce	StatDamReduce	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat398			1	6											33	32	1024		6	0	6	0			2	9	nez_stat389	magic_damage_reduction											66	6	1	StatMDamReduce	StatMDamReduce	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat399			1	6											33	32	1024		6	0	6	0			2	7	nez_stat389	curse_resistance											66	7	1	StatsCurseResistance	StatsCurseResistance	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat400				10													1024		10	0	10	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		
+nez_stat401			1	6											22	25	1024		6	0	6	0			5	6	hitpoints	mindamage	secondary_mindamage	item_throw_mindamage				1					128	8	1	ModStr2k	ModStr2k	increaseswithplayhpX				dummy	dummy	dummy		
+nez_stat402			1	6											33	32	1024		6	0	6	0			2	7	nez_stat389	item_goldbonus											66	7	1	ModStr1w	ModStr1w	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat403			1	6											22	25	1024		6	0	6	0			5	5	energy	mindamage	secondary_mindamage	item_throw_mindamage				1					128	8	1	ModStr2k	ModStr2k	increaseswithplayenrX				dummy	dummy	dummy		
+nez_stat404			1	6											22	25	1024		6	0	6	0			5	5	energy	mindamage	secondary_mindamage	item_throw_mindamage				1					128	8	1	ModStr2j	ModStr2j	increaseswithplayenrX				dummy	dummy	dummy		
+nez_stat405			1	16							1				1	26	1024		5	0	16	0													damagedinmelee	11			14	3	2	StatsFireThorns	StatsFireThorns	dummy				dummy	dummy	dummy		
+nez_stat406			1	16							1				1	26	1024		5	0	16	0													damagedinmelee	12			14	3	2	StatsColdThorns	StatsColdThorns	dummy				dummy	dummy	dummy		
+nez_stat407			1	7	16						1			2	48	64	1024		21	0	7	0	16												absorbdamage	21			160	15		ItemExpansiveChanc2	ItemExpansiveChanc2	dummy				dummy	dummy	dummy		
+nez_stat408			1	16							1				28	32	1024		7	0	16	0													absorbdamage	6			13	3	2	ModStr1v	ModStr1v	dummy				dummy	dummy	dummy		
+nez_stat409			1	16							1				1	26	1024		5	0	16	0													absorbdamage	10			14	3	2	ModStr3j	ModStr3j	dummy				dummy	dummy	dummy		
+nez_stat410			1	16							1				1	26	1024		5	0	16	0													absorbdamage	11			14	3	2	StatsFireThorns	StatsFireThorns	dummy				dummy	dummy	dummy		
+nez_stat411			1	16							1				1	26	1024		5	0	16	0													absorbdamage	12			14	3	2	StatsColdThorns	StatsColdThorns	dummy				dummy	dummy	dummy		
+nez_stat412			1	6											45	32	1024		6	0	6	0			2	4	level	nez_stat359						1					82	7	1	StatsMagicAffinity	StatsMagicAffinity	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat413			1	6											33	32	1024		6	0	6	0			2	5	level	magic_damage_reduction											66	6	1	StatMDamReduce	StatMDamReduce	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat414			1	22										4			1024		22	0	22	0			6			mindamage	secondary_mindamage	item_throw_mindamage				1					180	17	1	ModStr1g	ModStr1g	dummy				dummy	dummy	dummy		
+nez_stat415			1	22										4			1024		22	0	22	0			7			mindamage	secondary_mindamage	item_throw_mindamage				1					180	18	1	ModStr2k	ModStr2k	dummy				dummy	dummy	dummy		
+nez_stat416			1	22										4			1024		22	0	22	0			6			magicresist											180	18	2	ModStr1m	ModStr1m	dummy				dummy	dummy	dummy		
+nez_stat417			1	22										4			1024		22	0	22	0			6			item_attackertakesdamage						1					180	18	1	ModStr1v	ModStr1v	dummy				dummy	dummy	dummy		
+nez_stat418			1	22										4			1024		22	0	22	0			6			coldmindam						1					180	17	1	ModStr1t	ModStr1t	dummy				dummy	dummy	dummy		
+nez_stat419			1	22										4			1024		22	0	22	0			6			firemindam						1					180	17	1	ModStr1p	ModStr1p	dummy				dummy	dummy	dummy		
+nez_stat420			1	22										4			1024		22	0	22	0			6			lightmindam						1					180	17	1	ModStr1r	ModStr1r	dummy				dummy	dummy	dummy		
+nez_stat421			1	22										4			1024		22	0	22	0			6			poisonmindam						1					180	17	1	ModStr4i	ModStr4i	dummy				dummy	dummy	dummy		
+nez_stat422			1	6											45	32	1024		6	0	6	0			2	5	level	curse_resistance											82	7	1	StatsCurseResistance	StatsCurseResistance	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat423			1	6											45	32	1024		6	0	6	0			2	5	level	passive_fire_pierce											82	7	1	Moditemenresfiresk	Moditemenresfiresk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat424			1	6											45	32	1024		6	0	6	0			2	5	level	passive_ltng_pierce											82	7	1	Moditemenresltngsk	Moditemenresltngsk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat425			1	6											45	32	1024		6	0	6	0			2	5	level	passive_cold_pierce											82	7	1	Moditemenrescoldsk	Moditemenrescoldsk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat426			1	6											45	32	1024		6	0	6	0			2	5	level	passive_pois_pierce											82	7	1	Moditemenrespoissk	Moditemenrespoissk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat427			1	6											45	32	1024		6	0	6	0			2	5	level	passive_mag_pierce											82	7	1	StatPierceMagic	StatPierceMagic	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat428			1	6											45	32	1024		6	0	6	0			2	5	level	passive_fire_mastery											82	7	1	ModitemdamFiresk	ModitemdamFiresk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat429			1	6											45	32	1024		6	0	6	0			2	5	level	passive_ltng_mastery											82	7	1	ModitemdamLtngsk	ModitemdamLtngsk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat430			1	6											45	32	1024		6	0	6	0			2	5	level	passive_cold_mastery											82	7	1	ModitemdamColdsk	ModitemdamColdsk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat431			1	6											45	32	1024		6	0	6	0			2	5	level	passive_pois_mastery											82	7	1	ModitemdamPoissk	ModitemdamPoissk	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat432			1	6											45	32	1024		6	0	6	0			2	5	level	passive_mag_mastery											82	7	1	StatsMagicPowerBonus	StatsMagicPowerBonus	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat433			1	6											12	32	1024		6	0	6	0			2	4	level	coldmindam						1					90	6	1	ModStr1t	ModStr1t	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat434			1	6											12	32	1024		6	0	6	0			2	4	level	firemindam						1					90	6	1	ModStr1p	ModStr1p	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat435			1	6											12	32	1024		6	0	6	0			2	4	level	lightmindam						1					90	6	1	ModStr1r	ModStr1r	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat436			1	6											12	32	1024		6	0	6	0			2	4	level	poisonmindam						1					90	6	1	ModStr4i	ModStr4i	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat437			1	6											33	32	1024		6	0	6	0			2	5	level	normal_damage_reduction											66	6	1	StatDamReduce	StatDamReduce	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat438			1	6											33	32	1024		6	0	6	0			2	5	level	item_fastercastrate											66	6	1	ModStr4v	ModStr4v	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat439			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraShadow	StatExtraShadow	dummy				dummy	dummy	dummy		
+nez_stat440			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraValk	StatExtraValk	dummy				dummy	dummy	dummy		
+nez_stat441			1	20											11	10	1024		11	0	11	0																	80	4	2	StatResistTemp	StatResistTemp	dummy				dummy	dummy	dummy		
+nez_stat442			1	6											11	10	1024		6	0	6	0																	80	4	1	StatMaxResistTemp	StatMaxResistTemp	dummy				dummy	dummy	dummy		
+nez_stat443			1	20											11	10	1024		15	0	15	0																	80	1	1	StatResistDurationBoost	StatResistDurationBoost	dummy				dummy	dummy	dummy		
+nez_stat444			1	20											22	32	1024		15	0	15	0																	80	1	1	StatStaminaDurationBoost	StatStaminaDurationBoost	dummy				dummy	dummy	dummy		
+nez_stat445			1	16											10000	51	1024		6	10	8	10			1			item_allskills											54	2	2	StatsVitPercent	StatsVitPercent	dummy				dummy	dummy	dummy		
+nez_stat446			1	13											50	50	1024		9	0	9	60			1			maxstamina											54	2	2	StatsStamPercent	StatsStamPercent	dummy				dummy	dummy	dummy		
+nez_stat447				10													1024		9	0	9	0																				ModStr3i	ModStr3i	dummy				dummy	dummy	dummy		
+nez_stat448			1	20											22	32	1024		10	0	10	0																	80	2	2	StatStaminaPercentBoost	StatStaminaPercentBoost	dummy				dummy	dummy	dummy		
+nez_stat449				7											22	32	1024		7	0	7	0																	80	2	2	StatExtraRejuv	StatExtraRejuv	dummy				dummy	dummy	dummy		
+nez_stat450				4											22	32	1024		4	0	4	0																	80	3	2	StatExtraHealingPotions	StatExtraHealingPotions	dummy				dummy	dummy	dummy		
+nez_stat451				4											22	32	1024		4	0	4	0																	80	3	2	StatExtraManaPotions	StatExtraManaPotions	dummy				dummy	dummy	dummy		
+nez_stat452				4											22	32	1024		4	0	4	0																	80	3	2	StatExtraExpBag	StatExtraExpBag	dummy				dummy	dummy	dummy		
+nez_stat453				2											50	50	1024		2	0	2	0																	80	3		StatSkillPointDouble	StatSkillPointDouble	dummy				dummy	dummy	dummy		
+nez_stat454			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraClay	StatExtraClay	dummy				dummy	dummy	dummy		
+nez_stat455			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraFire	StatExtraFire	dummy				dummy	dummy	dummy		
+nez_stat456			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraAngel	StatExtraAngel	dummy				dummy	dummy	dummy		
+nez_stat457			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraDryad	StatExtraDryad	dummy				dummy	dummy	dummy		
+nez_stat458			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraBear	StatExtraBear	dummy				dummy	dummy	dummy		
+nez_stat459			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraTyr	StatExtraTyr	dummy				dummy	dummy	dummy		
+nez_stat460			1	5											32	32	1024		5	0	5	0																	20	1	1	StatSwordAuraB	StatSwordAuraB	dummy				dummy	dummy	dummy		
+nez_stat461			1	20											11	10	1024		15	0	15	0																	80	1	1	StatsRevives	StatsRevives	dummy				dummy	dummy	dummy		
+nez_stat462				8											32	32	1024		8	0	8	0																	82	2	2	StatDecayElemDrop	StatDecayElemDrop	dummy				dummy	dummy	dummy		
+nez_stat463				9											32	32	1024		9	0	9	0																	82	2	2	StatClawMasterBoost	StatClawMasterBoost	dummy				dummy	dummy	dummy		
+nez_stat464			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraAncient	StatExtraAncient	dummy				dummy	dummy	dummy		
+nez_stat465				9											32	32	1024		9	0	9	0																	82	2	2	StatDoubleThrowBoost	StatDoubleThrowBoost	dummy				dummy	dummy	dummy		
+nez_stat466				9											32	32	1024		9	0	9	0																	82	2	2	StatDoubleSwingBoost	StatDoubleSwingBoost	dummy				dummy	dummy	dummy		
+nez_stat467			1	20											11	10	1024		15	0	15	0																	80	1	1	StatGrimBoost	StatGrimBoost	dummy				dummy	dummy	dummy		
+nez_stat468			1	4											32	32	1024		4	0	4	0																	20	1	1	StatIceRoylaStirke	StatIceRoylaStirke	dummy				dummy	dummy	dummy		
+nez_stat469			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraTornados	StatExtraTornados	dummy				dummy	dummy	dummy		
+nez_stat470			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraTwisters	StatExtraTwisters	dummy				dummy	dummy	dummy		
+nez_stat471				9											32	32	1024		9	0	9	0																	82	2	2	StatRogueDamage	StatRogueDamage	dummy				dummy	dummy	dummy		
+nez_stat472				4											32	32	1024		4	0	4	0																	20	1	1	StatExtraStrafeShots	StatExtraStrafeShots	dummy				dummy	dummy	dummy		
+nez_stat473				9											32	32	1024		9	0	9	0																	82	2	2	StatLifeTapStealBoost	StatLifeTapStealBoost	dummy				dummy	dummy	dummy		
+nez_stat474				3											32	32	1024		3	0	3	0																	22	2	2	StatSacrificeLower	StatSacrificeLower	dummy				dummy	dummy	dummy		
+nez_stat475			1	8											32	32	1024		7	37	7	37																	22	2	2	StatConcentrationBoost	StatConcentrationBoost	dummy				dummy	dummy	dummy		
+nez_stat476			1	6											32	32	1024		6	50	6	50																	22	2	2	StatConversionChance	StatConversionChance	dummy				dummy	dummy	dummy		
+nez_stat477			1	20											11	10	1024		15	0	15	0																	80	1	1	StatConversionTimeBoost	StatConversionTimeBoost	dummy				dummy	dummy	dummy		
+nez_stat478				8											64	32	1024		8	0	8	0																	83	2	2	StatFanaticBoost	StatFanaticBoost	dummy				dummy	dummy	dummy		
+nez_stat479				5											32	32	1024		5	0	5	0																	24	1	1	StatBombBag	StatBombBag	dummy				dummy	dummy	dummy		
+nez_stat480			1	6											33	32	1024		6	0	6	0			4	6	nez_stat389	mindamage	secondary_mindamage	item_throw_mindamage				1					66	6	1	ModStr1g	ModStr1g	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat481			1	6											33	32	1024		6	0	6	0			4	6	nez_stat389	maxdamage	secondary_maxdamage	item_throw_maxdamage				1					66	6	1	ModStr1f	ModStr1f	increaseswithplaysoulX				dummy	dummy	dummy		
+nez_stat482				32													1024			0	1	0			2		unused186												180	3	1	StatPlayersKills	StatPlayersKills	dummy				dummy	dummy	dummy		
+nez_stat483			1	6											33	32	1024		6	0	6	0			4	14	unused186	mindamage	secondary_mindamage	item_throw_mindamage				1					66	6	1	ModStr1g	ModStr1g	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat484			1	6											33	32	1024		6	0	6	0			4	14	unused186	maxdamage	secondary_maxdamage	item_throw_maxdamage				1					66	6	1	ModStr1f	ModStr1f	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat485			1	6											33	32	1024		6	0	6	0			4	13	unused186	item_howl						1					66	8	1	ModStr3u	ModStr3u	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat486			1	6											33	32	1024		6	0	6	0			2	13	unused186	item_goldbonus											66	6	1	ModStr1w	ModStr1w	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat487			1	4											120	120	1024		1	0	3	0																	59	1	1	ModStr1u	ModStr1u	dummy				dummy	dummy	dummy		
+nez_stat488			1	4											32	32	1024		4	0	4	0																	20	1	1	StatExtraIce	StatExtraIce	dummy				dummy	dummy	dummy		
+nez_stat489			1	6											33	32	1024		8	0	6	0			2	14	unused186	passive_fire_mastery											88	6	1	ModitemdamFiresk	ModitemdamFiresk	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat490			1	6											33	32	1024		8	0	6	0			2	14	unused186	passive_ltng_mastery											88	6	1	ModitemdamLtngsk	ModitemdamLtngsk	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat491			1	6											33	32	1024		8	0	6	0			2	14	unused186	passive_cold_mastery											88	6	1	ModitemdamColdsk	ModitemdamColdsk	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat492			1	6											33	32	1024		8	0	6	0			2	14	unused186	passive_pois_mastery											88	6	1	ModitemdamPoissk	ModitemdamPoissk	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat493			1	6											33	32	1024		8	0	6	0			2	14	unused186	coldmindam	coldmaxdam					1					66	6	1	StatColdDamag	StatColdDamag	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat494			1	6											33	32	1024		8	0	6	0			2	14	unused186	firemindam	firemaxdam					1					66	6	1	StatLtngDamag	StatLtngDamag	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat495			1	6											33	32	1024		8	0	6	0			2	14	unused186	lightmindam	lightmaxdam					1					66	6	1	StatFireDamag	StatFireDamag	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat496				1							1				497		1024		14	0	1	0												1	domeleedamage	29			81	3		ModitemSMRIP	ModitemSMRIP	dummy				dummy	dummy	dummy		
+nez_stat497			1	22										4	33	32	1024		22	0	22	0			6			normal_damage_reduction											180	18	1	StatDamReduce	StatDamReduce	dummy				dummy	dummy	dummy		
+nez_stat498			1	22										4	33	32	1024		22	0	22	0			6			magic_damage_reduction											180	18	1	ModStr2t	ModStr2t	dummy				dummy	dummy	dummy		
+nez_stat499			1	22										4	33	32	1024		22	0	22	0			7			maxstamina											180	18	2	StatsStamPercent	StatsStamPercent	dummy				dummy	dummy	dummy		
+nez_stat500			1	6											33	32	1024		8	0	6	0			2	14	unused186												88	6	1	StatsMagicPowerBonus	StatsMagicPowerBonus	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat501			1	20											22	32	1024		15	0	15	0																	80	1	1	StatInfTimeBoost	StatInfTimeBoost	dummy				dummy	dummy	dummy		
+nez_stat502			1	20											22	32	1024		15	0	15	0																	80	1	1	StatRIPTimeBoost	StatRIPTimeBoost	dummy				dummy	dummy	dummy		
+nez_stat503			1	6											45	32	1024		6	0	6	0			2	4	level	lifedrainmindam						1					120	7	1	ModStr2z	ModStr2z	increaseswithplaylevelX				dummy	dummy	dummy		
+nez_stat504			1	6											33	32	1024		6	0	6	0			2	13	unused186	item_magicbonus											66	6	1	ModStr1x	ModStr1x	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat505			1	20											22	32	1024		15	0	15	0																	80	1	1	StatShrineDurationBoost	StatShrineDurationBoost	dummy				dummy	dummy	dummy		
+nez_stat506			1	6											33	32	1024		8	0	6	0			2	14	unused186	magicmindam	magicmaxdam					1					66	6	1	StatMagDamage	StatMagDamage	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat507			1	6											33	32	1024		8	0	6	0			2	13	unused186	nez_stat388						1					66	6	1	StatExtraSummonLife	StatExtraSummonLife	increaseswithplayerkill				dummy	dummy	dummy		
+nez_stat508			1	14											19	1	1024		12	0	12	0																	200	2	2	StatSummonDamageP	StatSummonDamageP	dummy				dummy	dummy	dummy		
+nez_stat509			1	10													1024		9	0	9	0																	255	1	1	StatStoneLevelAdd	StatStoneLevelAdd	dummy				dummy	dummy	dummy		
+nez_stat510				9											11	10	1024		9	0	9	0																	80	1	1	StatBashBonus	StatBashBonus	dummy				dummy	dummy	dummy		

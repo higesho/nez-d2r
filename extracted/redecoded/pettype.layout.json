@@ -1,0 +1,108 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\DataTbls.cpp",
+  "record_size": 224,
+  "record_count": 61,
+  "fields": {
+    "pet type": {
+      "type": "identity",
+      "offset": 0
+    },
+    "group": {
+      "type": "u16",
+      "offset": 8,
+      "anchor_score": 0.6666666666666666
+    },
+    "basemax": {
+      "type": "u16",
+      "offset": 10,
+      "anchor_score": 1.0
+    },
+    "warp": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 0
+    },
+    "range": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 1
+    },
+    "partysend": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 2
+    },
+    "unsummon": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 3
+    },
+    "automap": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 4
+    },
+    "name": {
+      "type": "ref-u16",
+      "offset": 12,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "drawhp": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 5
+    },
+    "icontype": {
+      "type": "u8",
+      "offset": 14,
+      "anchor_score": 0.6666666666666666
+    },
+    "baseicon": {
+      "type": "ascii",
+      "offset": 15,
+      "length": 33
+    },
+    "mclass1": {
+      "type": "u16",
+      "offset": 178,
+      "anchor_score": 0.75
+    },
+    "micon1": {
+      "type": "ascii",
+      "offset": 47,
+      "length": 33
+    },
+    "mclass2": {
+      "type": "u16",
+      "offset": 180,
+      "anchor_score": 0.75
+    },
+    "micon2": {
+      "type": "ascii",
+      "offset": 79,
+      "length": 33
+    },
+    "mclass3": {
+      "type": "u16",
+      "offset": 182,
+      "anchor_score": 0.5
+    },
+    "micon3": {
+      "type": "ascii",
+      "offset": 111,
+      "length": 33
+    },
+    "mclass4": {
+      "type": "u16",
+      "offset": 184,
+      "anchor_score": 0.0
+    },
+    "micon4": {
+      "type": "ascii",
+      "offset": 143,
+      "length": 33
+    }
+  },
+  "errors": []
+}

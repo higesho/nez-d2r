@@ -1,0 +1,27 @@
+{
+ "equiv1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "equiv2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "equiv3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "strsing": {
+  "type": "ref-u8",
+  "off": 9,
+  "score": 0.9152542372881356
+ },
+ "strplur": {
+  "type": "ref-u8",
+  "off": 11,
+  "score": 0.9152542372881356,
+  "dedup": true
+ }
+}

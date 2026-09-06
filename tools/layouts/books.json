@@ -1,0 +1,64 @@
+{
+ "Name": {
+  "type": "MISS",
+  "score": 0
+ },
+ "Namco": {
+  "type": "ref-u16",
+  "off": 3,
+  "score": 1.0
+ },
+ "Completed": {
+  "type": "bit",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "ScrollSpellCode": {
+  "type": "code4",
+  "off": 24,
+  "score": 1.0
+ },
+ "BookSpellCode": {
+  "type": "code4",
+  "off": 28,
+  "score": 1.0
+ },
+ "pSpell": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SpellIcon": {
+  "type": "i8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ScrollSkill": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 1.0,
+  "dedup": true
+ },
+ "BookSkill": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 1.0,
+  "dedup": true
+ },
+ "BaseCost": {
+  "type": "u16",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CostPerCharge": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

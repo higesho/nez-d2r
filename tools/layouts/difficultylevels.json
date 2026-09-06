@@ -1,0 +1,145 @@
+{
+ "Name": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "ResistPenalty": {
+  "type": "MISS",
+  "score": 0.3333333333333333,
+  "best": [
+   "u8",
+   4
+  ]
+ },
+ "DeathExpPenalty": {
+  "type": "MISS",
+  "score": 0.3333333333333333,
+  "best": [
+   "u8",
+   4
+  ]
+ },
+ "UberCodeOddsNormal": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "UberCodeOddsGood": {
+  "type": "u8",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "UltraCodeOddsNormal": {
+  "type": "u8",
+  "off": 32,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "UltraCodeOddsGood": {
+  "type": "u8",
+  "off": 36,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MonsterSkillBonus": {
+  "type": "MISS",
+  "score": 0.3333333333333333,
+  "best": [
+   "u8",
+   4
+  ]
+ },
+ "MonsterFreezeDivisor": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MonsterColdDivisor": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AiCurseDivisor": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LifeStealDivisor": {
+  "type": "u8",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ManaStealDivisor": {
+  "type": "u8",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "UniqueDamageBonus": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "ChampionDamageBonus": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "HireableBossDamagePercent": {
+  "type": "u8",
+  "off": 60,
+  "score": 0.6666666666666666,
+  "src": "decoy-weak"
+ },
+ "MonsterCEDamagePercent": {
+  "type": "u8",
+  "off": 60,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "StaticFieldMin": {
+  "type": "u8",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "GambleRare": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "GambleSet": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "GambleUnique": {
+  "type": "MISS",
+  "score": 0.3333333333333333,
+  "best": [
+   "u8",
+   60
+  ]
+ },
+ "GambleUber": {
+  "type": "MISS",
+  "score": 0.0,
+  "best": null
+ },
+ "GambleUltra": {
+  "type": "MISS",
+  "score": 0.3333333333333333,
+  "best": [
+   "u8",
+   64
+  ]
+ }
+}

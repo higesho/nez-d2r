@@ -1,0 +1,901 @@
+{
+ "Name": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 1.0
+ },
+ "Id": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Pal": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Act": {
+  "type": "u8",
+  "off": 3,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "QuestFlag": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "QuestFlagEx": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Layer": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SizeX": {
+  "type": "i32",
+  "off": 12,
+  "score": 0.9624060150375939,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SizeY": {
+  "type": "i32",
+  "off": 24,
+  "score": 0.9624060150375939,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SizeX(N)": {
+  "type": "i32",
+  "off": 12,
+  "score": 0.9624060150375939,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SizeY(N)": {
+  "type": "i32",
+  "off": 24,
+  "score": 0.9624060150375939,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SizeX(H)": {
+  "type": "i32",
+  "off": 12,
+  "score": 0.9624060150375939,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SizeY(H)": {
+  "type": "i32",
+  "off": 24,
+  "score": 0.9624060150375939,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "OffsetX": {
+  "type": "i32",
+  "off": 36,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "OffsetY": {
+  "type": "i32",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Depend": {
+  "type": "u8",
+  "off": 44,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Teleport": {
+  "type": "u8",
+  "off": 4,
+  "score": 0.9924812030075187,
+  "src": "decoy"
+ },
+ "Rain": {
+  "type": "u8",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Mud": {
+  "type": "u8",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NoPer": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LOSDraw": {
+  "type": "u8",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "FloorFilter": {
+  "type": "u8",
+  "off": 532,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "BlankScreen": {
+  "type": "u8",
+  "off": 536,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrawEdges": {
+  "type": "u8",
+  "off": 9,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "IsInside": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DrlgType": {
+  "type": "u8",
+  "off": 48,
+  "score": 0.9849624060150376,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "LevelType": {
+  "type": "u8",
+  "off": 52,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SubType": {
+  "type": "i32",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SubTheme": {
+  "type": "i32",
+  "off": 60,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SubWaypoint": {
+  "type": "i32",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SubShrine": {
+  "type": "i32",
+  "off": 68,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis0": {
+  "type": "u8",
+  "off": 72,
+  "score": 0.9323308270676691,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis1": {
+  "type": "u8",
+  "off": 76,
+  "score": 0.9398496240601504,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis2": {
+  "type": "u8",
+  "off": 80,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis3": {
+  "type": "u8",
+  "off": 84,
+  "score": 0.9924812030075187,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis4": {
+  "type": "u8",
+  "off": 88,
+  "score": 0.9849624060150376,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis5": {
+  "type": "u8",
+  "off": 92,
+  "score": 0.9924812030075187,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis6": {
+  "type": "u8",
+  "off": 96,
+  "score": 0.9924812030075187,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Vis7": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9924812030075187,
+  "src": "decoy"
+ },
+ "Warp0": {
+  "type": "i32",
+  "off": 104,
+  "score": 0.9849624060150376,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Warp1": {
+  "type": "i32",
+  "off": 108,
+  "score": 0.9924812030075187,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Warp2": {
+  "type": "i32",
+  "off": 112,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Warp3": {
+  "type": "i32",
+  "off": 116,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Warp4": {
+  "type": "i32",
+  "off": 120,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Warp5": {
+  "type": "i32",
+  "off": 124,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Warp6": {
+  "type": "i32",
+  "off": 128,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Warp7": {
+  "type": "i32",
+  "off": 96,
+  "score": 0.9849624060150376,
+  "src": "decoy"
+ },
+ "Intensity": {
+  "type": "u8",
+  "off": 136,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Red": {
+  "type": "u8",
+  "off": 137,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Green": {
+  "type": "u8",
+  "off": 137,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Blue": {
+  "type": "u8",
+  "off": 137,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Portal": {
+  "type": "u8",
+  "off": 140,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Position": {
+  "type": "u8",
+  "off": 144,
+  "score": 1.0,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "SaveMonsters": {
+  "type": "u8",
+  "off": 148,
+  "score": 0.9924812030075187,
+  "src": "decoy",
+  "srcbin": "leveldefs"
+ },
+ "Quest": {
+  "type": "u8",
+  "off": 48,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "WarpDist": {
+  "type": "u16",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MonLvl1": {
+  "type": "u8",
+  "off": 16,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "MonLvl2": {
+  "type": "u8",
+  "off": 18,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "MonLvl3": {
+  "type": "u8",
+  "off": 20,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "MonLvl1Ex": {
+  "type": "u8",
+  "off": 16,
+  "score": 0.9548872180451128,
+  "src": "decoy"
+ },
+ "MonLvl2Ex": {
+  "type": "MISS",
+  "score": 0.07518796992481203,
+  "best": [
+   "u8",
+   230
+  ]
+ },
+ "MonLvl3Ex": {
+  "type": "MISS",
+  "score": 0.09022556390977443,
+  "best": [
+   "u8",
+   288
+  ]
+ },
+ "MonDen": {
+  "type": "MISS",
+  "score": 0.09022556390977443,
+  "best": [
+   "u8",
+   1
+  ]
+ },
+ "MonDen(N)": {
+  "type": "MISS",
+  "score": 0.08270676691729323,
+  "best": [
+   "u8",
+   1
+  ]
+ },
+ "MonDen(H)": {
+  "type": "MISS",
+  "score": 0.08270676691729323,
+  "best": [
+   "u8",
+   1
+  ]
+ },
+ "MonUMin": {
+  "type": "u8",
+  "off": 9,
+  "score": 0.6466165413533834,
+  "src": "decoy-weak"
+ },
+ "MonUMax": {
+  "type": "MISS",
+  "score": 0.48872180451127817,
+  "best": [
+   "u8",
+   46
+  ]
+ },
+ "MonUMin(N)": {
+  "type": "MISS",
+  "score": 0.2706766917293233,
+  "best": [
+   "u8",
+   40
+  ]
+ },
+ "MonUMax(N)": {
+  "type": "MISS",
+  "score": 0.3609022556390977,
+  "best": [
+   "u8",
+   43
+  ]
+ },
+ "MonUMin(H)": {
+  "type": "MISS",
+  "score": 0.24060150375939848,
+  "best": [
+   "u8",
+   41
+  ]
+ },
+ "MonUMax(H)": {
+  "type": "MISS",
+  "score": 0.23308270676691728,
+  "best": [
+   "u8",
+   44
+  ]
+ },
+ "MonWndr": {
+  "type": "u8",
+  "off": 46,
+  "score": 0.9849624060150376,
+  "src": "decoy"
+ },
+ "MonSpcWalk": {
+  "type": "u8",
+  "off": 47,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NumMon": {
+  "type": "MISS",
+  "score": 0.39849624060150374,
+  "best": [
+   "u8",
+   40
+  ]
+ },
+ "mon1": {
+  "type": "ref-u16",
+  "off": 54,
+  "score": 0.9186991869918699,
+  "src": "refvote"
+ },
+ "mon2": {
+  "type": "ref-u16",
+  "off": 56,
+  "score": 0.9024390243902439,
+  "src": "refvote"
+ },
+ "mon3": {
+  "type": "ref-u16",
+  "off": 58,
+  "score": 0.8981481481481481,
+  "src": "refvote"
+ },
+ "mon4": {
+  "type": "ref-u16",
+  "off": 60,
+  "score": 0.9634146341463414,
+  "src": "refvote"
+ },
+ "mon5": {
+  "type": "ref-u16",
+  "off": 62,
+  "score": 0.96,
+  "src": "refvote"
+ },
+ "mon6": {
+  "type": "ref-u16",
+  "off": 64,
+  "score": 0.8695652173913043,
+  "src": "refvote"
+ },
+ "mon7": {
+  "type": "ref-u16",
+  "off": 66,
+  "score": 0.9333333333333333,
+  "src": "refvote"
+ },
+ "mon8": {
+  "type": "ref-u16",
+  "off": 68,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "mon9": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "mon10": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "rangedspawn": {
+  "type": "bit",
+  "off": 3,
+  "score": 0.9624060150375939,
+  "src": "decoy",
+  "bit": 2
+ },
+ "nmon1": {
+  "type": "ref-u16",
+  "off": 54,
+  "score": 0.8211382113821138,
+  "src": "refvote"
+ },
+ "nmon2": {
+  "type": "ref-u16",
+  "off": 56,
+  "score": 0.7967479674796748,
+  "src": "refvote"
+ },
+ "nmon3": {
+  "type": "ref-u16",
+  "off": 58,
+  "score": 0.788135593220339,
+  "src": "refvote"
+ },
+ "nmon4": {
+  "type": "ref-u16",
+  "off": 60,
+  "score": 0.7821782178217822,
+  "src": "refvote"
+ },
+ "nmon5": {
+  "type": "ref-u16",
+  "off": 62,
+  "score": 0.6956521739130435,
+  "src": "refvote"
+ },
+ "nmon6": {
+  "type": "ref-u16",
+  "off": 64,
+  "score": 0.47619047619047616,
+  "src": "refvote"
+ },
+ "nmon7": {
+  "type": "ref-u16",
+  "off": 66,
+  "score": 0.4117647058823529,
+  "src": "refvote"
+ },
+ "nmon8": {
+  "type": "ref-u16",
+  "off": 317,
+  "score": 0.8421052631578947
+ },
+ "nmon9": {
+  "type": "ref-u8",
+  "off": 236,
+  "score": 0.8571428571428571,
+  "dedup": true
+ },
+ "nmon10": {
+  "type": "ref-u8",
+  "off": 236,
+  "score": 0.8571428571428571,
+  "dedup": true
+ },
+ "umon1": {
+  "type": "ref-u16",
+  "off": 154,
+  "score": 0.7950819672131147,
+  "src": "refvote"
+ },
+ "umon2": {
+  "type": "ref-u16",
+  "off": 56,
+  "score": 0.8151260504201681,
+  "src": "refvote"
+ },
+ "umon3": {
+  "type": "ref-u16",
+  "off": 58,
+  "score": 0.8557692307692307,
+  "src": "refvote"
+ },
+ "umon4": {
+  "type": "ref-u16",
+  "off": 60,
+  "score": 0.9629629629629629,
+  "src": "refvote"
+ },
+ "umon5": {
+  "type": "ref-u16",
+  "off": 62,
+  "score": 0.9795918367346939,
+  "src": "refvote"
+ },
+ "umon6": {
+  "type": "ref-u16",
+  "off": 64,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "umon7": {
+  "type": "ref-u16",
+  "off": 66,
+  "score": 0.9285714285714286,
+  "src": "refvote"
+ },
+ "umon8": {
+  "type": "ref-u16",
+  "off": 68,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "umon9": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "umon10": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cmon1": {
+  "type": "ref-u16",
+  "off": 204,
+  "score": 0.9891304347826086,
+  "src": "refvote"
+ },
+ "cmon2": {
+  "type": "ref-u16",
+  "off": 206,
+  "score": 0.9841269841269841,
+  "src": "refvote"
+ },
+ "cmon3": {
+  "type": "ref-u16",
+  "off": 208,
+  "score": 0.9629629629629629,
+  "src": "refvote"
+ },
+ "cmon4": {
+  "type": "MISS",
+  "score": 0
+ },
+ "cpct1": {
+  "type": "u8",
+  "off": 212,
+  "score": 0.9849624060150376,
+  "src": "decoy"
+ },
+ "cpct2": {
+  "type": "u8",
+  "off": 214,
+  "score": 0.9774436090225563,
+  "src": "decoy"
+ },
+ "cpct3": {
+  "type": "u8",
+  "off": 216,
+  "score": 0.9924812030075187,
+  "src": "decoy"
+ },
+ "cpct4": {
+  "type": "u8",
+  "off": 218,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "camt1": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "camt2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "camt3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "camt4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Themes": {
+  "type": "u8",
+  "off": 528,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SoundEnv": {
+  "type": "u8",
+  "off": 540,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Waypoint": {
+  "type": "u8",
+  "off": 228,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LevelName": {
+  "type": "ref-u32",
+  "off": 326,
+  "score": 0.9624060150375939
+ },
+ "LevelWarp": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 0.9172932330827067,
+  "dedup": true
+ },
+ "EntryFile": {
+  "type": "ref-u16",
+  "off": 0,
+  "score": 0.9323308270676691,
+  "dedup": true
+ },
+ "ObjGrp0": {
+  "type": "u8",
+  "off": 229,
+  "score": 0.9849624060150376,
+  "src": "decoy"
+ },
+ "ObjGrp1": {
+  "type": "u8",
+  "off": 230,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "ObjGrp2": {
+  "type": "u8",
+  "off": 231,
+  "score": 0.9548872180451128,
+  "src": "decoy"
+ },
+ "ObjGrp3": {
+  "type": "u8",
+  "off": 232,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "ObjGrp4": {
+  "type": "u8",
+  "off": 233,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "ObjGrp5": {
+  "type": "u8",
+  "off": 234,
+  "score": 0.9774436090225563,
+  "src": "decoy"
+ },
+ "ObjGrp6": {
+  "type": "u8",
+  "off": 235,
+  "score": 0.9849624060150376,
+  "src": "decoy"
+ },
+ "ObjGrp7": {
+  "type": "u8",
+  "off": 236,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ObjPrb0": {
+  "type": "u8",
+  "off": 237,
+  "score": 0.9849624060150376,
+  "src": "decoy"
+ },
+ "ObjPrb1": {
+  "type": "u8",
+  "off": 238,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "ObjPrb2": {
+  "type": "u8",
+  "off": 239,
+  "score": 0.9624060150375939,
+  "src": "decoy"
+ },
+ "ObjPrb3": {
+  "type": "u8",
+  "off": 240,
+  "score": 0.9548872180451128,
+  "src": "decoy"
+ },
+ "ObjPrb4": {
+  "type": "u8",
+  "off": 241,
+  "score": 0.9699248120300752,
+  "src": "decoy"
+ },
+ "ObjPrb5": {
+  "type": "u8",
+  "off": 242,
+  "score": 0.9774436090225563,
+  "src": "decoy"
+ },
+ "ObjPrb6": {
+  "type": "u8",
+  "off": 243,
+  "score": 0.9849624060150376,
+  "src": "decoy"
+ },
+ "ObjPrb7": {
+  "type": "u8",
+  "off": 244,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Beta": {
+  "type": "bit",
+  "off": 20,
+  "score": 0.8721804511278195,
+  "src": "decoy",
+  "bit": 5
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 12,
+  "record_count": 192,
+  "fields": {
+    "code": {
+      "type": "raw4",
+      "offset": 0
+    }
+  },
+  "errors": []
+}

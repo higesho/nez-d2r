@@ -1,0 +1,24 @@
+{
+ "_comment": "HD models that D2R ships a unit definition for but no mesh (or no definition at all): a monster aliased to one renders as an invisible unit with a name plate (Cold Plains Quill Bear, 2026-09-05). Vanilla never places these classes, so Blizzard never needed a mesh. Any monsters.json entry landing on a key below is redirected to the value, an enemy model of the same family/body plan. Effect units that are invisible by design (baaltaunt, invisopet, traps, ...) are left alone. Only models with an enemy/ definition and no mesh are substituted; NPC/hireling/critter models (no definition under enemy/) render from other folders and must keep their own alias (an earlier table that redirected roguehire etc. froze the Act 1 rogue mercenary).",
+ "substitutes": {
+  "gorgon1": "zealot1"
+ },
+ "invisible_by_design": [
+  "baaltaunt",
+  "catapultspotter1",
+  "compellingorb",
+  "cycleoflife",
+  "hellmeteor",
+  "invisopet",
+  "invisospawner",
+  "seventombs",
+  "worldstoneeffect",
+  "trap-firebolt",
+  "trap-horzmissile",
+  "trap-lightning",
+  "trap-nova",
+  "trap-poisoncloud",
+  "trap-vertmissile"
+ ],
+ "_experiment": "2026-09-05 PoC: quillbear1 is deliberately NOT substituted. hd_overrides/ ships quillrat1's mesh/skeleton/animations/textures under the paths quillbear1.json expects, to prove D2R loads mod-supplied HD binaries at new paths. If the Cold Plains Quill Bear renders (as a quill rat), new meshes are possible and only the authoring formats remain."
+}

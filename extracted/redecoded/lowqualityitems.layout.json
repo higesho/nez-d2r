@@ -1,0 +1,13 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 34,
+  "record_count": 4,
+  "fields": {
+    "Name": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 32
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,77 @@
+{
+ "monster": {
+  "type": "MISS",
+  "score": 0
+ },
+ "oninit": {
+  "type": "u8",
+  "off": 3,
+  "score": 0.9555555555555556,
+  "src": "decoy"
+ },
+ "level": {
+  "type": "MISS",
+  "score": 0.28888888888888886,
+  "best": [
+   "u8",
+   3
+  ]
+ },
+ "item1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "loc1": {
+  "type": "MISS",
+  "score": 0
+ },
+ "mod1": {
+  "type": "MISS",
+  "score": 0.35555555555555557,
+  "best": [
+   "u8",
+   23
+  ]
+ },
+ "item2": {
+  "type": "ref-u16",
+  "off": 3,
+  "score": 0.8
+ },
+ "loc2": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 0.8,
+  "dedup": true
+ },
+ "mod2": {
+  "type": "u8",
+  "off": 3,
+  "score": 0.8,
+  "src": "decoy"
+ },
+ "item3": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 0.8,
+  "dedup": true
+ },
+ "loc3": {
+  "type": "ref-u16",
+  "off": 4,
+  "score": 0.8,
+  "dedup": true
+ },
+ "mod3": {
+  "type": "u8",
+  "off": 3,
+  "score": 0.8,
+  "src": "decoy"
+ },
+ "eol": {
+  "type": "u8",
+  "off": 3,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

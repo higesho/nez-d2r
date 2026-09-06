@@ -1,0 +1,16 @@
+# 一次データは原本どおりの改行(CRLF)をそのまま保持する。
+#
+# ここを Git に正規化させると、README に書いた検証手順
+#   authoritative_bindec.py を再実行 → git diff が空なら原本どおり
+# が Windows 以外の環境で「全行差分」になって成立しなくなる。
+extracted/redecoded/** -text
+
+# 配布テキストの原稿。改行は Git に触らせない（zip へ入れる際に
+# package_mod.py が UTF-8 BOM + CRLF へ変換して書き出す）。
+dist_docs/*.txt -text
+
+# バイナリ資産は差分・改行変換の対象外。
+*.sprite binary
+*.dc6 binary
+*.dcc binary
+*.png binary

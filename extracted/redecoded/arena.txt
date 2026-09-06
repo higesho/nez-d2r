@@ -1,0 +1,2 @@
+Suicide	PlayerKill	PlayerKillPercent	MonsterKill	PlayerDeath	PlayerDeathPercent	MonsterDeath
+-6	2	10	1	-2	-10	-1

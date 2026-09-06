@@ -1,0 +1,43 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ArenaTbls.cpp",
+  "record_size": 28,
+  "record_count": 1,
+  "fields": {
+    "Suicide": {
+      "type": "i32",
+      "offset": 0,
+      "anchor_score": 0.0
+    },
+    "PlayerKill": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 0.0
+    },
+    "PlayerKillPercent": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 0.0
+    },
+    "MonsterKill": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 0.0
+    },
+    "PlayerDeath": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 0.0
+    },
+    "PlayerDeathPercent": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 0.0
+    },
+    "MonsterDeath": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,240 @@
+{
+ "name": {
+  "type": "str",
+  "off": 0,
+  "score": 1.0
+ },
+ "letter": {
+  "type": "str",
+  "off": 32,
+  "score": 1.0
+ },
+ "transform": {
+  "type": "u8",
+  "off": 47,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "code": {
+  "type": "ref-u16",
+  "off": 40,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "nummods": {
+  "type": "u8",
+  "off": 46,
+  "score": 0.9852941176470589,
+  "src": "decoy"
+ },
+ "weaponMod1Code": {
+  "type": "ref-u16",
+  "off": 95,
+  "score": 0.8676470588235294
+ },
+ "weaponMod1Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.9705882352941176,
+  "src": "decoy"
+ },
+ "weaponMod1Min": {
+  "type": "i32",
+  "off": 56,
+  "score": 0.8823529411764706,
+  "src": "decoy"
+ },
+ "weaponMod1Max": {
+  "type": "i32",
+  "off": 56,
+  "score": 0.8382352941176471,
+  "src": "decoy"
+ },
+ "weaponMod2Code": {
+  "type": "MISS",
+  "score": 0
+ },
+ "weaponMod2Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "weaponMod2Min": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.6349206349206349,
+  "src": "d2r-weak"
+ },
+ "weaponMod2Max": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.6349206349206349,
+  "src": "d2r-weak"
+ },
+ "weaponMod3Code": {
+  "type": "ref-u16",
+  "off": 17,
+  "score": 0.8529411764705882
+ },
+ "weaponMod3Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "weaponMod3Min": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.9206349206349206,
+  "src": "d2r"
+ },
+ "weaponMod3Max": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.9206349206349206,
+  "src": "d2r"
+ },
+ "helmMod1Code": {
+  "type": "ref-u16",
+  "off": 96,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "helmMod1Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "helmMod1Min": {
+  "type": "i32",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "helmMod1Max": {
+  "type": "i32",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "helmMod2Code": {
+  "type": "ref-u16",
+  "off": 112,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "helmMod2Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "helmMod2Min": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.9117647058823529,
+  "src": "decoy"
+ },
+ "helmMod2Max": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.9117647058823529,
+  "src": "decoy"
+ },
+ "helmMod3Code": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "helmMod3Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "helmMod3Min": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "helmMod3Max": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod1Code": {
+  "type": "ref-u16",
+  "off": 144,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "shieldMod1Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod1Min": {
+  "type": "i32",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod1Max": {
+  "type": "i32",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod2Code": {
+  "type": "MISS",
+  "score": 0
+ },
+ "shieldMod2Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod2Min": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.9852941176470589,
+  "src": "decoy"
+ },
+ "shieldMod2Max": {
+  "type": "u8",
+  "off": 17,
+  "score": 0.9852941176470589,
+  "src": "decoy"
+ },
+ "shieldMod3Code": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod3Param": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod3Min": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "shieldMod3Max": {
+  "type": "u8",
+  "off": 17,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

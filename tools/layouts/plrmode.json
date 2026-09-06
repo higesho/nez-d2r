@@ -1,0 +1,17 @@
+{
+ "Name": {
+  "type": "str",
+  "off": 0,
+  "score": 1.0
+ },
+ "Token": {
+  "type": "code4",
+  "off": 32,
+  "score": 1.0
+ },
+ "Code": {
+  "type": "code4",
+  "off": 32,
+  "score": 0.9
+ }
+}

@@ -1,0 +1,118 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\LevelsTbls.cpp",
+  "record_size": 348,
+  "record_count": 34,
+  "fields": {
+    "Type": {
+      "type": "i32",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "File": {
+      "type": "ascii",
+      "offset": 4,
+      "length": 60
+    },
+    "Expansion": {
+      "type": "i32",
+      "offset": 344,
+      "anchor_score": 1.0
+    },
+    "CheckAll": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "BordType": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "GridSize": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "Dt1Mask": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "Prob0": {
+      "type": "i32",
+      "offset": 284,
+      "anchor_score": 1.0
+    },
+    "Trials0": {
+      "type": "i32",
+      "offset": 304,
+      "anchor_score": 1.0
+    },
+    "Max0": {
+      "type": "i32",
+      "offset": 324,
+      "anchor_score": 1.0
+    },
+    "Prob1": {
+      "type": "i32",
+      "offset": 288,
+      "anchor_score": 1.0
+    },
+    "Trials1": {
+      "type": "i32",
+      "offset": 308,
+      "anchor_score": 1.0
+    },
+    "Max1": {
+      "type": "i32",
+      "offset": 328,
+      "anchor_score": 1.0
+    },
+    "Prob2": {
+      "type": "i32",
+      "offset": 292,
+      "anchor_score": 1.0
+    },
+    "Trials2": {
+      "type": "i32",
+      "offset": 312,
+      "anchor_score": 1.0
+    },
+    "Max2": {
+      "type": "i32",
+      "offset": 332,
+      "anchor_score": 1.0
+    },
+    "Prob3": {
+      "type": "i32",
+      "offset": 296,
+      "anchor_score": 1.0
+    },
+    "Trials3": {
+      "type": "i32",
+      "offset": 316,
+      "anchor_score": 1.0
+    },
+    "Max3": {
+      "type": "i32",
+      "offset": 336,
+      "anchor_score": 1.0
+    },
+    "Prob4": {
+      "type": "i32",
+      "offset": 300,
+      "anchor_score": 1.0
+    },
+    "Trials4": {
+      "type": "i32",
+      "offset": 320,
+      "anchor_score": 1.0
+    },
+    "Max4": {
+      "type": "i32",
+      "offset": 340,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

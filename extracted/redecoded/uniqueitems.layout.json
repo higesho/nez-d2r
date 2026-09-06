@@ -1,0 +1,358 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 332,
+  "record_count": 3459,
+  "fields": {
+    "index": {
+      "type": "ascii",
+      "offset": 2,
+      "length": 32
+    },
+    "version": {
+      "type": "u16",
+      "offset": 36,
+      "anchor_score": 1.0
+    },
+    "enabled": {
+      "type": "bit",
+      "offset": 44,
+      "bit": 0
+    },
+    "ladder": {
+      "type": "bit",
+      "offset": 44,
+      "bit": 3
+    },
+    "rarity": {
+      "type": "u16",
+      "offset": 48,
+      "anchor_score": 0.9873417721518988
+    },
+    "nolimit": {
+      "type": "bit",
+      "offset": 44,
+      "bit": 1
+    },
+    "lvl": {
+      "type": "u16",
+      "offset": 52,
+      "anchor_score": 0.015544041450777202
+    },
+    "lvl req": {
+      "type": "u16",
+      "offset": 54,
+      "anchor_score": 0.02072538860103627
+    },
+    "code": {
+      "type": "raw4",
+      "offset": 40
+    },
+    "carry1": {
+      "type": "bit",
+      "offset": 44,
+      "bit": 2
+    },
+    "cost mult": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 0.0
+    },
+    "cost add": {
+      "type": "i32",
+      "offset": 128,
+      "anchor_score": 0.0
+    },
+    "chrtransform": {
+      "type": "ref-u8",
+      "offset": 56,
+      "target": "colors",
+      "anchor_score": 1.0
+    },
+    "invtransform": {
+      "type": "ref-u8",
+      "offset": 57,
+      "target": "colors",
+      "anchor_score": 1.0
+    },
+    "flippyfile": {
+      "type": "ascii",
+      "offset": 58,
+      "length": 32
+    },
+    "invfile": {
+      "type": "ascii",
+      "offset": 90,
+      "length": 32
+    },
+    "dropsound": {
+      "type": "ref-u16",
+      "offset": 132,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "dropsfxframe": {
+      "type": "u8",
+      "offset": 136,
+      "anchor_score": 1.0
+    },
+    "usesound": {
+      "type": "ref-u16",
+      "offset": 134,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "prop1": {
+      "type": "ref-u32",
+      "offset": 140,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par1": {
+      "type": "item-param-i32",
+      "offset": 144,
+      "anchor_score": 1.0
+    },
+    "min1": {
+      "type": "i32",
+      "offset": 148,
+      "anchor_score": 0.9973045822102425
+    },
+    "max1": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 0.9973045822102425
+    },
+    "prop2": {
+      "type": "ref-u32",
+      "offset": 156,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par2": {
+      "type": "item-param-i32",
+      "offset": 160,
+      "anchor_score": 1.0
+    },
+    "min2": {
+      "type": "i32",
+      "offset": 164,
+      "anchor_score": 0.997289972899729
+    },
+    "max2": {
+      "type": "i32",
+      "offset": 168,
+      "anchor_score": 0.997289972899729
+    },
+    "prop3": {
+      "type": "ref-u32",
+      "offset": 172,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par3": {
+      "type": "item-param-i32",
+      "offset": 176,
+      "anchor_score": 1.0
+    },
+    "min3": {
+      "type": "i32",
+      "offset": 180,
+      "anchor_score": 0.9919137466307277
+    },
+    "max3": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 0.9919137466307277
+    },
+    "prop4": {
+      "type": "ref-u32",
+      "offset": 188,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par4": {
+      "type": "item-param-i32",
+      "offset": 192,
+      "anchor_score": 1.0
+    },
+    "min4": {
+      "type": "i32",
+      "offset": 196,
+      "anchor_score": 0.9973404255319149
+    },
+    "max4": {
+      "type": "i32",
+      "offset": 200,
+      "anchor_score": 0.9973404255319149
+    },
+    "prop5": {
+      "type": "ref-u32",
+      "offset": 204,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par5": {
+      "type": "item-param-i32",
+      "offset": 208,
+      "anchor_score": 1.0
+    },
+    "min5": {
+      "type": "i32",
+      "offset": 212,
+      "anchor_score": 0.9970588235294118
+    },
+    "max5": {
+      "type": "i32",
+      "offset": 216,
+      "anchor_score": 0.9970588235294118
+    },
+    "prop6": {
+      "type": "ref-u32",
+      "offset": 220,
+      "target": "properties",
+      "anchor_score": 0.986013986013986
+    },
+    "par6": {
+      "type": "item-param-i32",
+      "offset": 224,
+      "anchor_score": 1.0
+    },
+    "min6": {
+      "type": "i32",
+      "offset": 228,
+      "anchor_score": 1.0
+    },
+    "max6": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 1.0
+    },
+    "prop7": {
+      "type": "ref-u32",
+      "offset": 236,
+      "target": "properties",
+      "anchor_score": 0.9760479041916168
+    },
+    "par7": {
+      "type": "item-param-i32",
+      "offset": 240,
+      "anchor_score": 1.0
+    },
+    "min7": {
+      "type": "i32",
+      "offset": 244,
+      "anchor_score": 0.9941176470588236
+    },
+    "max7": {
+      "type": "i32",
+      "offset": 248,
+      "anchor_score": 1.0
+    },
+    "prop8": {
+      "type": "ref-u32",
+      "offset": 252,
+      "target": "properties",
+      "anchor_score": 0.9560439560439561
+    },
+    "par8": {
+      "type": "item-param-i32",
+      "offset": 256,
+      "anchor_score": 1.0
+    },
+    "min8": {
+      "type": "i32",
+      "offset": 260,
+      "anchor_score": 1.0
+    },
+    "max8": {
+      "type": "i32",
+      "offset": 264,
+      "anchor_score": 1.0
+    },
+    "prop9": {
+      "type": "ref-u32",
+      "offset": 268,
+      "target": "properties",
+      "anchor_score": 0.96
+    },
+    "par9": {
+      "type": "item-param-i32",
+      "offset": 272,
+      "anchor_score": 1.0
+    },
+    "min9": {
+      "type": "i32",
+      "offset": 276,
+      "anchor_score": 1.0
+    },
+    "max9": {
+      "type": "i32",
+      "offset": 280,
+      "anchor_score": 1.0
+    },
+    "prop10": {
+      "type": "ref-u32",
+      "offset": 284,
+      "target": "properties",
+      "anchor_score": 1.0
+    },
+    "par10": {
+      "type": "item-param-i32",
+      "offset": 288,
+      "anchor_score": 1.0
+    },
+    "min10": {
+      "type": "i32",
+      "offset": 292,
+      "anchor_score": 1.0
+    },
+    "max10": {
+      "type": "i32",
+      "offset": 296,
+      "anchor_score": 1.0
+    },
+    "prop11": {
+      "type": "ref-u32",
+      "offset": 300,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "par11": {
+      "type": "item-param-i32",
+      "offset": 304,
+      "anchor_score": 0.0
+    },
+    "min11": {
+      "type": "i32",
+      "offset": 308,
+      "anchor_score": 0.0
+    },
+    "max11": {
+      "type": "i32",
+      "offset": 312,
+      "anchor_score": 0.0
+    },
+    "prop12": {
+      "type": "ref-u32",
+      "offset": 316,
+      "target": "properties",
+      "anchor_score": 0.0
+    },
+    "par12": {
+      "type": "item-param-i32",
+      "offset": 320,
+      "anchor_score": 0.0
+    },
+    "min12": {
+      "type": "i32",
+      "offset": 324,
+      "anchor_score": 0.0
+    },
+    "max12": {
+      "type": "i32",
+      "offset": 328,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

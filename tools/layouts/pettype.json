@@ -1,0 +1,130 @@
+{
+ "idx": {
+  "type": "u8",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "group": {
+  "type": "u8",
+  "off": 8,
+  "score": 0.95,
+  "src": "decoy"
+ },
+ "basemax": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "warp": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "range": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "partysend": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "unsummon": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "automap": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "name": {
+  "type": "ref-u16",
+  "off": 12,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "drawhp": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "icontype": {
+  "type": "u8",
+  "off": 14,
+  "score": 0.8,
+  "src": "decoy"
+ },
+ "baseicon": {
+  "type": "str",
+  "off": 15,
+  "score": 1.0
+ },
+ "mclass1": {
+  "type": "u16",
+  "off": 178,
+  "score": 0.95,
+  "src": "decoy"
+ },
+ "micon1": {
+  "type": "str",
+  "off": 47,
+  "score": 0.95
+ },
+ "mclass2": {
+  "type": "u16",
+  "off": 180,
+  "score": 0.95,
+  "src": "decoy"
+ },
+ "micon2": {
+  "type": "str",
+  "off": 79,
+  "score": 0.95
+ },
+ "mclass3": {
+  "type": "u16",
+  "off": 182,
+  "score": 0.95,
+  "src": "decoy"
+ },
+ "micon3": {
+  "type": "ref-u16",
+  "off": 92,
+  "score": 0.95
+ },
+ "mclass4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "micon4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "eol": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

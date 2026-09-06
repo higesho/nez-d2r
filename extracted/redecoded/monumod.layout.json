@@ -1,0 +1,84 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 32,
+  "record_count": 43,
+  "fields": {
+    "uniquemod": {
+      "type": "identity",
+      "offset": 0
+    },
+    "enabled": {
+      "type": "u8",
+      "offset": 6,
+      "anchor_score": 1.0
+    },
+    "version": {
+      "type": "u16",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "xfer": {
+      "type": "u8",
+      "offset": 7,
+      "anchor_score": 0.9767441860465116
+    },
+    "champion": {
+      "type": "u8",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "fPick": {
+      "type": "u8",
+      "offset": 9,
+      "anchor_score": 1.0
+    },
+    "exclude1": {
+      "type": "ref-u16",
+      "offset": 10,
+      "target": "montype",
+      "anchor_score": 1.0
+    },
+    "exclude2": {
+      "type": "ref-u16",
+      "offset": 12,
+      "target": "montype",
+      "anchor_score": 0.0
+    },
+    "cpick": {
+      "type": "u16",
+      "offset": 14,
+      "anchor_score": 1.0
+    },
+    "cpick (N)": {
+      "type": "u16",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "cpick (H)": {
+      "type": "u16",
+      "offset": 18,
+      "anchor_score": 1.0
+    },
+    "upick": {
+      "type": "u16",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "upick (N)": {
+      "type": "u16",
+      "offset": 22,
+      "anchor_score": 1.0
+    },
+    "upick (H)": {
+      "type": "u16",
+      "offset": 24,
+      "anchor_score": 1.0
+    },
+    "constants": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

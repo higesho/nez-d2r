@@ -1,0 +1,158 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 120,
+  "record_count": 451,
+  "fields": {
+    "AC": {
+      "type": "u32",
+      "offset": 0,
+      "anchor_score": 0.990990990990991
+    },
+    "AC(N)": {
+      "type": "u32",
+      "offset": 4,
+      "anchor_score": 0.990990990990991
+    },
+    "AC(H)": {
+      "type": "u32",
+      "offset": 8,
+      "anchor_score": 0.990990990990991
+    },
+    "L-AC": {
+      "type": "u32",
+      "offset": 12,
+      "anchor_score": 0.990990990990991
+    },
+    "L-AC(N)": {
+      "type": "u32",
+      "offset": 16,
+      "anchor_score": 0.990990990990991
+    },
+    "L-AC(H)": {
+      "type": "u32",
+      "offset": 20,
+      "anchor_score": 0.990990990990991
+    },
+    "TH": {
+      "type": "u32",
+      "offset": 24,
+      "anchor_score": 0.990990990990991
+    },
+    "TH(N)": {
+      "type": "u32",
+      "offset": 28,
+      "anchor_score": 0.990990990990991
+    },
+    "TH(H)": {
+      "type": "u32",
+      "offset": 32,
+      "anchor_score": 0.990990990990991
+    },
+    "L-TH": {
+      "type": "u32",
+      "offset": 36,
+      "anchor_score": 0.990990990990991
+    },
+    "L-TH(N)": {
+      "type": "u32",
+      "offset": 40,
+      "anchor_score": 0.990990990990991
+    },
+    "L-TH(H)": {
+      "type": "u32",
+      "offset": 44,
+      "anchor_score": 0.990990990990991
+    },
+    "HP": {
+      "type": "u32",
+      "offset": 48,
+      "anchor_score": 0.02702702702702703
+    },
+    "HP(N)": {
+      "type": "u32",
+      "offset": 52,
+      "anchor_score": 0.990990990990991
+    },
+    "HP(H)": {
+      "type": "u32",
+      "offset": 56,
+      "anchor_score": 0.009009009009009009
+    },
+    "L-HP": {
+      "type": "u32",
+      "offset": 60,
+      "anchor_score": 0.02702702702702703
+    },
+    "L-HP(N)": {
+      "type": "u32",
+      "offset": 64,
+      "anchor_score": 0.990990990990991
+    },
+    "L-HP(H)": {
+      "type": "u32",
+      "offset": 68,
+      "anchor_score": 0.009009009009009009
+    },
+    "DM": {
+      "type": "u32",
+      "offset": 72,
+      "anchor_score": 0.990990990990991
+    },
+    "DM(N)": {
+      "type": "u32",
+      "offset": 76,
+      "anchor_score": 0.036036036036036036
+    },
+    "DM(H)": {
+      "type": "u32",
+      "offset": 80,
+      "anchor_score": 0.009009009009009009
+    },
+    "L-DM": {
+      "type": "u32",
+      "offset": 84,
+      "anchor_score": 0.990990990990991
+    },
+    "L-DM(N)": {
+      "type": "u32",
+      "offset": 88,
+      "anchor_score": 0.036036036036036036
+    },
+    "L-DM(H)": {
+      "type": "u32",
+      "offset": 92,
+      "anchor_score": 0.009009009009009009
+    },
+    "XP": {
+      "type": "u32",
+      "offset": 96,
+      "anchor_score": 0.990990990990991
+    },
+    "XP(N)": {
+      "type": "u32",
+      "offset": 100,
+      "anchor_score": 0.009009009009009009
+    },
+    "XP(H)": {
+      "type": "u32",
+      "offset": 104,
+      "anchor_score": 0.009009009009009009
+    },
+    "L-XP": {
+      "type": "u32",
+      "offset": 108,
+      "anchor_score": 0.990990990990991
+    },
+    "L-XP(N)": {
+      "type": "u32",
+      "offset": 112,
+      "anchor_score": 0.009009009009009009
+    },
+    "L-XP(H)": {
+      "type": "u32",
+      "offset": 116,
+      "anchor_score": 0.009009009009009009
+    }
+  },
+  "errors": []
+}

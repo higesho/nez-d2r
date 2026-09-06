@@ -1,0 +1,132 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\OverlayTbls.cpp",
+  "record_size": 132,
+  "record_count": 320,
+  "fields": {
+    "overlay": {
+      "type": "identity",
+      "offset": 0
+    },
+    "Filename": {
+      "type": "ascii",
+      "offset": 2,
+      "length": 64
+    },
+    "version": {
+      "type": "u16",
+      "offset": 66,
+      "anchor_score": 1.0
+    },
+    "Frames": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "PreDraw": {
+      "type": "u8",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "1ofN": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "Dir": {
+      "type": "u8",
+      "offset": 80,
+      "anchor_score": 1.0
+    },
+    "Open": {
+      "type": "u8",
+      "offset": 81,
+      "anchor_score": 1.0
+    },
+    "Beta": {
+      "type": "u8",
+      "offset": 82,
+      "anchor_score": 1.0
+    },
+    "Xoffset": {
+      "type": "i32",
+      "offset": 84,
+      "anchor_score": 1.0
+    },
+    "Yoffset": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 1.0
+    },
+    "Height1": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 1.0
+    },
+    "Height2": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 1.0
+    },
+    "Height3": {
+      "type": "i32",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "Height4": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 1.0
+    },
+    "AnimRate": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "LoopWaitTime": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 1.0
+    },
+    "Trans": {
+      "type": "u8",
+      "offset": 124,
+      "anchor_score": 1.0
+    },
+    "InitRadius": {
+      "type": "i32",
+      "offset": 112,
+      "anchor_score": 1.0
+    },
+    "Radius": {
+      "type": "i32",
+      "offset": 116,
+      "anchor_score": 1.0
+    },
+    "Red": {
+      "type": "u8",
+      "offset": 125,
+      "anchor_score": 1.0
+    },
+    "Green": {
+      "type": "u8",
+      "offset": 126,
+      "anchor_score": 1.0
+    },
+    "Blue": {
+      "type": "u8",
+      "offset": 127,
+      "anchor_score": 1.0
+    },
+    "NumDirections": {
+      "type": "u8",
+      "offset": 128,
+      "anchor_score": 1.0
+    },
+    "LocalBlood": {
+      "type": "u8",
+      "offset": 129,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

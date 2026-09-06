@@ -1,0 +1,636 @@
+{
+ "SkillPage": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SkillRow": {
+  "type": "u8",
+  "off": 3,
+  "score": 0.995475113122172,
+  "src": "decoy"
+ },
+ "SkillColumn": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ListRow": {
+  "type": "i8",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ListPool": {
+  "type": "u8",
+  "off": 6,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "IconCel": {
+  "type": "u8",
+  "off": 7,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "str name": {
+  "type": "ref-u16",
+  "off": 8,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "str short": {
+  "type": "ref-u16",
+  "off": 10,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "str long": {
+  "type": "ref-u16",
+  "off": 12,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "str alt": {
+  "type": "ref-u16",
+  "off": 14,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "str mana": {
+  "type": "ref-u16",
+  "off": 16,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "descdam": {
+  "type": "u8",
+  "off": 18,
+  "score": 0.9909502262443439,
+  "src": "decoy"
+ },
+ "ddam calc1": {
+  "type": "calc",
+  "off": 24,
+  "blobfile": "skilldesccode.bin"
+ },
+ "ddam calc2": {
+  "type": "calc",
+  "off": 28,
+  "blobfile": "skilldesccode.bin"
+ },
+ "p1dmelem": {
+  "type": "ref-u8",
+  "off": 32,
+  "score": 1.0
+ },
+ "p1dmmin": {
+  "type": "ref-u16",
+  "off": 38,
+  "score": 0.995475113122172
+ },
+ "p1dmmax": {
+  "type": "ref-u16",
+  "off": 42,
+  "score": 0.995475113122172,
+  "dedup": true
+ },
+ "p2dmelem": {
+  "type": "ref-u8",
+  "off": 33,
+  "score": 1.0
+ },
+ "p2dmmin": {
+  "type": "ref-u16",
+  "off": 33,
+  "score": 0.9909502262443439,
+  "dedup": true
+ },
+ "p2dmmax": {
+  "type": "ref-u16",
+  "off": 33,
+  "score": 0.9909502262443439,
+  "dedup": true
+ },
+ "p3dmelem": {
+  "type": "ref-u16",
+  "off": 34,
+  "score": 1.0
+ },
+ "p3dmmin": {
+  "type": "ref-u16",
+  "off": 33,
+  "score": 1.0,
+  "dedup": true
+ },
+ "p3dmmax": {
+  "type": "ref-u16",
+  "off": 33,
+  "score": 1.0,
+  "dedup": true
+ },
+ "descatt": {
+  "type": "u8",
+  "off": 20,
+  "score": 0.995475113122172,
+  "src": "decoy"
+ },
+ "descmissile1": {
+  "type": "ref-u16",
+  "off": 60,
+  "score": 1.0
+ },
+ "descmissile2": {
+  "type": "ref-u16",
+  "off": 62,
+  "score": 1.0
+ },
+ "descmissile3": {
+  "type": "ref-u16",
+  "off": 63,
+  "score": 1.0,
+  "dedup": true
+ },
+ "descline1": {
+  "type": "u8",
+  "off": 66,
+  "score": 0.9728506787330317,
+  "src": "decoy"
+ },
+ "desctexta1": {
+  "type": "ref-u16",
+  "off": 84,
+  "score": 0.9344262295081968,
+  "src": "tblprobe"
+ },
+ "desctextb1": {
+  "type": "ref-u16",
+  "off": 118,
+  "score": 0.90625,
+  "src": "tblprobe"
+ },
+ "desccalca1": {
+  "type": "calc",
+  "off": 152,
+  "blobfile": "skilldesccode.bin"
+ },
+ "desccalcb1": {
+  "type": "calc",
+  "off": 220,
+  "blobfile": "skilldesccode.bin"
+ },
+ "descline2": {
+  "type": "u8",
+  "off": 67,
+  "score": 0.9457013574660633,
+  "src": "decoy"
+ },
+ "desctexta2": {
+  "type": "ref-u16",
+  "off": 86,
+  "score": 0.9782608695652174,
+  "src": "tblprobe"
+ },
+ "desctextb2": {
+  "type": "ref-u16",
+  "off": 120,
+  "score": 0.9714285714285714,
+  "src": "tblprobe"
+ },
+ "desccalca2": {
+  "type": "calc",
+  "off": 156,
+  "blobfile": "skilldesccode.bin"
+ },
+ "desccalcb2": {
+  "type": "calc",
+  "off": 224,
+  "blobfile": "skilldesccode.bin"
+ },
+ "descline3": {
+  "type": "u8",
+  "off": 68,
+  "score": 0.9366515837104072,
+  "src": "decoy"
+ },
+ "desctexta3": {
+  "type": "ref-u16",
+  "off": 88,
+  "score": 0.9803921568627451,
+  "src": "tblprobe"
+ },
+ "desctextb3": {
+  "type": "ref-u16",
+  "off": 122,
+  "score": 0.9827586206896551,
+  "src": "tblprobe"
+ },
+ "desccalca3": {
+  "type": "calc",
+  "off": 160,
+  "blobfile": "skilldesccode.bin"
+ },
+ "desccalcb3": {
+  "type": "calc",
+  "off": 228,
+  "blobfile": "skilldesccode.bin"
+ },
+ "descline4": {
+  "type": "u8",
+  "off": 69,
+  "score": 0.9638009049773756,
+  "src": "decoy"
+ },
+ "desctexta4": {
+  "type": "ref-u16",
+  "off": 90,
+  "score": 0.9787234042553191,
+  "src": "tblprobe"
+ },
+ "desctextb4": {
+  "type": "ref-u16",
+  "off": 124,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "desccalca4": {
+  "type": "calc",
+  "off": 164,
+  "blobfile": "skilldesccode.bin"
+ },
+ "desccalcb4": {
+  "type": "calc",
+  "off": 232,
+  "blobfile": "skilldesccode.bin"
+ },
+ "descline5": {
+  "type": "u8",
+  "off": 70,
+  "score": 0.9638009049773756,
+  "src": "decoy"
+ },
+ "desctexta5": {
+  "type": "ref-u16",
+  "off": 92,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "desctextb5": {
+  "type": "ref-u16",
+  "off": 126,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "desccalca5": {
+  "type": "calc",
+  "off": 168,
+  "blobfile": "skilldesccode.bin"
+ },
+ "desccalcb5": {
+  "type": "calc",
+  "off": 36,
+  "blobfile": "skilldesccode.bin"
+ },
+ "descline6": {
+  "type": "u8",
+  "off": 71,
+  "score": 0.995475113122172,
+  "src": "decoy"
+ },
+ "desctexta6": {
+  "type": "ref-u16",
+  "off": 94,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "desctextb6": {
+  "type": "ref-u16",
+  "off": 237,
+  "score": 0.9909502262443439,
+  "dedup": true
+ },
+ "desccalca6": {
+  "type": "calc",
+  "off": 172,
+  "blobfile": "skilldesccode.bin"
+ },
+ "desccalcb6": {
+  "type": "calc",
+  "off": 40,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2line1": {
+  "type": "u8",
+  "off": 72,
+  "score": 0.9909502262443439,
+  "src": "decoy"
+ },
+ "dsc2texta1": {
+  "type": "ref-u16",
+  "off": 96,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc2textb1": {
+  "type": "ref-u16",
+  "off": 130,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc2calca1": {
+  "type": "calc",
+  "off": 176,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2calcb1": {
+  "type": "calc",
+  "off": 244,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2line2": {
+  "type": "u8",
+  "off": 73,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "dsc2texta2": {
+  "type": "ref-u16",
+  "off": 98,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc2textb2": {
+  "type": "ref-u16",
+  "off": 132,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc2calca2": {
+  "type": "calc",
+  "off": 180,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2calcb2": {
+  "type": "calc",
+  "off": 248,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2line3": {
+  "type": "u8",
+  "off": 74,
+  "score": 0.995475113122172,
+  "src": "decoy"
+ },
+ "dsc2texta3": {
+  "type": "ref-u16",
+  "off": 100,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc2textb3": {
+  "type": "ref-u16",
+  "off": 134,
+  "score": 1.0
+ },
+ "dsc2calca3": {
+  "type": "calc",
+  "off": 44,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2calcb3": {
+  "type": "calc",
+  "off": 48,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2line4": {
+  "type": "u8",
+  "off": 75,
+  "score": 0.9909502262443439,
+  "src": "decoy"
+ },
+ "dsc2texta4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "dsc2textb4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "dsc2calca4": {
+  "type": "calc",
+  "off": 52,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc2calcb4": {
+  "type": "calc",
+  "off": 56,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3line1": {
+  "type": "u8",
+  "off": 76,
+  "score": 0.9457013574660633,
+  "src": "decoy"
+ },
+ "dsc3texta1": {
+  "type": "ref-u16",
+  "off": 104,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3textb1": {
+  "type": "ref-u16",
+  "off": 8,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3calca1": {
+  "type": "calc",
+  "off": 192,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3calcb1": {
+  "type": "calc",
+  "off": 184,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3line2": {
+  "type": "u8",
+  "off": 77,
+  "score": 0.9457013574660633,
+  "src": "decoy"
+ },
+ "dsc3texta2": {
+  "type": "ref-u16",
+  "off": 106,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3textb2": {
+  "type": "ref-u16",
+  "off": 140,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3calca2": {
+  "type": "calc",
+  "off": 196,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3calcb2": {
+  "type": "calc",
+  "off": 188,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3line3": {
+  "type": "u8",
+  "off": 78,
+  "score": 0.9683257918552036,
+  "src": "decoy"
+ },
+ "dsc3texta3": {
+  "type": "ref-u16",
+  "off": 108,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3textb3": {
+  "type": "ref-u16",
+  "off": 142,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3calca3": {
+  "type": "calc",
+  "off": 200,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3calcb3": {
+  "type": "calc",
+  "off": 212,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3line4": {
+  "type": "u8",
+  "off": 79,
+  "score": 0.9366515837104072,
+  "src": "decoy"
+ },
+ "dsc3texta4": {
+  "type": "ref-u16",
+  "off": 110,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3textb4": {
+  "type": "ref-u16",
+  "off": 144,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3calca4": {
+  "type": "calc",
+  "off": 204,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3calcb4": {
+  "type": "calc",
+  "off": 216,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3line5": {
+  "type": "u8",
+  "off": 80,
+  "score": 0.9683257918552036,
+  "src": "decoy"
+ },
+ "dsc3texta5": {
+  "type": "ref-u16",
+  "off": 112,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3textb5": {
+  "type": "ref-u16",
+  "off": 146,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3calca5": {
+  "type": "calc",
+  "off": 208,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3calcb5": {
+  "type": "calc",
+  "off": 236,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3line6": {
+  "type": "u8",
+  "off": 81,
+  "score": 0.9773755656108597,
+  "src": "decoy"
+ },
+ "dsc3texta6": {
+  "type": "ref-u16",
+  "off": 114,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3textb6": {
+  "type": "ref-u16",
+  "off": 148,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "dsc3calca6": {
+  "type": "calc",
+  "off": 240,
+  "blobfile": "skilldesccode.bin"
+ },
+ "dsc3calcb6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "dsc3line7": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.9909502262443439,
+  "src": "decoy"
+ },
+ "dsc3texta7": {
+  "type": "ref-u16",
+  "off": 150,
+  "score": 0.995475113122172,
+  "dedup": true
+ },
+ "dsc3textb7": {
+  "type": "MISS",
+  "score": 0
+ },
+ "dsc3calca7": {
+  "type": "MISS",
+  "score": 0
+ },
+ "dsc3calcb7": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "eol": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

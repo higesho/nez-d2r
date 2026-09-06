@@ -1,0 +1,84 @@
+{
+ "_comment": "HD model per Nez monster token (Code), decided by the user on the decision page 2026-09-05 (third pass, NPC-free). NPC/summon/critter models and models lacking core HD states are refused at import; tokens absent here keep the build's automatic alias. Applied by build_d2r33.py. Models without a shipped mesh (build/meshless_models.json) are refused too.",
+ "models": {
+  "0K": "maggotbaby1",
+  "0L": "thornhulk1",
+  "16": "doomknight1",
+  "1E": "summoner",
+  "1O": "baboon1",
+  "1&": "painworm1",
+  "5$": "blunderbore1",
+  "7%": "clawviper1",
+  "8$": "deathmauler1",
+  "9%": "clawviper1",
+  "@1": "fingermage1",
+  "@T": "succubuswitch1",
+  "AB": "sandleaper1",
+  "C#": "arach1",
+  "DF": "arach1",
+  "DG": "frogdemon1",
+  "DW": "vampire1",
+  "DY": "baalminion1",
+  "D!": "cantor1",
+  "FG": "vulture1",
+  "FU": "sandraider1",
+  "F^": "mosquito1",
+  "G5": "bonefetish1",
+  "GD": "baalhighpriest",
+  "IE": "frozenhorror1",
+  "LO": "unraveler1",
+  "LZ": "cantor1",
+  "NJ": "sandraider1",
+  "OC": "imp1",
+  "PO": "willowisp1",
+  "RM": "arach1",
+  "RR": "maggotbaby1",
+  "VI": "clawviper1",
+  "!1": "vulture1",
+  "!3": "ancientbarb3",
+  "!4": "wraith1",
+  "!8": "bloodlord1",
+  "!D": "vulture1",
+  "!H": "bloodraven",
+  "!S": "izual",
+  "!X": "fetish1",
+  "!Z": "arach1",
+  "#R": "scarab1",
+  "$G": "megademon1",
+  "%F": "willowisp1",
+  "%N": "fingermage1",
+  "(E": "ancientbarb2",
+  "(G": "bladecreeper",
+  "(S": "blunderbore1"
+ },
+ "rejected": {
+  "1N": {
+   "model": "quillbear1",
+   "reason": "公式にメッシュ無し（透明になる）"
+  },
+  "AR": {
+   "model": "gorgon1",
+   "reason": "公式にメッシュ無し（透明になる）"
+  },
+  "DK": {
+   "model": "gorgon1",
+   "reason": "公式にメッシュ無し（透明になる）"
+  },
+  "FT": {
+   "model": "quillbear1",
+   "reason": "公式にメッシュ無し（透明になる）"
+  },
+  "JI": {
+   "model": "gorgon1",
+   "reason": "公式にメッシュ無し（透明になる）"
+  },
+  "SV": {
+   "model": "quillbear1",
+   "reason": "公式にメッシュ無し（透明になる）"
+  },
+  "(A": {
+   "model": "quillbear1",
+   "reason": "公式にメッシュ無し（透明になる）"
+  }
+ }
+}

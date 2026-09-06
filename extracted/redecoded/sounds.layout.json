@@ -1,0 +1,12 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 2,
+  "record_count": 4699,
+  "fields": {
+    "Sound": {
+      "type": "identity",
+      "offset": 0
+    }
+  },
+  "errors": []
+}

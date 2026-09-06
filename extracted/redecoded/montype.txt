@@ -1,0 +1,80 @@
+type	equiv1	equiv2	equiv3	strsing	strplur	*eol
+				dummy	dummy	0
+undead				dummy	dummy	0
+demon				dummy	dummy	0
+insect				dummy	dummy	0
+human				Humans	Humans	0
+construct				Constructs	Constructs	0
+lowundead	undead			dummy	dummy	0
+highundead	undead			dummy	dummy	0
+skeleton	lowundead			dummy	dummy	0
+zombie	lowundead	nez_mtype61		dummy	dummy	0
+bighead	demon			Afflicted	Afflicted	0
+foulcrow				dummy	dummy	0
+fallen	demon			Fallen	Fallen	0
+brute				Yeti	Yeti	0
+sandraider				dummy	dummy	0
+wraith	undead			dummy	dummy	0
+corruptrogue	demon	nez_mtype60		dummy	dummy	0
+baboon				dummy	dummy	0
+goatman	demon	nez_mtype61		dummy	dummy	0
+quillrat				dummy	dummy	0
+sandmaggot	nez_mtype60			dummy	dummy	0
+clawviper	demon			dummy	dummy	0
+sandleaper				dummy	dummy	0
+pantherwoman	nez_mtype60			CatWomen	CatWomen	0
+swarm	insect			HellSwarm	HellSwarm	0
+scarab	insect			Scarabbeasts	Scarabbeasts	0
+mummy	lowundead			MyMummies	MyMummies	0
+unraveler	highundead			GiantMummies	GiantMummies	0
+vulture				BigDamnBirds	BigDamnBirds	0
+mosquito	insect			dummy	dummy	0
+willowisp				dummy	dummy	0
+arach	insect			Spiders	Spiders	0
+thornhulk				ThornHulk	ThornHulk	0
+vampire	highundead			Vampires	Vampires	0
+batdemon				dummy	dummy	0
+fetish	demon			Fetish	Fetish	0
+blunderbore	demon			dummy	dummy	0
+undeadfetish	lowundead	demon		Undead Fetish	Undead Fetish	0
+zakarum				ZakBoys	ZakBoys	0
+frogdemon				dummy	dummy	0
+tentacle				dummy	dummy	0
+fingermage	lowundead			dummy	dummy	0
+golem	construct			Golems	Golems	0
+vilekind	demon	nez_mtype60		dummy	dummy	0
+regurgitator	demon			dummy	dummy	0
+doomknight	lowundead	nez_mtype61		dummy	dummy	0
+councilmember	nez_mtype63			dummy	dummy	0
+megademon	demon			dummy	dummy	0
+bovine				Bovines	Bovines	0
+siegebeast				dummy	dummy	0
+snowyeti				Yeti	Yeti	0
+minion				dummy	dummy	0
+succubus	nez_mtype62			dummy	dummy	0
+overseer	demon			dummy	dummy	0
+imp	demon			dummy	dummy	0
+frozenhorror				dummy	dummy	0
+bloodlord	demon			dummy	dummy	0
+deathmauler				dummy	dummy	0
+putriddefiler	demon			dummy	dummy	0
+nez_mtype59	demon			PrimeEvil	PrimeEvil	
+nez_mtype60				Females	Females	
+nez_mtype61				Males	Males	
+nez_mtype62	demon	nez_mtype60		dummy	dummy	
+nez_mtype63	demon	nez_mtype61		dummy	dummy	
+nez_mtype64	nez_mtype59	nez_mtype62		dummy	dummy	
+nez_mtype65	nez_mtype59	nez_mtype63		dummy	dummy	
+nez_mtype66	nez_mtype59	nez_mtype63		dummy	dummy	
+nez_mtype67	nez_mtype59	nez_mtype63		dummy	dummy	
+nez_mtype68	nez_mtype59	nez_mtype63		dummy	dummy	
+nez_mtype69	nez_mtype60	human		dummy	dummy	
+nez_mtype70	nez_mtype61	human		dummy	dummy	
+nez_mtype71				dummy	dummy	
+nez_mtype72				dummy	dummy	
+nez_mtype73				dummy	dummy	
+nez_mtype74				dummy	dummy	
+nez_mtype75	nez_mtype61			Giants	Giants	
+nez_mtype76		nez_mtype60		dummy	dummy	
+nez_mtype77				Cats	Cats	
+nez_mtype78				GobBoys	GobBoys	

@@ -1,0 +1,360 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 280,
+  "record_count": 120,
+  "fields": {
+    "Version": {
+      "type": "u16",
+      "offset": 0,
+      "anchor_score": 1.0
+    },
+    "Id": {
+      "type": "i32",
+      "offset": 4,
+      "anchor_score": 1.0
+    },
+    "Class": {
+      "type": "i32",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "Act": {
+      "type": "i32",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "Difficulty": {
+      "type": "i32",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "Level": {
+      "type": "i32",
+      "offset": 28,
+      "anchor_score": 1.0
+    },
+    "Seller": {
+      "type": "i32",
+      "offset": 20,
+      "anchor_score": 1.0
+    },
+    "NameFirst": {
+      "type": "ascii",
+      "offset": 211,
+      "length": 33
+    },
+    "NameLast": {
+      "type": "ascii",
+      "offset": 243,
+      "length": 33
+    },
+    "Gold": {
+      "type": "i32",
+      "offset": 24,
+      "anchor_score": 0.0
+    },
+    "Exp/Lvl": {
+      "type": "i32",
+      "offset": 32,
+      "anchor_score": 0.0
+    },
+    "HP": {
+      "type": "i32",
+      "offset": 36,
+      "anchor_score": 0.75
+    },
+    "HP/Lvl": {
+      "type": "i32",
+      "offset": 40,
+      "anchor_score": 1.0
+    },
+    "Defense": {
+      "type": "i32",
+      "offset": 44,
+      "anchor_score": 0.75
+    },
+    "Def/Lvl": {
+      "type": "i32",
+      "offset": 48,
+      "anchor_score": 1.0
+    },
+    "Str": {
+      "type": "i32",
+      "offset": 52,
+      "anchor_score": 0.75
+    },
+    "Str/Lvl": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "Dex": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 0.75
+    },
+    "Dex/Lvl": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "AR": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 0.75
+    },
+    "AR/Lvl": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "Share": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 0.0
+    },
+    "Dmg-Min": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 0.75
+    },
+    "Dmg-Max": {
+      "type": "i32",
+      "offset": 84,
+      "anchor_score": 0.75
+    },
+    "Dmg/Lvl": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 1.0
+    },
+    "Resist": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 0.75
+    },
+    "Resist/Lvl": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 0.7583333333333333
+    },
+    "HireDesc": {
+      "type": "ref-u8",
+      "offset": 210,
+      "target": null,
+      "anchor_score": 1.0
+    },
+    "DefaultChance": {
+      "type": "i32",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "Skill1": {
+      "type": "ref-u32",
+      "offset": 120,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Mode1": {
+      "type": "u8",
+      "offset": 192,
+      "anchor_score": 1.0
+    },
+    "Chance1": {
+      "type": "i32",
+      "offset": 144,
+      "anchor_score": 1.0
+    },
+    "ChancePerLvl1": {
+      "type": "i32",
+      "offset": 168,
+      "anchor_score": 1.0
+    },
+    "Level1": {
+      "type": "u8",
+      "offset": 198,
+      "anchor_score": 0.75
+    },
+    "LvlPerLvl1": {
+      "type": "u8",
+      "offset": 204,
+      "anchor_score": 0.9
+    },
+    "Skill2": {
+      "type": "ref-u32",
+      "offset": 124,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Mode2": {
+      "type": "u8",
+      "offset": 193,
+      "anchor_score": 1.0
+    },
+    "Chance2": {
+      "type": "i32",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "ChancePerLvl2": {
+      "type": "i32",
+      "offset": 172,
+      "anchor_score": 1.0
+    },
+    "Level2": {
+      "type": "u8",
+      "offset": 199,
+      "anchor_score": 0.825
+    },
+    "LvlPerLvl2": {
+      "type": "u8",
+      "offset": 205,
+      "anchor_score": 0.8833333333333333
+    },
+    "Skill3": {
+      "type": "ref-u32",
+      "offset": 128,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "Mode3": {
+      "type": "u8",
+      "offset": 194,
+      "anchor_score": 1.0
+    },
+    "Chance3": {
+      "type": "i32",
+      "offset": 152,
+      "anchor_score": 1.0
+    },
+    "ChancePerLvl3": {
+      "type": "i32",
+      "offset": 176,
+      "anchor_score": 1.0
+    },
+    "Level3": {
+      "type": "u8",
+      "offset": 200,
+      "anchor_score": 0.75
+    },
+    "LvlPerLvl3": {
+      "type": "u8",
+      "offset": 206,
+      "anchor_score": 1.0
+    },
+    "Skill4": {
+      "type": "ref-u32",
+      "offset": 132,
+      "target": "skills",
+      "anchor_score": 0.0
+    },
+    "Mode4": {
+      "type": "u8",
+      "offset": 195,
+      "anchor_score": 0.0
+    },
+    "Chance4": {
+      "type": "i32",
+      "offset": 156,
+      "anchor_score": 0.0
+    },
+    "ChancePerLvl4": {
+      "type": "i32",
+      "offset": 180,
+      "anchor_score": 0.0
+    },
+    "Level4": {
+      "type": "u8",
+      "offset": 201,
+      "anchor_score": 0.0
+    },
+    "LvlPerLvl4": {
+      "type": "u8",
+      "offset": 207,
+      "anchor_score": 0.0
+    },
+    "Skill5": {
+      "type": "ref-u32",
+      "offset": 136,
+      "target": "skills",
+      "anchor_score": 0.0
+    },
+    "Mode5": {
+      "type": "u8",
+      "offset": 196,
+      "anchor_score": 0.0
+    },
+    "Chance5": {
+      "type": "i32",
+      "offset": 160,
+      "anchor_score": 0.0
+    },
+    "ChancePerLvl5": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 0.0
+    },
+    "Level5": {
+      "type": "u8",
+      "offset": 202,
+      "anchor_score": 0.0
+    },
+    "LvlPerLvl5": {
+      "type": "u8",
+      "offset": 208,
+      "anchor_score": 0.0
+    },
+    "Skill6": {
+      "type": "ref-u32",
+      "offset": 140,
+      "target": "skills",
+      "anchor_score": 0.0
+    },
+    "Mode6": {
+      "type": "u8",
+      "offset": 197,
+      "anchor_score": 0.0
+    },
+    "Chance6": {
+      "type": "i32",
+      "offset": 164,
+      "anchor_score": 0.0
+    },
+    "ChancePerLvl6": {
+      "type": "i32",
+      "offset": 188,
+      "anchor_score": 0.0
+    },
+    "Level6": {
+      "type": "u8",
+      "offset": 203,
+      "anchor_score": 0.0
+    },
+    "LvlPerLvl6": {
+      "type": "u8",
+      "offset": 209,
+      "anchor_score": 0.0
+    },
+    "Head": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 1.0
+    },
+    "Torso": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "Weapon": {
+      "type": "i32",
+      "offset": 112,
+      "anchor_score": 1.0
+    },
+    "Shield": {
+      "type": "i32",
+      "offset": 116,
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}

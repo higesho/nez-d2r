@@ -1,0 +1,874 @@
+{
+ "Id": {
+  "type": "u16",
+  "off": 0,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "pCltDoFunc": {
+  "type": "u8",
+  "off": 8,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "pCltHitFunc": {
+  "type": "u8",
+  "off": 10,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "pSrvDoFunc": {
+  "type": "u8",
+  "off": 12,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "pSrvHitFunc": {
+  "type": "u8",
+  "off": 14,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "pSrvDmgFunc": {
+  "type": "u8",
+  "off": 16,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SrvCalc1": {
+  "type": "calc",
+  "off": 128,
+  "blobfile": "misscode.bin"
+ },
+ "Param1": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Param2": {
+  "type": "u8",
+  "off": 60,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Param3": {
+  "type": "u8",
+  "off": 64,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Param4": {
+  "type": "u8",
+  "off": 68,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Param5": {
+  "type": "u8",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CltCalc1": {
+  "type": "calc",
+  "off": 132,
+  "blobfile": "misscode.bin"
+ },
+ "CltParam1": {
+  "type": "i32",
+  "off": 88,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CltParam2": {
+  "type": "u8",
+  "off": 92,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CltParam3": {
+  "type": "u8",
+  "off": 96,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CltParam4": {
+  "type": "u8",
+  "off": 100,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CltParam5": {
+  "type": "u8",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SHitCalc1": {
+  "type": "calc",
+  "off": 136,
+  "blobfile": "misscode.bin"
+ },
+ "sHitPar1": {
+  "type": "i32",
+  "off": 76,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "sHitPar2": {
+  "type": "u8",
+  "off": 80,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "sHitPar3": {
+  "type": "u8",
+  "off": 84,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CHitCalc1": {
+  "type": "calc",
+  "off": 140,
+  "blobfile": "misscode.bin"
+ },
+ "cHitPar1": {
+  "type": "u8",
+  "off": 108,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "cHitPar2": {
+  "type": "u8",
+  "off": 112,
+  "score": 0.998,
+  "src": "decoy"
+ },
+ "cHitPar3": {
+  "type": "u8",
+  "off": 116,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DmgCalc1": {
+  "type": "calc",
+  "off": 84,
+  "blobfile": "misscode.bin"
+ },
+ "dParam1": {
+  "type": "u8",
+  "off": 120,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "dParam2": {
+  "type": "u8",
+  "off": 124,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Vel": {
+  "type": "u8",
+  "off": 154,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "MaxVel": {
+  "type": "u8",
+  "off": 156,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "VelLev": {
+  "type": "u8",
+  "off": 155,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Accel": {
+  "type": "i16",
+  "off": 158,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Range": {
+  "type": "u16",
+  "off": 150,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LevRange": {
+  "type": "u8",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Light": {
+  "type": "u8",
+  "off": 304,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Flicker": {
+  "type": "u8",
+  "off": 305,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Red": {
+  "type": "u8",
+  "off": 306,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Green": {
+  "type": "u8",
+  "off": 307,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Blue": {
+  "type": "u8",
+  "off": 308,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "InitSteps": {
+  "type": "u8",
+  "off": 309,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Activate": {
+  "type": "u8",
+  "off": 310,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LoopAnim": {
+  "type": "u8",
+  "off": 311,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CelFile": {
+  "type": "str",
+  "off": 312,
+  "score": 1.0
+ },
+ "animrate": {
+  "type": "u16",
+  "off": 160,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AnimLen": {
+  "type": "u8",
+  "off": 376,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AnimSpeed": {
+  "type": "u8",
+  "off": 417,
+  "score": 0.986,
+  "src": "decoy"
+ },
+ "RandStart": {
+  "type": "u8",
+  "off": 380,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SubLoop": {
+  "type": "u8",
+  "off": 384,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SubStart": {
+  "type": "u8",
+  "off": 385,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SubStop": {
+  "type": "u8",
+  "off": 386,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CollideType": {
+  "type": "u8",
+  "off": 387,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CollideKill": {
+  "type": "u8",
+  "off": 390,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CollideFriend": {
+  "type": "u8",
+  "off": 391,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LastCollide": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "Collision": {
+  "type": "u8",
+  "off": 388,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ClientCol": {
+  "type": "u8",
+  "off": 389,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "ClientSend": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "NextHit": {
+  "type": "u8",
+  "off": 392,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NextDelay": {
+  "type": "u8",
+  "off": 393,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "xoffset": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "yoffset": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "zoffset": {
+  "type": "i16",
+  "off": 166,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Size": {
+  "type": "u8",
+  "off": 394,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "SrcTown": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "CltSrcTown": {
+  "type": "u8",
+  "off": 300,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CanDestroy": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 4
+ },
+ "ToHit": {
+  "type": "u8",
+  "off": 395,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "AlwaysExplode": {
+  "type": "u8",
+  "off": 396,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Explosion": {
+  "type": "u8",
+  "off": 418,
+  "score": 0.792,
+  "src": "decoy"
+ },
+ "Town": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "NoUniqueMod": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 5
+ },
+ "NoMultiShot": {
+  "type": "u8",
+  "off": 418,
+  "score": 0.76,
+  "src": "decoy"
+ },
+ "Holy": {
+  "type": "u8",
+  "off": 303,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CanSlow": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 3
+ },
+ "ReturnFire": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 1
+ },
+ "GetHit": {
+  "type": "bit",
+  "off": 4,
+  "score": 0.996,
+  "src": "decoy",
+  "bit": 6
+ },
+ "SoftHit": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "KnockBack": {
+  "type": "u8",
+  "off": 174,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Trans": {
+  "type": "u8",
+  "off": 397,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Qty": {
+  "type": "u8",
+  "off": 398,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "Pierce": {
+  "type": "bit",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 2
+ },
+ "SpecialSetup": {
+  "type": "u8",
+  "off": 400,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MissileSkill": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 7
+ },
+ "Skill": {
+  "type": "ref-u16",
+  "off": 143,
+  "score": 0.826
+ },
+ "ResultFlags": {
+  "type": "u8",
+  "off": 172,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HitFlags": {
+  "type": "u8",
+  "off": 168,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HitShift": {
+  "type": "u8",
+  "off": 406,
+  "score": 0.992,
+  "src": "decoy"
+ },
+ "ApplyMastery": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 0
+ },
+ "SrcDamage": {
+  "type": "u8",
+  "off": 301,
+  "score": 0.994,
+  "src": "decoy"
+ },
+ "Half2HSrc": {
+  "type": "bit",
+  "off": 5,
+  "score": 1.0,
+  "src": "decoy",
+  "bit": 6
+ },
+ "SrcMissDmg": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "MinDamage": {
+  "type": "u8",
+  "off": 176,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "MinLevDam1": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MinLevDam2": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MinLevDam3": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MinLevDam4": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MinLevDam5": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MaxDamage": {
+  "type": "u16",
+  "off": 180,
+  "score": 0.974,
+  "src": "decoy"
+ },
+ "MaxLevDam1": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MaxLevDam2": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MaxLevDam3": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MaxLevDam4": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "MaxLevDam5": {
+  "type": "u8",
+  "off": 184,
+  "score": 0.978,
+  "src": "decoy"
+ },
+ "DmgSymPerCalc": {
+  "type": "calc",
+  "off": 144,
+  "blobfile": "misscode.bin"
+ },
+ "EType": {
+  "type": "MISS",
+  "score": 0
+ },
+ "EMin": {
+  "type": "u16",
+  "off": 232,
+  "score": 0.938,
+  "src": "decoy"
+ },
+ "MinELev1": {
+  "type": "u8",
+  "off": 240,
+  "score": 0.946,
+  "src": "decoy"
+ },
+ "MinELev2": {
+  "type": "u8",
+  "off": 240,
+  "score": 0.928,
+  "src": "decoy"
+ },
+ "MinELev3": {
+  "type": "u8",
+  "off": 240,
+  "score": 0.926,
+  "src": "decoy"
+ },
+ "MinELev4": {
+  "type": "u8",
+  "off": 240,
+  "score": 0.926,
+  "src": "decoy"
+ },
+ "MinELev5": {
+  "type": "u8",
+  "off": 240,
+  "score": 0.926,
+  "src": "decoy"
+ },
+ "Emax": {
+  "type": "u16",
+  "off": 236,
+  "score": 0.936,
+  "src": "decoy"
+ },
+ "MaxELev1": {
+  "type": "u8",
+  "off": 260,
+  "score": 0.944,
+  "src": "decoy"
+ },
+ "MaxELev2": {
+  "type": "u8",
+  "off": 260,
+  "score": 0.924,
+  "src": "decoy"
+ },
+ "MaxELev3": {
+  "type": "u8",
+  "off": 260,
+  "score": 0.922,
+  "src": "decoy"
+ },
+ "MaxELev4": {
+  "type": "u8",
+  "off": 260,
+  "score": 0.922,
+  "src": "decoy"
+ },
+ "MaxELev5": {
+  "type": "u8",
+  "off": 260,
+  "score": 0.922,
+  "src": "decoy"
+ },
+ "EDmgSymPerCalc": {
+  "type": "calc",
+  "off": 280,
+  "blobfile": "misscode.bin"
+ },
+ "ELen": {
+  "type": "u16",
+  "off": 284,
+  "score": 0.976,
+  "src": "decoy"
+ },
+ "ELevLen1": {
+  "type": "u8",
+  "off": 288,
+  "score": 0.984,
+  "src": "decoy"
+ },
+ "ELevLen2": {
+  "type": "u8",
+  "off": 288,
+  "score": 0.984,
+  "src": "decoy"
+ },
+ "ELevLen3": {
+  "type": "u8",
+  "off": 288,
+  "score": 0.984,
+  "src": "decoy"
+ },
+ "HitClass": {
+  "type": "u8",
+  "off": 148,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "NumDirections": {
+  "type": "u8",
+  "off": 416,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "LocalBlood": {
+  "type": "u8",
+  "off": 418,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "DamageRate": {
+  "type": "u8",
+  "off": 412,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "TravelSound": {
+  "type": "ref-u16",
+  "off": 18,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "HitSound": {
+  "type": "ref-u16",
+  "off": 20,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "ProgSound": {
+  "type": "ref-u16",
+  "off": 52,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "ProgOverlay": {
+  "type": "ref-u16",
+  "off": 54,
+  "score": 1.0,
+  "src": "refvote"
+ },
+ "ExplosionMissile": {
+  "type": "ref-u16",
+  "off": 22,
+  "score": 1.0
+ },
+ "SubMissile1": {
+  "type": "ref-u16",
+  "off": 24,
+  "score": 1.0
+ },
+ "SubMissile2": {
+  "type": "MISS",
+  "score": 0
+ },
+ "SubMissile3": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HitSubMissile1": {
+  "type": "ref-u16",
+  "off": 36,
+  "score": 1.0
+ },
+ "HitSubMissile2": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HitSubMissile3": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "HitSubMissile4": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "CltSubMissile1": {
+  "type": "ref-u16",
+  "off": 29,
+  "score": 1.0
+ },
+ "CltSubMissile2": {
+  "type": "ref-u16",
+  "off": 32,
+  "score": 1.0
+ },
+ "CltSubMissile3": {
+  "type": "ref-u16",
+  "off": 34,
+  "score": 1.0
+ },
+ "CltHitSubMissile1": {
+  "type": "ref-u16",
+  "off": 43,
+  "score": 1.0
+ },
+ "CltHitSubMissile2": {
+  "type": "ref-u16",
+  "off": 46,
+  "score": 1.0
+ },
+ "CltHitSubMissile3": {
+  "type": "ref-u16",
+  "off": 48,
+  "score": 1.0
+ },
+ "CltHitSubMissile4": {
+  "type": "MISS",
+  "score": 0
+ },
+ "EOL": {
+  "type": "u8",
+  "off": 2,
+  "score": 1.0,
+  "src": "decoy"
+ }
+}

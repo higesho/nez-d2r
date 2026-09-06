@@ -1,0 +1,3 @@
+HeartPercent	BodyPartPercent	TreasureClassPercent	ComponentPercent
+		20	
+		20	

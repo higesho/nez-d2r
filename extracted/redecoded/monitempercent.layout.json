@@ -1,0 +1,28 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MonsterTbls.cpp",
+  "record_size": 4,
+  "record_count": 2,
+  "fields": {
+    "HeartPercent": {
+      "type": "u8",
+      "offset": 0,
+      "anchor_score": 0.0
+    },
+    "BodyPartPercent": {
+      "type": "u8",
+      "offset": 1,
+      "anchor_score": 0.0
+    },
+    "TreasureClassPercent": {
+      "type": "u8",
+      "offset": 2,
+      "anchor_score": 0.0
+    },
+    "ComponentPercent": {
+      "type": "u8",
+      "offset": 3,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

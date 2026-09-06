@@ -1,0 +1,380 @@
+{
+ "name": {
+  "type": "ref-u16",
+  "off": 2,
+  "score": 1.0,
+  "src": "tblprobe"
+ },
+ "version": {
+  "type": "u8",
+  "off": 4,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "level": {
+  "type": "MISS",
+  "score": 0.0625,
+  "best": [
+   "u8",
+   24
+  ]
+ },
+ "PCode2a": {
+  "type": "ref-u16",
+  "off": 15,
+  "score": 1.0
+ },
+ "PParam2a": {
+  "type": "u8",
+  "off": 20,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMin2a": {
+  "type": "u8",
+  "off": 24,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax2a": {
+  "type": "u8",
+  "off": 28,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PCode2b": {
+  "type": "MISS",
+  "score": 0
+ },
+ "PParam2b": {
+  "type": "MISS",
+  "score": 0
+ },
+ "PMin2b": {
+  "type": "u8",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax2b": {
+  "type": "u8",
+  "off": 40,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PCode3a": {
+  "type": "ref-u16",
+  "off": 47,
+  "score": 1.0
+ },
+ "PParam3a": {
+  "type": "u8",
+  "off": 52,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMin3a": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax3a": {
+  "type": "u8",
+  "off": 56,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PCode3b": {
+  "type": "MISS",
+  "score": 0
+ },
+ "PParam3b": {
+  "type": "MISS",
+  "score": 0
+ },
+ "PMin3b": {
+  "type": "u8",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax3b": {
+  "type": "u8",
+  "off": 72,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PCode4a": {
+  "type": "ref-u16",
+  "off": 79,
+  "score": 1.0
+ },
+ "PParam4a": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMin4a": {
+  "type": "u8",
+  "off": 88,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax4a": {
+  "type": "u8",
+  "off": 88,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PCode4b": {
+  "type": "MISS",
+  "score": 0
+ },
+ "PParam4b": {
+  "type": "MISS",
+  "score": 0
+ },
+ "PMin4b": {
+  "type": "u8",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax4b": {
+  "type": "u8",
+  "off": 104,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PCode5a": {
+  "type": "ref-u16",
+  "off": 111,
+  "score": 1.0
+ },
+ "PParam5a": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMin5a": {
+  "type": "u8",
+  "off": 120,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax5a": {
+  "type": "u8",
+  "off": 120,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PCode5b": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PParam5b": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMin5b": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "PMax5b": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FCode1": {
+  "type": "ref-u16",
+  "off": 143,
+  "score": 1.0
+ },
+ "FParam1": {
+  "type": "u8",
+  "off": 148,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMin1": {
+  "type": "u8",
+  "off": 152,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMax1": {
+  "type": "u8",
+  "off": 156,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FCode2": {
+  "type": "ref-u16",
+  "off": 159,
+  "score": 1.0
+ },
+ "FParam2": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMin2": {
+  "type": "u8",
+  "off": 168,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMax2": {
+  "type": "u8",
+  "off": 168,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FCode3": {
+  "type": "ref-u16",
+  "off": 175,
+  "score": 1.0
+ },
+ "FParam3": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMin3": {
+  "type": "u8",
+  "off": 184,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMax3": {
+  "type": "u8",
+  "off": 184,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FCode4": {
+  "type": "ref-u16",
+  "off": 191,
+  "score": 1.0
+ },
+ "FParam4": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMin4": {
+  "type": "u8",
+  "off": 200,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMax4": {
+  "type": "u8",
+  "off": 200,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FCode5": {
+  "type": "ref-u16",
+  "off": 207,
+  "score": 0.90625
+ },
+ "FParam5": {
+  "type": "u8",
+  "off": 212,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMin5": {
+  "type": "u8",
+  "off": 216,
+  "score": 0.96875,
+  "src": "decoy"
+ },
+ "FMax5": {
+  "type": "u8",
+  "off": 220,
+  "score": 0.96875,
+  "src": "decoy"
+ },
+ "FCode6": {
+  "type": "ref-u16",
+  "off": 223,
+  "score": 1.0
+ },
+ "FParam6": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMin6": {
+  "type": "u16",
+  "off": 232,
+  "score": 0.96875,
+  "src": "decoy"
+ },
+ "FMax6": {
+  "type": "u16",
+  "off": 232,
+  "score": 0.96875,
+  "src": "decoy"
+ },
+ "FCode7": {
+  "type": "ref-u16",
+  "off": 239,
+  "score": 1.0
+ },
+ "FParam7": {
+  "type": "ref-u16",
+  "off": 31,
+  "score": 0.96875
+ },
+ "FMin7": {
+  "type": "u8",
+  "off": 248,
+  "score": 0.96875,
+  "src": "decoy"
+ },
+ "FMax7": {
+  "type": "u8",
+  "off": 248,
+  "score": 0.96875,
+  "src": "decoy"
+ },
+ "FCode8": {
+  "type": "MISS",
+  "score": 0
+ },
+ "FParam8": {
+  "type": "u8",
+  "off": 1,
+  "score": 1.0,
+  "src": "decoy"
+ },
+ "FMin8": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.96875,
+  "src": "decoy"
+ },
+ "FMax8": {
+  "type": "u8",
+  "off": 1,
+  "score": 0.96875,
+  "src": "decoy"
+ }
+}

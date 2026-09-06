@@ -1,0 +1,24 @@
+{
+  "_comment": "A5 (2026-09-05): Nez missiles whose CelFile is Nez's own DCC (12 files; D2R only renders art it ships) are pointed at the nearest official missile art. Legacy layer only; the HD layer resolves missiles by name through data/hd/missiles/missiles.json, handled separately once that manifest is available.",
+  "map": {
+    "Extra\\Spider_Goo_Neutral": "Spider_Goo_Missile",
+    "helldiabinferno": "Flamethrower",
+    "bluediabinferno": "expansion\\ArcticBlastIce",
+    "CelestialFist": "HandOfGod",
+    "stormlightningstrike": "LightningStrike",
+    "Extra\\bighead": "BigheadLightningMissile",
+    "bloodspeartrail": "BoneSpearTrail",
+    "Extra\\MissileClub": "MissileHandAxe",
+    "Extra\\spikefiendMAMAmissle": "SpikeFiendMissle",
+    "Extra\\BeachBallExplode": "IceOrbExplode",
+    "Extra\\IceStorm": "Blizzard",
+    "Extra\\BeachBall": "IceOrb"
+  },
+  "notes": {
+    "helldiabinferno": "red inferno breath (nez_skill661) -> Inferno flamethrower",
+    "bluediabinferno": "blue inferno breath -> Arctic Blast cone",
+    "CelestialFist": "slow holy strike (nez_skill696) -> Fist of the Heavens bolt",
+    "Extra\\BeachBall": "blue ball missile (nez_skill744) exploding into BeachBallExplode -> Frozen Orb / its explosion",
+    "Extra\\IceStorm": "ground-hugging storm, pdofunc 5 (same as Blizzard) -> Blizzard art"
+  }
+}

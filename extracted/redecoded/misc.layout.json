@@ -1,0 +1,805 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\ItemsTbls.cpp",
+  "record_size": 424,
+  "record_count": 2152,
+  "fields": {
+    "compactsave": {
+      "type": "u8",
+      "offset": 323
+    },
+    "version": {
+      "type": "u16",
+      "offset": 246,
+      "anchor_score": 1.0
+    },
+    "level": {
+      "type": "u8",
+      "offset": 253,
+      "anchor_score": 1.0
+    },
+    "levelreq": {
+      "type": "u8",
+      "offset": 319,
+      "anchor_score": 0.7482014388489209
+    },
+    "rarity": {
+      "type": "u8",
+      "offset": 252,
+      "anchor_score": 0.7050359712230215
+    },
+    "spawnable": {
+      "type": "u8",
+      "offset": 307,
+      "anchor_score": 0.9928057553956835
+    },
+    "speed": {
+      "type": "i32",
+      "offset": 216,
+      "anchor_score": 1.0
+    },
+    "nodurability": {
+      "type": "u8",
+      "offset": 275,
+      "anchor_score": 1.0
+    },
+    "cost": {
+      "type": "i32",
+      "offset": 224,
+      "anchor_score": 0.050359712230215826
+    },
+    "gamble cost": {
+      "type": "i32",
+      "offset": 212,
+      "anchor_score": 1.0
+    },
+    "code": {
+      "type": "raw4",
+      "offset": 128
+    },
+    "alternategfx": {
+      "type": "raw4",
+      "offset": 144
+    },
+    "namestr": {
+      "type": "ref-u16",
+      "offset": 244,
+      "target": "@tbl",
+      "anchor_score": 0.9424460431654677
+    },
+    "component": {
+      "type": "u8",
+      "offset": 277,
+      "anchor_score": 1.0
+    },
+    "invwidth": {
+      "type": "u8",
+      "offset": 271,
+      "anchor_score": 1.0
+    },
+    "invheight": {
+      "type": "u8",
+      "offset": 272,
+      "anchor_score": 1.0
+    },
+    "hasinv": {
+      "type": "u8",
+      "offset": 311
+    },
+    "gemsockets": {
+      "type": "u8",
+      "offset": 312
+    },
+    "gemapplytype": {
+      "type": "u8",
+      "offset": 318,
+      "anchor_score": 0.9928057553956835
+    },
+    "flippyfile": {
+      "type": "ascii",
+      "offset": 0,
+      "length": 32
+    },
+    "invfile": {
+      "type": "ascii",
+      "offset": 32,
+      "length": 32
+    },
+    "uniqueinvfile": {
+      "type": "ascii",
+      "offset": 64,
+      "length": 32
+    },
+    "Transmogrify": {
+      "type": "u8",
+      "offset": 313
+    },
+    "TMogType": {
+      "type": "raw4",
+      "offset": 200
+    },
+    "TMogMin": {
+      "type": "u8",
+      "offset": 314
+    },
+    "TMogMax": {
+      "type": "u8",
+      "offset": 315
+    },
+    "useable": {
+      "type": "u8",
+      "offset": 285,
+      "anchor_score": 1.0
+    },
+    "type": {
+      "type": "ref-u16",
+      "offset": 286,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "type2": {
+      "type": "ref-u16",
+      "offset": 288,
+      "target": "itemtypes",
+      "anchor_score": 1.0
+    },
+    "dropsound": {
+      "type": "ref-u16",
+      "offset": 292,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "dropsfxframe": {
+      "type": "u8",
+      "offset": 296,
+      "anchor_score": 1.0
+    },
+    "usesound": {
+      "type": "ref-u16",
+      "offset": 294,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "unique": {
+      "type": "u8",
+      "offset": 297,
+      "anchor_score": 1.0
+    },
+    "transparent": {
+      "type": "u8",
+      "offset": 300,
+      "anchor_score": 1.0
+    },
+    "transtbl": {
+      "type": "u8",
+      "offset": 301,
+      "anchor_score": 1.0
+    },
+    "lightradius": {
+      "type": "u8",
+      "offset": 303,
+      "anchor_score": 1.0
+    },
+    "belt": {
+      "type": "u8",
+      "offset": 304,
+      "anchor_score": 1.0
+    },
+    "autobelt": {
+      "type": "u8",
+      "offset": 305,
+      "anchor_score": 1.0
+    },
+    "stackable": {
+      "type": "u8",
+      "offset": 306,
+      "anchor_score": 1.0
+    },
+    "minstack": {
+      "type": "i32",
+      "offset": 228,
+      "anchor_score": 1.0
+    },
+    "maxstack": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 0.9640287769784173
+    },
+    "spawnstack": {
+      "type": "i32",
+      "offset": 236,
+      "anchor_score": 1.0
+    },
+    "quest": {
+      "type": "u8",
+      "offset": 298,
+      "anchor_score": 1.0
+    },
+    "questdiffcheck": {
+      "type": "u8",
+      "offset": 299,
+      "anchor_score": 1.0
+    },
+    "missiletype": {
+      "type": "u16",
+      "offset": 250,
+      "anchor_score": 1.0
+    },
+    "spellicon": {
+      "type": "u8",
+      "offset": 308
+    },
+    "pSpell": {
+      "type": "i32",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "state": {
+      "type": "ref-u16",
+      "offset": 152,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "cstate1": {
+      "type": "ref-u16",
+      "offset": 154,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "cstate2": {
+      "type": "ref-u16",
+      "offset": 156,
+      "target": "states",
+      "anchor_score": 1.0
+    },
+    "len": {
+      "type": "calc",
+      "offset": 176,
+      "blob": "itemscode.bin"
+    },
+    "stat1": {
+      "type": "ref-u16",
+      "offset": 158,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "calc1": {
+      "type": "calc",
+      "offset": 164,
+      "blob": "itemscode.bin"
+    },
+    "stat2": {
+      "type": "ref-u16",
+      "offset": 160,
+      "target": "itemstatcost",
+      "anchor_score": 1.0
+    },
+    "calc2": {
+      "type": "calc",
+      "offset": 168,
+      "blob": "itemscode.bin"
+    },
+    "stat3": {
+      "type": "ref-u16",
+      "offset": 162,
+      "target": "itemstatcost",
+      "anchor_score": 0.0
+    },
+    "calc3": {
+      "type": "calc",
+      "offset": 172,
+      "blob": "itemscode.bin"
+    },
+    "spelldesc": {
+      "type": "u8",
+      "offset": 180,
+      "anchor_score": 1.0
+    },
+    "spelldescstr": {
+      "type": "ref-u16",
+      "offset": 182,
+      "target": "@tbl",
+      "anchor_score": 1.0
+    },
+    "spelldesccalc": {
+      "type": "calc",
+      "offset": 184,
+      "blob": "itemscode.bin"
+    },
+    "durwarning": {
+      "type": "u8",
+      "offset": 309,
+      "anchor_score": 1.0
+    },
+    "qntwarning": {
+      "type": "u8",
+      "offset": 310,
+      "anchor_score": 1.0
+    },
+    "gemoffset": {
+      "type": "i32",
+      "offset": 240,
+      "anchor_score": 1.0
+    },
+    "BetterGem": {
+      "type": "raw4",
+      "offset": 188
+    },
+    "bitfield1": {
+      "type": "i32",
+      "offset": 220,
+      "anchor_score": 1.0
+    },
+    "CharsiMin": {
+      "type": "u8",
+      "offset": 328,
+      "anchor_score": 1.0
+    },
+    "CharsiMax": {
+      "type": "u8",
+      "offset": 345,
+      "anchor_score": 1.0
+    },
+    "CharsiMagicMin": {
+      "type": "u8",
+      "offset": 362,
+      "anchor_score": 0.0
+    },
+    "CharsiMagicMax": {
+      "type": "u8",
+      "offset": 379,
+      "anchor_score": 0.0
+    },
+    "CharsiMagicLvl": {
+      "type": "u8",
+      "offset": 396,
+      "anchor_score": 1.0
+    },
+    "GheedMin": {
+      "type": "u8",
+      "offset": 327,
+      "anchor_score": 0.0
+    },
+    "GheedMax": {
+      "type": "u8",
+      "offset": 344,
+      "anchor_score": 0.0
+    },
+    "GheedMagicMin": {
+      "type": "u8",
+      "offset": 361,
+      "anchor_score": 0.0
+    },
+    "GheedMagicMax": {
+      "type": "u8",
+      "offset": 378,
+      "anchor_score": 0.0
+    },
+    "GheedMagicLvl": {
+      "type": "u8",
+      "offset": 395,
+      "anchor_score": 1.0
+    },
+    "AkaraMin": {
+      "type": "u8",
+      "offset": 326,
+      "anchor_score": 1.0
+    },
+    "AkaraMax": {
+      "type": "u8",
+      "offset": 343,
+      "anchor_score": 1.0
+    },
+    "AkaraMagicMin": {
+      "type": "u8",
+      "offset": 360,
+      "anchor_score": 1.0
+    },
+    "AkaraMagicMax": {
+      "type": "u8",
+      "offset": 377,
+      "anchor_score": 1.0
+    },
+    "AkaraMagicLvl": {
+      "type": "u8",
+      "offset": 394,
+      "anchor_score": 1.0
+    },
+    "FaraMin": {
+      "type": "u8",
+      "offset": 329,
+      "anchor_score": 1.0
+    },
+    "FaraMax": {
+      "type": "u8",
+      "offset": 346,
+      "anchor_score": 1.0
+    },
+    "FaraMagicMin": {
+      "type": "u8",
+      "offset": 363,
+      "anchor_score": 1.0
+    },
+    "FaraMagicMax": {
+      "type": "u8",
+      "offset": 380,
+      "anchor_score": 1.0
+    },
+    "FaraMagicLvl": {
+      "type": "u8",
+      "offset": 397,
+      "anchor_score": 1.0
+    },
+    "LysanderMin": {
+      "type": "u8",
+      "offset": 330,
+      "anchor_score": 1.0
+    },
+    "LysanderMax": {
+      "type": "u8",
+      "offset": 347,
+      "anchor_score": 1.0
+    },
+    "LysanderMagicMin": {
+      "type": "u8",
+      "offset": 364,
+      "anchor_score": 1.0
+    },
+    "LysanderMagicMax": {
+      "type": "u8",
+      "offset": 381,
+      "anchor_score": 1.0
+    },
+    "LysanderMagicLvl": {
+      "type": "u8",
+      "offset": 398,
+      "anchor_score": 1.0
+    },
+    "DrognanMin": {
+      "type": "u8",
+      "offset": 331,
+      "anchor_score": 1.0
+    },
+    "DrognanMax": {
+      "type": "u8",
+      "offset": 348,
+      "anchor_score": 1.0
+    },
+    "DrognanMagicMin": {
+      "type": "u8",
+      "offset": 365,
+      "anchor_score": 1.0
+    },
+    "DrognanMagicMax": {
+      "type": "u8",
+      "offset": 382,
+      "anchor_score": 1.0
+    },
+    "DrognanMagicLvl": {
+      "type": "u8",
+      "offset": 399,
+      "anchor_score": 1.0
+    },
+    "HraltiMin": {
+      "type": "u8",
+      "offset": 332,
+      "anchor_score": 1.0
+    },
+    "HraltiMax": {
+      "type": "u8",
+      "offset": 349,
+      "anchor_score": 1.0
+    },
+    "HraltiMagicMin": {
+      "type": "u8",
+      "offset": 366,
+      "anchor_score": 1.0
+    },
+    "HraltiMagicMax": {
+      "type": "u8",
+      "offset": 383,
+      "anchor_score": 1.0
+    },
+    "HraltiMagicLvl": {
+      "type": "u8",
+      "offset": 400,
+      "anchor_score": 1.0
+    },
+    "AlkorMin": {
+      "type": "u8",
+      "offset": 333,
+      "anchor_score": 1.0
+    },
+    "AlkorMax": {
+      "type": "u8",
+      "offset": 350,
+      "anchor_score": 1.0
+    },
+    "AlkorMagicMin": {
+      "type": "u8",
+      "offset": 367,
+      "anchor_score": 0.0
+    },
+    "AlkorMagicMax": {
+      "type": "u8",
+      "offset": 384,
+      "anchor_score": 0.0
+    },
+    "AlkorMagicLvl": {
+      "type": "u8",
+      "offset": 401,
+      "anchor_score": 1.0
+    },
+    "OrmusMin": {
+      "type": "u8",
+      "offset": 334,
+      "anchor_score": 1.0
+    },
+    "OrmusMax": {
+      "type": "u8",
+      "offset": 351,
+      "anchor_score": 1.0
+    },
+    "OrmusMagicMin": {
+      "type": "u8",
+      "offset": 368,
+      "anchor_score": 1.0
+    },
+    "OrmusMagicMax": {
+      "type": "u8",
+      "offset": 385,
+      "anchor_score": 1.0
+    },
+    "OrmusMagicLvl": {
+      "type": "u8",
+      "offset": 402,
+      "anchor_score": 1.0
+    },
+    "ElzixMin": {
+      "type": "u8",
+      "offset": 335,
+      "anchor_score": 1.0
+    },
+    "ElzixMax": {
+      "type": "u8",
+      "offset": 352,
+      "anchor_score": 1.0
+    },
+    "ElzixMagicMin": {
+      "type": "u8",
+      "offset": 369,
+      "anchor_score": 0.0
+    },
+    "ElzixMagicMax": {
+      "type": "u8",
+      "offset": 386,
+      "anchor_score": 0.0
+    },
+    "ElzixMagicLvl": {
+      "type": "u8",
+      "offset": 403,
+      "anchor_score": 1.0
+    },
+    "AshearaMin": {
+      "type": "u8",
+      "offset": 336,
+      "anchor_score": 1.0
+    },
+    "AshearaMax": {
+      "type": "u8",
+      "offset": 353,
+      "anchor_score": 1.0
+    },
+    "AshearaMagicMin": {
+      "type": "u8",
+      "offset": 370,
+      "anchor_score": 0.0
+    },
+    "AshearaMagicMax": {
+      "type": "u8",
+      "offset": 387,
+      "anchor_score": 0.0
+    },
+    "AshearaMagicLvl": {
+      "type": "u8",
+      "offset": 404,
+      "anchor_score": 1.0
+    },
+    "CainMin": {
+      "type": "u8",
+      "offset": 337,
+      "anchor_score": 1.0
+    },
+    "CainMax": {
+      "type": "u8",
+      "offset": 354,
+      "anchor_score": 1.0
+    },
+    "CainMagicMin": {
+      "type": "u8",
+      "offset": 371,
+      "anchor_score": 0.0
+    },
+    "CainMagicMax": {
+      "type": "u8",
+      "offset": 388,
+      "anchor_score": 0.0
+    },
+    "CainMagicLvl": {
+      "type": "u8",
+      "offset": 405,
+      "anchor_score": 1.0
+    },
+    "HalbuMin": {
+      "type": "u8",
+      "offset": 338,
+      "anchor_score": 1.0
+    },
+    "HalbuMax": {
+      "type": "u8",
+      "offset": 355,
+      "anchor_score": 1.0
+    },
+    "HalbuMagicMin": {
+      "type": "u8",
+      "offset": 372,
+      "anchor_score": 0.0
+    },
+    "HalbuMagicMax": {
+      "type": "u8",
+      "offset": 389,
+      "anchor_score": 0.0
+    },
+    "HalbuMagicLvl": {
+      "type": "u8",
+      "offset": 406,
+      "anchor_score": 1.0
+    },
+    "MalahMin": {
+      "type": "u8",
+      "offset": 340,
+      "anchor_score": 1.0
+    },
+    "MalahMax": {
+      "type": "u8",
+      "offset": 357,
+      "anchor_score": 1.0
+    },
+    "MalahMagicMin": {
+      "type": "u8",
+      "offset": 374,
+      "anchor_score": 0.0
+    },
+    "MalahMagicMax": {
+      "type": "u8",
+      "offset": 391,
+      "anchor_score": 0.0
+    },
+    "MalahMagicLvl": {
+      "type": "u8",
+      "offset": 408,
+      "anchor_score": 1.0
+    },
+    "LarzukMin": {
+      "type": "u8",
+      "offset": 341,
+      "anchor_score": 1.0
+    },
+    "LarzukMax": {
+      "type": "u8",
+      "offset": 358,
+      "anchor_score": 1.0
+    },
+    "LarzukMagicMin": {
+      "type": "u8",
+      "offset": 375,
+      "anchor_score": 0.0
+    },
+    "LarzukMagicMax": {
+      "type": "u8",
+      "offset": 392,
+      "anchor_score": 0.0
+    },
+    "LarzukMagicLvl": {
+      "type": "u8",
+      "offset": 409,
+      "anchor_score": 1.0
+    },
+    "DrehyaMin": {
+      "type": "u8",
+      "offset": 342,
+      "anchor_score": 1.0
+    },
+    "DrehyaMax": {
+      "type": "u8",
+      "offset": 359,
+      "anchor_score": 1.0
+    },
+    "DrehyaMagicMin": {
+      "type": "u8",
+      "offset": 376,
+      "anchor_score": 0.0
+    },
+    "DrehyaMagicMax": {
+      "type": "u8",
+      "offset": 393,
+      "anchor_score": 0.0
+    },
+    "DrehyaMagicLvl": {
+      "type": "u8",
+      "offset": 410,
+      "anchor_score": 1.0
+    },
+    "JamellaMin": {
+      "type": "u8",
+      "offset": 339,
+      "anchor_score": 1.0
+    },
+    "JamellaMax": {
+      "type": "u8",
+      "offset": 356,
+      "anchor_score": 1.0
+    },
+    "JamellaMagicMin": {
+      "type": "u8",
+      "offset": 373,
+      "anchor_score": 1.0
+    },
+    "JamellaMagicMax": {
+      "type": "u8",
+      "offset": 390,
+      "anchor_score": 1.0
+    },
+    "JamellaMagicLvl": {
+      "type": "u8",
+      "offset": 407,
+      "anchor_score": 1.0
+    },
+    "Transform": {
+      "type": "u8",
+      "offset": 321,
+      "anchor_score": 1.0
+    },
+    "InvTrans": {
+      "type": "u8",
+      "offset": 322,
+      "anchor_score": 1.0
+    },
+    "SkipName": {
+      "type": "u8",
+      "offset": 324,
+      "anchor_score": 1.0
+    },
+    "NightmareUpgrade": {
+      "type": "raw4",
+      "offset": 412
+    },
+    "HellUpgrade": {
+      "type": "raw4",
+      "offset": 416
+    },
+    "mindam": {
+      "type": "u8",
+      "offset": 254
+    },
+    "maxdam": {
+      "type": "u8",
+      "offset": 255
+    },
+    "PermStoreItem": {
+      "type": "u8",
+      "offset": 420,
+      "anchor_score": 1.0
+    },
+    "multibuy": {
+      "type": "u8",
+      "offset": 421,
+      "anchor_score": 1.0
+    },
+    "Nameable": {
+      "type": "u8",
+      "offset": 325,
+      "anchor_score": 0.0
+    }
+  },
+  "errors": []
+}

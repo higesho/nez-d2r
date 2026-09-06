@@ -1,0 +1,758 @@
+{
+  "source": "tools\\reference\\D2MOO\\source\\D2Common\\src\\DataTbls\\MissilesTbls.cpp",
+  "record_size": 420,
+  "record_count": 945,
+  "fields": {
+    "Missile": {
+      "type": "identity",
+      "offset": 0
+    },
+    "pCltDoFunc": {
+      "type": "u16",
+      "offset": 8,
+      "anchor_score": 1.0
+    },
+    "pCltHitFunc": {
+      "type": "u16",
+      "offset": 10,
+      "anchor_score": 1.0
+    },
+    "pSrvDoFunc": {
+      "type": "u16",
+      "offset": 12,
+      "anchor_score": 1.0
+    },
+    "pSrvHitFunc": {
+      "type": "u16",
+      "offset": 14,
+      "anchor_score": 1.0
+    },
+    "pSrvDmgFunc": {
+      "type": "u16",
+      "offset": 16,
+      "anchor_score": 1.0
+    },
+    "SrvCalc1": {
+      "type": "calc",
+      "offset": 128,
+      "blob": "misscode.bin"
+    },
+    "Param1": {
+      "type": "i32",
+      "offset": 56,
+      "anchor_score": 1.0
+    },
+    "Param2": {
+      "type": "i32",
+      "offset": 60,
+      "anchor_score": 1.0
+    },
+    "Param3": {
+      "type": "i32",
+      "offset": 64,
+      "anchor_score": 1.0
+    },
+    "Param4": {
+      "type": "i32",
+      "offset": 68,
+      "anchor_score": 1.0
+    },
+    "Param5": {
+      "type": "i32",
+      "offset": 72,
+      "anchor_score": 1.0
+    },
+    "CltCalc1": {
+      "type": "calc",
+      "offset": 132,
+      "blob": "misscode.bin"
+    },
+    "CltParam1": {
+      "type": "i32",
+      "offset": 88,
+      "anchor_score": 1.0
+    },
+    "CltParam2": {
+      "type": "i32",
+      "offset": 92,
+      "anchor_score": 1.0
+    },
+    "CltParam3": {
+      "type": "i32",
+      "offset": 96,
+      "anchor_score": 1.0
+    },
+    "CltParam4": {
+      "type": "i32",
+      "offset": 100,
+      "anchor_score": 1.0
+    },
+    "CltParam5": {
+      "type": "i32",
+      "offset": 104,
+      "anchor_score": 1.0
+    },
+    "SHitCalc1": {
+      "type": "calc",
+      "offset": 136,
+      "blob": "misscode.bin"
+    },
+    "sHitPar1": {
+      "type": "i32",
+      "offset": 76,
+      "anchor_score": 1.0
+    },
+    "sHitPar2": {
+      "type": "i32",
+      "offset": 80,
+      "anchor_score": 0.9545454545454546
+    },
+    "sHitPar3": {
+      "type": "i32",
+      "offset": 84,
+      "anchor_score": 1.0
+    },
+    "CHitCalc1": {
+      "type": "calc",
+      "offset": 140,
+      "blob": "misscode.bin"
+    },
+    "cHitPar1": {
+      "type": "i32",
+      "offset": 108,
+      "anchor_score": 1.0
+    },
+    "cHitPar2": {
+      "type": "i32",
+      "offset": 112,
+      "anchor_score": 0.9629629629629629
+    },
+    "cHitPar3": {
+      "type": "i32",
+      "offset": 116,
+      "anchor_score": 1.0
+    },
+    "DmgCalc1": {
+      "type": "calc",
+      "offset": 144,
+      "blob": "misscode.bin"
+    },
+    "dParam1": {
+      "type": "i32",
+      "offset": 120,
+      "anchor_score": 1.0
+    },
+    "dParam2": {
+      "type": "i32",
+      "offset": 124,
+      "anchor_score": 1.0
+    },
+    "Vel": {
+      "type": "u8",
+      "offset": 154,
+      "anchor_score": 0.9798270893371758
+    },
+    "MaxVel": {
+      "type": "u8",
+      "offset": 156,
+      "anchor_score": 0.9798850574712644
+    },
+    "VelLev": {
+      "type": "u8",
+      "offset": 155,
+      "anchor_score": 1.0
+    },
+    "Accel": {
+      "type": "i16",
+      "offset": 158,
+      "anchor_score": 1.0
+    },
+    "Range": {
+      "type": "u16",
+      "offset": 150,
+      "anchor_score": 1.0
+    },
+    "LevRange": {
+      "type": "u16",
+      "offset": 152,
+      "anchor_score": 1.0
+    },
+    "Light": {
+      "type": "u8",
+      "offset": 304,
+      "anchor_score": 1.0
+    },
+    "Flicker": {
+      "type": "u8",
+      "offset": 305,
+      "anchor_score": 1.0
+    },
+    "Red": {
+      "type": "u8",
+      "offset": 306,
+      "anchor_score": 1.0
+    },
+    "Green": {
+      "type": "u8",
+      "offset": 307,
+      "anchor_score": 1.0
+    },
+    "Blue": {
+      "type": "u8",
+      "offset": 308,
+      "anchor_score": 1.0
+    },
+    "InitSteps": {
+      "type": "u8",
+      "offset": 309,
+      "anchor_score": 1.0
+    },
+    "Activate": {
+      "type": "u8",
+      "offset": 310,
+      "anchor_score": 1.0
+    },
+    "LoopAnim": {
+      "type": "u8",
+      "offset": 311,
+      "anchor_score": 1.0
+    },
+    "CelFile": {
+      "type": "ascii",
+      "offset": 312,
+      "length": 64
+    },
+    "animrate": {
+      "type": "u16",
+      "offset": 160,
+      "anchor_score": 1.0
+    },
+    "AnimLen": {
+      "type": "u8",
+      "offset": 376,
+      "anchor_score": 1.0
+    },
+    "AnimSpeed": {
+      "type": "u8",
+      "offset": 417,
+      "anchor_score": 0.9897660818713451
+    },
+    "RandStart": {
+      "type": "i32",
+      "offset": 380,
+      "anchor_score": 1.0
+    },
+    "SubLoop": {
+      "type": "u8",
+      "offset": 384,
+      "anchor_score": 1.0
+    },
+    "SubStart": {
+      "type": "u8",
+      "offset": 385,
+      "anchor_score": 1.0
+    },
+    "SubStop": {
+      "type": "u8",
+      "offset": 386,
+      "anchor_score": 1.0
+    },
+    "CollideType": {
+      "type": "u8",
+      "offset": 387,
+      "anchor_score": 1.0
+    },
+    "CollideKill": {
+      "type": "u8",
+      "offset": 390,
+      "anchor_score": 1.0
+    },
+    "CollideFriend": {
+      "type": "u8",
+      "offset": 391,
+      "anchor_score": 1.0
+    },
+    "LastCollide": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 0
+    },
+    "Collision": {
+      "type": "u8",
+      "offset": 388,
+      "anchor_score": 1.0
+    },
+    "ClientCol": {
+      "type": "u8",
+      "offset": 389,
+      "anchor_score": 1.0
+    },
+    "ClientSend": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 5
+    },
+    "NextHit": {
+      "type": "u8",
+      "offset": 392,
+      "anchor_score": 1.0
+    },
+    "NextDelay": {
+      "type": "u8",
+      "offset": 393,
+      "anchor_score": 1.0
+    },
+    "xoffset": {
+      "type": "u16",
+      "offset": 162,
+      "anchor_score": 0.0
+    },
+    "yoffset": {
+      "type": "i16",
+      "offset": 164,
+      "anchor_score": 1.0
+    },
+    "zoffset": {
+      "type": "i16",
+      "offset": 166,
+      "anchor_score": 1.0
+    },
+    "Size": {
+      "type": "u8",
+      "offset": 394,
+      "anchor_score": 1.0
+    },
+    "SrcTown": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 3
+    },
+    "CltSrcTown": {
+      "type": "u8",
+      "offset": 300,
+      "anchor_score": 1.0
+    },
+    "CanDestroy": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 4
+    },
+    "ToHit": {
+      "type": "u8",
+      "offset": 395,
+      "anchor_score": 1.0
+    },
+    "AlwaysExplode": {
+      "type": "u8",
+      "offset": 396,
+      "anchor_score": 1.0
+    },
+    "Explosion": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 1
+    },
+    "Town": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 2
+    },
+    "NoUniqueMod": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 5
+    },
+    "NoMultiShot": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 4
+    },
+    "Holy": {
+      "type": "u8",
+      "offset": 303,
+      "anchor_score": 1.0
+    },
+    "CanSlow": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 3
+    },
+    "ReturnFire": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 1
+    },
+    "GetHit": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 6
+    },
+    "SoftHit": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 7
+    },
+    "KnockBack": {
+      "type": "u8",
+      "offset": 174,
+      "anchor_score": 1.0
+    },
+    "Trans": {
+      "type": "u8",
+      "offset": 397,
+      "anchor_score": 1.0
+    },
+    "Qty": {
+      "type": "u8",
+      "offset": 398,
+      "anchor_score": 1.0
+    },
+    "Pierce": {
+      "type": "bit",
+      "offset": 4,
+      "bit": 2
+    },
+    "SpecialSetup": {
+      "type": "i32",
+      "offset": 400,
+      "anchor_score": 1.0
+    },
+    "MissileSkill": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 7
+    },
+    "Skill": {
+      "type": "ref-u16",
+      "offset": 404,
+      "target": "skills",
+      "anchor_score": 1.0
+    },
+    "ResultFlags": {
+      "type": "u16",
+      "offset": 172,
+      "anchor_score": 1.0
+    },
+    "HitFlags": {
+      "type": "u32",
+      "offset": 168,
+      "anchor_score": 1.0
+    },
+    "HitShift": {
+      "type": "u8",
+      "offset": 406,
+      "anchor_score": 0.9977728285077951
+    },
+    "ApplyMastery": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 0
+    },
+    "SrcDamage": {
+      "type": "u8",
+      "offset": 301,
+      "anchor_score": 0.9404761904761905
+    },
+    "Half2HSrc": {
+      "type": "bit",
+      "offset": 5,
+      "bit": 6
+    },
+    "SrcMissDmg": {
+      "type": "u8",
+      "offset": 302,
+      "anchor_score": 1.0
+    },
+    "MinDamage": {
+      "type": "i32",
+      "offset": 176,
+      "anchor_score": 0.59375
+    },
+    "MinLevDam1": {
+      "type": "i32",
+      "offset": 184,
+      "anchor_score": 0.5769230769230769
+    },
+    "MinLevDam2": {
+      "type": "i32",
+      "offset": 188,
+      "anchor_score": 0.5
+    },
+    "MinLevDam3": {
+      "type": "i32",
+      "offset": 192,
+      "anchor_score": 0.34615384615384615
+    },
+    "MinLevDam4": {
+      "type": "i32",
+      "offset": 196,
+      "anchor_score": 0.15384615384615385
+    },
+    "MinLevDam5": {
+      "type": "i32",
+      "offset": 200,
+      "anchor_score": 0.15384615384615385
+    },
+    "MaxDamage": {
+      "type": "i32",
+      "offset": 180,
+      "anchor_score": 0.6060606060606061
+    },
+    "MaxLevDam1": {
+      "type": "i32",
+      "offset": 204,
+      "anchor_score": 0.5769230769230769
+    },
+    "MaxLevDam2": {
+      "type": "i32",
+      "offset": 208,
+      "anchor_score": 0.5
+    },
+    "MaxLevDam3": {
+      "type": "i32",
+      "offset": 212,
+      "anchor_score": 0.3076923076923077
+    },
+    "MaxLevDam4": {
+      "type": "i32",
+      "offset": 216,
+      "anchor_score": 0.19230769230769232
+    },
+    "MaxLevDam5": {
+      "type": "i32",
+      "offset": 220,
+      "anchor_score": 0.15384615384615385
+    },
+    "DmgSymPerCalc": {
+      "type": "calc",
+      "offset": 224,
+      "blob": "misscode.bin"
+    },
+    "EType": {
+      "type": "ref-u8",
+      "offset": 228,
+      "target": "elemtypes",
+      "anchor_score": 0.7924528301886793
+    },
+    "EMin": {
+      "type": "i32",
+      "offset": 232,
+      "anchor_score": 0.7669172932330827
+    },
+    "MinELev1": {
+      "type": "i32",
+      "offset": 240,
+      "anchor_score": 0.7711864406779662
+    },
+    "MinELev2": {
+      "type": "i32",
+      "offset": 244,
+      "anchor_score": 0.576271186440678
+    },
+    "MinELev3": {
+      "type": "i32",
+      "offset": 248,
+      "anchor_score": 0.4491525423728814
+    },
+    "MinELev4": {
+      "type": "i32",
+      "offset": 252,
+      "anchor_score": 0.4322033898305085
+    },
+    "MinELev5": {
+      "type": "i32",
+      "offset": 256,
+      "anchor_score": 0.423728813559322
+    },
+    "Emax": {
+      "type": "i32",
+      "offset": 236,
+      "anchor_score": 0.7575757575757576
+    },
+    "MaxELev1": {
+      "type": "i32",
+      "offset": 260,
+      "anchor_score": 0.7542372881355932
+    },
+    "MaxELev2": {
+      "type": "i32",
+      "offset": 264,
+      "anchor_score": 0.5423728813559322
+    },
+    "MaxELev3": {
+      "type": "i32",
+      "offset": 268,
+      "anchor_score": 0.4152542372881356
+    },
+    "MaxELev4": {
+      "type": "i32",
+      "offset": 272,
+      "anchor_score": 0.4067796610169492
+    },
+    "MaxELev5": {
+      "type": "i32",
+      "offset": 276,
+      "anchor_score": 0.4067796610169492
+    },
+    "EDmgSymPerCalc": {
+      "type": "calc",
+      "offset": 280,
+      "blob": "misscode.bin"
+    },
+    "ELen": {
+      "type": "i32",
+      "offset": 284,
+      "anchor_score": 0.7647058823529411
+    },
+    "ELevLen1": {
+      "type": "i32",
+      "offset": 288,
+      "anchor_score": 0.5294117647058824
+    },
+    "ELevLen2": {
+      "type": "i32",
+      "offset": 292,
+      "anchor_score": 0.5294117647058824
+    },
+    "ELevLen3": {
+      "type": "i32",
+      "offset": 296,
+      "anchor_score": 0.5294117647058824
+    },
+    "HitClass": {
+      "type": "u8",
+      "offset": 148,
+      "anchor_score": 1.0
+    },
+    "NumDirections": {
+      "type": "u8",
+      "offset": 416,
+      "anchor_score": 1.0
+    },
+    "LocalBlood": {
+      "type": "u8",
+      "offset": 418,
+      "anchor_score": 1.0
+    },
+    "DamageRate": {
+      "type": "i32",
+      "offset": 412,
+      "anchor_score": 1.0
+    },
+    "TravelSound": {
+      "type": "ref-u16",
+      "offset": 18,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "HitSound": {
+      "type": "ref-u16",
+      "offset": 20,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "ProgSound": {
+      "type": "ref-u16",
+      "offset": 52,
+      "target": "sounds",
+      "anchor_score": 1.0
+    },
+    "ProgOverlay": {
+      "type": "ref-u16",
+      "offset": 54,
+      "target": "overlay",
+      "anchor_score": 1.0
+    },
+    "ExplosionMissile": {
+      "type": "ref-u16",
+      "offset": 22,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "SubMissile1": {
+      "type": "ref-u16",
+      "offset": 24,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "SubMissile2": {
+      "type": "ref-u16",
+      "offset": 26,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "SubMissile3": {
+      "type": "ref-u16",
+      "offset": 28,
+      "target": "missiles",
+      "anchor_score": 0.0
+    },
+    "HitSubMissile1": {
+      "type": "ref-u16",
+      "offset": 36,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "HitSubMissile2": {
+      "type": "ref-u16",
+      "offset": 38,
+      "target": "missiles",
+      "anchor_score": 0.0
+    },
+    "HitSubMissile3": {
+      "type": "ref-u16",
+      "offset": 40,
+      "target": "missiles",
+      "anchor_score": 0.0
+    },
+    "HitSubMissile4": {
+      "type": "ref-u16",
+      "offset": 42,
+      "target": "missiles",
+      "anchor_score": 0.0
+    },
+    "CltSubMissile1": {
+      "type": "ref-u16",
+      "offset": 30,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "CltSubMissile2": {
+      "type": "ref-u16",
+      "offset": 32,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "CltSubMissile3": {
+      "type": "ref-u16",
+      "offset": 34,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "CltHitSubMissile1": {
+      "type": "ref-u16",
+      "offset": 44,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "CltHitSubMissile2": {
+      "type": "ref-u16",
+      "offset": 46,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "CltHitSubMissile3": {
+      "type": "ref-u16",
+      "offset": 48,
+      "target": "missiles",
+      "anchor_score": 1.0
+    },
+    "CltHitSubMissile4": {
+      "type": "ref-u16",
+      "offset": 50,
+      "target": "missiles",
+      "anchor_score": 1.0
+    }
+  },
+  "errors": []
+}
