@@ -105,127 +105,141 @@ ul.plain{margin:4px 0;padding-left:18px}
 <section id="sec-changes">
 <h2><span class="ja">D2R移植での変更点（原作 Nez 1.10 版との違い）</span><span class="en">Changes in the D2R port (differences from the original Nez for 1.10)</span></h2>
 <div class="ja">
-<p>原作 Nez は EXE 改造を含まない純粋なデータMODでしたが、D2R のエンジン・データ形式・容量制限の違いにより、次の点が原作と異なります。<b>「未検証」</b>と記した項目はデータ上は移植済みで、実機での動作確認がまだ済んでいないものです。</p>
+<p>原作 Nez は EXE 改造を含まない純粋なデータMODでしたが、D2R のエンジン・データ形式・容量制限の違いにより、次の点が原作と異なります。<b>「未検証」</b>と記した項目はデータ上は移植済みで、実機での動作確認がまだ済んでいないものです。リリース版（<span class="zipname"></span>）の状態です。</p>
 <h3>1. 土台と収録内容</h3>
 <ul class="chg">
-<li><b>D2R 3.3.93787 の公式データを土台</b>にし、Nez の値を重ね書きしています。Nez が触っていない箇所は 1.10 の値ではなく <b>D2R 3.3 の値</b>になります（例: 一部公式スキルのマナ消費・ディレイ、一部モンスターのHP、武器のスタック数など）。</li>
+<li><b>D2R 3.3.93787 の公式データを土台</b>にし、Nez の値を重ね書きしています。Nez が触っていない箇所は 1.10 の値ではなく <b>D2R 3.3 の値</b>になります（例: 一部公式スキルのマナ消費・ディレイ、一部モンスターのHP、武器のスタック数など）。Nez が意図して 1.10 の値を維持していた箇所も原理的に区別できず 3.3 の値になります。</li>
 <li>D2R 3.3 固有の要素（<b>Warlock クラス</b>、3.3 で追加された公式ルーンワード／ユニーク／サンダーチャーム／コロッサル・ジュエル、Chronicle 系アイテム等）は<b>そのまま残ります</b>。Nez と重複する行は Nez の値が優先されます。</li>
-<li><b>Warlock</b> は原作に存在しないため、スキルは D2R 公式のままです。ただし初期装備（ホラドリムキューブ＋Medallion Shard×2）、レベル上限 750 の経験値表、Nez のレベル毎ステータス／スキルポイントは他クラスと同じく適用されます。</li>
-<li>Nez の追加文字列（約 4,000 件）は<b>全言語で英語</b>です。日本語化はしていません。</li>
+<li><b>Warlock</b> は原作に存在しないため、スキルは D2R 公式のままです。ただし初期装備（ホラドリムキューブ＋Medallion Shard×2）、レベル上限 750 の経験値表、Nez のレベル毎ステータス／スキルポイント、拡張インベントリは他クラスと同じく適用されます。</li>
+<li>Nez の追加文字列（約 4,000 件）は<b>全言語で英語</b>です。日本語化はしていません（D2R 公式由来の名称は本体の言語設定に従います）。</li>
 </ul>
 <h3>2. ソウル／メダリオン系（再設計）</h3>
 <ul class="chg">
 <li>原作は「メダリオンに付く撃破時オーラでキル数を数え、その数で 30 種のユニークと 9 種のセットを強化する」仕組みでしたが、この撃破カウントは <b>D2R では動作しません</b>。</li>
-<li>代替として新アイテム <b>Soul Shard</b> を追加しました。<b>全モンスターから 1,024 体に 1 個</b>の割合で落ち、キューブで「Soul Hunter Medallion ＋ Soul Shard」を合成すると Medallion の <b>Kill Count が +1,024</b> されます。原作の「キル数駆動」の強化ペースと一致するよう倍率を合わせています。</li>
-<li>モンスター固有のソウル（1,605 種、各モンスターから約 1/376〜1/426 で落下）はこれとは別軸で、原作どおり Medallion 自身の 12 種ボーナス（「Souls」カウンタ）を強化します。</li>
+<li>代替として新アイテム <b>Soul Shard</b> を追加しました。<b>全モンスターから 1,024 体に 1 個</b>の割合で落ち、キューブで「Soul Hunter Medallion ＋ Soul Shard」を合成すると Medallion の <b>Kill Count が +1,024</b> されます。原作の「キル数駆動」の強化ペースと一致するよう倍率を合わせています（実機確認済み）。</li>
+<li>モンスター固有のソウル（1,605 種、各モンスターから約 1/376〜1/426 で落下）はこれとは別軸で、原作どおり Medallion 自身の 12 種ボーナス（「Souls」カウンタ）を強化します（ドロップ・合成とも実機確認済み）。</li>
 <li>Soul Shard はオレンジの宝石、モンスターソウルは緑の宝石のアイコンで区別できます（原作は全て同じ絵）。落下時はゴールドと同じ光エフェクトが付きます。</li>
 </ul>
-<h3>3. インベントリ・キューブ</h3>
+<h3>3. インベントリ・キューブ（HD レイアウトで再現）</h3>
 <ul class="chg">
-<li>原作の拡張インベントリ（10×6）と拡張キューブ（10×8）は、D2R の HD パネルが公式サイズ固定のため <b>公式の 10×4／3×4 に戻しています</b>。</li>
-<li>その結果、<b>13 マス以上を必要とする 48 のレシピ</b>（例: Doll 6 個 → Chain of Leaders、Hidden Class ＋ trpg 等）は現状<b>実行できません</b>。</li>
+<li>原作の拡張インベントリ（<b>10×6</b>）と拡張キューブ（<b>10×8</b>）は、HD パネルのレイアウト定義と背景画像を上書きして<b>再現済み</b>です（装備スロットを 25px 上へ、ゴールド欄を下へ移動。背景は公式スプライトから描き直し。実機で位置一致を確認済み）。原作の全レシピ（Doll 6 個 → Chain of Leaders など大型レシピを含む）が実行できます。</li>
+<li><b>クラシック表示モード（レガシーグラフィック）は非対応</b>です。HD 表示でプレイしてください。</li>
 </ul>
-<h3>4. アイテムのステータス</h3>
+<h3>4. アイテム・レシピ</h3>
 <ul class="chg">
+<li><b>Golem Gear</b>: D2R の Iron Golem は「装備可能なアイテム」しか素材にできないため、Golem Gear を防具表へ移し胴装備可能な型にしたうえで<b>必要筋力 9999</b>（能力値上限 8,191 超）として実際には着られないようにしています。ツールチップに「必要筋力 9999」と出るのは仕様です。副産物として Nez の Golem Gear 用 automagic（ライフ％）が有効になりました。Iron Golem 生成は実機確認済み。</li>
+<li><b>Socket Screwer</b>: D2R では「入力アイテムに 1 穴追加」という原作の仕組みが働かないため、<b>未ソケットのアイテムに 1 穴だけ</b>開ける仕様に変更しています（`任意のアイテム［ソケット無し］＋ Screwer → ソケット 1`）。2 穴目以降は開けられません。</li>
 <li>D2R は ItemStatCost が 508 行を超えると起動できないため、どこからも参照されない Nez のステータス 13 件（曜日表示など）と対応プロパティ 12 件を<b>削除</b>しました。ゲーム内で使われる効果には影響しません。</li>
 <li>Nez の 4 文字アイテムコード 1,365 件は D2R の HD アイコン解決が 3 文字しか扱えないため、内部的に 3 文字へ振り直しています（ゲーム性への影響なし。原作のセーブデータとは互換性がありません）。</li>
-<li>Elixir／Book of Learning／Bag of Experience などの<b>永続成長アイテム</b>は原作の方式（pSpell 3）のまま移植していますが、D2R で効果が乗るかは<b>未検証</b>です。</li>
-<li>指輪・アミュレットへのソケット、レアチャーム、Mystery Chest の開封、Monster Gate、Portable Shrine、Golem Gear はデータ上は原作どおりですが<b>未検証</b>です。</li>
+<li>Elixir／Book of Learning／Bag of Experience（永続成長）、Monster Gate（モンスター召喚）、Corpse Mine、アイテム付与の O スキル（右クリック割当）、アイテムレベル 100 超のユニーク生成は<b>実機確認済み</b>です。</li>
+<li>Elemental Orb（Burning Orb 等）は装備できますが、Orb 用の automagic（Wake of Fire／Meteor チャージ）は misc 表に適用経路が無く付きません（原作でも同じ状態と見られます）。</li>
+<li>指輪・アミュレットへのソケット、レアチャーム、Mystery Chest の開封、Portable Shrine はデータ上は原作どおりですが<b>未検証</b>です。</li>
+<li>アイコン共有: `cro` と `cr2` は同じ絵（invcross）を使うため `cr2` の 2 枚が `cro` の絵で表示されます。</li>
 </ul>
 <h3>5. 見た目（グラフィック）</h3>
 <ul class="chg">
 <li>D2R には新規モデルを追加できないため、Nez 独自の見た目を持つモンスター 56 種は<b>既存の D2R モデルに別名割当</b>しています（能力は原作どおり、姿だけ代替）。公式にメッシュが無いモデル（Quill Bear、Gorgon 等）も同系統の敵モデルへ置換しています。</li>
-<li>Nez 独自のアイテム絵は原作 DC6 を HD 用に拡大して使用し、落下時の 3D モデルは近い公式モデルを流用しています。ユニーク／セットの固有絵も HD 化済みです。</li>
-<li>Nez 独自のスキル演出（ミサイル 261 種・オーバーレイ 27 種）は<b>公式の近い演出に置換</b>しています。</li>
-<li>スキルアイコンは原作のものを変換して使用。Nez スキルの<b>ツールチップ本文</b>は原作の記述関数番号を使っているため、D2R で正しく表示されるかは<b>未検証</b>です。</li>
+<li>Nez 独自のアイテム絵は原作 DC6 を 3.5 倍（公式 HD と同倍率）に拡大して使用し、落下時の 3D モデルは近い公式モデルを流用しています。ユニーク／セットの固有絵も HD 化済みです。</li>
+<li>Nez 独自のスキル演出（ミサイル 261 種・オーバーレイ 27 種）は<b>公式の近い演出に置換</b>しています。同一ではありません。</li>
+<li>スキルアイコンは原作のものを変換し、全シート 102px（公式 130px）に統一しています。Nez スキルのツールチップ本文は<b>実機で正常表示を確認済み</b>です。</li>
 </ul>
 <h3>6. マップ</h3>
 <ul class="chg">
 <li>D2R は HD 地形の都合で自前のマップデータ（DS1）を使うため、Nez 同梱の 1.10 版マップは原則使いません（Pit Level 2、Gauntlet、Prize Room の 3 系統のみ同梱、<b>D2R が読むかは未検証</b>）。</li>
 <li>これにより <b>Harem（Nez 独自マップ）は公式の Harem に、Duriel の間の再設計、洞窟の宝物部屋・下水道のサイズ変更は公式値に戻ります</b>。Claw Viper Temple 2 も公式プリセットです。</li>
 <li>町から直接 Moo Moo Farm へ入る Nez の出口は削除しました（Wirt's Leg ＋ Tome of Town Portal のレシピは使えます）。</li>
-<li>Kagero（Level 1〜6 の連結ダンジョン）、Tower Cellar、Pandemonium など Levels.txt 上の追加・変更はそのまま移植しています。</li>
+<li>Kagero（Level 1〜6 の連結ダンジョン）、Tower Cellar、Pandemonium など Levels.txt 上の追加・変更はそのまま移植しています。Kagero 1 → 2 の連結と入場文字列は実機確認済み（3 以降は未検証）。</li>
 </ul>
-<h3>7. バランス・ルール</h3>
+<h3>7. バランス・ルール・レベル上限</h3>
 <ul class="chg">
 <li>耐性ペナルティ（Normal −10 / Nightmare −125 / Hell −250）、死亡時経験値ペナルティ 0、Unique／Champion のダメージ補正、ギャンブル確率など Nez の difficultylevels 設定はそのままです。D2R 3.3 で増えた項目（耐性下限 −100、傭兵／Prime Evil のダメージ％など）は公式値です。</li>
-<li>Nez が全廃した<b>スキルの前提条件</b>は移植版でも無しです（Zeal／Fury／Whirlwind 等を前提無しで取得可能）。</li>
-<li>レベル上限は経験値表上 750 ですが、<b>D2R のセーブ形式上のレベル上限（255？）は未検証</b>です。同様に Hell の Nez モンスターレベル（最大 420）を D2R が扱えるかも未検証です。</li>
-<li>Nez 独自の「キルカウント」表示や曜日依存の効果は削除・無効です。</li>
+<li>Nez が全廃した<b>スキルの前提条件</b>は移植版でも無しです（Zeal／Fury／Whirlwind 等を前提無しで取得可能。実機確認済み）。</li>
+<li>レベル上限 750: <b>Lv99・Lv255 の壁が無いことを実機確認済み</b>（Lv257 まで到達）。ただしセーブヘッダのレベル欄が 1 バイトのため、<b>キャラクター選択画面の表示だけ Lv256 以上は 256 を引いた値</b>になります（例: Lv257 → 1）。ゲーム内表示・経験値・再開は正常です（原作も同じ形式）。</li>
+<li>セーブされる基礎ライフ／マナ／スタミナは 8,191 が上限です（原作と同じ 21 ビット）。Elixir で基礎値を積み続けると超えた分が巻き戻る可能性があります。アイテム補正込みの実行時の値には影響しません。</li>
+<li>Hell の Nez モンスターレベル（最大 420）を D2R が扱えるかは未検証です。</li>
+<li>Nez 独自の曜日依存の効果は削除・無効です。</li>
 </ul>
 <h3>8. ドロップ</h3>
 <ul class="chg">
 <li>モンスターの宝物クラス構造は原作どおり（「〈モンスター名〉 Soul」経由）です。原作でどのモンスターからも参照されていなかった素ソウルの宝物クラス 18 件は、上記 Soul Shard の仕組みで置き換えています。</li>
 <li>ボス撃破時の Soul Shard は撃破本体のロットにのみ含まれます（チャンピオン／ユニークはやや高確率）。</li>
 </ul>
-<h3>9. 実機未検証の項目（優先順）</h3>
+<h3>9. 実機で確認済みの項目（2026-09-06）</h3>
+<p>Elixir／Book of Learning／Bag of Experience、Monster Gate、Corpse Mine、O スキルの右クリック割当、前提スキルの全廃、Nez スキルのツールチップ本文、Soul Shard とモンスターソウルのドロップ・合成、Kagero 1〜2 の連結と入場文字列、Lv99／255 の壁なし、アイテムレベル 100 超のユニーク生成、Iron Golem × Golem Gear、インベントリ 10×6／キューブ 10×8 の表示位置。</p>
+<h3>10. 実機未検証の項目</h3>
 <ol class="chg">
-<li>Elixir／Book of Learning／Bag of Experience の永続効果</li>
-<li>Nez スキルのツールチップ本文表示</li>
 <li>Pit Level 2 への進入（同梱 DS1 を D2R が読むか）、Gauntlet／Prize Room</li>
-<li>Mystery Chest 開封、Nez スキルの右クリック割当、Nightmare 以降の Nez モンスター補助能力、Claw Viper Temple 2、Kagero 連結、Elemental Orb の装備、レアチャーム、指輪へのソケット、レベル 100 以上への到達</li>
+<li>Mystery Chest 開封、Portable Shrine、レアチャーム、指輪・アミュレットへのソケット</li>
+<li>Nightmare 以降の Nez モンスター補助能力、Hell の敵レベル 255 超、Claw Viper Temple 2、Kagero 3〜6 の連結</li>
 </ol>
 </div>
 <div class="en">
-<p>The original Nez was a pure data mod (no EXE patches), but the D2R engine, data formats and size limits differ, so the port deviates from the original in the following ways. Items marked <b>"unverified"</b> are ported at the data level but not yet confirmed in-game.</p>
+<p>The original Nez was a pure data mod (no EXE patches), but the D2R engine, data formats and size limits differ, so the port deviates from the original in the following ways. Items marked <b>"unverified"</b> are ported at the data level but not yet confirmed in-game. This reflects the release build (<span class="zipname"></span>).</p>
 <h3>1. Baseline and contents</h3>
 <ul class="chg">
-<li>The build uses <b>official D2R 3.3.93787 data as the baseline</b> and overlays Nez values on top. Wherever Nez did not touch a value, the <b>D2R 3.3 value</b> applies instead of the 1.10 one (e.g. mana cost / delay of some official skills, some monster HP, weapon stack sizes).</li>
+<li>The build uses <b>official D2R 3.3.93787 data as the baseline</b> and overlays Nez values on top. Wherever Nez did not touch a value, the <b>D2R 3.3 value</b> applies instead of the 1.10 one (e.g. mana cost / delay of some official skills, some monster HP, weapon stack sizes). Cases where Nez deliberately kept a 1.10 value cannot be told apart and also end up at the 3.3 value.</li>
 <li>D2R 3.3-only content (<b>the Warlock class</b>, official runewords / uniques / sunder charms / colossal jewels added in 3.x, Chronicle items, …) <b>remains available</b>. Where a row exists in both, the Nez value wins.</li>
-<li><b>Warlock</b> did not exist in the original, so its skills are the official ones. It still receives the Nez starting kit (Horadric Cube + 2× Medallion Shard), the level-750 experience table and Nez's stat / skill points per level like the other classes.</li>
-<li>All ~4,000 Nez strings are <b>English in every language</b>; nothing was translated.</li>
+<li><b>Warlock</b> did not exist in the original, so its skills are the official ones. It still receives the Nez starting kit (Horadric Cube + 2× Medallion Shard), the level-750 experience table, Nez's stat / skill points per level and the enlarged inventory like the other classes.</li>
+<li>All ~4,000 Nez strings are <b>English in every language</b>; nothing was translated (names inherited from official D2R follow the game's language setting).</li>
 </ul>
 <h3>2. Souls / Medallion (redesigned)</h3>
 <ul class="chg">
 <li>Originally the Medallion counted kills through an on-kill aura, and that count scaled 30 uniques and 9 sets. That kill counter <b>does not work in D2R</b>.</li>
-<li>Replacement: a new item, the <b>Soul Shard</b>, drops from <b>every monster at 1 in 1,024 kills</b>. Cubing "Soul Hunter Medallion + Soul Shard" adds <b>+1,024 to the Medallion's Kill Count</b>; the scaling was adjusted so the bonus growth matches the original kill-driven pace.</li>
-<li>Monster-specific souls (1,605 kinds, each dropping from its monster at roughly 1/376–1/426) are a separate axis and, as in the original, power the Medallion's own 12 bonuses (the "Souls" counter).</li>
+<li>Replacement: a new item, the <b>Soul Shard</b>, drops from <b>every monster at 1 in 1,024 kills</b>. Cubing "Soul Hunter Medallion + Soul Shard" adds <b>+1,024 to the Medallion's Kill Count</b>; the scaling was adjusted so the bonus growth matches the original kill-driven pace (confirmed in-game).</li>
+<li>Monster-specific souls (1,605 kinds, each dropping from its monster at roughly 1/376–1/426) are a separate axis and, as in the original, power the Medallion's own 12 bonuses (the "Souls" counter). Drops and cubing confirmed in-game.</li>
 <li>Soul Shards use an orange gem icon and monster souls a green gem icon (the original used one picture for all). Dropped souls glow like gold piles.</li>
 </ul>
-<h3>3. Inventory and Cube</h3>
+<h3>3. Inventory and Cube (reproduced through HD layouts)</h3>
 <ul class="chg">
-<li>Nez's enlarged inventory (10×6) and cube (10×8) are <b>reverted to the official 10×4 / 3×4</b> because the D2R HD panels are fixed-size.</li>
-<li>As a result, <b>48 recipes that need 13 or more cells</b> (e.g. 6 Dolls → Chain of Leaders, Hidden Class + trpg) <b>cannot currently be performed</b>.</li>
+<li>Nez's enlarged inventory (<b>10×6</b>) and cube (<b>10×8</b>) are <b>reproduced</b> by overriding the HD panel layout definitions and background art (equipment slots moved up 25 px, gold box moved down; backgrounds redrawn from the official sprites; positions confirmed in-game). Every original recipe, including the large ones such as 6 Dolls → Chain of Leaders, can be performed.</li>
+<li><b>Classic (legacy graphics) mode is not supported</b>; play in HD mode.</li>
 </ul>
-<h3>4. Item stats</h3>
+<h3>4. Items and recipes</h3>
 <ul class="chg">
+<li><b>Golem Gear</b>: D2R's Iron Golem only accepts <i>equippable</i> items, so Golem Gear was moved to the armor table as a wearable body-armor type with <b>Required Strength 9999</b> (above the 8,191 stat cap) so nobody can actually wear it. The "Required Strength 9999" tooltip is intended. As a side effect, Nez's Golem Gear automagic (life %) became active. Iron Golem creation confirmed in-game.</li>
+<li><b>Socket Screwer</b>: the original "add one socket to the input item" mechanism does not work in D2R, so a Screwer now opens <b>one socket in an unsocketed item only</b> (any item [no sockets] + Screwer → 1 socket). A second socket cannot be added.</li>
 <li>D2R fails to start once ItemStatCost exceeds 508 rows, so 13 unreferenced Nez stats (day-of-week displays etc.) and their 12 properties were <b>removed</b>. No in-game effect is affected.</li>
 <li>Nez's 1,365 four-letter item codes were renumbered to three letters internally because D2R's HD icon lookup only resolves 3-letter codes (no gameplay effect; saves from the original mod are not compatible).</li>
-<li>Permanent-growth consumables (Elixirs, Book of Learning, Bag of Experience) are ported with the original mechanism (pSpell 3); whether D2R applies them is <b>unverified</b>.</li>
-<li>Sockets in rings/amulets, rare charms, Mystery Chest opening, Monster Gate, Portable Shrine and Golem Gear are data-identical to the original but <b>unverified</b>.</li>
+<li>Elixirs / Book of Learning / Bag of Experience (permanent growth), Monster Gate (monster summoning), Corpse Mine, item-granted O-skills (right-click assignment) and unique generation above item level 100 are <b>confirmed in-game</b>.</li>
+<li>Elemental Orbs (Burning Orb etc.) can be equipped, but the orb automagic (Wake of Fire / Meteor charges) has no application path from the misc table and does not appear (this looks identical in the original).</li>
+<li>Sockets in rings/amulets, rare charms, Mystery Chest opening and Portable Shrines are data-identical to the original but <b>unverified</b>.</li>
+<li>Shared icon: `cro` and `cr2` use the same art (invcross), so two `cr2` icons show `cro`'s picture.</li>
 </ul>
 <h3>5. Visuals</h3>
 <ul class="chg">
 <li>D2R cannot load new models, so the 56 monsters with Nez-only looks are <b>aliased to existing D2R models</b> (stats unchanged, appearance substituted). Official models that have no mesh (Quill Bear, Gorgon, …) are also substituted with similar enemies.</li>
-<li>Nez item art is the original DC6 upscaled for HD; dropped-item 3D models reuse the closest official ones. Unique / set specific art is HD-converted too.</li>
-<li>Nez's own skill effects (261 missiles, 27 overlays) are <b>replaced with the closest official effects</b>.</li>
-<li>Skill icons are converted from the original. Nez skill <b>tooltip bodies</b> use the original description-function numbers, so correct display in D2R is <b>unverified</b>.</li>
+<li>Nez item art is the original DC6 upscaled 3.5× (the official HD ratio); dropped-item 3D models reuse the closest official ones. Unique / set specific art is HD-converted too.</li>
+<li>Nez's own skill effects (261 missiles, 27 overlays) are <b>replaced with the closest official effects</b>; they are close, not identical.</li>
+<li>Skill icons are converted from the original and unified at 102 px per sheet (official 130 px). Nez skill tooltip text is <b>confirmed to display correctly in-game</b>.</li>
 </ul>
 <h3>6. Maps</h3>
 <ul class="chg">
 <li>D2R uses its own map files (DS1) for HD terrain, so Nez's 1.10 map files are generally not used (only Pit Level 2, Gauntlet and Prize Room are bundled; <b>whether D2R loads them is unverified</b>).</li>
 <li>Consequently <b>the Nez Harem falls back to the official Harem, the redesigned Duriel's Lair and the resized cave treasure rooms / sewers revert to official sizes</b>. Claw Viper Temple 2 uses the official preset.</li>
 <li>Nez's direct exit from town into the Moo Moo Farm was removed (the Wirt's Leg + Tome of Town Portal recipe still works).</li>
-<li>Level-table additions and changes such as Kagero (a chain of six connected levels), the Tower Cellar and Pandemonium are ported as-is.</li>
+<li>Level-table additions and changes such as Kagero (a chain of six connected levels), the Tower Cellar and Pandemonium are ported as-is. Kagero 1 → 2 and its entry text are confirmed in-game (3 and beyond unverified).</li>
 </ul>
-<h3>7. Balance and rules</h3>
+<h3>7. Balance, rules and the level cap</h3>
 <ul class="chg">
 <li>Nez difficulty settings stay: resistance penalties (Normal −10 / Nightmare −125 / Hell −250), no death experience penalty, unique/champion damage bonuses, gamble odds. Settings new in 3.3 (resist floor −100, mercenary / prime-evil damage %) use official values.</li>
-<li>Nez removed <b>all skill prerequisites</b>; the port keeps that (Zeal, Fury, Whirlwind, … can be taken without prerequisites).</li>
-<li>The experience table goes to level 750, but <b>D2R's save-format level cap (255?) is unverified</b>, as is D2R handling of Nez Hell monster levels (up to 420).</li>
-<li>Nez's kill-count display and day-of-week effects are removed / inactive.</li>
+<li>Nez removed <b>all skill prerequisites</b>; the port keeps that (Zeal, Fury, Whirlwind, … can be taken without prerequisites; confirmed in-game).</li>
+<li>Level cap 750: <b>no wall at level 99 or 255</b> (confirmed up to level 257). Because the save header stores the level in one byte, <b>only the character-select screen shows level minus 256</b> for levels 256+ (e.g. 257 → 1). In-game display, experience and resuming are fine (the original had the same format).</li>
+<li>Saved base life / mana / stamina cap at 8,191 (the same 21 bits as the original). Stacking Elixirs past that may wrap the excess; runtime values including item bonuses are unaffected.</li>
+<li>Whether D2R handles Nez Hell monster levels (up to 420) is unverified.</li>
+<li>Nez's day-of-week effects are removed / inactive.</li>
 </ul>
 <h3>8. Drops</h3>
 <ul class="chg">
 <li>Monster treasure classes follow the original structure ("&lt;monster&gt; Soul" wrappers). The 18 plain-soul treasure classes that no monster referenced in the original are superseded by the Soul Shard mechanism above.</li>
 <li>Boss Soul Shards come only from the boss's own main drop roll (champions / uniques have a slightly higher chance).</li>
 </ul>
-<h3>9. Not yet verified in-game (priority order)</h3>
+<h3>9. Confirmed in-game (2026-09-06)</h3>
+<p>Elixir / Book of Learning / Bag of Experience, Monster Gate, Corpse Mine, right-click assignment of O-skills, removal of skill prerequisites, Nez skill tooltip text, Soul Shard and monster-soul drops and cubing, Kagero 1–2 links and entry text, no level-99 / 255 wall, unique generation above item level 100, Iron Golem × Golem Gear, inventory 10×6 / cube 10×8 positions.</p>
+<h3>10. Not yet verified in-game</h3>
 <ol class="chg">
-<li>Permanent effects of Elixirs / Book of Learning / Bag of Experience</li>
-<li>Tooltip text of Nez skills</li>
 <li>Entering Pit Level 2 (bundled DS1), Gauntlet / Prize Room</li>
-<li>Mystery Chest opening, right-click assignment of Nez skills, Nez monster extra abilities in Nightmare+, Claw Viper Temple 2, Kagero links, equipping Elemental Orbs, rare charms, ring sockets, reaching level 100+</li>
+<li>Mystery Chest opening, Portable Shrine, rare charms, sockets in rings / amulets</li>
+<li>Nez monster extra abilities in Nightmare+, Hell monster levels above 255, Claw Viper Temple 2, Kagero 3–6 links</li>
 </ol>
 </div>
 </section>
@@ -422,7 +436,7 @@ RENDER.overview=function(){
  document.getElementById('tbl-diff').innerHTML='<tr><th>'+TT('難易度','Difficulty')+'</th><th>'+TT('耐性ペナルティ','Resist penalty')+'</th><th>'+TT('死亡時EXPペナルティ','Death XP penalty')+'</th><th>'+TT('モンスタースキル補正','Monster skill bonus')+'</th><th>'+TT('ユニーク ダメージ%','Unique dmg %')+'</th><th>'+TT('チャンピオン ダメージ%','Champion dmg %')+'</th><th>'+TT('耐性下限','Resist floor')+'</th></tr>'+D.difficulty.map(d=>'<tr><td>'+d.n+'</td><td>'+d.res+'</td><td>'+d.dxp+'</td><td>'+d.msb+'</td><td>'+d.ud+'</td><td>'+d.cd+'</td><td>'+d.floor+'</td></tr>').join('');
  document.getElementById('tbl-exp').innerHTML='<tr><th>Lv</th>'+D.exp.map(e=>'<th>'+e.l+'</th>').join('')+'</tr><tr><td>EXP</td>'+D.exp.map(e=>'<td>'+Number(e.x).toLocaleString()+'</td>').join('')+'</tr>';
 };
-RENDER.changes=function(){};
+RENDER.changes=function(){document.querySelectorAll('.zipname').forEach(e=>e.textContent=D.build.zip);};
 
 RENDER.classes=function(){
  const tabs=document.getElementById('class-tabs');

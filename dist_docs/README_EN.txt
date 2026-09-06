@@ -4,7 +4,8 @@ Build: {stamp}
 A port of "Nezeramontias (Nez) 1.09", a Japanese mod for Diablo II 1.10,
 to Diablo II: Resurrected 3.3.93787.
 
-The mod's in-game text is Japanese, as in the original mod.
+The mod's own text (item and skill names, descriptions) is English, as in
+the original; text inherited from D2R follows your game language.
 The Japanese version of these notes is in README_JA.txt.
 
 
@@ -58,17 +59,28 @@ The Japanese version of these notes is in README_JA.txt.
      addition, not in the original.
    - Item codes were renumbered to 3 characters, because D2R cannot
      resolve 4-character codes.
+   - The enlarged inventory (10x6) and cube (10x8) are reproduced by
+     overriding the HD panel layouts (classic display mode unsupported).
+   - Golem Gear is now an armor piece with Required Strength 9999 (so it
+     cannot be worn; it still works as Iron Golem material).
+   - A Socket Screwer opens one socket in an unsocketed item only.
 
-   See PORTING_NOTES on the GitHub page for the full list.
+   See PORTING_NOTES.en.md (English) / PORTING_NOTES.md (Japanese) for the
+   full list, and nez-spoiler.html (JA/EN) for the game content.
 
 
 == KNOWN ISSUES ==
-   - The Horadric Cube is fixed at 3x4, so 48 of Nez's recipes cannot
-     be used.
-   - Harem1.ds1 (Act 2) is missing.
-   - Tooltip body text for Nez's added skills may still use old numbers.
-   - Elixir / Book of Learning / Bag of Experience are under verification.
-   - Entering Pit Level 2 is under verification.
+   - In classic (legacy graphics) mode the enlarged inventory and cube
+     are misaligned. Play in HD mode.
+   - A Socket Screwer cannot add a second socket.
+   - The character-select screen shows level minus 256 for level 256+
+     (e.g. 257 -> 1). In-game display, experience and resuming are fine.
+   - Saved base life / mana / stamina cap at 8,191 (same as the original);
+     Elixirs beyond that may wrap.
+   - Harem1.ds1 (Act 2) is missing; the official Harem is used instead.
+   - Entering Pit Level 2 is unverified.
+   - The Elemental Orb automagic does not apply (same as the original).
+   - The cro and cr2 icons share one picture.
 
 
 == REPORTING BUGS ==

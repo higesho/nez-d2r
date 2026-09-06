@@ -22,6 +22,8 @@ DIST_DOCS = ROOT / "dist_docs"
 # Bundled read-me text, one per language.  Kept as files rather than string
 # literals so the wording can be edited without touching this script.
 DOC_FILES = ("README_JA.txt", "README_EN.txt")
+# Copied verbatim from docs/ into the zip root (the READMEs refer to them).
+EXTRA_DOCS = ("PORTING_NOTES.md", "PORTING_NOTES.en.md", "nez-spoiler.html")
 
 
 def write_bundled_docs(staging: Path, stamp: str) -> list[str]:
@@ -37,6 +39,12 @@ def write_bundled_docs(staging: Path, stamp: str) -> list[str]:
             raise SystemExit(f"missing bundled doc: {source}")
         text = source.read_text(encoding="utf-8").format(stamp=stamp)
         (staging / name).write_text(text, encoding="utf-8-sig", newline="\r\n")
+        written.append(name)
+    for name in EXTRA_DOCS:
+        source = ROOT / "docs" / name
+        if not source.is_file():
+            raise SystemExit(f"missing bundled doc: {source}")
+        shutil.copyfile(source, staging / name)
         written.append(name)
     return written
 
