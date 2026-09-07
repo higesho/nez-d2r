@@ -10,7 +10,7 @@
 !/README*.md
 !/LICENSE
 !/CURRENT_STATUS.md
-!/HANDOVER.md
+# HANDOVER.md は内部文書。公開しない（追跡対象から外してある）
 !/docs/
 !/tools/
 !/dist_docs/
