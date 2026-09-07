@@ -1,231 +1,233 @@
 # Nezeramontias → Diablo II: Resurrected 移植プロジェクト 引継ぎ書
 
-> **最新状況は `CURRENT_STATUS.md` を正とする（2026-09-03、§11が最新）。** 本書は技術知見（§3）・ツール一覧（§4）の参照用。下記「起動時クラッシュ解消 8/26」の追記はプロセス生存のみの判定で、CURRENT_STATUS §10で撤回済み。
+更新: 2026-09-07
 
-作成: 2026-08-24 / 前任: Claude (Fable 5)
-状態（前任記録）: ~~移植データ生成は概ね完成。フル構成での起動時クラッシュ(ACCESS_VIOLATION)が1件未解決。~~
-
-> **起動時クラッシュ解消 2026-08-26:** D2R 3.xのローカライズ処理にはキー約460 KiB・本文約1.3 MiBの固定メモリ枠がある。Nezの長い文字列キーを数千件追加するとキー枠を越え、後続の汎用 `memcmp` でメモリ破損が顕在化していた。参照中のNez独自文字列を、大文字小文字を統合した衝突なし4文字キー `z000` 形式へ再割当し、逆引きを `build-report.json` に保持した。新規は4,285件、IDは30,000～34,284、純正上書き0件。通常文字列、通常＋legacy、smoke、G1、G1+G2、最終79表フル版をBATで順次自動試験し、フル版は**25.0秒ALIVE、BlizzardErrorなし**。Steam側にはフル版を配備済みで、試験終了時にD2Rプロセスのみ停止した。静的検査もPASS。クラッシュ原因切り分けは完了し、次はタイトル画面以降の新規キャラクター作成・各モード・実プレイ検証へ進む。
-
-> **Codex再調査 2026-08-25:** 上記完成判定を否定。現成果物はD2R 3.3のゲームモード配置、純正列・固定ID、文字列・HD基準に未解決事項がある。クラッシュ切り分け前に再構築が必要。構造監査は `docs/D2R33_MOD_STRUCTURE_AUDIT.md`、固定構造でやり直したBIN復号と検証結果は `docs/NEZ_BIN_AUTHORITATIVE_REDECODE.md` を正とする。旧 `extracted/decompiled` の「全復元済み」判定と旧専用デコーダの構造説明は撤回し、**全86表・37,335レコードを再復号した `extracted/redecoded`** を使用すること。
-
-> **Codex再構築 2026-08-25:** D2R 3.3純正のExpansion/Warlock各表を土台にする `tools/build_d2r33.py` を実装し、`build/d2r33/nez/nez.mpq` を生成した。Warlock公式装備、ItemStatCost 511行、全アイテムHD割当、純正文字列・HD対応の保持、レベル750曲線を `tools/verify_d2r33_build.py` で静的検証済み。Steam版へ配備済みで、旧配備は `nez.mpq.pre-d2r33-20260825` に退避。主要ファイルのハッシュ一致も確認した。自動起動3方式はいずれもD2Rプロセスが現れない `NOSTART` で、**MOD読込後の実ゲーム試験はまだ行えていない。** 詳細は `docs/D2R33_BUILD_IMPLEMENTATION.md`。
-
-> **実起動結果 2026-08-25 20:10:** ユーザーが `Launch-D2R-nez.bat` から起動し、約4秒でBlizzardErrorのACCESS_VIOLATIONを再現。命令位置は旧版と同じ `D2R.exe+0x1561D12`。Minidumpの実行時コードを調べると、ここは10バイトの `memcmp` で、有効側は `LevelUpNotification`、比較相手の文字列ポインタが破損していた。UI名そのものではなく、前段のデータ読込によるメモリ破損が後で顕在化した可能性が高い。現行復号物で切り分けを再開し、現在のゲーム側配備は `tools/prepare_d2r33_profile.py --profile core` で作ったG1+G2+Setsの35表診断版。フル版配備は `nez.mpq.full-d2r33-20260825-2010` に回収可能な形で退避した。
-
-> **切り分け更新 2026-08-25 20:39:** 現行復号物の35表coreでも4秒後に同じ `D2R.exe+0x1561D12` で再現。原因は残り表ではなくG1/G2側にある。coreは `nez.mpq.core-crash-20260825-2039` へ退避し、現在はG1の14表だけを含む診断版を配備済み。次の実起動で、G1基礎アイテム表側かG2スキル・状態・モンスター表側かを判定する。
-
-> **切り分け更新 2026-08-25 20:44:** G1の14表だけでも4秒後・同じ `D2R.exe+0x1561D12` で再現。G1は `nez.mpq.g1-crash-20260825-2044` へ退避し、現在はExcel上書き0表の `smoke` を配備済み。smokeでも再現する場合、原因範囲は再復号Excelではなく、全構成に共通する文字列・HD・旧グラフィック資産へ移る。smokeが起動する場合だけG1の14表を分割する。
-
-> **切り分け更新 2026-08-25 20:46:** Excel上書き0表のsmokeでも4秒後、同じ汎用 `memcmp` 内（今回は `D2R.exe+0x1561D93`）で再現。よって再復号Excelは今回の直接原因ではない。smokeは `nez.mpq.smoke-crash-20260825-2046` へ退避し、現在は `modinfo.json`、`DataVersionBuild.txt`、診断manifestだけの3ファイル `bare` を配備済み。bareにはNez文字列・HD・旧グラフィック資産・Excel上書きが一切ない。
-
-> **切り分け更新 2026-08-25 bare ALIVE:** bareはクラッシュせず、そのままゲーム開始まで到達した。表示されたバージョン不整合は別件で、生成物の `DataVersionBuild.txt` が公式5バイト `93787` ではなく `93787 CR CR LF` の8バイトだったことが原因。`tools/build_d2r33.py` をバイナリ5バイト出力へ、検証器を完全一致検査へ修正し、完全版を再生成・再検証済み。現在は公式ゲーム表＋Nez文字列だけの `strings-only`（41ファイル、HD・旧グラフィックなし）を配備済み。
-
-> **切り分け更新 2026-08-25 strings CRASH:** 通常21＋legacy17のNez文字列だけで4秒後・同じ汎用 `memcmp` 内にクラッシュし、文字列系が原因と確定。新規ID重複は0件。新規キーの大文字小文字重複 `nez_Holy` / `nez_holy` を1組確認したが、公式にも同種重複があるため単独原因とは未確定。両方版は `nez.mpq.strings-both-crash-20260825-2057` へ退避し、現在は通常表示用21ファイルだけの `strings-modern` を配備済み。
-
-> **文字列生成修正 2026-08-25 21:00:** strings-modernも3秒後・同じ汎用 `memcmp` でクラッシュ。意味差分を調べると、旧生成器はNez追加だけでなく、3.3公式文字列を8,053件（ui/vo/bnet等を含む）旧Nez文面で上書きしていた。これは公式3.3保持方針に反する構造バグ。生成器を「公式キー・ID・全locale本文は完全不変、Nez名前空間キーだけ追加」へ修正し、検証器も全公式本文の不変を検査するよう強化。修正版は公式上書き0件、公式衝突8,053件を保持、追加4,752件（意味差分はitem-names/skills/monsters/item-nameaffixes/item-runes/levelsの6ファイルのみ）。現在、この修正版strings-modernを配備済み。
-
-> **文字列ID修正 2026-08-25 21:16:** 公式本文保持版も3秒後・同じ `memcmp` 内でクラッシュ。実働ESRと比較すると、ESRは公式最大ID 251,780を超える追加が0件なのに対し、旧生成器は特殊な公式最大IDの直後へ採番し、30,000～99,999が完全未使用にもかかわらず新規IDを251,781～256,533へ置いていた（255,999超が534件）。通常＋legacy公式IDの和集合で空いている30,000～34,752へ4,753キーを共通再採番。検証器にカスタムID範囲検査を追加し、現在この低ID版strings-modernを配備済み。
-
-> **文字列選別・分割 2026-08-25 21:21:** 低ID版strings-modernも4秒後・同じ `memcmp` 内でクラッシュ。追加集合にExcelから参照されない旧システムキー（例: `X`/`x` のBattle.net文面）が混入していたため、最終Excelのローカライズ列から参照されるキー＋名前空間aliasだけへ制限。ItemStatCost説明、CharStats、SkillDesc等の列も明示。全13,291候補中5,324件を未参照として除外し、選択7,967件（公式衝突保持3,592、新規4,288）へ縮小。現在はさらに `item-names.json` 単独（公式1,660＋新規2,817）の4ファイル診断版を配備済み。直前版は `nez.mpq.strings-modern-lowids-crash-20260825-2121` へ退避。
-
-> **文字列分割更新:** `item-names.json` 単独（新規2,817件）と `skills.json` 単独（新規755件）はともに正常起動したため、両群は起動時クラッシュ原因ではない。成功版はそれぞれ `nez.mpq.item-names-alive-20260825`、`nez.mpq.skills-alive-20260825` へ退避。現在は残り4ファイル中最大の `monsters.json` 単独（公式534＋新規450）の4ファイル診断版を配備済み。起動すれば残り3ファイル、クラッシュならmonsters内を分割する。
-
-> **文字列分割更新:** `monsters.json` 単独（新規450件）も正常起動した。成功版は `nez.mpq.monsters-alive-20260825` へ退避。現在は残り3ファイル中最大の `item-nameaffixes.json` 単独（新規223件）を配備済み。起動すれば `item-runes.json`、クラッシュなら接辞名223件を分割する。
-
-> **文字列分割更新:** `item-nameaffixes.json` 単独（新規223件）も正常起動した。成功版は `nez.mpq.item-nameaffixes-alive-20260825` へ退避。現在は `item-runes.json` 単独（新規27件）を配備済み。起動すれば最後の `levels.json`、クラッシュならルーン文字列27件を分割する。
-
-> **文字列分割更新:** `item-runes.json` 単独（新規27件）も正常起動した。成功版は `nez.mpq.item-runes-alive-20260825` へ退避。現在は最後の `levels.json` 単独（新規16件）を配備済み。これも起動する場合、意味差分を持つ通常文字列6ファイルはすべて単独正常であり、複数ファイルの組み合わせ条件を調べる。
-
-> **文字列分割・3.x資料反映:** `levels.json` 単独（新規16件）も正常起動し、通常文字列6ファイルはすべて単独正常と確定。成功版は `nez.mpq.levels-alive-20260825` へ退避し、現在は小さい3ファイル `item-nameaffixes.json` + `item-runes.json` + `levels.json` の組み合わせ版を配備済み。ユーザー提供の `D2R_3x_TXT_ID_Mod_Guide_with_Sources.md` を運用方針へ反映し、実測ID台帳を `docs/D2R33_ID_REGISTRY.md` に追加した。文字列JSON IDとTXT行番号IDは別問題として扱う。
-
-> **文字列組み合わせ更新:** 小さい3ファイル `item-nameaffixes.json` + `item-runes.json` + `levels.json` の組み合わせも正常起動した。成功版は `nez.mpq.modern-small3-alive-20260825` へ退避。現在は大きい3ファイル `item-names.json` + `skills.json` + `monsters.json` の組み合わせ版を配備済み。これも起動すれば、6ファイル全同時でのみ発生する組み合わせ条件を調べる。
-
-> **文字列組み合わせ更新:** 大きい3ファイル `item-names.json` + `skills.json` + `monsters.json` の組み合わせはクラッシュした。各ファイル単独は正常なので相互作用が原因。クラッシュ版は `nez.mpq.modern-large3-crash-20260825` へ退避し、現在は `item-names.json` + `skills.json` の2ファイル版を配備済み。起動結果から3組のどの組み合わせが問題かを確定する。
-
-> **文字列組み合わせ更新:** `item-names.json` + `skills.json` の2ファイルでもクラッシュし、問題の組を確定した。2ファイル間の大文字小文字を無視したキー重複、数値ID重複、NUL入りキーはいずれも0件。完全ペアは `nez.mpq.item-names-skills-crash-20260825` へ退避し、現在はitem-names新規2,817件を全て保持しつつ、skills新規755件の前半378件だけを含む二分診断版を配備済み。前半版が起動すれば後半377件を試し、両半分が起動するなら総数条件を二分する。
-
-> **文字列件数境界更新:** item-names新規2,817件＋skills前半378件（合計3,195件）もクラッシュした。成功しているitem-names単独2,817件との間を絞るため、現在はskills前半189件を加えた合計3,006件版を配備済み。前半378件版は `nez.mpq.item-names-skills-half1-crash-20260825` へ退避。3,006件版がクラッシュし、次の2,911件版が起動する場合は約3,000件の件数境界が強く疑われる。
-
-> **Known File Limits反映:** 原文ではTXT上限とは別に、文字列ID 65,536以降が低位IDへ回り込む既知制約も記載されている。現行Nez新規IDは30,000～34,287で範囲内。3.3純正21,904エントリを含めてIDの65,536剰余衝突を監査し0件だった。`tools/build_d2r33.py` と検証器を新規ID上限65,535＋純正剰余スロット回避へ強化し、静的検査PASS。詳細は `docs/D2R33_ID_REGISTRY.md`。現在配備中の3,006件境界版は変更していない。
-
-> **文字列件数境界更新:** 新規合計3,006件版もクラッシュした。item-names単独2,817件との間に境界がある。丸い上限を直接検証するため、現在はitem-names新規2,817件＋skills新規183件＝**3,000件ちょうど**の診断版を配備済み。3,006件版は `nez.mpq.custom-3006-crash-20260825` へ退避。3,000件が起動すれば直ちに3,001件版を試す。
-
-> **文字列二分更新:** 新規合計3,000件版もクラッシュし、3,000件固定上限説は否定。成功しているskills追加0件と、クラッシュするskills前半183件の間を二分し、現在はitem-names新規2,817件＋skills前半92件＝合計2,909件版を配備済み。3,000件版は `nez.mpq.custom-3000-crash-20260825` へ退避。prefix件数を二分して、初めてクラッシュするskills追加エントリを1件単位で特定する。
+> **正典は `CURRENT_STATUS.md`（§11.5〜§11.35 が最新）。** 本書は入口で、「何がどこにあり、どう触るか」を最短で掴むためのもの。矛盾したら CURRENT_STATUS が正。
+>
+> 2026-09-06 以前の本書（8/25〜26 のクラッシュ切り分け記録。結論は後に撤回済み）は git 履歴に残っている: `git show 21c1ec6:HANDOVER.md`
 
 ---
 
-## 1. プロジェクトの目的
+## 1. 現在地（2026-09-07）
 
-D2 1.10用の大型MOD「Nezeramontias 1.09 (nez109.mpq)」を D2R (Steam版) に移植する。
-原本: `C:\Project2\nez109\Nez mod 1.10\nez109.mpq`(104MB, MPQ v1)
+D2 1.10 用の大型 MOD「Nezeramontias 1.09」を D2R 3.3.93787 へ移植するプロジェクト。**移植は実用段階に達し、2026-09-06 に公開済み。**
 
-## 2. 環境(重要)
+- 公開先: **https://github.com/higesho/nez-d2r**（MIT、Release タグ `v2026-09-06` に配布 zip）
+- 主要ゲームプレイは実機で動作（町・戦闘・ドロップ・合成・魂システム・拡張インベントリまで確認済み）
+
+**実機で未判定**（報告待ち）:
+
+- Pit Level 2 への進入（同梱 DS1 を D2R が読むか）
+- Elixir / Book of Learning / Bag of Experience（`pSpell 3` の stat 制限）
+- Nez 追加スキルのツールチップ本文（descline 番号の付け替え）
+
+**未対応（設計上の制限）**:
+
+- Socket Screwer の 2 穴目以降（D2R の `sock` は「N 個に設定」で加算ではない）
+- `cro` と `cr2` が資産 `nez/invcross` を共有（cr2 の 2 枚が cro の絵）
+- `Harem1.ds1` 欠落（公式 Harem で代替）
+- クラシック表示モードでは拡張インベントリ／キューブがずれる（HD 前提）
+
+---
+
+## 2. 環境
 
 | 項目 | 値 |
 |---|---|
-| **対象ゲーム** | Steam版 D2R **3.3.93787**「Infernal Edition」 `<Steam>\steamapps\common\Diablo II Resurrected\` (AppID **2536520**) |
-| mod配置先 | `E:\...\Diablo II Resurrected\mods\nez\nez.mpq\`（フォルダ。現在は**79表・両renderer文字列・HDフォールバックを含むフル版**。2026-08-26 BAT自動試験で25.0秒ALIVE） |
-| 起動 | `steam://run/2536520//-mod nez -txt -w/` または D2R.exe直接(Steam経由で再起動される)。`tools\launchtest.ps1` が自動起動+クラッシュ判定 |
-| D:\のD2R | Battle.net版3.0。**Eastern Sun Resurrected (ESR)** が入っており、**3.x対応の実働modとして最重要の参照資料**。`D:\Diablo II Resurrected\mods\Eastern_Sun_Resurrected\Eastern_Sun_Resurrected.mpq\` |
-| セーブ | modinfo.json `savepath: "nez/"` → `保存したゲーム\Diablo II Resurrected\mods\nez\` に隔離 |
-| ユーザー環境 | Windows 11 / 日本語ロケール(jaJP)。D2R 3.3には**Warlockクラスが存在**(新クラス) |
+| 対象ゲーム | Steam 版 D2R **3.3.93787**「Infernal Edition」 `<Steam>\steamapps\common\Diablo II Resurrected\`（AppID 2536520） |
+| 配備先 | `<Steam>\...\Diablo II Resurrected\mods\nez\nez.mpq\`（MPQ ではなくフォルダ） |
+| 起動 | `steam.exe -applaunch 2536520 -mod nez -txt`（`-w` でウィンドウ） |
+| セーブ | `modinfo.json` の `savepath: "nez/"` → `Saved Games\Diablo II Resurrected\mods\nez\` に隔離 |
+| ゲーム側ログ | `<Steam>\...\Diablo II Resurrected\blz-log.txt`（**実行ごとに上書き**。アセット解決失敗が `File not found "..."` で出る） |
+| 原本 MOD | `Nez mod 1.10\nez109.mpq`（104MB、MPQ v1、2,032 ファイル。**DLL/EXE/パッチは皆無の純データ**） |
+| 参考 MOD | `D:\Diablo II Resurrected\mods\Eastern_Sun_Resurrected\`（3.x 対応の実働 MOD。Battle.net 版 3.0） |
+| ユーザー環境 | Windows 11 / 日本語ロケール。D2R 3.3 には **Warlock**（Nez に存在しない新クラス）がある |
 
-## 3. 最重要の技術的事実(これを知らないと二度手間になる)
+---
 
-### 3.1 MPQ内のtxtは古い・欠落・不一致
-nez109.mpq内のTXTは、バニラ相当、旧版、列不足、またはBINと行順が一致しないものを含む。移植の一次資料として単独では信用できない。
+## 3. 日常の作業手順
 
-**本物のMOD値は主にBINに残る**: uniqueitems 3,459 / cubemain 1,836 / monstats 1,404 / skills 897 / misc 2,152行。
+### 3.1 ビルド・検証・配備
 
-2026-08-25に1.10fの固定構造から全86表を再復号した。正しい一次出力は `extracted\redecoded\`。旧統計推定出力 `extracted\decompiled\` は比較専用であり、ビルド入力にしない。
-
-### 3.2 1.10 bin形式(逆コンパイラが実装済みの知見)
-- 全excel bin: `u32 件数 + 固定長レコード`。文字列はインラインまたは参照インデックス
-- **アイテム参照はグローバル番号**(weapons→armor→misc連結順)
-- **文字列参照はtbl ID**(string.tbl=idx+0 / patchstring=idx+10000 / expansionstring=idx+20000)
-- **計算式はバイトコード**。セルはi32オフセット(-1=空)で `*code.bin` を参照
-  - opcode: `00`=END, `01 n`=call(0=min,1=max,2=rand,3/5=skill(id.field)), `04 v`=変数, `07 b`=u8定数, `08 lo hi`=u16定数, `10`=+, `11`=-, `12`=*, `13`=/, `0A`=<, `15`=単項マイナス, `16`=三項演算子(暫定: 0B>,0C<=,0D>=,0E==,0F!=)
-  - 変数表(skills文脈): 0..16=ln12,dm12,ln34,dm34,ln56,dm56,ln78,dm78,par1..par8,lvl / 17=edmn,18=edmx,20=toht,38=edns,40=ulvl,41=blvl,49-53=enma,exma,edma,enms,exms
-- **levels.txt は levels.bin + leveldefs.bin に分割**コンパイル。新復号器が `levels_merged.txt` へ統合する。旧TXTにない `mon11-21`、`nmon11-21`、`umon11-14` にBIN実値あり。
-- **treasureclassex.bin**: name char[32] / picks i32@32 / ヘッダu16群@36-55 / **Item1-10=char[64]×10 @56+64i** / **Prob1-10=u32×10 @696**
-- **cubemain.bin** (328B): enabled/ladder/min diff/class/opはu8、param/valueはi32、numinputsはi8@16、versionはu16@18。入力7×8Bは `[flags:u16, entity:u16, one-based ref:u16, quality:u8, quantity:u8]`。出力3×84Bは flags/base item/ref/quality/quantity/type/lvl/plvl/ilvl、prefix u16×3、suffix u16×3、mod5枠。各modは **`property:i32, param:u16, min:i16, max:i16, chance:u16`**。旧cubedecの参照1行ずれ、flags/quantity、prefix/suffix、max/chance解釈は誤り。
-- **monpreset.bin** (4B): **`[Act:u8, 種類:u8, ID:u16]`**。種類0=monplace、1=monstats、2=superuniques。旧 `monpresetdec.py` の `[種類,Act,ID]` と種類4は誤り。新出力は305件すべて解決済み。
-
-### 3.3 D2R 3.3固有の制約(クラッシュ実績あり)
-1. **文字列IDの衝突・上限外採番は禁止** — 現行ビルドは通常・legacyを横断して未使用のカスタム領域30,000～34,284へ新規キーを共通採番する。特殊な純正最大ID 251,780の後ろへ追加しない
-2. **文字列キー用固定メモリを越えない** — D2R 3.xはキー約460 KiB、本文約1.3 MiBの固定枠を持つ。Nez独自キーは衝突なし4文字コード `z000` 形式へ圧縮し、長い元キーへ戻さない。逆引きは `build-report.json` の `namespaced_string_aliases`
-3. **itemstatcost は511有効行(9bit、511は終端値)が上限** — 現行ビルドは純正368行 + 参照中のNez独自143行 = 511行。未使用9 statと対応8 propertyを除外しており、行を追加する場合は同数の再統合が必要
-4. `data\global\dataversionbuild.txt` に **93787**(ビルド番号のみ)が必要(ないと「バージョン不整合」警告)
-5. 行数がID固定参照される表は3.x範囲まで必要。旧buildではESR末尾をTAIL_BACKFILLしたが、同一IDの意味衝突を解決していないため「補完済み」と扱わない。新移植では参照書換えを含め再設計する
-6. 文字列キー欠落は**警告のみ**(「文字列が見つかりません」ダイアログ→続行可)。クラッシュ要因ではない
-
-## 4. ツールチェーン(`C:\Project2\nez109\tools\`)
-
-一次復号の再生成・検証:
-```
-python tools\authoritative_bindec.py
-python tools\verify_authoritative_redecode.py
+```bash
+python tools/build_d2r33.py         # build/d2r33/nez/nez.mpq を生成
+python tools/verify_d2r33_build.py  # 静的検証。PASS しないものは配備しない
 ```
 
-期待結果: `PASS: 86 tables, all BIN row counts/sizes match; no unresolved fields or calc expressions`
+配備は**必ず退避してから**。専用スクリプトは無く手作業:
 
-`build.py` は旧 `extracted/decompiled` 前提なので再実行・配備しない。現行工程は `build_d2r33.py` を使用する。
-
-D2R 3.3用ビルド・静的検証:
-
-```
-python tools\build_d2r33.py
-python tools\verify_d2r33_build.py
+```bash
+mv "<Steam>/.../mods/nez/nez.mpq" "<Steam>/.../mods/nez/nez.mpq.<label>-<日時>"
+cp -r build/d2r33/nez/nez.mpq "<Steam>/.../mods/nez/"
 ```
 
-新出力は `build\d2r33\nez\nez.mpq\`。旧 `build\nez\nez.mpq\` は比較専用で配備しない。
+**テストビルドを配備したまま zip を作らないこと。** `NEZ_ITEM_TEST=1` / `NEZ_SOUL_TEST=1` の版はキューブに検証用レシピが入る。配布前に通常ビルドで再配備する。`NEZ_SOUL_TEST` 版は配布禁止指定。
+
+### 3.2 公開（GitHub）
+
+公開先は **https://github.com/higesho/nez-d2r**（変愚HD2D と同じアカウント）。ローカル `C:\Project2\nez109` がそのまま git リポジトリで、`origin` 登録済み・ブランチ `main`。
+
+更新はこの 3 行だけ:
+
+```bash
+git add -A
+git commit -m "変更内容を一行で"
+git push
+```
+
+配布 zip は **Releases** のアセットとして上げる（リポジトリには入れない。1 ファイル 100MB 上限、Release は 2GB）。ブラウザで `/releases/new` → タグを作成（`v2026-09-06` 形式）→ zip をドラッグ＆ドロップ → Publish。`python tools/package_mod.py` で作った `dist/nez-mod-<日時>.zip` を使う。
+
+**環境**: `gh` CLI は未インストール。Git Credential Manager が導入済みで認証は保存されているため、`git push` でサインインを求められない。
+
+#### 公開範囲の線引き（最重要）
+
+**`.gitignore` はホワイトリスト方式**（先頭の `/*` で既定全無視 → `!` 行で再包含）。作業ツリーが 36GB あるので、この既定拒否は意図的。**`git add -A` を誤って叩いても巨大物は入らない。**新しく公開したいものが出たら `!` 行を足す。
+
+| 公開する | 公開しない |
+|---|---|
+| `tools/` `docs/` `dist_docs/` `hd_overrides/` | `build/` `dist/` `d2r_data/` `extracted/data/` `vanilla/` `Nez mod 1.10/` `ErrorLog/` |
+| `extracted/redecoded/`（**ソース公開の実質**） | `tools/cascview/`（再配布不可）、`tools/reference/D2MOO/`（MIT だが 18MB）、`tools/mod-strings.json`（Nez のテキスト由来） |
+| `CURRENT_STATUS.md` `HANDOVER.md` `README*.md` `LICENSE` | |
+
+計 337 ファイル / 約 30MB。Blizzard 由来の生データと原本 mpq は一切含めていない。
+
+#### `.gitattributes`（消さないこと）
+
+`extracted/redecoded/** -text` を指定してある。**これが無いと、非 Windows 環境でクローンした人が復号器を再実行したときに全行差分になり、README に書いた検証手順（`authoritative_bindec.py` 再実行 → `git diff` が空なら原本どおり）が成立しない。** 一次データは元から CRLF で、Git に正規化させてはいけない。
+
+#### 公開前に必ずやること
+
+- **ローカルパスの除去。** `shisy`（Windows ユーザー名）、`SteamLibrary`、メールアドレス、社名が追跡ファイルに入らないようにする。md は `%USERPROFILE%` / `<Steam>`、py は `C:\Users\<you>`（`%USERPROFILE%` は Python で展開されないため）。確認は `git grep -I -i -c shisy` 等
+- コミット用メールは `higesho@users.noreply.github.com`（実アドレスを公開履歴に残さない）
+
+#### 権利とライセンス
+
+- **MIT License**（`Copyright (c) 2026 higesho`）。対象は自作の `tools/` `docs/` と復号結果のみで、**元データの著作権は原作者に帰属**すると README で書き分けてある
+- **方針（ユーザーの判断。蒸し返さない）**: Nez は公開停止から 10 年以上で作者と連絡を取る手段が無く、ModDB も第三者が上げていた。Blizzard は D2R の MOD を推奨している。よって**ソースも zip も公開し、連絡があれば対応する。** README の権利セクションに明記済み
+
+#### ドキュメント構成（日英）
+
+| 日本語 | English | 用途 |
+|---|---|---|
+| `README.md` | `README.en.md` | リポジトリ表紙。導入・ビルド・検証・不具合報告 |
+| `docs/PORTING_NOTES.md` | `docs/PORTING_NOTES.en.md` | 変更点・D2R の制限・対応方法（利用者向け） |
+| `dist_docs/README_JA.txt` | `dist_docs/README_EN.txt` | 配布 zip 同梱。`package_mod.py` が `{stamp}` を差し込み UTF-8 BOM + CRLF で書き出す |
+
+`package_mod.py` は PORTING_NOTES 2 種と `docs/nez-spoiler.html` も zip ルートへコピーする。**片方の言語だけ直して放置しないこと。**
+
+---
+
+## 4. 最重要の技術的事実
+
+### 4.1 MPQ 内の TXT は囮
+
+`nez109.mpq` の TXT はバニラ相当・旧版・列不足で、BIN と行順も一致しない。**一次資料にならない。**本物の MOD 値はコンパイル済み BIN にある。
+
+正式な復号出力は **`extracted/redecoded/`**（全 86 表・37,335 レコード）。旧 `extracted/decompiled/` は統計推定を含むので比較専用、ビルド入力にしない。
+
+**教訓（重要）**: 囮 TXT から学習したアンカーは「公式行不変」を前提にしており、Nez が公式行を書き換えている限り常に誤る。**BIN 由来カタログを優先**し、BIN 生値→配備値の往復検査（`build/audit/b_build_impact.py`）で確認する。宝箱クラス参照が 161 行ズレていた件（§11.33）はこれで発見した。
+
+### 4.2 1.10 BIN 形式
+
+- 全 excel BIN: `u32 件数 + 固定長レコード`。文字列はインラインまたは参照インデックス
+- **アイテム参照はグローバル番号**（weapons→armor→misc の連結順）
+- **文字列参照は tbl ID**（string.tbl=idx+0 / patchstring=+10000 / expansionstring=+20000）
+- **計算式はバイトコード**。セルは i32 オフセット（-1=空）で `*code.bin` を参照
+  - opcode: `00`=END, `01 n`=call(0=min,1=max,2=rand,3/5=skill(id.field)), `04 v`=変数, `07 b`=u8 定数, `08 lo hi`=u16 定数, `10`=+, `11`=-, `12`=*, `13`=/, `0A`=<, `15`=単項マイナス, `16`=三項
+  - 変数表(skills 文脈): 0..16=ln12,dm12,ln34,dm34,ln56,dm56,ln78,dm78,par1..par8,lvl / 17=edmn, 18=edmx, 20=toht, 38=edns, 40=ulvl, 41=blvl, 49-53=enma,exma,edma,enms,exms
+- **levels.txt は levels.bin + leveldefs.bin に分割**コンパイルされる。復号器が `levels_merged.txt` へ統合する。旧 TXT に無い `mon11-21` `nmon11-21` `umon11-14` に BIN 実値あり
+- **treasureclassex.bin**: name char[32] / picks i32@32 / ヘッダ u16 群@36-55 / Item1-10=char[64]×10 @56+64i / Prob1-10=u32×10 @696
+- **cubemain.bin**(328B): enabled/ladder/min diff/class/op は u8、param/value は i32、numinputs は i8@16、version は u16@18。入力 7×8B は `[flags:u16, entity:u16, one-based ref:u16, quality:u8, quantity:u8]`。出力 3×84B の各 mod は `property:i32, param:u16, min:i16, max:i16, chance:u16`
+- **monpreset.bin**(4B): `[Act:u8, 種類:u8, ID:u16]`。種類 0=monplace / 1=monstats / 2=superuniques
+- **スキル ID は行番号**。Nez スキルは公式より +72 ずれるので、数値でスキルを指す列（func-12 の min/max、setitems の apar 等）は再解決が要る
+
+### 4.3 D2R 3.3 の制約（いずれもクラッシュ／不具合の実績あり）
+
+1. **ItemStatCost は 508 行**（509 行で Battle.net 接続時に停止）。現在ちょうど満杯。行を足すなら同数を削る
+2. **文字列キー用の固定メモリ枠**（キー約 460KiB / 本文約 1.3MiB）。Nez 独自 4,285 件は衝突なしの短いキー（ID 30,000〜34,284）へ圧縮済み。長い元キーへ戻さない
+3. **アイテムコードは 3 文字まで。** 4 文字は HD マニフェストを引けず、アイコンも落下モデルも `[default_unit]` に落ちる。Nez の 4 文字 1,365 件は 3 文字へ振り直し済み（参照 11,600 箇所）
+4. `data\global\dataversionbuild.txt` に **`93787` の 5 バイトのみ**（改行を付けるとバージョン不整合警告）
+5. 文字列キーの欠落は**警告のみ**でクラッシュしない
+
+---
+
+## 5. D2R 固有の落とし穴（移植中に確定。他の MOD にも効く）
+
+- **MOD 同梱のレガシー DS1 は無視される。** D2R は自前のレベル定義を読むので、サイズが食い違うと部屋構築の幅検査で Halt する（§11.29）
+- **ゲーム作成時に、配置モンスターの全モードの COF を開く。** 1.10 と違い、欠けていると Halt（§11.12）
+- **HD アニメ同期の条件は「別名先トークン＋モード＋個体の BaseW」の animdata レコード。** 無いと死体まで凍る（§11.32）
+- **MOD 側の `data/global` 同梱資産は、1.10 と同一バイトでも D2R 版を丸ごと置き換えて 3.x の追加分を消す**（animdata がこれで壊れた）
+- **絵とモデルは足せない。** `data/hd/character` は 215 フォルダ固定で空き枠は実質ゼロ。公式 HD モデルの一部（80 件）は定義だけでメッシュが無く透明になる。追加要素はすべて既存アセットへの別名割当で実装する
+- **スキルアイコンシートは横一列のみ**（`u = frameIndex / frameCount`、V にフレーム番号が入らない）。テクスチャ幅 16,384px 上限。複数シートのアイコンが隣り合う箇所があるため**全シート同一フレームサイズ**が必要 → 現在 157 フレーム / 102px に統一（公式 130px）
+- **Iron Golem の素材は装備可能アイテムのみ。** Golem Gear は防具表へ移し、必要筋力 9999 で着られなくしてある
+
+---
+
+## 6. ツールチェーン（`tools/`）
+
+**現行の主系統**（引数なしで動く）:
 
 | ファイル | 役割 |
 |---|---|
-| mpqlib.py / pkexplode.py | MPQ v1読み込み+PKWARE explode(展開済みなので通常再実行不要) |
-| bindec.py / bindec_all.py | 旧統計推定器。比較専用、ビルド入力生成には使用禁止 |
-| authoritative_bindec.py | 1.10f固定構造による全固定長BIN復号。cubemainも呼び出す |
-| calcdec.py | calc式バイトコード逆コンパイラ |
-| cubedec.py | ソース構造準拠のcubemain専用デコーダ。旧構造誤読を修正済み |
-| tcexdec.py / monpresetdec.py | 旧専用デコーダ。使用禁止（新固定構造復号器へ統合済み） |
-| verify_authoritative_redecode.py | 全86表の件数・サイズ・行数・未解決値を検査 |
-| build.py | 旧復号物を前提とするD2Rビルド。再設計まで使用保留 |
-| build_d2r33.py | 純正3.3のExpansion/Warlock各表へNez差分を結合する現行ビルド |
-| verify_d2r33_build.py | Warlock、511 stat、モードID、参照、HD、文字列、レベル750を静的検査 |
-| prepare_d2r33_profile.py | 完全版を変更せず、指定したExcel表だけを含む起動切り分け版を生成 |
-| dc6sprite.py | DC6→SpA1スプライト変換(フォーマット解読済み) |
-| audit.py | **静的監査**(行数vs ESR、参照整合、数値異常)— 起動前に必ず実行推奨 |
-| launchtest.ps1 | 起動+判定(CRASH=BlizzardError検出 / ALIVE / EXIT / NOSTART) |
-| layouts/*.json | 導出済みレイアウト(参考) |
+| `extract.py` | `nez109.mpq` → `extracted/data/` |
+| `authoritative_bindec.py` | 1.10 固定構造による全 86 表の BIN 復号 → `extracted/redecoded/` |
+| `verify_authoritative_redecode.py` | 件数・サイズ・未解決値の検査 |
+| `build_d2r33.py` | 公式 3.3 を土台に Nez 差分を三方向マージ → `build/d2r33/` |
+| `verify_d2r33_build.py` | 静的検証（コード長・アイコン枚数・スキル参照・TC 名など） |
+| `package_mod.py` | 配布 zip 生成（`dist_docs/` の日英 README も同梱） |
 
-## 5. 旧ビルドで修正済みとされた項目（新復号物では再検証が必要）
+**補助**: `make_test_saves.py`（テスト用セーブ生成）、`make_panel_backgrounds.py`（拡張インベントリ／キューブの背景）、`build_spoiler.py`、`make_decision_pages.py`（見た目の名寄せ判断ページ）、`dccdec.py`、`dc6sprite.py`、`tbl2json.py`、`merge_animdata.py`。
 
-1. 文字列ID衝突 → 300000+へ移動 ✅(文字列構成で起動確認済み)
-2. itemstatcost 512上限 → 511行のまま出荷 ✅(単体構成で起動確認済み)
-3. dataversionbuild.txt 追加 ✅
-4. itemtypes参照表の取り違え(表示名→コード列に修正。接辞2,276件の宙ぶらりん解消)✅
-5. TCex専用デコード → 新固定構造復号器で置換済み。旧tcexdecは使用しない
-6. cubemain v2 → さらに構造誤読が見つかり、2026-08-25版で再修正済み。旧decompiled出力は使用しない
-7. overlay名の位置ベース復元(states/missilesの参照切れ解消)✅
-8. gems.txt空化バグ(整列キーをname列に変更)✅
-9. uniqueitemsの負パラメータ(u16誤読)✅ / charstatsの'0'アイテム空欄化 ✅
-10. levels系のID域補完(3.xはlevels 208行。Uber Tristram等の固定ID参照対策)✅
+**crashlab/**: ミニダンプ読取、実行中プロセスのフルダンプ、`text_poll.py`（暗号化された `.text` のページ回収）、`dumpdis.py`（逆アセンブル）、`sample_threads.py`（フリーズ時のスレッド採取）。D2R.exe の `.text` はディスク上で暗号化され実行時にページ単位で復号される。回収済みの `.text`/`.rdata`/`.data` は `build/d2r-mem/*.bin`（62MB）に残してある。**ベースアドレスは `build/d2r-mem/base.txt`。これが無いとオフセットを解釈できない。**
 
-## 6. 旧ビルドの ACCESS_VIOLATION（履歴。現時点では切り分け再開禁止）
+**使用禁止**: `bindec.py` / `bindec_all.py`（旧統計推定器）、`tcexdec.py` / `monpresetdec.py`（構造誤読）、`build.py`（旧復号物前提）。比較専用。
 
-以下は旧 `extracted/decompiled` から作ったビルドの記録である。入力データ自体に構造誤読が確認されたため、再現しても移植版のクラッシュ原因を示すとは限らない。新 `redecoded` からD2R 3.3差分を再構築し、静的検査を通すまで二分探索を再開しない。
+**注意**: 上記以外の `tools/*.py` は移植中の使い捨て解析スクリプトで、パスが直書きのまま整理していない。
 
-### 症状
-- フル62ファイル構成で起動後**約9秒でBlizzardError**(AV)。全ダンプで**同一命令オフセット**(例: 0x7FF6A74E1D12、ベース差はASLR)= 単一のクラッシュ箇所
-- ダンプ: `%USERPROFILE%\AppData\Local\Temp\BlizzardError\<日時>\`(Minidump.dmp + Crash.txt)と `%USERPROFILE%\AppData\Local\CrashDumps\`
-- ダンプ内スタックバッファに文字列ロード痕跡(bnet.json等のパス、nezのキー'skillxname33'系、nez文字列本文)
+---
 
-### 起動テスト結果マトリクス(信頼できる結果のみ)
-| 構成 | 結果 |
+## 7. 次にやること
+
+1. **実機報告の回収** — §1 の未判定 3 件。GitHub Issues に来る想定
+2. Socket Screwer の 2 穴目（`sock=k` / op 18 の入力条件が作れなかった。要再挑戦）
+3. `cro` / `cr2` のアイコン分離
+4. `Harem1.ds1` の扱い（同梱するか公式参照のままにするか）
+5. `tools/mod-strings.json` の色コード二重エンコード（`tbl2json.py` の cp1252 復号は修正済み。再生成が要るか要確認）
+
+---
+
+## 8. 主要パス
+
+| 用途 | パス |
 |---|---|
-| グラフィックのみ | ALIVE |
-| +文字列(ID修正後) | ALIVE |
-| +hd | ALIVE |
-| +excel G1(itemstatcost,itemtypes,properties,weapons,armor,misc,gems,elemtypes,events,compcode,plrmode,monmode,misscalc,skillcalc) | ALIVE |
-| +G2(treasureclassex,states,overlay,missiles,skilldesc,skills,pettype,monstats,monstats2,monsounds,montype,monprop,monai,monumod,monequip,monlvl,monseq,monpreset,monplace,superuniques) | ALIVE(タイトル画面到達を目視確認)|
-| +sets | ALIVE |
-| **フル62ファイル** | **CRASH(AV, 9秒)** |
-| フル − levels系(levels,lvltypes,lvlprest,lvlsub,lvlmaze,objects,experience) | CRASH |
-| フル − levels系 − cubemain | CRASH |
+| 一次データ（正） | `extracted/redecoded/` |
+| Nez MPQ 展開 | `extracted/data/`（`data/global/excel` は囮 TXT） |
+| 公式 3.3 データ | `vanilla/D2R-3.3.93787/data/data/` |
+| 公式 TXT 仕様書 | `vanilla/D2R-3.3.93787/data/data/global/DataGuide/data/files/<Table>.js` ← **列の意味はここで確認** |
+| 公式 HD アセット展開 | `d2r_data/data/data/hd/` |
+| ビルド出力 | `build/d2r33/nez/nez.mpq/` |
+| 配布 zip | `dist/` |
+| 自作の上書きデータ | `hd_overrides/` |
+| 判断の正本 | `tools/decisions/`（monsters / items / missile_cels / overlays / model_substitutes） |
 
-※ ただし ALIVE 判定の一部は**監査修正前の旧ファイル**で取ったもの。修正後に旧ALIVE構成の再確認はしていない(重要な盲点)。
+---
 
-### 残り容疑(未単独検証)
-`uniqueitems, setitems, runes, magicprefix, magicsuffix, automagic, uniqueprefix, uniquesuffix, uniqueappellation, gamble, belts, books, npc, shrines, itemratio, inventory(decoy), charstats, hireling, difficultylevels` + 「修正後のG1/G2ファイルの回帰」
+## 9. 引き継ぐ相手への注意
 
-### 注意: 判定のワナ
-- **EXIT**(BlizzardErrorなしで終了)= データ検証死(参照切れ等)。**CRASH**(BlizzardError)= AV。別物
-- Steam起動はフレークあり: **NOSTART/EXITは1回では信用せず再試行**(G2で2回EXIT誤判定→実はタイトル到達の実績あり)
-- ゲーム内容のスクリーンショットはPrintWindowでは黒画面(D3D12)。全画面キャプチャは他ウィンドウが写るので注意(過去に事故あり)
+ユーザーとの進め方で、明示的に合意している事項:
 
-### 後継への推奨手順
-1. `python tools\audit.py` を実行し現状確認(現在の残差: weapons type2 '122'×3、gems mod3系12セル、TCexの'armoNN'参照は**正規**の自動生成グループTCなので無視)
-2. **ALIVE-35構成を現行ファイルで再確認**(回帰チェック)。ALIVEなら残り27ファイルを2分割で追加(~5回で特定可能)
-3. 特定後はこのプロジェクトの流儀: **binの生バイトを既知のバニラ行と突き合わせて構造を確定**してから直す(推測で直さない)
-4. ダンプのAV箇所は毎回同じ → 特定ファイルを入れた時だけAVになるファイルが犯人
+- **起動テストは回数を必ず予告する。** 1 件ずつ起動で潰さず、規則を確定して全件静的検証してから起動する
+- **根拠のない数値を埋めない・比率を発明しない。** 過去に 2 回、未証明の断定と無許可のバランス変更をして指摘を受けている。複雑なデータ推論は疑わしければ独立監査（サブエージェント）に回す
+- **ビルド成果物は既定でローカル配備のみ。** 配布 zip の作成・アップロードは明示指示があったときだけ
+- **本家モンスターの上書きはしない。** 移植の優先度はゲーム性 > ビジュアル
+- ユーザーはこの PC にリモートで入って実機テストする
+- ユーザーは GitHub の操作に不慣れ。手順は画面の文言まで書いて案内する
 
-## 7. クラッシュ以外の既知の残課題
+---
 
-- **monlvl / experience / monpreset / inventory / automap**: 原BINから再復号済み。旧build.pyのDECOY_ONLYを廃止し、新出力へ接続する必要がある
-- charstats、npc、difficultylevels、itemratioも固定構造で再復号済み。旧暫定値を流用しない
-- 演算子0B/0C/0D/0E/0F(比較系)は出現例が少なく暫定割当
-- fn3とfn5は両方skill()として出力(意味差未確認)
-- TCexの`level`列は固定オフセット0x26で確定。旧統計推定の確度記録は破棄する
-- 文字列は2.x時代のバニラJSONがベースのため**3.3の新キー(倉庫タブ、戦利品フィルタUI等)が欠け**「文字列が見つかりません」表示 → ESRの21ファイル構成から3.3キーを移植するのが正道(ESRのstringsフォルダ参照)
-- HDスキルアイコン未変換(HDのスキルツリーでバニラ絵/空白の可能性)。アイテムHD化は完了(sprite 459個+items.jsonエイリアス1,670件)
-- D:\のBattle.net版 `mods\nez` に旧ビルドの残骸あり(不要なら削除可)
+## 10. 参考
 
-## 8. 主要パス一覧
-
-```
-C:\Project2\nez109\
-  Nez mod 1.10\nez109.mpq      原本
-  extracted\                    MPQ全展開(2,095ファイル)
-  extracted\decompiled\         旧統計推定出力（比較専用・使用禁止）
-  extracted\redecoded\          固定構造で再復号した全86表（一次入力）
-  vanilla\                      参照: pinkufairy(2.7 txt), SeonEngineer(2.x strings),
-                                act1-pal.dat, hd-monsters.json, esr-itemstatcost.txt
-  build\nez\nez.mpq\            旧復号物からのビルド（参考・再配備禁止）
-  build\d2r33\nez\nez.mpq\      純正3.3差分方式の現行ローカルビルド
-  tools\                        全ツール
-  docs\nez-d2r-report.html      ユーザー向けレポート(artifact公開済み)
-  HANDOVER.md                   本書
-<Steam>\...\mods\nez\   デプロイ先(完全ビルド配置済み)
-D:\Diablo II Resurrected\mods\Eastern_Sun_Resurrected\  3.x実働mod(最重要参照)
-```
-
-## 9. 参考リンク
-
-- D2RMM文字列ID作法: https://github.com/olegbl/d2rmm/blob/master/DOCS.md
-- ID一意性の議論: https://d2mods.info/forum/viewtopic.php?t=67360
-- dataversionbuild: https://us.forums.blizzard.com/en/d2r/t/data-version-mismatch-detected-but-its-actually-not/162403
-- HD monsters.json実例: https://github.com/DarkMasterMan0/DMMoD
-- HD sprite/items.json実例: https://github.com/HighTechLowIQ/ModdingDiablo2Resurrected
-- SpA1形式: https://github.com/eezstreet/D2RModding-SpriteEdit
-- DC6/パレット: https://github.com/dschu012/dc6png
+- 技術記録: `docs/NEZ_BIN_AUTHORITATIVE_REDECODE.md`、`docs/D2R33_BUILD_IMPLEMENTATION.md`、`docs/D2R33_MOD_STRUCTURE_AUDIT.md`、`docs/NEZ_MONSTER_3D_PIPELINE.md`
+- 監査記録: `docs/AUDIT_20260905_migration.md`、`docs/AUDIT_20260906_features_A.md` / `_B.md`
+- 利用者向け: `docs/PORTING_NOTES.md`（日）/ `docs/PORTING_NOTES.en.md`（英）
+- 再導入計画: `docs/NEZ_REINTRODUCTION_PLAN.md`（A=機械的 / B=個別検討 / C=設計上の制限 / D=魂システム）
