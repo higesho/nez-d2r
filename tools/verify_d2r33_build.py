@@ -431,6 +431,7 @@ def main() -> None:
     for alias in compact_keys:
         original = alias_sources.get(alias)
         expected = mod_by_lower.get(str(original).lower()) if original else None
+        expected = builder.D2R_STRING_TEXT_FIXES.get(expected, expected)
         for directory in ("strings", "strings-legacy"):
             entries = output_string_sets[directory]
             matches = [entry for (_, key), entry in entries.items() if key == alias.lower()]

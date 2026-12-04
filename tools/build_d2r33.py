@@ -115,6 +115,12 @@ LEVELS_FIELD_FALLBACKS = {
     "93": {  # Sewers Level 2 treasure (Act3/Sewer/SewerTreasure1.ds1)
         "SizeX": "18", "SizeY": "22", "SizeX(N)": "18", "SizeY(N)": "22", "SizeX(H)": "18", "SizeY(H)": "22",
     },
+    # Catacombs 4 (Andariel) is D2R's own Andy3.ds1, whose up-stairs belong to
+    # link slot 0.  Nez linked back to Catacombs 2 through slot 1 (warp 55),
+    # so D2R crashed while pre-building level 37 near the Catacombs 2 stairs
+    # (GitHub issue #1).  Keep the Nez 35 -> 37 route, but on slot 0 with the
+    # normal Catacombs up-stairs warp.
+    "37": {"Vis0": "35", "Warp0": "17", "Vis1": "0", "Warp1": "-1"},
 }
 
 # Source-side tables that are obsolete, compiler helpers, or not semantically
@@ -1224,6 +1230,19 @@ def related_range_columns(param_name: str, source_map: dict[str, int]) -> list[i
 # Nez file does not exist (Harem1.ds1), plus the levels whose size follows.
 LVLPREST_FORCE_OFFICIAL_DEFS = {"480", "353"}
 LEVELS_FORCE_OFFICIAL_SIZE = {"50", "61"}
+# Official stats whose decoded 1.10 descstr is the filler ModStr3i ("to Fire
+# Skills").  descfunc 27/28 print that string instead of "+X to <skill>"
+# (GitHub issue #2), so these keep the official D2R strings.
+ISC_FORCE_OFFICIAL_DESCSTR = ("damagepercent", "item_nonclassskill", "item_singleskill")
+# Nez use-items with spelldesc 2 carry a fixed spelldesccalc 20; D2R formats
+# that number into the string's %d (GitHub issue #3).  Show calc1's base
+# amount instead: "1000" or "max(1000,1000*stat(...))" -> 1000.
+MISC_SPELLDESCCALC_FROM_CALC1 = re.compile(r"^(?:(\d+)|max\((\d+),\2\*stat\('[^']+'\.accr\)\))$")
+# D2R needs %d where classic appended the value after the text.
+D2R_STRING_TEXT_FIXES = {
+    "Grants experience bonus of": "Grants experience bonus of %d",
+    "Grants stat points:": "Grants stat points: %d",
+}
 LEVEL_SIZE_COLUMNS = ("SizeX", "SizeY", "SizeX(N)", "SizeY(N)", "SizeX(H)", "SizeY(H)", "OffsetX", "OffsetY")
 
 
@@ -1333,6 +1352,40 @@ def apply_audit_overrides(
         if changed:
             touched.add("levels")
         log.append(f"{mode}/levels: {changed} size cells of levels {sorted(LEVELS_FORCE_OFFICIAL_SIZE)} restored to official")
+
+        header, rows = built[f"{mode}/itemstatcost"]
+        o_header, o_rows = read_tsv(files["itemstatcost"])
+        official_by_stat = {value_at(o_header, row, "Stat").strip(): row for row in o_rows}
+        hmap = header_map(header)
+        changed = 0
+        for row in rows:
+            stat = value_at(header, row, "Stat").strip()
+            if stat not in ISC_FORCE_OFFICIAL_DESCSTR or stat not in official_by_stat:
+                continue
+            for column in ("descstrpos", "descstrneg"):
+                i = hmap.get(norm(column))
+                official_value = value_at(o_header, official_by_stat[stat], column)
+                if i is not None and i < len(row) and row[i] != official_value:
+                    row[i] = official_value
+                    changed += 1
+        if changed:
+            touched.add("itemstatcost")
+        log.append(f"{mode}/itemstatcost: {changed} descstr cells of {list(ISC_FORCE_OFFICIAL_DESCSTR)} restored to official")
+
+        header, rows = built[f"{mode}/misc"]
+        hmap = header_map(header)
+        calc_i, desc_i = hmap.get(norm("spelldesccalc")), hmap.get(norm("spelldesc"))
+        changed = 0
+        for row in rows:
+            if value_at(header, row, "spelldesc").strip() != "2" or value_at(header, row, "spelldesccalc").strip() != "20":
+                continue
+            match = MISC_SPELLDESCCALC_FROM_CALC1.match(value_at(header, row, "calc1").strip())
+            if calc_i is not None and match:
+                row[calc_i] = match.group(1) or match.group(2)
+                changed += 1
+        if changed:
+            touched.add("misc")
+        log.append(f"{mode}/misc: spelldesccalc set from calc1 on {changed} use-items")
 
         target_dir = out / "data" / "global" / "excel" / ("" if mode == "root" else "base")
         for table in sorted(touched):
@@ -2995,6 +3048,9 @@ def build_strings(
     )
     all_mod_strings.update(aliases)
     all_mod_strings.update(EXTRA_MOD_STRINGS)
+    for key, value in all_mod_strings.items():
+        if value in D2R_STRING_TEXT_FIXES:
+            all_mod_strings[key] = D2R_STRING_TEXT_FIXES[value]
     references = referenced_localization_keys(built)
     alias_keys = {key.lower() for key in aliases}
     mod_strings = {

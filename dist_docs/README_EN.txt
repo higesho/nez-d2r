@@ -45,6 +45,16 @@ The Japanese version of these notes is in README_JA.txt.
    To remove, delete mods\nez and you are back to stock D2R.
 
 
+== CHANGES IN THIS BUILD (2026-12-05) ==
+   - Fixed a crash when walking toward the stairs down in Catacombs
+     Level 2 (GitHub issue #1).
+   - Skill bonuses such as "+4 to Raise Skeleton" were shown as
+     "to Fire Skills". They now show the value and the skill (issue #2).
+   - Bags of Experience and stat point bags now show their amount in the
+     tooltip (issue #3). The experience shown is the bag's base amount;
+     "Boosts the effectiveness of experience bags" can make it larger.
+
+
 == DIFFERENCES FROM THE ORIGINAL NEZ ==
    D2R lets you add data but not art or models, so every appearance Nez
    added is implemented as an alias onto an existing official asset.
